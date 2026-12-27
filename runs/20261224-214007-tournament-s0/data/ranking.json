@@ -1,0 +1,363 @@
+[
+  {
+    "hid": "h-r1-002",
+    "round": 1,
+    "move": "",
+    "title": "BBN and CMB damping scale constraints allow a sterile neutrino-driven \u0394N_eff \u2273 0.3 at 95% CL, but only if its mass is \u2272 0.05 MeV and sin\u00b22\u03b8 \u2273 10\u207b\u2075, potentially reducing H0 tension to \u2272 3\u03c3.",
+    "statement": "A sterile neutrino with mass \u2272 0.05 MeV and sufficiently large mixing angle (sin\u00b22\u03b8 \u2273 10\u207b\u2075) could evade BBN constraints (Y_p and D/H) and produce a \u0394N_eff \u2273 0.3 at 95% confidence level. This \u0394N_eff would then yield a higher H0 (via `solve_h0_fixed_theta`) that could reduce the tension with local measurements to \u2272 3\u03c3 while remaining compatible with CMB damping scale constraints (\u03b8_D).",
+    "kill_criterion": "The hypothesis is falsified if the 95% CL upper bound on \u0394N_eff from BBN or CMB \u03b8_D constraints is less than 0.3 in the sterile neutrino mass range \u2272 0.05 MeV, or if no sterle neutrino parameter point with \u0394N_eff \u2273 0.3 yields an H0 with \u2272 3\u03c3 tension against local measurements, or if \u03c7\u00b2(Y_p, D/H) exceeds 6.18 (2\u03c3 for two observables) for all such parameter points.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1202.0725"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "\u0394N_eff \u2264 0.3 (95% CL)"
+    ],
+    "summaries": [
+      "Sterile neutrino points with mass \u22640.05\u202fMeV and mixing sin\u00b22\u03b8 \u226510\u207b\u2075 produce \u0394N_eff \u22481 (see f-s0-03 and board finding f-s0-01), leading to a BBN \u03c7\u00b2 \u224826, far above the 95% CL limit (\u0394\u03c7\u00b2 \u22644). Hence such models cannot yield the required \u0394N_eff \u22650.3 while satisfying BBN helium\u20114 and deuterium constraints. Even if \u0394N_eff=0.3 were allowed, it would raise H\u2080 to 70.9\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9 and lower the SH0ES tension to ~1.9\u03c3 (f-s0-04), and the CMB damping angle would shift by only ~0.7% (f-s0-05), well within measurement uncertainties. However, the sterile\u2011neutrino scenario fails the BBN test, so the hypothesis is falsified."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "BBN limits are based on PRyMordial predictions and the measured Yp and D/H values; systematic uncertainties in nuclear rates are included in the \u03c7\u00b2.",
+      "The CMB damping\u2011scale assessment uses the change in 100\u03b8_D from standard Planck values; a precise sigma for \u03b8_D was not available, but the fractional shift (<1%) is well within Planck errors."
+    ],
+    "investigators": [
+      "inv-h-r1-002-0"
+    ],
+    "finding_ids": [
+      "f-s0-00003",
+      "f-s0-00004",
+      "f-s0-00005"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00003",
+        "claim": "For a sterile neutrino mass of 30 keV and mixing sin\u00b22\u03b8 = 1\u00d710\u207b\u2075, the predicted \u0394N_eff = 1 leads to a BBN chi-square of ~26, exceeding the 95% CL limit (\u0394\u03c7\u00b2 \u2264 4) and thus is excluded.",
+        "status": "contested",
+        "votes": {
+          "supported": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00004",
+        "claim": "If \u0394N_eff = 0.3 is realized, the Hubble constant required to keep the CMB acoustic scale fixed is H0 = 70.9 km/s/Mpc, which reduces the tension with the SH0ES measurement to ~1.9 sigma.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00005",
+        "claim": "Increasing \u0394N_eff from 0 to 0.3 raises the CMB damping angle 100\u03b8_D by ~0.0011 (0.7% relative), which is comparable to the Planck measurement uncertainty and thus consistent with the observed damping scale.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "minor_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 2,
+    "major_flaws": 2,
+    "elo": 1044.0,
+    "matches": [
+      {
+        "judge": "judge-r1-0001",
+        "a": "h-r1-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is more honest about its caveats and provides a clean, decisive refutation of the hypothesis."
+      },
+      {
+        "judge": "judge-r1-0004",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is more honest about its caveats and provides a clearer, decisive refutation of its hypothesis."
+      },
+      {
+        "judge": "judge-r1-0005",
+        "a": "h-r1-002",
+        "b": "h-r1-001",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is more honest about its decisive refutation and the specific caveats leading to it."
+      },
+      {
+        "judge": "judge-r1-0007",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is refuted with a clean, decisive test and explicitly details the sterile neutrino parameters and their impact on H0 tension, while Outcome B shows no improvement over prior art and lacks a clear falsification beyond the exclusion of its models."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-001",
+    "round": 1,
+    "move": "",
+    "title": "BBN+Planck N_eff tension with dark radiation is amplified by sterile neutrino prior through resonant production near thermal N_eff thresholds",
+    "statement": "Including sterile neutrino production as a physical prior in a joint BBN and Planck analysis will amplify the preference for dark radiation (increase sigma tension) compared to the standard Gaussian N_eff constraint. This occurs because the sterile neutrino parameter space (m_s, sin\u00b22\u03b8) contains regions where Delta N_eff during BBN is resonantly enhanced, driving N_eff toward values favored by Planck but inconsistent with standard BBN predictions. The sterile prior thus sharpens the N_eff posterior against D/H and Y_p bounds when theta_* is fixed.",
+    "kill_criterion": "An increase in the sigma tension between BBN and Planck N_eff constraints by less than 0.4 sigma when sterile neutrino prior is included near resonant production regions. Alternatively, if the BBN-allowed sterile parameter space does not show a substantial population of models with resonant N_eff contributions that worsen Y_p or D/H consistency.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "0.19 sigma"
+    ],
+    "summaries": [
+      "Baseline BBN\u2013Planck N_eff tension is 0.19 sigma. Sterile neutrino models that would increase \u0394N_eff to ~1 are excluded by BBN (\u03c7\u00b2\u224825.9), leaving the BBN-inferred N_eff unchanged (\u22483.04\u00b10.23). Consequently the tension after imposing the sterile prior remains \u22480.19 sigma, an increase far below the 0.4 sigma amplification threshold."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "BBN N_eff uncertainty was approximated from \u03c7\u00b2 values at \u0394N_eff=0 and 0.5; a full profile likelihood would refine the \u03c3\u22480.23 estimate.",
+      "Only the eV-scale sterile scenario with \u0394N_eff\u22481 was considered via other agents' findings; other mass/mixing regions could give smaller \u0394N_eff but were not explicitly scanned."
+    ],
+    "investigators": [
+      "inv-h-r1-001-0"
+    ],
+    "finding_ids": [
+      "f-s0-00006",
+      "f-s0-00007"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00006",
+        "claim": "Baseline tension between BBN-inferred N_eff (\u22483.04\u00b10.23) and Planck 2018 N_eff (2.99\u00b10.17) is 0.19 sigma, i.e., negligible.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00007",
+        "claim": "Including a sterile-neutrino prior that predicts \u0394N_eff\u22481 (as in eV-scale mixings) is excluded by BBN (\u03c7\u00b2\u224825.9), so the BBN-inferred N_eff remains \u22483.04\u00b10.23 and the BBN\u2013Planck N_eff tension stays at ~0.19\u202f\u03c3, i.e. not amplified by \u22650.4\u202f\u03c3.",
+        "status": "contested",
+        "votes": {
+          "abstain": 1,
+          "reproduced": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 1,
+    "major_flaws": 1,
+    "elo": 1009.7,
+    "matches": [
+      {
+        "judge": "judge-r1-0000",
+        "a": "h-r1-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is more honest about caveats and has a cleaner, decisive refutation compared to Outcome B which has more contested elements and major flaws."
+      },
+      {
+        "judge": "judge-r1-0002",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is more honest about caveats and provides a cleaner, decisive test of a refuted hypothesis compared to Outcome B."
+      },
+      {
+        "judge": "judge-r1-0003",
+        "a": "h-r1-000",
+        "b": "h-r1-001",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is more honest about caveats and provides a cleaner, decisive test of a strongly surprising hypothesis despite its refutation."
+      },
+      {
+        "judge": "judge-r1-0005",
+        "a": "h-r1-002",
+        "b": "h-r1-001",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is more honest about its decisive refutation and the specific caveats leading to it."
+      },
+      {
+        "judge": "judge-r1-0006",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is more honest about caveats and provides a cleaner, decisive test of a refuted hypothesis compared to Outcome B."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-000",
+    "round": 1,
+    "move": "",
+    "title": "A sterile neutrino with mass in the 0.1-1 MeV range and mixing angle sin\u00b22\u03b8 \u2273 10\u207b\u2074 reconciles local H0 measurements with CMB damping scale constraints at less than 2\u03c3 tension via N_eff.",
+    "statement": "The existence of a sterile neutrino with mass between 0.1 MeV and 1 MeV and a mixing angle sin\u00b22\u03b8 \u2273 10\u207b\u2074 could produce a \u0394N_eff during BBN that persists into the CMB era. The resulting shift in N_eff allows for a new H0 solution (via the N_eff-H0 degeneracy) that reduces the tension between local measurements of the Hubble constant and CMB damping scale constraints (\u03b8_D) to less than 2\u03c3 while remaining consistent with BBN abundance predictions (Y_p and D/H).",
+    "kill_criterion": "The hypothesis is falsified if no sterile neutrino parameter point in the specified mass and mixing angle range yields a \u0394N_eff that, when propagated through `solve_h0_fixed_theta`, produces an H0 value with less than 2\u03c3 tension against local measurements while simultaneously maintaining consistency with CMB \u03b8_D constraints (\u0394\u03c7\u00b2 \u2264 4 relative to Planck) and BBN predictions (\u03c7\u00b2(Y_p, D/H) \u2264 6.18, equivalent to no more than 2\u03c3 deviation for two observables).",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "4.33 sigma"
+    ],
+    "summaries": [
+      "Sterile neutrinos in the 0.1\u20131 MeV mass range with sin\u00b22\u03b8 \u2265 10\u207b\u2074 fully thermalise (\u0394N_eff \u2248 1). This raises H0 to ~79 km/s/Mpc (solve_h0_fixed_theta) and increases the Gaussian tension with the SH0ES local measurement to >4\u03c3, while also yielding a BBN chi\u00b2 \u2248 26, far above the 6.18 (2\u03c3) limit. No parameter point satisfies the <2\u03c3 H0 tension and BBN consistency criteria."
+    ],
+    "surprise": [
+      "strong"
+    ],
+    "caveats": [],
+    "investigators": [
+      "inv-h-r1-000-0"
+    ],
+    "finding_ids": [
+      "f-s0-00001",
+      "f-s0-00002"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00001",
+        "claim": "For sterile neutrino masses 0.1\u20130.2\u202fMeV and mixing sin\u00b22\u03b8=10\u207b\u2074, sbbn__predict_sterile_nu returns \u0394N_eff \u2248\u202f1 (full thermalisation) irrespective of mass in this range.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00002",
+        "claim": "Using the \u0394N_eff\u2248\u202f1 from the sterile neutrino scenario, solve_h0_fixed_theta gives H0\u224879.3\u00a0km/s/Mpc, which is in >4\u03c3 tension with the SH0ES local measurement, and the same scenario yields a BBN chi2\u224825.9 (>6.18), violating the BBN consistency criterion.",
+        "status": "contested",
+        "votes": {
+          "abstain": 1,
+          "reproduced": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 2,
+    "n_refuted": 0,
+    "major_flaws": 2,
+    "elo": 990.0,
+    "matches": [
+      {
+        "judge": "judge-r1-0000",
+        "a": "h-r1-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is more honest about caveats and has a cleaner, decisive refutation compared to Outcome B which has more contested elements and major flaws."
+      },
+      {
+        "judge": "judge-r1-0001",
+        "a": "h-r1-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is more honest about its caveats and provides a clean, decisive refutation of the hypothesis."
+      },
+      {
+        "judge": "judge-r1-0003",
+        "a": "h-r1-000",
+        "b": "h-r1-001",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is more honest about caveats and provides a cleaner, decisive test of a strongly surprising hypothesis despite its refutation."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-003",
+    "round": 1,
+    "move": "",
+    "title": "Sterile neutrino-driven Delta N_eff shifts reduce the BBN-CMB acoustic scale tension more effectively than constant N_eff deviations",
+    "statement": "The tension between BBN-derived and CMB-derived constraints on cosmological parameters (e.g., Omega_b h^2, H0, or theta_*) is altered differently when Delta N_eff arises from a sterile neutrino with varying mass (m_s) and mixing angle (sin\u00b22\u03b8) compared to a constant Delta N_eff. There exists a specific (m_s, sin\u00b22\u03b8) region where this tension is minimized beyond what is achievable with a constant Delta N_eff.",
+    "kill_criterion": "If the tension in sigma between BBN and CMB constraints for H0, Omega_b h^2, or theta_* is not reduced by more than 0.5 sigma in any region of the sterile neutrino parameter space compared to the best-fit constant Delta N_eff scenario, the hypothesis is falsified.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1208.4607"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "\u0394N_eff \u2248 1 from sterile neutrino scenarios yields H0 \u2248 79\u202fkm/s/Mpc and is excluded by BBN (\u03c7\u00b2 \u2248 26), while the best constant \u0394N_eff \u2248 0.3 gives H0 \u2248 70.9\u202fkm/s/Mpc and reduces the SH0ES\u2011Planck H0 tension from ~4.85\u03c3 to ~1.83\u03c3. No sterile\u2011neutrino region improves the tension beyond the constant\u2011\u0394N_eff case."
+    ],
+    "summaries": [
+      "Sterile neutrino models in the explored mass\u2011mixing range produce a full \u0394N_eff\u22481, which is strongly excluded by BBN (\u03c7\u00b2\u224826, >6\u03c3). Consequently they do not achieve a tension reduction >0.5\u03c3 compared to the optimal constant \u0394N_eff\u22480.3 scenario that lowers the H0 tension by ~3\u03c3. Hence the hypothesis that sterile\u2011neutrino\u2011driven \u0394N_eff can reduce the BBN\u2011CMB acoustic\u2011scale tension more effectively than a constant shift is falsified."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The sterile\u2011neutrino grid explored only masses \u2265100\u202fkeV and mixings \u226510\u207b\u2075, which all yielded \u0394N_eff\u22481; lower masses or mixings might produce smaller \u0394N_eff but were not sampled due to tool limits.",
+      "H0 uncertainties for the \u0394N_eff\u2011adjusted cases were approximated using the Planck H0 error; a full joint analysis could slightly modify the tension values."
+    ],
+    "investigators": [
+      "inv-h-r1-003-0"
+    ],
+    "finding_ids": [],
+    "findings": [],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 956.3,
+    "matches": [
+      {
+        "judge": "judge-r1-0002",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is more honest about caveats and provides a cleaner, decisive test of a refuted hypothesis compared to Outcome B."
+      },
+      {
+        "judge": "judge-r1-0004",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is more honest about its caveats and provides a clearer, decisive refutation of its hypothesis."
+      },
+      {
+        "judge": "judge-r1-0006",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is more honest about caveats and provides a cleaner, decisive test of a refuted hypothesis compared to Outcome B."
+      },
+      {
+        "judge": "judge-r1-0007",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is refuted with a clean, decisive test and explicitly details the sterile neutrino parameters and their impact on H0 tension, while Outcome B shows no improvement over prior art and lacks a clear falsification beyond the exclusion of its models."
+      }
+    ]
+  }
+]

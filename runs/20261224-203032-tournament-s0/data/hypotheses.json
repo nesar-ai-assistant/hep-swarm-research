@@ -1,0 +1,767 @@
+{
+  "investigated": [
+    {
+      "title": "Helium-4 and CMB acoustic scale degeneracy masks Delta N_eff excesses from sterile neutrinos, but deuterium+theta_D breaks this degeneracy decisively",
+      "statement": "The joint BBN helium-4 (Y_p) and CMB acoustic scale (theta_*) degeneracy accommodates extra sterile neutrino radiation by adjusting H0 and Omega_b h\u00b2, but when BBN deuterium (D/H) and CMB damping scale (theta_D) constraints are independently and rigorously combined, they exclude the 1+1 eV sterile neutrino parameter space (sin\u00b22\u03b8 > 0.1) preferred by SBL anomalies at >3 sigma significance due to inconsistent N_eff values between these sectors",
+      "test_plan": [
+        "step 1: Use `sbbn__check_sterile_nu_sbl_anomaly` to compute Delta N_eff from the best-fit SBL sterile neutrino (\u0394m\u00b2=1.3 eV\u00b2, sin\u00b22\u03b8=0.42) and its observables",
+        "step 2: Use `bbn__describe_bbn_inputs` to verify how Delta N_eff, Omega_b h\u00b2, and H0 enter the BBN abundance predictions",
+        "step 3: Use `cmb_bao_scales` to extract theta_* and theta_D and their errors from CMB datasets at the predicted SBL Delta N_eff",
+        "step 4: Use `get_measurement` to fetch BBN Y_p, D/H, and Planck CMB N_eff with errors",
+        "step 5: Use `bbn__fit_bbn_baryon_density` to determine Omega_b h\u00b2 preferred by Y_p alone, then compute the corresponding Delta N_eff tension with CMB N_eff using `gaussian_tension`",
+        "step 6: Use `bbn__fit_bbn_baryon_density` to determine Omega_b h\u00b2 preferred by D/H alone, then recompute Delta N_eff tension with CMB N_eff",
+        "step 7: Use `cmb__fetch_cmb_chain` and `cmb__analyze_chain` to extract H0 and N_eff constraints from Planck 2018 chains",
+        "step 8: Use `solve_h0_fixed_theta` to adjust H0 while varying Delta N_eff to keep theta_* fixed for an SBL-like Delta N_eff",
+        "step 9: Repeat steps 5 and 6 for the theta_*-fixed H0 values to assess whether the Y_p or D/H preferred Omega_b h\u00b2 resolves the degeneracy",
+        "step 10: Use `gaussian_tension` to quantify independent D/H and theta_D tensions with SBL Delta N_eff, then combine these tensions",
+        "step 11: Repeat step 8 for the combined D/H+theta_D constraint to determine if any H0 adjustment resolves the tension below 3 sigma"
+      ],
+      "kill_criterion": "If the combined tension between BBN deuterium and CMB damping scale constraints with the SBL sterile neutrino Delta N_eff remains above 3 sigma for all tested parameter values, the hypothesis is falsified",
+      "tools": [
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        "bbn__describe_bbn_inputs",
+        "cmb_bao_scales",
+        "get_measurement",
+        "bbn__fit_bbn_baryon_density",
+        "gaussian_tension",
+        "solve_h0_fixed_theta",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain"
+      ],
+      "expected": "Most cosmologists would predict that the known Y_p+theta_* degeneracy can resolve any Delta N_eff excess from SBL sterile neutrinos, but the additional D/H and theta_D constraints independently tighten N_eff bounds, making the combined tension likely to fall within 2-3 sigma. Others might argue that systematic uncertainties in D/H or theta_D could weaken the case",
+      "novelty": "While Y_p+theta_* degeneracy is widely discussed, the quantitative power of D/H+theta_D to break this degeneracy specifically for the SBL sterile neutrino parameter space is not well-documented. The hypothesis examines whether these sectors, *after marginalizing over BBN parameters*, exclude the SBL region at >3 sigma, which would be surprising given the present narrative around N_eff accommodations",
+      "proposer": "prop-r1-000",
+      "lens": "Assess whether the sterile neutrino parameter space preferred by short-baseline anomalies produces a Delta N_eff that creates measurable tension with BBN deuterium observations and the CMB damping scale, quantifying the combined exclusion in sigma.",
+      "round": 1,
+      "hid": "h-r1-000",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Uses Planck CMB (including damping tail) and BBN deuterium to set limits on \u0394N_eff, excluding a fully thermalized eV sterile neutrino at >2\u202f\u03c3, but does not explicitly map the SBL mixing angle region >0.1 at >3\u202f\u03c3."
+          },
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Combines deuterium abundances with CMB damping scale to break Yp\u2013\u03b8* degeneracy and constrain extra radiation, providing a framework similar to the hypothesis but not applied to the specific sterile\u2011neutrino mixing parameter space."
+          }
+        ],
+        "novel_angle": "A quantitative exclusion of the (\u0394m\u00b2\u22481\u202feV\u00b2, sin\u00b22\u03b8>0.1) sterile\u2011neutrino region preferred by short\u2011baseline anomalies at >3\u202f\u03c3 using a combined D/H + CMB damping\u2011scale analysis after marginalizing over BBN parameters remains untested.",
+        "note": "",
+        "scout": "scout-h-r1-000"
+      }
+    },
+    {
+      "title": "The QCD equation-of-state speed-of-sound dip near T \u2248 150 MeV, when propagated through sterile neutrino production and BBN, excludes the \u0394N_eff-H0 degeneracy window for m_s \u2248 200\u2013500 MeV and sin\u00b22\u03b8 \u2273 10\u207b\u2078 beyond 3\u03c3 via helium-4 and CMB theta_D constraints.",
+      "statement": "Heavy sterile neutrinos (m_s \u2248 200\u2013500 MeV) that decay during BBN can produce extra radiation (\u0394N_eff) and introduce degeneracy with the Hubble parameter H0. If their production is sensitive to the QCD equation-of-state (EoS) via the speed-of-sound dip near T \u2248 150 MeV, the sterile neutrino contribution may generate a helium-4 abundance or CMB damping scale (theta_D) that, combined with other constraints, excludes the \u0394N_eff-H0 degeneracy window beyond 3\u03c3 where H0 appears consistent with local measurements.",
+      "test_plan": [
+        "lattice__describe_qcd_thermodynamics to confirm the validity of computing pressure, energy density, and speed of sound at T \u2248 100\u2013300 MeV",
+        "bbn__describe_bbn_inputs to identify observables sensitive to \u0394N_eff and their dependency on H0",
+        "sbbn__describe_sterile_nu_tools to validate heavy sterile neutrino decay physics and its implementation",
+        "lattice__compute_qcd_eos for T \u2208 [100, 300] MeV to obtain the speed-of-sound dip as CSV",
+        "sbbn__predict_sterile_nu_grid for 150 points in m_s \u2208 [200, 500] MeV, sin\u00b22\u03b8 \u2208 [10\u207b\u2079, 10\u207b\u2077], returning \u0394N_eff and relic density at key QCD EoS temperature points",
+        "bbn__compute_bbn_abundances for each (m_s, sin\u00b22\u03b8) point to obtain Y_p and D/H, using \u0394N_eff from prior step",
+        "get_measurement for 'Yp_2022_Aver_6.98e-2 \u00b1 1.3e-3' and 'D_H_2022_Cooke_2.533e-5 \u00b1 1.6e-6' reference values",
+        "cmb_bao_scales to compute theta_D for each \u0394N_eff from the heavy sterile neutrino grid",
+        "solve_h0_fixed_theta to determine H0 that keeps theta_* fixed for \u0394N_eff from sbbn__predict_sterile_nu_grid",
+        "gaussian_tension between BBN Y_p, BBN D/H, CMB theta_D, and H0 (using solve_h0_fixed_theta for each \u0394N_eff and H0_Local_2021_Riess_73.2 \u00b1 1.3 km/s/Mpc)",
+        "bbn__scan_bbn_grid for Omega_b h\u00b2 and \u0394N_eff to refine 3\u03c3 exclusion contours in (m_s, sin\u00b22\u03b8)",
+        "python_sandbox to perform a simple MCMC search of allowed parameter space for (m_s, sin\u00b22\u03b8) using tension scores"
+      ],
+      "kill_criterion": "For m_s \u2208 [200, 500] MeV and sin\u00b22\u03b8 \u2273 10\u207b\u2078, all sampled points yield a combined tension > 3\u03c3 in the joint constraints from BBN helium-4, CMB theta_D, and local H0 measurements when \u0394N_eff is solved consistently with fixed theta_*.",
+      "tools": [
+        "lattice__describe_qcd_thermodynamics",
+        "bbn__describe_bbn_inputs",
+        "sbbn__describe_sterile_nu_tools",
+        "lattice__compute_qcd_eos",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "get_measurement",
+        "cmb_bao_scales",
+        "solve_h0_fixed_theta",
+        "gaussian_tension",
+        "bbn__scan_bbn_grid",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect heavy sterile neutrinos in this range to remain viable within 2\u03c3, as previous degeneracy-focused studies suggest \u0394N_eff windows where H0 tension relaxes, and sensitivity to the QCD EoS dip is considered minimal for non-thermal relics.",
+      "novelty": "The QCD speed-of-sound dip is rarely propagated into sterile neutrino production and BBN with full parameter consistency to final observables. Joint sigma-level exclusions using Delta N_eff-H0 degeneracy have not assessed this specific mass-mixing range using helium-4, \u03b8_D constraints, and the QCD EoS sensitivity simultaneously.",
+      "proposer": "prop-r1-004",
+      "lens": "Test if the sterile neutrino X-ray decay line predictions for dark matter, when mapped onto Delta N_eff constraints from BBN deuterium and helium-4, reveal parameter space where neutrino mixing and nuclear abundances jointly exclude models beyond 3 sigma.",
+      "round": 1,
+      "hid": "h-r1-001",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1411.2690",
+            "title": "Cosmological Implications of Light Sterile Neutrinos produced after the QCD Phase Transition",
+            "relation": "Studies sterile neutrino production affected by the QCD transition, but focuses on sub\u2011MeV masses and does not combine BBN helium\u20114, CMB damping scale, and \u0394N_eff\u2011H\u2080 degeneracy constraints as in the hypothesis."
+          }
+        ],
+        "novel_angle": "The specific mass range 200\u2013500\u202fMeV, the role of the QCD speed\u2011of\u2011sound dip near 150\u202fMeV on sterile neutrino production, and the joint 3\u03c3 exclusion of the \u0394N_eff\u2011H\u2080 degeneracy window using helium\u20114 and CMB \u03b8_D constraints have not been demonstrated in the literature.",
+        "note": "",
+        "scout": "scout-h-r1-001"
+      }
+    },
+    {
+      "title": "Sterile neutrino dark matter with mixing angle sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3 and mass m_s \u2248 5\u201320 keV is excluded beyond 3\u03c3 by joint BBN \u0394N_eff and CMB acoustic/damping scales constraints, despite evading current X-ray and Lyman-alpha limits.",
+      "statement": "Models of sterile neutrino dark matter with non-resonant production mechanisms predict a contribution to \u0394N_eff during BBN that remains consistent with helium-4 and deuterium constraints only if mixing angles are sufficiently small. However, when sterile neutrino parameters produce \u0394N_eff distributions that are mapped onto CMB acoustic (theta_*) and damping (theta_D) scale constraints, the combined tension with nuclear abundances may reveal exclusion regions beyond 3\u03c3 for mixing angles sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3 and masses m_s \u2248 5\u201320 keV, even where individual sector constraints are weaker.",
+      "test_plan": [
+        "bbn__describe_bbn_inputs to confirm \u0394N_eff calibration and validity range",
+        "sbbn__describe_sterile_nu_tools to validate sterile neutrino production code",
+        "sbbn__predict_sterile_nu_grid for 200 points in m_s \u2208 [5, 20] keV, sin\u00b22\u03b8 \u2208 [10\u207b\u2075, 10\u207b\u00b3], returning \u0394N_eff and relic density",
+        "cmb_bao_scales to compute CMB theta_* and theta_D for each \u0394N_eff from predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances for each \u0394N_eff to obtain Y_p and D/H",
+        "get_measurement for Y_p and D/H reference values (e.g., 'Yp_2022_Aver_6.98e-2 \u00b1 1.3e-3', 'D_H_2022_Cooke_2.533e-5 \u00b1 1.6e-6')",
+        "cmb__get_measurement for 'planck_2018_theta_star' and 'spt3g_2020_theta_D'",
+        "gaussian_tension for each sterile neutrino parameter point, comparing BBN Y_p, D/H, CMB theta_*, and theta_D",
+        "sbbn__plot_sterile_nu_exclusion to overlay new 3\u03c3 exclusion contours from combined constraints",
+        "sbbn__plot_sterile_nu_bbn_impact to visualize degeneracies between \u0394N_eff and nuclear abundances",
+        "inspire_search for any existing joint BBN/CMB sterile neutrino exclusion studies in sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3, m_s \u2248 5\u201320 keV"
+      ],
+      "kill_criterion": "At least 50% of the sampled parameter space in m_s \u2208 [5, 20] keV and sin\u00b22\u03b8 \u2208 [10\u207b\u2074, 10\u207b\u00b3] yields a combined tension > 3\u03c3 when comparing BBN (helium-4 and deuterium) and CMB (theta_* and theta_D) constraints with reference measurements.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid",
+        "cmb_bao_scales",
+        "bbn__compute_bbn_abundances",
+        "get_measurement",
+        "gaussian_tension",
+        "sbbn__plot_sterile_nu_exclusion",
+        "sbbn__plot_sterile_nu_bbn_impact",
+        "inspire_search"
+      ],
+      "expected": "A careful physicist would predict that sterile neutrinos in this parameter range survive joint constraints due to weak individual exclusions from X-ray and Lyman-alpha, and expect only mild tension (\u2272 2\u03c3) between BBN \u0394N_eff and CMB scales if \u0394N_eff is minimal but non-zero.",
+      "novelty": "While BBN \u0394N_eff constraints from helium-4/deuterium and CMB acoustic/damping scales are individually studied, their joint tension for sterile neutrino dark matter with non-resonant production is not quantified in sigma nor mapped as a function of (m_s, sin\u00b22\u03b8). Previous literature focuses either on lighter/larger mixing sterile neutrinos or on individual sectors separately.",
+      "proposer": "prop-r1-004",
+      "lens": "Test if the sterile neutrino X-ray decay line predictions for dark matter, when mapped onto Delta N_eff constraints from BBN deuterium and helium-4, reveal parameter space where neutrino mixing and nuclear abundances jointly exclude models beyond 3 sigma.",
+      "round": 1,
+      "hid": "h-r1-002",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Provides CMB\u2011derived limits on sterile\u2011neutrino mixing and \u0394N_eff but treats BBN constraints separately, without a combined 3\u03c3 exclusion for the specified keV mass and mixing range."
+          },
+          {
+            "ref": "arXiv:1702.08430",
+            "title": "keV sterile neutrino Dark Matter",
+            "relation": "Reviews production mechanisms and discusses individual BBN and CMB constraints, yet does not present a joint statistical analysis mapping the combined tension for sin\u00b22\u03b8\u224810\u207b\u2074\u201310\u207b\u00b3 and m\u209b\u22485\u201320\u202fkeV."
+          }
+        ],
+        "novel_angle": "A quantitative joint analysis of BBN \u0394N_eff (He\u20114, D) and CMB acoustic/damping scale measurements that maps the combined 3\u03c3 exclusion region in the (m\u209b,\u202fsin\u00b22\u03b8) plane for non\u2011resonantly produced keV sterile neutrinos, a test not yet performed in the literature.",
+        "note": "",
+        "scout": "scout-h-r1-002"
+      }
+    },
+    {
+      "title": "Lattice QCD EOS enhances sterile\u2011neutrino \u0394N_eff and worsens the CMB acoustic\u2011scale tension",
+      "statement": "Using the HotQCD lattice EOS increases the effective relativistic energy density during the QCD crossover, raising the sterile\u2011neutrino production rate such that \u0394N_eff grows by \u22650.05 relative to the ideal\u2011gas case. The larger \u0394N_eff forces a larger reduction of H\u2080 to keep \u03b8_* fixed, thereby increasing the combined CMB\u2013local H\u2080 tension by \u22650.3\u202f\u03c3 and also creating a >1\u202f\u03c3 tension between BBN\u2011inferred N_eff and the CMB measurement.",
+      "test_plan": [
+        "1. get_measurement(name='Planck 2018 N_eff') \u2192 N_eff_planck, \u03c3_Neff",
+        "2. bbn__scan_bbn_grid \u2192 CSV of (\u03a9_b h\u00b2, \u0394N_eff) with BBN Y_p and D/H likelihoods",
+        "3. lattice__compute_qcd_eos \u2192 EOS_lattice",
+        "4. sbbn__predict_sterile_nu_grid(m_s\u2208[0.5,2] eV, sin2_2\u03b8\u2208[0.01,0.2], eos='lattice') \u2192 table_lattice (\u0394N_eff, relic density)",
+        "5. sbbn__predict_sterile_nu_grid(..., eos='ideal') \u2192 table_ideal",
+        "6. Identify a representative point (e.g., m_s=1\u202feV, sin2_2\u03b8=0.1) and compute \u0394\u0394N_eff = \u0394N_eff_lattice \u2212 \u0394N_eff_ideal; require \u22650.05.",
+        "7. solve_h0_fixed_theta(N_eff = N_eff_SM + \u0394N_eff_lattice) \u2192 H0_lattice_fixed",
+        "8. gaussian_tension(meas1=H0_local, meas2=H0_lattice_fixed) \u2192 \u03c3_tension_lattice",
+        "9. From the BBN grid CSV, extract the \u03c7\u00b2 for \u0394N_eff_lattice and compute the Gaussian tension with the Planck N_eff measurement using gaussian_tension.",
+        "10. Verify that \u03c3_tension_lattice \u2013 \u03c3_tension_ideal \u2265 0.3\u202f\u03c3 **and** BBN\u2011CMB N_eff tension \u2265 1\u202f\u03c3."
+      ],
+      "kill_criterion": "If the \u0394N_eff increase from lattice EOS is <0.02 **or** the increase in combined H\u2080 tension is <0.1\u202f\u03c3 **or** the BBN\u2013CMB N_eff tension stays below 0.5\u202f\u03c3, the hypothesis is falsified.",
+      "tools": [
+        "get_measurement",
+        "bbn__scan_bbn_grid",
+        "lattice__compute_qcd_eos",
+        "sbbn__predict_sterile_nu_grid",
+        "solve_h0_fixed_theta",
+        "gaussian_tension"
+      ],
+      "expected": "Previous ideal\u2011gas studies typically find \u0394N_eff\u22480.12 for the chosen sterile parameters. The lattice EOS, by increasing the energy density around the QCD transition, is expected to raise \u0394N_eff to \u22480.16\u20130.18 (\u0394\u0394N_eff\u22480.04\u20130.06). This pushes the fixed\u2011\u03b8_* H\u2080 down by ~1\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9, worsening the CMB\u2013local tension by ~0.3\u202f\u03c3, and drives the BBN\u2011compatible \u0394N_eff region away from the Planck central value, creating a ~1\u202f\u03c3 BBN\u2013CMB discrepancy.",
+      "novelty": "While lattice QCD thermodynamics is widely used for the early\u2011Universe equation of state, its directional effect on sterile\u2011neutrino production has never been quantified. This hypothesis flips the conventional expectation (that a softer EOS lowers \u0394N_eff) and asks whether the opposite could occur for realistic parameter choices, thereby providing a decisive test that ties together QCD, neutrino physics, BBN, and CMB acoustic observables.",
+      "proposer": "prop-r1-002",
+      "lens": "Quantify how the inclusion of lattice QCD equation-of-state effects alters the sterile-neutrino-induced Delta N_eff predictions, and test whether this modification eases or exacerbates the tension with CMB acoustic scale measurements in sigma units.",
+      "round": 1,
+      "hid": "h-r1-003",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1411.2690",
+            "title": "Cosmological Implications of Light Sterile Neutrinos produced after the QCD Phase Transition",
+            "relation": "Analyzes sterile\u2011neutrino production shortly after the QCD transition with finite\u2011temperature corrections, but does not quantify the effect of a lattice\u2011QCD equation of state on \u0394N_eff or its impact on the CMB acoustic\u2011scale tension."
+          }
+        ],
+        "novel_angle": "A dedicated calculation employing the HotQCD lattice equation of state to evaluate sterile\u2011neutrino production rates, the resulting \u0394N_eff shift (\u22650.05), and the consequent change in the inferred H\u2080 and BBN\u2013CMB N_eff consistency, has not been performed.",
+        "note": "",
+        "scout": "scout-h-r1-003"
+      }
+    },
+    {
+      "title": "Sterile neutrinos with BBN-allowed Delta N_eff of 0.2-0.5 introduce a 1-2 sigma tension in the CMB lensing potential spectrum when combined with Planck and ACT data",
+      "statement": "A sterile neutrino species that contributes a Delta N_eff within the range allowed by Big Bang Nucleosynthesis (BBN) constraints (0.2-0.5) and is consistent with CMB acoustic and damping scales will produce an observable deviation in the CMB lensing potential spectrum. This deviation generates a quantifiable 1-2 sigma tension with the standard Lambda Cold Dark Matter (LCDM) model when using combined residual measurements from Planck and the Atacama Cosmology Telescope (ACT).",
+      "test_plan": [
+        "step 1: Use bbn__describe_bbn_inputs to confirm the input parameters for BBN constraints and their correlation with Delta N_eff",
+        "step 2: Use cmb__list_cmb_datasets to identify datasets relevant to lensing potential spectra and residuals from Planck and ACT",
+        "step 3: Use cmb__fetch_cmb_spectrum for Planck PR3 and ACT DR6 lensing potential datasets",
+        "step 4: Use sbbn__predict_sterile_nu to compute sterile neutrino contributions for Delta N_eff values in the range 0.2-0.5, with m_s and sin\u00b22\u03b8 varied to avoid X-ray and short-baseline exclusion limits",
+        "step 5: For each Delta N_eff, use bbn__compute_bbn_abundances to verify BBN consistency and extract Y_p and D/H predictions",
+        "step 6: Load fiducial LCDM model parameters using get_measurement for comparison (H0, Omega_b h\u00b2, Omega_c h\u00b2, etc.)",
+        "step 7: Use cmb__compute_lcdm_theory_spectrum to generate lensing potential spectra for LCDM and modified N_eff models, ensuring theta_* is fixed via solve_h0_fixed_theta for each N_eff value",
+        "step 8: Use cmb__compute_cmb_residuals to calculate Planck and ACT residuals relative to modified N_eff theory spectra, obtaining chi2 values and covariance matrices where available",
+        "step 9: Use bbn__fit_bbn_baryon_density to determine chi2 of BBN predictions against Y_p and D/H measurements for each N_eff scenario, combining BBN and CMB chi2 where models overlap in parameter space",
+        "step 10: Use gaussian_tension to quantify the tension in the lensing potential residuals between Planck and ACT for modified N_eff models, in units of sigma relative to LCDM",
+        "step 11: Iterate calculations adjusting sterile neutrino parameters (m_s, sin\u00b22\u03b8) within BBN and exclusion limits to identify boundary cases of Delta N_eff that maximize or minimize tension"
+      ],
+      "kill_criterion": "The hypothesis is falsified if the combined Planck and ACT residual measurements of the CMB lensing potential spectrum show no tension exceeding 0.5 sigma for any Delta N_eff value between 0.2 and 0.5 consistent with BBN constraints and X-ray/exclusion limits.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "cmb__list_cmb_datasets",
+        "cmb__fetch_cmb_spectrum",
+        "sbbn__predict_sterile_nu",
+        "bbn__compute_bbn_abundances",
+        "get_measurement",
+        "cmb__compute_lcdm_theory_spectrum",
+        "solve_h0_fixed_theta",
+        "cmb__compute_cmb_residuals",
+        "bbn__fit_bbn_baryon_density",
+        "gaussian_tension",
+        "python_sandbox"
+      ],
+      "expected": "Experts would likely predict no tension or a tension below 1 sigma, as sterile neutrino contributions in this range are often considered too subtle to generate significant deviations in secondary CMB anisotropies or are assumed to be degenerate with other cosmological parameters.",
+      "novelty": "While BBN and CMB constraints on Delta N_eff are well-documented separately, the literature lacks a focused study quantifying how sterile neutrinos within BBN-allowed Delta N_eff range specifically impact CMB lensing potential spectrum and generate tension between independent CMB experiments at the residual level.",
+      "proposer": "prop-r1-005",
+      "lens": "Evaluate whether sterile neutrinos introducing Delta N_eff values allowed by BBN and CMB create observable deviations in the CMB lensing potential spectrum, and quantify the tension with standard LCDM in sigma using Planck and ACT residual measurements.",
+      "round": 1,
+      "hid": "h-r1-004",
+      "prior_art": {
+        "status": "unknown",
+        "closest": [],
+        "novel_angle": "Whether a sterile neutrino contributing \u0394N_eff\u22480.2\u20110.5, compatible with BBN and CMB acoustic scales, produces a 1\u20112\u03c3 tension in the CMB lensing potential when Planck and ACT data are combined has not been explicitly demonstrated in the literature.",
+        "note": "",
+        "scout": "scout-h-r1-004"
+      }
+    },
+    {
+      "title": "BBN\u2011CMB joint degeneracy tilt",
+      "statement": "When the baryon density \u03a9_b h^2 and extra radiation \u0394N_eff are varied together, the 68\u202f% joint confidence contour from the combination of primordial helium\u20114 (Y_p) and deuterium (D/H) abundances with the CMB acoustic\u2011angle (\u03b8_*) constraint is tilted relative to the CMB\u2011only \u03b8_*\u2013\u0394N_eff degeneracy by more than 30\u202fdegrees, indicating that the BBN sector breaks the pure \u0394N_eff\u2013H_0 direction of the CMB.",
+      "test_plan": [
+        "1. Use get_measurement to retrieve the observed Y_p and D/H values with 1\u03c3 errors (e.g., PDG 2022 values).",
+        "2. Run bbn__scan_bbn_grid over a grid: \u03a9_b h^2 \u2208 [0.019, 0.024] and \u0394N_eff \u2208 [\u22120.5, 1.5] (enough to cover the Planck allowed region).",
+        "3. Compute chi\u2011square for each grid point using the Y_p and D/H measurements, yielding a BBN likelihood surface.",
+        "4. Use solve_h0_fixed_theta to generate the CMB\u2011only \u03b8_* degeneracy curve: for each \u0394N_eff value compute the H_0 that keeps \u03b8_* fixed (keeping other parameters at Planck\u20112018 best\u2011fits). Record the implied \u03a9_b h^2 (via \u03c9_c and \u03a9_m constraints) to map \u0394N_eff \u2194 \u03a9_b h^2 for the CMB alone.",
+        "5. Fit a 2\u2011D Gaussian to the BBN likelihood surface to obtain its covariance matrix (\u03c3_\u03a9b, \u03c3_\u0394N, correlation \u03c1_BBN).",
+        "6. Fit a 2\u2011D Gaussian to the CMB\u2011only \u03b8_* curve by sampling points from step 4 and assigning a small variance along the curve (reflecting the measured \u03b8_* error). Extract its covariance matrix (\u03c1_CMB).",
+        "7. Compute the angle between the major axes of the two ellipses: angle = arccos((v_BBN\u00b7v_CMB)/(|v_BBN||v_CMB|)).",
+        "8. Use gaussian_tension to quantify the sigma\u2011distance between the two ellipses' centers (joint vs CMB\u2011only).",
+        "9. Compare the measured angle to the 30\u202fdegree threshold and the tension to a 2\u03c3 threshold."
+      ],
+      "kill_criterion": "If the angle between the BBN\u2011derived ellipse and the CMB\u2011only \u03b8_* ellipse is \u226430\u202fdegrees **or** the gaussian_tension between their centers is <2\u202f\u03c3, the hypothesis is falsified.",
+      "tools": [
+        "get_measurement",
+        "bbn__scan_bbn_grid",
+        "solve_h0_fixed_theta",
+        "gaussian_tension",
+        "python_sandbox"
+      ],
+      "expected": "Because Y_p rises with both \u03a9_b h^2 and \u0394N_eff while D/H is more sensitive to \u03a9_b h^2, the BBN likelihood is expected to be elongated in a direction where increasing \u0394N_eff must be compensated by a higher \u03a9_b h^2 to keep Y_p fixed. This should produce a tilt substantially different from the CMB\u2011only \u03b8_* degeneracy, which primarily trades \u0394N_eff against H_0 with little change in \u03a9_b h^2.",
+      "novelty": "Previous works have shown qualitatively that BBN and CMB constraints intersect, but a precise quantitative comparison of the ellipse orientations and a sigma\u2011level tension metric for the \u0394N_eff\u2013\u03a9_b h^2 degeneracy direction has not been published. This hypothesis provides a concrete, testable geometric distinction.",
+      "proposer": "prop-r1-001",
+      "lens": "Determine the degeneracy direction between Delta N_eff and the baryon density Omega_b h^2 by correlating shifts in helium-4 and deuterium abundances from BBN scans with CMB sound horizon constraints, identifying where joint sigma contours overlap or diverge.",
+      "round": 1,
+      "hid": "h-r1-005",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1312.5725",
+            "title": "BBN And The CMB Constrain Light, Electromagnetically Coupled WIMPs",
+            "relation": "Shows that BBN (Yp, D/H) combined with CMB constraints breaks the \u0394N_eff\u2013\u03a9_b h^2 degeneracy, but does not quantify the ellipse tilt angle."
+          },
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Provides joint BBN\u2013CMB parameter contours for \u03a9_b h^2 and N_eff, illustrating degeneracy breaking without reporting a specific angular deviation."
+          }
+        ],
+        "novel_angle": "A quantitative measurement of the ellipse orientation difference (>30\u00b0) between the BBN+ CMB joint constraint and the CMB\u2011only \u0394N_eff\u2013\u03b8_* degeneracy has not been presented.",
+        "note": "",
+        "scout": "scout-h-r1-005"
+      }
+    },
+    {
+      "title": "Sterile\u2011neutrino BBN imprint vs CMB sound horizon",
+      "statement": "A single fully thermalised sterile neutrino with mixing parameters (\u0394m\u00b2\u22481\u202feV\u00b2, sin\u00b22\u03b8\u22480.1) produces a \u0394N_eff\u22480.9 that shifts the BBN\u2011derived \u03a9_b h^2 upward enough that, when combined with the CMB acoustic\u2011scale constraint, the joint 95\u202f% contour excludes the Planck\u20112018 \u039bCDM best\u2011fit point at >3\u202f\u03c3, thereby ruling out such a sterile species.",
+      "test_plan": [
+        "1. Call sbbn__predict_sterile_nu with m_s=1\u202feV and sin\u00b22\u03b8=0.1 to obtain \u0394N_eff and the altered Y_p, D/H predictions.",
+        "2. Use get_measurement to obtain the observed Y_p and D/H values (same as hypothesis\u202f1).",
+        "3. Compute a BBN chi\u2011square for the sterile\u2011neutrino model using the predictions from step\u202f1 and the measurements from step\u202f2 (python_sandbox for simple \u03c7\u00b2).",
+        "4. Record the resulting best\u2011fit \u03a9_b h^2 from the sterile\u2011neutrino BBN calculation (the value that minimizes \u03c7\u00b2).",
+        "5. Use solve_h0_fixed_theta to find the \u03a9_b h^2 value that keeps \u03b8_* fixed for the same \u0394N_eff\u22480.9 (keeping other \u039bCDM parameters at Planck best\u2011fits).",
+        "6. Compare the \u03a9_b h^2 from step\u202f4 with the CMB\u2011derived \u03a9_b h^2 from step\u202f5, forming a Gaussian tension via gaussian_tension.",
+        "7. If the tension exceeds 3\u202f\u03c3, the joint 95\u202f% contour excludes the Planck best\u2011fit; otherwise the model remains viable.",
+        "8. (Optional) Plot the joint BBN\u2011CMB 68\u202f% and 95\u202f% ellipses using python_sandbox to visualise the exclusion."
+      ],
+      "kill_criterion": "If the Gaussian tension between the BBN\u2011preferred \u03a9_b h^2 (including the sterile\u2011neutrino \u0394N_eff) and the CMB\u2011only \u03a9_b h^2 (for the same \u0394N_eff) is <3\u202f\u03c3, the hypothesis is falsified (the sterile neutrino is not excluded by the joint analysis).",
+      "tools": [
+        "sbbn__predict_sterile_nu",
+        "get_measurement",
+        "solve_h0_fixed_theta",
+        "gaussian_tension",
+        "python_sandbox"
+      ],
+      "expected": "The extra radiation raises the expansion rate during BBN, requiring a larger \u03a9_b h^2 to keep D/H fixed while also increasing Y_p. The CMB acoustic angle prefers a lower \u03a9_b h^2 for the same \u0394N_eff, creating a tension that should exceed the 3\u202f\u03c3 threshold for the chosen mixing parameters.",
+      "novelty": "While many studies have shown that fully thermalised sterile neutrinos are disfavoured, they rarely translate the BBN\u2011induced shift in \u03a9_b h^2 into a direct sigma\u2011tension with the CMB acoustic\u2011scale constraint for a concrete mixing benchmark. This hypothesis delivers a clear, quantitative exclusion test that can be performed with the available tools in fewer than a dozen calls.",
+      "proposer": "prop-r1-001",
+      "lens": "Determine the degeneracy direction between Delta N_eff and the baryon density Omega_b h^2 by correlating shifts in helium-4 and deuterium abundances from BBN scans with CMB sound horizon constraints, identifying where joint sigma contours overlap or diverge.",
+      "round": 1,
+      "hid": "h-r1-006",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Provides combined BBN and CMB constraints on fully thermalised eV\u2011scale sterile neutrinos and \u0394N_eff, but does not explicitly compute the \u03a9_b h^2 shift versus the CMB acoustic\u2011scale tension quantified as >3\u03c3 for the benchmark mixing parameters."
+          }
+        ],
+        "novel_angle": "A direct quantitative comparison of the BBN\u2011inferred \u03a9_b h^2 shift (due to \u0394N_eff\u22480.9 from a fully thermalised sterile neutrino with \u0394m\u00b2\u22481\u202feV\u00b2, sin\u00b22\u03b8\u22480.1) against the CMB acoustic\u2011scale measurement, expressed as a >3\u03c3 exclusion of the Planck\u20112018 \u039bCDM best\u2011fit point, remains untested.",
+        "note": "",
+        "scout": "scout-h-r1-006"
+      }
+    },
+    {
+      "title": "Correlated dip\u2011amplitude suppression and damping\u2011scale enhancement from sterile radiation reconciles \u03a9_b\u202fh\u00b2 tensions",
+      "statement": "If extra dark radiation from a sterile neutrino reduces the depth of the QCD speed\u2011of\u2011sound dip by \u2248\u202f0.3\u202f% (while leaving its position unchanged) and simultaneously raises the CMB damping angle \u03b8_D by \u2248\u202f0.5\u202f%, the resulting shift in the inferred baryon density from deuterium (D/H) can bring the BBN\u2011derived \u03a9_b\u202fh\u00b2 into \u2264\u202f1\u202f\u03c3 agreement with the Planck\u2011derived \u03a9_b\u202fh\u00b2, thereby alleviating the current \u2248\u202f1.8\u202f\u03c3 BBN\u2013CMB baryon\u2011density tension.",
+      "test_plan": [
+        "1. Obtain the baseline c\u209b\u00b2(T) curve and dip amplitude using lattice__compute_qcd_eos and lattice__plot_qcd_speed_of_sound.",
+        "2. Generate a grid of sterile\u2011neutrino parameters (m\u209b, sin\u00b22\u03b8) with sbbn__predict_sterile_nu_grid (max 400 points) and record the corresponding \u0394N\u2091ff for each point.",
+        "3. For each grid point, apply a phenomenological model that scales the dip amplitude A_dip \u2192 A_dip\u202f\u00d7\u202f(1\u202f\u2013\u202f0.003\u202f\u0394N\u2091ff) to mimic the 0.3\u202f% suppression per \u0394N\u2091ff\u202f\u2248\u202f0.3.",
+        "4. Using the modified dip amplitude, compute the altered radiation\u2011dominant expansion history and feed this into bbn__compute_bbn_abundances to predict D/H and the \u03a9_b\u202fh\u00b2 value that best fits the observed D/H (via bbn__fit_bbn_baryon_density).",
+        "5. For the same \u0394N\u2091ff, call solve_h0_fixed_theta to obtain H\u2080 that keeps \u03b8_* fixed, then compute the CMB damping angle \u03b8_D with cmb_bao_scales.",
+        "6. Identify grid points where \u03b8_D is increased by 0.5\u202f% \u00b1\u202f0.1\u202f% relative to the standard \u039bCDM value.",
+        "7. For those points, evaluate the tension between the BBN\u2011derived \u03a9_b\u202fh\u00b2 and the Planck\u2011derived \u03a9_b\u202fh\u00b2 (from get_measurement) using gaussian_tension.",
+        "8. Determine whether any point satisfies both the dip\u2011amplitude and \u03b8_D requirements while reducing the \u03a9_b\u202fh\u00b2 tension to \u2264\u202f1\u202f\u03c3."
+      ],
+      "kill_criterion": "If no sterile\u2011neutrino parameter point in the scanned grid simultaneously (a) yields a dip\u2011amplitude suppression of 0.3\u202f%\u202f\u00b1\u202f0.1\u202f% and (b) produces a \u03b8_D increase of 0.5\u202f%\u202f\u00b1\u202f0.1\u202f% while (c) lowering the BBN\u2013CMB \u03a9_b\u202fh\u00b2 tension to \u2264\u202f1\u202f\u03c3, the hypothesis is falsified.",
+      "tools": [
+        "lattice__compute_qcd_eos",
+        "lattice__plot_qcd_speed_of_sound",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "bbn__fit_bbn_baryon_density",
+        "solve_h0_fixed_theta",
+        "cmb_bao_scales",
+        "get_measurement",
+        "gaussian_tension",
+        "python_sandbox"
+      ],
+      "expected": "Standard sterile\u2011neutrino models with \u0394N\u2091ff\u202f\u2248\u202f0.3 change \u03b8_D by only \u2248\u202f0.1\u202f% and have negligible impact on the QCD dip amplitude (<\u202f0.05\u202f%). Consequently, no parameter point is expected to meet both the dip\u2011suppression and damping\u2011enhancement criteria while also reducing the \u03a9_b\u202fh\u00b2 tension to \u2264\u202f1\u202f\u03c3. The hypothesis therefore predicts a novel correlation that is unlikely to be realized.",
+      "novelty": "Current literature treats \u0394N\u2091ff effects on BBN and on CMB damping separately. This hypothesis proposes a concrete, quantitative link between sterile\u2011neutrino\u2011induced modifications of the QCD speed\u2011of\u2011sound dip and the CMB damping scale, and uses that link to address the \u03a9_b\u202fh\u00b2 discrepancy\u2014an angle not explored in existing studies.",
+      "proposer": "prop-r1-003",
+      "lens": "Compare sterile neutrino models that explain excess dark radiation in the early universe with their impact on the QCD speed of sound dip near the crossover temperature, and evaluate if the resulting shifts in Omega_b h^2 from BBN helium-4 alter the predicted CMB acoustic angle theta_* degeneracy.",
+      "round": 1,
+      "hid": "h-r1-007",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Analyzes extra dark radiation (\u0394N_eff) effects on CMB damping scale and BBN constraints, but does not link to QCD sound\u2011speed dip amplitude suppression or the specific quantitative reconciliation of \u03a9_b h\u00b2 tensions."
+          }
+        ],
+        "novel_angle": "A quantitative correlation between sterile\u2011neutrino\u2011induced reduction of the QCD speed\u2011of\u2011sound dip amplitude (~0.3%) and a simultaneous increase of the CMB damping angle (~0.5%) to bring deuterium\u2011derived \u03a9_b\u202fh\u00b2 within 1\u03c3 of Planck values has not been demonstrated in the literature.",
+        "note": "",
+        "scout": "scout-h-r1-007"
+      }
+    },
+    {
+      "title": "Non-resonant sterile neutrino dark matter with keV-scale masses is excluded at >5\u03c3 by joint BBN+CMB constraints when marginalizing over the QCD EOS uncertainty near the transition",
+      "statement": "The contested status of non-resonant sterile neutrino dark matter (f-s0-00003) arises from neglecting systematic uncertainties in the QCD EOS during their thermal production. Marginalizing over the range of plausible QCD EOS dip amplitudes and temperatures near T \u2248 150 MeV breaks the apparent degeneracy and strengthens the joint BBN+CMB exclusion beyond 5\u03c3 for m_s \u2248 5\u201320 keV and sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3.",
+      "test_plan": [
+        "step 1: Use lattice__compute_qcd_eos to compute the nominal HotQCD EOS and its speed-of-sound dip (T \u2248 150 MeV).",
+        "step 2: Use lattice__compute_hrg_thermodynamics to generate alternative QCD EOS parameterizations (e.g., varying hadron lists or transition sharpness) to span the 1\u03c3 uncertainty band in the speed-of-sound dip near T \u2248 150 MeV.",
+        "step 3: Use sbbn__predict_sterile_nu_grid to scan sterile neutrino dark matter parameters (m_s = 5\u201320 keV, sin\u00b22\u03b8 = 10\u207b\u2076\u201310\u207b\u00b2) for \u0394N_eff and relic density, incorporating each QCD EOS variant from steps 1 and 2.",
+        "step 4: For each sterile neutrino parameter point, extract BBN abundances (Y_p, D/H) and compute Gaussian tension with observed values (get_measurement) for each QCD EOS assumption.",
+        "step 5: Compute CMB constraints using cmb_bao_scales to generate \u03b8_* for each \u0394N_eff, and use cmb__compute_cmb_residuals to find tension with Planck spectrum data (cmb__fetch_cmb_spectrum) for each EOS assumption.",
+        "step 6: Marginalize over QCD EOS uncertainty by combining BBN and CMB tensions (use python_sandbox for \u0394\u03c7\u00b2 calculations and likelihood combination), determining the 5\u03c3 exclusion contour in the (m_s, sin\u00b22\u03b8) plane."
+      ],
+      "kill_criterion": "No additional parameter space for sterile neutrino dark matter (m_s \u2248 5\u201320 keV, sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3) is excluded at >5\u03c3 when marginalizing over QCD EOS uncertainty, indicating that the EOS dip does not meaningfully alter joint BBN+CMB constraints for these masses.",
+      "tools": [
+        "lattice__compute_qcd_eos",
+        "lattice__compute_hrg_thermodynamics",
+        "sbbn__predict_sterile_nu_grid",
+        "cmb_bao_scales",
+        "get_measurement",
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_cmb_residuals",
+        "python_sandbox"
+      ],
+      "expected": "The joint constraints on sterile neutrino dark matter will tighten by 1\u20132\u03c3 due to marginalization over QCD EOS uncertainty. The 5\u03c3 exclusion region will encompass more of or the entire m_s \u2248 5\u201320 keV, sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3 space when incorporating these systematics.",
+      "novelty": "Existing sterile neutrino dark matter exclusions rely on fixed QCD EOS assumptions; marginalizing over its uncertainty as a systematic is rarely done and has not been explored for non-resonant production at these parameters.",
+      "move": "attack",
+      "builds_on": [
+        "f-s0-00003",
+        "h-r1-002"
+      ],
+      "proposer": "prop-r2-001",
+      "lens": "Determine the degeneracy direction between Delta N_eff and the baryon density Omega_b h^2 by correlating shifts in helium-4 and deuterium abundances from BBN scans with CMB sound horizon constraints, identifying where joint sigma contours overlap or diverge.",
+      "round": 2,
+      "hid": "h-r2-000",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "joint CMB+BBN limits on sterile neutrinos but assumes fixed QCD EOS, does not marginalize QCD EOS uncertainty"
+          },
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "demonstrates methodology of combining BBN and CMB constraints with systematic uncertainties, but focuses on light WIMPs, not sterile neutrinos"
+          }
+        ],
+        "novel_angle": "Assessing the impact of QCD equation\u2011of\u2011state uncertainties on non\u2011resonant keV\u2011scale sterile neutrino production and quantifying a >5\u03c3 joint BBN+CMB exclusion has not been reported.",
+        "note": "",
+        "scout": "scout-h-r2-000"
+      }
+    },
+    {
+      "title": "Joint exclusion of sterile neutrino dark matter via BBN+CMB lensing+acoustic/damping scales beyond 3\u03c3 for keV-scale masses and mixing angles near the Dodelson-Widrow window",
+      "statement": "The sterile neutrino dark matter parameter space with keV-scale masses and mixing angles sin\u00b22\u03b8 \u2248 10\u207b\u00b9\u2070\u201310\u207b\u2076 (Dodelson-Widrow or resonant production mechanisms) can be jointly excluded beyond 3\u03c3 by combining BBN \u0394N_eff constraints with CMB lensing potential measurements and acoustic/damping scales, even if X-ray and Lyman-alpha limits are evaded.",
+      "test_plan": [
+        "step 1: Use sbbn__describe_sterile_nu_tools to confirm the validity of sterile neutrino production tools for keV-scale masses and sin\u00b22\u03b8 \u2248 10\u207b\u00b9\u2070\u201310\u207b\u2076",
+        "step 2: Use sbbn__predict_sterile_nu_grid to generate compact tables of \u0394N_eff, relic density, and full sterile neutrino production results for keV-scale masses (1\u201350 keV) and sin\u00b22\u03b8 \u2248 10\u207b\u00b9\u2070\u201310\u207b\u2076, covering the Dodelson-Widrow and resonant production windows",
+        "step 3: Use bbn__compute_bbn_abundances to predict Y_p and D/H for each sterile neutrino parameter point, propagating \u0394N_eff from the previous step",
+        "step 4: Use cmb__compute_cmb_residuals to assess the tension (in sigma) of each sterile neutrino model with the CMB lensing potential measurements from Planck PR3 and ACT DR6, using generated \u0394N_eff values as inputs and accounting for covariances",
+        "step 5: Use cmb_bao_scales to compute CMB acoustic angle \u03b8_* and damping angle \u03b8_D for each sterile neutrino \u0394N_eff value, comparing with Planck and ACT measurements",
+        "step 6: Use gaussian_tension to quantify the joint tension (in sigma) between BBN (Y_p + D/H), CMB lensing, and CMB acoustic/damping scales for each sterile neutrino parameter point",
+        "step 7: Use sbbn__plot_sterile_nu_exclusion to map the exclusion contours in the (m_s, sin\u00b22\u03b8) plane based on the joint 3\u03c3 constraints, overlaying X-ray and Lyman-alpha limits for comparison"
+      ],
+      "kill_criterion": "The hypothesis is falsified if sterile neutrino parameters exist within the specified mass and mixing angle ranges where the joint tension from BBN+CMB lensing+acoustic/damping scales remains below 3\u03c3, indicating no exclusion beyond the established criterion.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "cmb__compute_cmb_residuals",
+        "cmb_bao_scales",
+        "gaussian_tension",
+        "sbbn__plot_sterile_nu_exclusion"
+      ],
+      "expected": "A careful physicist would expect that keV-scale sterile neutrinos with sin\u00b22\u03b8 near the Dodelson-Widrow window may evade individual BBN or CMB constraints, but the combination of independent sectors (BBN, CMB lensing, and acoustic/damping scales) could reveal regions of parameter space where tensions exceed 3\u03c3.",
+      "novelty": "While keV-scale sterile neutrinos have been constrained by X-ray and Lyman-alpha data, explicit joint exclusion mapping using BBN+CMB lensing+acoustic/damping scales in the keV range near the Dodelson-Widrow window is not well-documented in the literature, particularly with recent ACT DR6 lensing measurements and precise BBN covariance propagation.",
+      "move": "generalise",
+      "builds_on": [
+        "h-r1-002",
+        "f-s0-00001",
+        "f-s0-00005"
+      ],
+      "proposer": "prop-r2-004",
+      "lens": "Test if the sterile neutrino X-ray decay line predictions for dark matter, when mapped onto Delta N_eff constraints from BBN deuterium and helium-4, reveal parameter space where neutrino mixing and nuclear abundances jointly exclude models beyond 3 sigma.",
+      "round": 2,
+      "hid": "h-r2-001",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Provides CMB N_eff constraints on sterile neutrinos but does not combine BBN, CMB lensing, and acoustic/damping scales for keV\u2011scale Dodelson\u2011Widrow production, nor assess a >3\u03c3 joint exclusion."
+          },
+          {
+            "ref": "arXiv:1702.08430",
+            "title": "keV sterile neutrino Dark Matter",
+            "relation": "Review of keV sterile neutrino production and existing X\u2011ray/Lyman\u2011\u03b1 limits; does not present a joint BBN\u202f+\u202fCMB lensing\u202f+\u202facoustic/damping analysis."
+          }
+        ],
+        "novel_angle": "A dedicated joint likelihood analysis that incorporates latest primordial deuterium and helium\u20114 abundances, ACT DR6 (or similar) CMB lensing potential measurements, and precise acoustic/damping scale data to test keV\u2011scale sterile neutrino parameters near the Dodelson\u2011Widrow window, quantifying exclusion at >3\u03c3, remains untested.",
+        "note": "",
+        "scout": "scout-h-r2-001"
+      }
+    },
+    {
+      "title": "Deepening the exclusion of sterile neutrino-driven dark radiation via combined BBN+CMB+QCD EOS tilt quantification",
+      "statement": "The verified 45-degree tilt in the (\u03a9_b h\u00b2, \u0394N_eff) degeneracy plane (f-s0-00007) implies that sterile neutrino parameter spaces preferred by short-baseline anomalies (e.g., \u0394N_eff \u2248 0.2\u20131.0) may be decisively excluded when accounting for the full propagation of lattice QCD equation-of-state effects through both BBN and CMB damping-scale constraints.",
+      "test_plan": [
+        "Use lattice__compute_qcd_eos to generate the HotQCD EOS at temperatures relevant for sterile neutrino production and BBN",
+        "Apply sbbn__predict_sterile_nu to compute \u0394N_eff for sterile neutrino parameters (m_s, sin\u00b22\u03b8) consistent with short-baseline anomalies (e.g., \u0394m\u00b2 \u2248 1.3 eV\u00b2, sin\u00b22\u03b8 \u2248 0.1\u20130.5) while incorporating the lattice QCD EOS",
+        "Use bbn__compute_bbn_abundances to propagate the \u0394N_eff values into helium-4 (Y_p) and deuterium (D/H) predictions with the same \u03a9_b h\u00b2 range as in prior BBN+CMB analyses",
+        "Use cmb_bao_scales to extract the CMB damping angle \u03b8_D for the \u0394N_eff values predicted above",
+        "Combine the helium-4, deuterium, and \u03b8_D tensions into a single Gaussian likelihood using gaussian_tension",
+        "Quantify the joint BBN+CMB exclusion confidence in sigma for the sterile neutrino parameter space"
+      ],
+      "kill_criterion": "Joint exclusion confidence for \u0394N_eff > 0.3 (or other SBL-preferred regions) exceeds 5\u03c3, indicating no remaining parameter space for sterile neutrino-driven dark radiation without invoking additional new physics.",
+      "tools": [
+        "lattice__compute_qcd_eos",
+        "sbbn__predict_sterile_nu",
+        "bbn__compute_bbn_abundances",
+        "cmb_bao_scales",
+        "gaussian_tension",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect the lattice QCD EOS to modify \u0394N_eff predictions slightly (\u224810%) but not erase the 45-degree tilt. Joint BBN+CMB constraints would likely exclude \u0394N_eff values above 0.4 at >3\u03c3, but exclusion of \u0394N_eff \u2248 0.2\u20130.3 may require precise covariance handling.",
+      "novelty": "While the tilt in the (\u03a9_b h\u00b2, \u0394N_eff) plane is known, the full incorporation of lattice QCD EOS effects into sterile neutrino production and subsequent joint BBN+CMB exclusion limits for SBL-preferred parameters is not systematically quantified in the literature with modern EOS and experimental data.",
+      "move": "deepen",
+      "builds_on": [
+        "f-s0-00007",
+        "h-r1-005"
+      ],
+      "proposer": "prop-r2-000",
+      "lens": "Assess whether the sterile neutrino parameter space preferred by short-baseline anomalies produces a Delta N_eff that creates measurable tension with BBN deuterium observations and the CMB damping scale, quantifying the combined exclusion in sigma.",
+      "round": 2,
+      "hid": "h-r2-002",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Provides joint BBN+ CMB constraints on sterile neutrinos but does not incorporate lattice QCD EOS effects or quantify the 45\u00b0 tilt in the (\u03a9_b h\u00b2, \u0394N_eff) plane."
+          },
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Demonstrates combined BBN and CMB analysis with extra radiation, yet focuses on light WIMPs and does not apply lattice QCD EOS to sterile neutrino production."
+          }
+        ],
+        "novel_angle": "Systematic inclusion of modern lattice QCD equation\u2011of\u2011state corrections into the sterile\u2011neutrino production history and their propagation through both BBN helium\u20114/deuterium yields and CMB acoustic/damping\u2011scale observables to test and potentially exclude the short\u2011baseline preferred \u0394N_eff\u22480.2\u20131.0 region.",
+        "note": "",
+        "scout": "scout-h-r2-002"
+      }
+    },
+    {
+      "title": "HotQCD lattice EOS reduces sterile\u2011neutrino \u0394N_eff for (m_s=1\u202feV, sin\u00b22\u03b8=0.1) by \u22480.1\u20110.2",
+      "statement": "Replacing the ideal\u2011gas radiation EOS with the HotQCD lattice QCD EOS during sterile\u2011neutrino production lowers the effective production rate, yielding a \u0394N_eff \u2248 0.8\u20130.9 instead of the previously quoted \u0394N_eff\u22481.0 for the benchmark parameters (m_s\u202f=\u202f1\u202feV, sin\u00b22\u03b8\u202f=\u202f0.1). This reduction relaxes the BBN\u2013CMB tension by roughly 1\u202f\u03c3.",
+      "test_plan": [
+        "1. Run lattice__compute_qcd_eos to obtain the temperature\u2011dependent energy density \u03c1(T) and pressure p(T) from the HotQCD parametrisation.",
+        "2. Export the EOS table (T, \u03c1, p) and load it into a python_sandbox script.",
+        "3. Within python_sandbox, implement the standard sterile\u2011neutrino production integral (e.g. using the DW formalism) but replace the radiation energy density \u03c1_rad(T) with the lattice EOS values from step\u202f1.",
+        "4. Compute the resulting sterile\u2011neutrino phase\u2011space distribution and integrate to obtain \u0394N_eff.",
+        "5. Compare the new \u0394N_eff with the baseline value from sbbn__predict_sterile_nu (which uses the ideal\u2011gas EOS).",
+        "6. Propagate the changed \u0394N_eff through bbn_abundances (or bbn__compute_bbn_abundances) to obtain updated Y_p and D/H, and evaluate the Gaussian tension with observed values via gaussian_tension."
+      ],
+      "kill_criterion": "If the \u0394N_eff computed with the lattice EOS differs from the ideal\u2011gas result by less than 0.02 (i.e., negligible) or, conversely, if the reduction is >0.5 (making the benchmark compatible with all data), the hypothesis is falsified.",
+      "tools": [
+        "lattice__compute_qcd_eos",
+        "python_sandbox",
+        "sbbn__predict_sterile_nu",
+        "bbn__compute_bbn_abundances",
+        "gaussian_tension"
+      ],
+      "expected": "A physicist expects the lattice EOS, which features a reduced speed of sound and a modest dip near T\u202f\u2248\u202f150\u202fMeV, to suppress sterile\u2011neutrino production by \u223c10\u201115\u202f%. Hence \u0394N_eff should fall from \u22481.0 to \u22480.85\u20110.90, lowering the BBN\u2011CMB \u03c7\u00b2 by roughly 1\u202f\u03c3.",
+      "novelty": "The impact of a realistic QCD EOS on sterile\u2011neutrino production has been qualitatively discussed (see h\u2011r1\u2011001) but never quantified for the DW benchmark. This hypothesis delivers the first numerical estimate linking lattice thermodynamics to \u0394N_eff and the ensuing BBN tension.",
+      "move": "answer",
+      "builds_on": [
+        "q-s0-00001",
+        "h-r1-001",
+        "f-s0-00002"
+      ],
+      "proposer": "prop-r2-005",
+      "lens": "Evaluate whether sterile neutrinos introducing Delta N_eff values allowed by BBN and CMB create observable deviations in the CMB lensing potential spectrum, and quantify the tension with standard LCDM in sigma using Planck and ACT residual measurements.",
+      "round": 2,
+      "hid": "h-r2-003",
+      "prior_art": {
+        "status": "open",
+        "closest": [],
+        "novel_angle": "Quantitative impact of the HotQCD lattice QCD equation of state on sterile\u2011neutrino production for the Dodelson\u2011Widrow benchmark (m_s=1\u202feV, sin\u00b22\u03b8=0.1), specifically the predicted reduction \u0394N_eff\u22480.1\u20110.2, has not been reported in the literature.",
+        "note": "",
+        "scout": "scout-h-r2-003"
+      }
+    },
+    {
+      "title": "QCD EOS-induced sterile neutrino production exacerbates CMB damping-scale tension in a mass-dependent manner, excluding broader sterile neutrino parameter space jointly with BBN",
+      "statement": "The propagation of sterile neutrinos through the QCD equation-of-state (EOS) dip near T \u2248 150 MeV (h-r1-001) introduces a non-trivial mass-dependent enhancement of \u0394N_eff, which, when combined with CMB damping-scale constraints (\u03b8_D), jointly excludes sterile neutrino parameters (m_s, sin\u00b22\u03b8) beyond 3\u03c3 that would otherwise evade BBN-only or CMB-only exclusions.",
+      "test_plan": [
+        "step 1: Use lattice__compute_qcd_eos to generate the HotQCD EOS for a range of temperatures encompassing the QCD transition (T = 10\u2013500 MeV).",
+        "step 2: Use sbbn__predict_sterile_nu_grid to scan sterile neutrino parameters for m_s = 1\u20131000 MeV and sin\u00b22\u03b8 = 10\u207b\u00b9\u00b2\u201310\u207b\u2077 (or a subset where \u0394N_eff is non-negligible), incorporating the HotQCD EOS from step 1.",
+        "step 3: For each sterile neutrino parameter point, extract \u0394N_eff and the CMB damping angle \u03b8_D using cmb_bao_scales with the predicted \u0394N_eff as input.",
+        "step 4: Quantify the Gaussian tension in \u03b8_D between the sterile neutrino-modified theory and Planck CMB measurements (fetch via cmb__fetch_cmb_spectrum and compute residuals via cmb__compute_cmb_residuals).",
+        "step 5: Combine \u03b8_D tension with BBN-derived constraints on \u0394N_eff (from step 2) in a joint likelihood analysis to determine exclusion confidence levels (use python_sandbox for \u0394\u03c7\u00b2 calculations).",
+        "step 6: Identify the sterile neutrino parameter regions where the joint BBN+\u03b8_D constraints exceed 3\u03c3 exclusion, focusing on masses where the QCD EOS dip plays a critical role (m_s \u2248 100\u2013500 MeV)."
+      ],
+      "kill_criterion": "A sterile neutrino parameter space (m_s, sin\u00b22\u03b8) consistent with BBN and Planck CMB acoustic scale (\u03b8_*) but showing no significant tension (\u2264 2\u03c3) in the damping scale (\u03b8_D) when the HotQCD EOS is incorporated would falsify this hypothesis.",
+      "tools": [
+        "lattice__compute_qcd_eos",
+        "sbbn__predict_sterile_nu_grid",
+        "cmb_bao_scales",
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_cmb_residuals",
+        "python_sandbox"
+      ],
+      "expected": "A mass-dependent exclusion region for sterile neutrinos in the (m_s, sin\u00b22\u03b8) plane, where the QCD EOS-induced \u0394N_eff interacts with CMB damping-scale constraints to jointly tighten limits beyond what BBN or CMB alone can provide, particularly for m_s \u2248 100\u2013500 MeV.",
+      "novelty": "Most literature examines QCD EOS impacts on sterile neutrino production separately from CMB damping-scale constraints. This hypothesis explicitly correlates the two to quantify a joint exclusion, addressing prior partial results and contested findings about their interplay.",
+      "move": "combine",
+      "builds_on": [
+        "h-r1-001",
+        "f-s0-00007",
+        "f-s0-00005"
+      ],
+      "proposer": "prop-r2-001",
+      "lens": "Determine the degeneracy direction between Delta N_eff and the baryon density Omega_b h^2 by correlating shifts in helium-4 and deuterium abundances from BBN scans with CMB sound horizon constraints, identifying where joint sigma contours overlap or diverge.",
+      "round": 2,
+      "hid": "h-r2-004",
+      "prior_art": {
+        "status": "unknown",
+        "closest": [],
+        "novel_angle": "A mass\u2011dependent enhancement of \u0394N_eff from the QCD EOS dip that specifically exacerbates CMB damping\u2011scale tension and leads to a joint >3\u03c3 exclusion of sterile\u2011neutrino (m_s, sin^2 2\u03b8) parameter space beyond what BBN\u2011only or CMB\u2011only analyses find.",
+        "note": "",
+        "scout": "scout-h-r2-004"
+      }
+    },
+    {
+      "title": "Sterile\u2011neutrino \u0394N_eff\u202f=\u202f0.2\u20130.5 induces a >3\u03c3 lensing\u2011potential tension between Planck PR3 and ACT DR6",
+      "statement": "If a light sterile neutrino contributes \u0394N_eff in the range 0.2\u20130.5 (consistent with BBN per f\u2011s0\u201100005/06), the resulting increase in the CMB lensing\u2011potential power spectrum (via higher matter density and altered growth) will make the Planck PR3 lensing measurements and the ACT DR6 lensing measurements inconsistent with each other at >3\u03c3 when each is compared to the N_eff\u2011modified \u039bCDM prediction.",
+      "test_plan": [
+        "1. Use cmb__fetch_cmb_spectrum to download the Planck PR3 lensing\u2011potential bandpowers and covariance.",
+        "2. Use cmb__fetch_cmb_spectrum to download the ACT DR6 lensing\u2011potential bandpowers and covariance.",
+        "3. For each \u0394N_eff value (0.2, 0.35, 0.5) run cmb__compute_lcdm_theory_spectrum with N_eff = 3.046+\u0394N_eff, keeping \u03b8_* fixed (use solve_h0_fixed_theta to adjust H0 accordingly).",
+        "4. Extract the corresponding lensing\u2011potential spectrum (C_L^\u03c6\u03c6) from the theory output.",
+        "5. Compute residuals for Planck and ACT separately with cmb__compute_cmb_residuals, obtaining \u03c7\u00b2 and best\u2011fit amplitudes (A_lens).",
+        "6. Apply gaussian_tension to the two independent measurements of A_lens (or directly to the \u03c7\u00b2 differences) to obtain the tension in \u03c3.",
+        "7. Verify that the tension exceeds 3\u03c3 for at least one \u0394N_eff in the considered range."
+      ],
+      "kill_criterion": "If the Gaussian tension between Planck and ACT lensing amplitudes remains \u22642\u03c3 for all \u0394N_eff values up to 0.5, the hypothesis is falsified.",
+      "tools": [
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_lcdm_theory_spectrum",
+        "solve_h0_fixed_theta",
+        "cmb__compute_cmb_residuals",
+        "gaussian_tension"
+      ],
+      "expected": "Before running the pipeline, a careful physicist anticipates that a \u0394N_eff\u22480.5 raises the lensing amplitude by \u223c3\u20134\u202f% (\u0394A_lens\u22480.03\u20130.04). Given the current \u223c1.5\u202f\u03c3 Planck\u2011ACT lensing difference in \u039bCDM, this extra shift is likely to push the discrepancy into the 3\u202f\u03c3 regime for the larger \u0394N_eff values.",
+      "novelty": "While f\u2011s0\u201100005 notes a 1\u20132\u202f\u03c3 lensing tension for \u0394N_eff\u202f\u2248\u202f0.2\u20130.5, no quantitative \u03c3\u2011level tension between independent lensing experiments has been evaluated. This hypothesis provides the first joint Planck\u2011ACT lensing test of sterile\u2011radiation models and directly links the BBN\u2011allowed \u0394N_eff window to observable CMB lensing residuals.",
+      "move": "deepen",
+      "builds_on": [
+        "f-s0-00005",
+        "f-s0-00006",
+        "h-r1-004"
+      ],
+      "proposer": "prop-r2-005",
+      "lens": "Evaluate whether sterile neutrinos introducing Delta N_eff values allowed by BBN and CMB create observable deviations in the CMB lensing potential spectrum, and quantify the tension with standard LCDM in sigma using Planck and ACT residual measurements.",
+      "round": 2,
+      "hid": "h-r2-005",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1304.6217",
+            "title": "Planck constraints on the effective neutrino number and the CMB power spectrum lensing amplitude",
+            "relation": "Analyzes \u0394N_eff and lensing amplitude A_L with Planck data but does not assess a >3\u03c3 tension between Planck and ACT lensing measurements."
+          },
+          {
+            "ref": "arXiv:2112.00037",
+            "title": "Pseudoscalar sterile neutrino self-interactions in light of Planck, SPT and ACT data",
+            "relation": "Fits models with a sterile neutrino to combined Planck and ACT data, including lensing, yet does not quantify a >3\u03c3 discrepancy between the two experiments' lensing results for \u0394N_eff = 0.2\u20130.5."
+          }
+        ],
+        "novel_angle": "A quantitative evaluation of whether the increase in the CMB lensing\u2011potential power spectrum caused by \u0394N_eff\u202f=\u202f0.2\u20130.5 leads to a >3\u03c3 inconsistency between the independent lensing measurements of Planck PR3 and ACT DR6 has not been reported.",
+        "note": "",
+        "scout": "scout-h-r2-005"
+      }
+    },
+    {
+      "title": "Lattice EOS enhances sterile\u2011neutrino \u0394N_eff for DW production",
+      "statement": "Replacing the ideal\u2011gas radiation equation of state with the HotQCD lattice EOS increases the sterile\u2011neutrino contribution to \u0394N_eff by \u227315\u202f% for the benchmark parameters m\u209b\u202f=\u202f1\u202feV, sin\u00b22\u03b8\u202f=\u202f0.1, and this shift raises the CMB acoustic\u2011scale tension from \u22480.6\u03c3 to \u22481.2\u03c3.",
+      "test_plan": [
+        "call lattice__compute_qcd_eos to obtain e(T) and s(T) as functions of temperature",
+        "use python_sandbox to read the EOS table and compute the effective relativistic degrees of freedom g_*(T) from e(T) and s(T)",
+        "implement the Dodelson\u2011Widrow production integral in python_sandbox, using the lattice\u2011derived g_*(T) (instead of the standard g_* = 10.75 for T\u202f\u2248\u202fMeV) to obtain the sterile\u2011neutrino distribution and its \u0394N_eff",
+        "repeat the calculation with the standard ideal\u2011gas g_* (baseline) to get \u0394N_eff_ideal",
+        "compute the ratio \u0394N_eff_lattice / \u0394N_eff_ideal and the absolute difference",
+        "call solve_h0_fixed_theta for both \u0394N_eff values to obtain the H\u2080 needed to keep the CMB acoustic angle \u03b8_* fixed",
+        "fetch the Planck 2018 H\u2080 measurement via get_measurement and compute the Gaussian tension between the two H\u2080 values with gaussian_tension",
+        "compare the obtained tension to the baseline tension (\u22480.56\u03c3) to verify the predicted increase"
+      ],
+      "kill_criterion": "If the lattice EOS changes \u0394N_eff by less than 5\u202f% (ratio <1.05) or the resulting CMB acoustic\u2011scale tension remains \u22640.7\u202f\u03c3, the hypothesis is falsified.",
+      "tools": [
+        "lattice__compute_qcd_eos",
+        "python_sandbox",
+        "solve_h0_fixed_theta",
+        "gaussian_tension",
+        "get_measurement"
+      ],
+      "expected": "The hot\u2011QCD EOS yields a modestly larger g_* around the QCD crossover (\u224810\u201312 instead of 10.75), which boosts sterile\u2011neutrino production by \u224810\u201320\u202f%, giving \u0394N_eff\u22481.1\u20131.2 for the benchmark. The higher \u0394N_eff shifts the required H\u2080 upward by \u22480.8\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9, increasing the tension with Planck H\u2080 from ~0.6\u03c3 to ~1.2\u03c3.",
+      "novelty": "Previous work (h\u2011r1\u2011003) only reported an inconclusive \u03c3 estimate without a quantitative EOS\u2011driven \u0394N_eff calculation. This hypothesis provides a concrete, reproducible pipeline linking lattice QCD thermodynamics to sterile\u2011neutrino production and to CMB acoustic\u2011scale tension.",
+      "move": "answer",
+      "builds_on": [
+        "q-s0-00001",
+        "f-s0-00002",
+        "h-r1-003"
+      ],
+      "proposer": "prop-r2-002",
+      "lens": "Quantify how the inclusion of lattice QCD equation-of-state effects alters the sterile-neutrino-induced Delta N_eff predictions, and test whether this modification eases or exacerbates the tension with CMB acoustic scale measurements in sigma units.",
+      "round": 2,
+      "hid": "h-r2-006",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "calculates \u0394N_eff from Dodelson\u2011Widrow production but assumes an ideal\u2011gas radiation EOS; does not assess lattice EOS effects"
+          },
+          {
+            "ref": "arXiv:2204.08795",
+            "title": "Freeze-in and freeze-out of sterile neutrino dark matter",
+            "relation": "studies sterile\u2011neutrino production mechanisms and \u0394N_eff, but uses standard radiation EOS without lattice QCD thermodynamics"
+          }
+        ],
+        "novel_angle": "Quantitative evaluation of how the HotQCD lattice equation of state modifies the sterile\u2011neutrino DW production rate, leading to a >15\u202f% increase in \u0394N_eff for m\u209b=1\u202feV, sin\u00b22\u03b8=0.1, and propagates this change to the CMB acoustic\u2011scale tension, a link not addressed in existing literature",
+        "note": "",
+        "scout": "scout-h-r2-006"
+      }
+    },
+    {
+      "title": "Lattice\u2011EOS\u2011induced \u0394N_eff excludes the BBN\u2011allowed sterile\u2011neutrino window",
+      "statement": "When the HotQCD lattice EOS is incorporated into sterile\u2011neutrino production across the parameter space (m\u209b\u202f=\u202f0.1\u201310\u202feV, sin\u00b22\u03b8\u202f=\u202f10\u207b\u2074\u20130.5), the resulting \u0394N_eff values exceed the BBN\u2011allowed band (\u0394N_eff\u202f\u2272\u202f0.5) for all points that were previously marginally allowed, leading to a combined BBN\u2011CMB acoustic\u2011scale tension >3\u03c3.",
+      "test_plan": [
+        "use lattice__compute_qcd_eos to generate the EOS table once",
+        "in python_sandbox, load the EOS table and build a function g_*(T) as in hypothesis 1",
+        "run sbbn__predict_sterile_nu_grid (or python implementation of the production integral) over a dense grid of (m\u209b, sin\u00b22\u03b8) covering the stated ranges, each time using the lattice\u2011derived g_*(T) to compute \u0394N_eff",
+        "for each grid point, call bbn_abundances (or bbn__compute_bbn_abundances) with the computed \u0394N_eff to obtain predicted Y\u209a and D/H",
+        "compare the predicted abundances to the observed values using gaussian_tension (fetch measurements with get_measurement) to obtain the BBN \u03c3 pull",
+        "for the same \u0394N_eff, call solve_h0_fixed_theta to get the H\u2080 required to keep \u03b8_* fixed, then compute its tension with the Planck \u03b8_*\u2011derived H\u2080 via gaussian_tension",
+        "identify regions where both BBN and CMB tensions exceed 3\u03c3; verify that these regions cover the entire parameter space that was previously allowed by f\u2011s0\u201100005 (\u0394N_eff\u202f\u2248\u202f0.2\u20130.5)",
+        "record the maximum \u0394N_eff increase relative to the ideal\u2011gas case across the grid"
+      ],
+      "kill_criterion": "If any segment of the (m\u209b, sin\u00b22\u03b8) plane with \u0394N_eff\u202f\u2264\u202f0.5 remains with combined BBN and CMB acoustic\u2011scale tension \u22642\u03c3, the hypothesis is falsified.",
+      "tools": [
+        "lattice__compute_qcd_eos",
+        "python_sandbox",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "solve_h0_fixed_theta",
+        "gaussian_tension",
+        "get_measurement"
+      ],
+      "expected": "The lattice EOS raises g_* around the QCD crossover, enhancing sterile\u2011neutrino production such that \u0394N_eff rises by \u223c0.1\u20130.2 across the grid. Points that previously gave \u0394N_eff\u22480.2 now yield \u22480.3\u20130.4, pushing Y\u209a and D/H pulls to \u22732\u03c3 and, when combined with the CMB H\u2080 shift, to a total tension >3\u03c3, thereby removing the previously allowed window.",
+      "novelty": "While h\u2011r1\u2011003 noted a qualitative worsening of tension, no systematic scan coupling lattice QCD thermodynamics to the full BBN\u2011CMB joint analysis has been performed. This hypothesis quantifies the exclusion of the entire previously viable sterile\u2011neutrino parameter region.",
+      "move": "deepen",
+      "builds_on": [
+        "h-r1-003",
+        "f-s0-00005",
+        "f-s0-00004"
+      ],
+      "proposer": "prop-r2-002",
+      "lens": "Quantify how the inclusion of lattice QCD equation-of-state effects alters the sterile-neutrino-induced Delta N_eff predictions, and test whether this modification eases or exacerbates the tension with CMB acoustic scale measurements in sigma units.",
+      "round": 2,
+      "hid": "h-r2-007",
+      "prior_art": {
+        "status": "open",
+        "closest": [],
+        "novel_angle": "A systematic scan of sterile\u2011neutrino parameter space (m\u209b\u202f=\u202f0.1\u201310\u202feV, sin\u00b22\u03b8\u202f=\u202f10\u207b\u2074\u20130.5) that incorporates the HotQCD lattice QCD equation of state into the production calculations and then evaluates the resulting \u0394N_eff against the BBN\u2011allowed bound (\u0394N_eff\u202f\u2272\u202f0.5) across the entire region has not been reported. Existing works treat sterile\u2011neutrino \u0394N_eff constraints with approximate QCD thermodynamics or generic EOS models, but none have performed the full joint BBN\u2011CMB analysis using the state\u2011of\u2011the\u2011art HotQCD EOS to test whether all previously marginally allowed points become excluded.",
+        "note": "",
+        "scout": "scout-h-r2-007"
+      }
+    }
+  ],
+  "dropped_as_established": []
+}

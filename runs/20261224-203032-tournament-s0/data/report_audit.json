@@ -1,0 +1,98 @@
+{
+  "citation_problems": [],
+  "auditor_issues": [
+    {
+      "quote": "Non\u2011resonant sterile neutrino DM (keV) excluded\u202f>\u202f5\u03c3 by joint BBN\u202f+\u202fCMB after marginalising QCD EOS",
+      "problem": "unsupported",
+      "fix": "remove or qualify this claim; it is not backed by any verified finding (the related finding f\u2011s0\u201100018 is refuted)."
+    },
+    {
+      "quote": "BBN\u2013CMB joint degeneracy tilt (\u224845\u00b0) breaks pure\u202f\u0394N_eff\u2013H\u2080 CMB direction",
+      "problem": "misstated",
+      "fix": "replace with a statement that the tilt claim (f\u2011s0\u201100007) is refuted, or remove the claim."
+    },
+    {
+      "quote": "He\u20114\u202f+\u202fCMB acoustic\u2011scale degeneracy hides \u0394N_eff, but D/H\u202f+\u202f\u03b8_D break it decisively (\u226b\u202f3\u03c3)",
+      "problem": "unsupported",
+      "fix": "remove or qualify; no verified finding supports a >3\u03c3 exclusion for this scenario."
+    },
+    {
+      "quote": "Deepening exclusion of sterile\u2011neutrino dark radiation via BBN\u202f+\u202fCMB\u202f+\u202fQCD EOS tilt",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the related hypothesis h\u2011r2\u2011002 is refuted."
+    },
+    {
+      "quote": "QCD\u2011EOS\u2011induced sterile production worsens CMB damping\u2011scale tension (mass\u2011dependent)",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the related hypothesis h\u2011r2\u2011004 is refuted."
+    },
+    {
+      "quote": "Sterile\u2011neutrino DM (mixing\u202f\u2248\u202f10\u207b\u2074\u201310\u207b\u00b3, m\u202f\u2248\u202f5\u201320\u202fkeV) excluded\u202f>\u202f3\u03c3 by \u0394N_eff\u202f+\u202fCMB scales",
+      "problem": "misstated",
+      "fix": "replace with a statement that the corresponding finding (f\u2011s0\u201100018) is refuted, not supported."
+    },
+    {
+      "quote": "Lattice\u2011EOS\u2011induced \u0394N_eff excludes BBN\u2011allowed sterile window",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the claim relies on contested finding f\u2011s0\u201100013, not a verified result."
+    },
+    {
+      "quote": "Lattice EOS enhances \u0394N_eff for DW production (\u224815\u202f% increase)",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the increase is based on contested finding f\u2011s0\u201100013, not a verified finding."
+    },
+    {
+      "quote": "HotQCD lattice EOS reduces \u0394N_eff for (m\u202f=\u202f1\u202feV, sin\u00b22\u03b8\u202f=\u202f0.1) by \u22480.1\u20130.2",
+      "problem": "unsupported",
+      "fix": "remove or qualify; no verified finding reports such a reduction. The only verified claim (f\u2011s0\u201100012) states \u0394N_eff\u202f=\u202f1.0 for these parameters."
+    },
+    {
+      "quote": "Sterile\u2011neutrino \u0394N_eff\u202f=\u202f0.2\u20130.5 induces\u202f>\u202f3\u03c3 lensing\u2011potential tension (Planck\u202fvs\u202fACT)",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the related claim (f\u2011s0\u201100005) is contested and does not reach >3\u03c3."
+    },
+    {
+      "quote": "Joint exclusion of keV\u2011scale sterile DM via BBN\u202f+\u202fCMB lensing\u202f+\u202fscales (DW)",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the hypothesis h\u2011r2\u2011001 is refuted (finding f\u2011s0\u201100019 indicates <3\u03c3 tension)."
+    },
+    {
+      "quote": "Single fully\u2011thermalised sterile neutrino (\u0394m\u00b2\u202f\u2248\u202f1\u202feV\u00b2, sin\u00b22\u03b8\u202f\u2248\u202f0.1) excluded\u202f>\u202f3\u03c3 by BBN\u202f+\u202fCMB",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the corresponding hypothesis h\u2011r1\u2011006 is refuted (finding f\u2011s0\u201100008 shows only 1.3\u03c3 tension)."
+    },
+    {
+      "quote": "Correlated dip\u2011amplitude suppression & damping\u2011scale enhancement reconciles \u03a9_b\u202fh\u00b2 tensions",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the claim is refuted (findings f\u2011s0\u201100020\u201100036 show the proposed effects do not occur)."
+    },
+    {
+      "quote": "Sterile neutrinos with \u0394N_eff\u202f=\u202f0.2\u20130.5 produce 1\u20132\u202f\u03c3 CMB lensing tension (Planck\u202f+\u202fACT)",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the claim is inconclusive and not backed by verified findings."
+    },
+    {
+      "quote": "Lattice QCD EOS enhances \u0394N_eff and worsens CMB acoustic\u2011scale tension",
+      "problem": "unsupported",
+      "fix": "remove or qualify; the hypothesis h\u2011r1\u2011003 is inconclusive and lacks a verified quantitative backing."
+    },
+    {
+      "quote": "The joint BBN helium\u20114 mass\u2011fraction prediction (Y\u209a\u202f=\u202f0.2598) is 3.9\u202f\u03c3 higher than the Aver\u202fet\u202fal.\u202f2021 measurement",
+      "problem": "none",
+      "fix": "none"
+    },
+    {
+      "quote": "For sterile\u2011neutrino parameters m\u209b\u202f=\u202f1\u202feV and sin\u00b2(2\u03b8)\u202f=\u202f0.1, the predicted extra relativistic energy density is \u0394N_eff\u202f=\u202f1.0",
+      "problem": "none",
+      "fix": "none"
+    },
+    {
+      "quote": "The QCD sound\u2011speed dip has a minimum c\u209b\u00b2\u202f=\u202f0.144 at T\u202f\u2248\u202f147\u202fMeV and is unchanged by variations in \u0394N_eff",
+      "problem": "none",
+      "fix": "none"
+    }
+  ],
+  "revised": true,
+  "auditor": "audit-000",
+  "citation_problems_after_revision": []
+}

@@ -1,0 +1,188 @@
+{
+  "investigated": [
+    {
+      "title": "A sterile neutrino with mass in the 0.1-1 MeV range and mixing angle sin\u00b22\u03b8 \u2273 10\u207b\u2074 reconciles local H0 measurements with CMB damping scale constraints at less than 2\u03c3 tension via N_eff.",
+      "statement": "The existence of a sterile neutrino with mass between 0.1 MeV and 1 MeV and a mixing angle sin\u00b22\u03b8 \u2273 10\u207b\u2074 could produce a \u0394N_eff during BBN that persists into the CMB era. The resulting shift in N_eff allows for a new H0 solution (via the N_eff-H0 degeneracy) that reduces the tension between local measurements of the Hubble constant and CMB damping scale constraints (\u03b8_D) to less than 2\u03c3 while remaining consistent with BBN abundance predictions (Y_p and D/H).",
+      "test_plan": [
+        "Use `sbbn__predict_sterile_nu` to compute \u0394N_eff for sterile neutrino masses in the 0.1-1 MeV range and mixing angles sin\u00b22\u03b8 = 10\u207b\u2074, 10\u207b\u00b3, 10\u207b\u00b2.",
+        "For each (m_s, sin\u00b22\u03b8), use `bbn__compute_bbn_abundances` to predict Y_p and D/H given the implied \u0394N_eff and standard \u03a9_b h\u00b2 from Planck.",
+        "Use `solve_h0_fixed_theta` to find the H0 values corresponding to the predicted \u0394N_eff values from step 1, while fixing \u03b8_* to the Planck best-fit value.",
+        "Use `get_measurement` to retrieve local H0 measurements (e.g., SH0ES 2021) and CMB damping scale constraints (e.g., Planck PR3 \u03b8_D).",
+        "For each H0 result from step 3, use `gaussian_tension` to compute the tension with local H0 measurements in sigma.",
+        "Compare the tensions from step 5 with the tension in the standard \u039bCDM model, and check if any sterile neutrino parameters reduce the tension to less than 2\u03c3 while remaining consistent with BBN and \u03b8_D constraints."
+      ],
+      "kill_criterion": "The hypothesis is falsified if no sterile neutrino parameter point in the specified mass and mixing angle range yields a \u0394N_eff that, when propagated through `solve_h0_fixed_theta`, produces an H0 value with less than 2\u03c3 tension against local measurements while simultaneously maintaining consistency with CMB \u03b8_D constraints (\u0394\u03c7\u00b2 \u2264 4 relative to Planck) and BBN predictions (\u03c7\u00b2(Y_p, D/H) \u2264 6.18, equivalent to no more than 2\u03c3 deviation for two observables).",
+      "tools": [
+        "sbbn__predict_sterile_nu",
+        "bbn__compute_bbn_abundances",
+        "solve_h0_fixed_theta",
+        "get_measurement",
+        "gaussian_tension",
+        "bbn__fit_bbn_baryon_density",
+        "bbn__plot_bbn_scan"
+      ],
+      "expected": "A careful physicist would predict that sterile neutrinos in this mass range would either overproduce \u0394N_eff, making the H0 tension worse, or underproduce \u0394N_eff, providing negligible reconciliation. BBN constraints are likely to exclude sin\u00b22\u03b8 \u2273 10\u207b\u00b3 due to excessive deuterium overproduction, and the N_eff-H0 degeneracy may not sufficiently shift H0 to reduce tension below 2\u03c3 while preserving \u03b8_D agreement.",
+      "novelty": "This explores a sterile neutrino mass range (0.1-1 MeV) that is less commonly investigated in the context of joint BBN-CMB H0 reconciliation, as most literature focuses on eV-scale or keV-scale sterile neutrinos. The MeV range is theoretically motivated by some seesaw or gauge extensions but remains largely untested for its ability to ease cosmological tensions while satisfying both BBN and CMB constraints.",
+      "proposer": "prop-r1-002",
+      "lens": "Leverage `sbbn__predict_sterile_nu` to compute the N_eff shift from a sterile neutrino model, then cross-check with `bbn__compute_bbn_abundances` and `solve_h0_fixed_theta` to test if the implied H0 reconciles local measurements with CMB damping scale constraints via `gaussian_tension`",
+      "round": 1,
+      "hid": "h-r1-000",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Analyzes MeV\u2011scale sterile neutrinos\u2019 contribution to \u0394N_eff and constraints from CMB/BBN, but does not assess their ability to reduce the H\u2080 tension to <2\u03c3"
+          }
+        ],
+        "novel_angle": "Quantitative demonstration that a sterile neutrino with mass 0.1\u20131\u202fMeV and sin\u00b22\u03b8\u227310\u207b\u2074 can lower the H\u2080\u2011tension to <2\u03c3 while remaining consistent with BBN abundances and CMB damping\u2011scale constraints",
+        "note": "",
+        "scout": "scout-h-r1-000"
+      }
+    },
+    {
+      "title": "BBN+Planck N_eff tension with dark radiation is amplified by sterile neutrino prior through resonant production near thermal N_eff thresholds",
+      "statement": "Including sterile neutrino production as a physical prior in a joint BBN and Planck analysis will amplify the preference for dark radiation (increase sigma tension) compared to the standard Gaussian N_eff constraint. This occurs because the sterile neutrino parameter space (m_s, sin\u00b22\u03b8) contains regions where Delta N_eff during BBN is resonantly enhanced, driving N_eff toward values favored by Planck but inconsistent with standard BBN predictions. The sterile prior thus sharpens the N_eff posterior against D/H and Y_p bounds when theta_* is fixed.",
+      "test_plan": [
+        "bbn__describe_bbn_inputs and sbbn__describe_sterile_nu_tools to confirm input/output consistency",
+        "sbbn__predict_sterile_nu_xray_line to rule out X-ray constraints affecting sterile parameter space at eV scales",
+        "bbn__fit_bbn_baryon_density using Y_p and D/H only to establish Omega_b h^2 reference value and error",
+        "cmb_bao_scales to extract theta_* from Planck 2018 baseline LCDM+Delta N_eff",
+        "gaussian_tension between Y_p+D/H fit N_eff and Planck N_eff to compute baseline tension in sigma",
+        "sbbn__scan_sterile_nu_parameters with fine grid near 1-5 eV, 0.05 \u2264 sin\u00b22\u03b8 \u2264 0.2 to assess non-resonant and resonant Delta N_eff contributions",
+        "sbbn__plot_sterile_nu_bbn_impact to visualize how sterile neutrino-induced N_eff shifts Y_p and D/H predictions",
+        "bbn__compute_bbn_abundances at Omega_b h^2 and resonant Delta N_eff (N_eff \u2248 0.5-0.7) to quantify shift in Y_p and D/H",
+        "gaussian_tension for Y_p and D/H from BBN including sterile prior vs observed values to assess their new preferred N_eff range",
+        "solve_h0_fixed_theta for theta_* to quantify preferred N_eff shift in CMB when resonant sterile contribution is included",
+        "gaussian_tension between the new BBN+sterile N_eff and Planck N_eff to compute amplified tension in sigma"
+      ],
+      "kill_criterion": "An increase in the sigma tension between BBN and Planck N_eff constraints by less than 0.4 sigma when sterile neutrino prior is included near resonant production regions. Alternatively, if the BBN-allowed sterile parameter space does not show a substantial population of models with resonant N_eff contributions that worsen Y_p or D/H consistency.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_xray_line",
+        "bbn__fit_bbn_baryon_density",
+        "cmb_bao_scales",
+        "gaussian_tension",
+        "sbbn__scan_sterile_nu_parameters",
+        "sbbn__plot_sterile_nu_bbn_impact",
+        "bbn__compute_bbn_abundances",
+        "solve_h0_fixed_theta"
+      ],
+      "expected": "A careful physicist might predict that resonant sterile neutrino production yields substantial Delta N_eff during BBN, but if included systematically, this would worsen agreement with Y_p or D/H, thereby reducing the likelihood of any enhanced N_eff-driven preference. Alternatively, if the resonant regions overlap marginally with Planck's N_eff posterior, tension may remain unchanged.",
+      "novelty": "Resonant sterile neutrino production effects on N_eff during BBN have been studied theoretically, but their explicit inclusion in *joint* BBN and Planck likelihoods as a nuisance prior (rather than just a theoretical curve) is underexplored. This hypothesis investigates how the full physical prior quantifies tension with dark radiation, which may not be explicitly addressed in prior literature.",
+      "proposer": "prop-r1-000",
+      "lens": "Assess whether the Planck N_eff constraint, when combined with BBN helium-4 and deuterium measurements via `gaussian_tension`, reveals a preference for dark radiation that is weakened or amplified when including sterile neutrino production as a physical prior in the analysis",
+      "round": 1,
+      "hid": "h-r1-001",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Uses BBN and Planck N_eff constraints to bound sterile neutrino mixing, but does not treat sterile production as a prior that modifies the N_eff tension."
+          }
+        ],
+        "novel_angle": "Quantitatively assess how imposing a physical sterile\u2011neutrino production prior (m_s,\u202fsin\u00b22\u03b8) within a joint BBN\u202f+\u202fPlanck likelihood alters the posterior on N_eff and the statistical significance of any dark\u2011radiation tension, focusing on resonant production regimes near thermal N_eff thresholds.",
+        "note": "",
+        "scout": "scout-h-r1-001"
+      }
+    },
+    {
+      "title": "BBN and CMB damping scale constraints allow a sterile neutrino-driven \u0394N_eff \u2273 0.3 at 95% CL, but only if its mass is \u2272 0.05 MeV and sin\u00b22\u03b8 \u2273 10\u207b\u2075, potentially reducing H0 tension to \u2272 3\u03c3.",
+      "statement": "A sterile neutrino with mass \u2272 0.05 MeV and sufficiently large mixing angle (sin\u00b22\u03b8 \u2273 10\u207b\u2075) could evade BBN constraints (Y_p and D/H) and produce a \u0394N_eff \u2273 0.3 at 95% confidence level. This \u0394N_eff would then yield a higher H0 (via `solve_h0_fixed_theta`) that could reduce the tension with local measurements to \u2272 3\u03c3 while remaining compatible with CMB damping scale constraints (\u03b8_D).",
+      "test_plan": [
+        "Use `sbbn__scan_sterile_nu_parameters` to generate a grid of \u0394N_eff, \u03a9_b h\u00b2, Y_p, and D/H predictions for sterile neutrino masses in the 0.01-0.1 MeV range and sin\u00b22\u03b8 = 10\u207b\u2075 to 10\u207b\u00b9, including relevant physicality and overclosure boundaries.",
+        "Extract the 95% CL upper bound on \u0394N_eff from the grid, and identify the corresponding sterile neutrino mass and mixing angle range where \u0394N_eff \u2273 0.3 is allowed.",
+        "For the parameter points found in step 2, use `bbn__compute_bbn_abundances` to verify consistency with primordial abundance measurements (Y_p and D/H) at 2\u03c3 (equivalent to \u0394\u03c7\u00b2 \u2264 4 for a single parameter).",
+        "Use `solve_h0_fixed_theta` to compute the H0 values implied by \u0394N_eff in the allowed range, fixing \u03b8_* to the Planck best-fit value.",
+        "Use `get_measurement` to retrieve local H0 measurements (e.g., SH0ES 2021) and CMB damping scale constraints (e.g., Planck PR3 \u03b8_D).",
+        "For each H0 result from step 4, use `gaussian_tension` to compute the tension with local H0 measurements and check if it is reduced to \u2272 3\u03c3.",
+        "Propagate the \u0394N_eff values to the CMB era and check consistency with CMB damping scale constraints (\u03b8_D) using `gaussian_tension` at 2\u03c3 (\u0394\u03c7\u00b2 \u2264 4) level."
+      ],
+      "kill_criterion": "The hypothesis is falsified if the 95% CL upper bound on \u0394N_eff from BBN or CMB \u03b8_D constraints is less than 0.3 in the sterile neutrino mass range \u2272 0.05 MeV, or if no sterle neutrino parameter point with \u0394N_eff \u2273 0.3 yields an H0 with \u2272 3\u03c3 tension against local measurements, or if \u03c7\u00b2(Y_p, D/H) exceeds 6.18 (2\u03c3 for two observables) for all such parameter points.",
+      "tools": [
+        "sbbn__scan_sterile_nu_parameters",
+        "bbn__compute_bbn_abundances",
+        "solve_h0_fixed_theta",
+        "get_measurement",
+        "gaussian_tension",
+        "sbbn__plot_sterile_nu_exclusion"
+      ],
+      "expected": "A careful physicist would expect BBN constraints to limit \u0394N_eff to \u2272 0.2-0.3 at 95% CL, even for very low-mass sterile neutrinos, due to the tight deuterium measurements. The N_eff-H0 degeneracy is expected to shift H0, but the tension reduction may not reach \u2272 3\u03c3 unless \u0394N_eff is unphysically large, which would likely conflict with Y_p or D/H. Compatibility with \u03b8_D is uncertain, as lattice QCD effects could modify the expansion rate prior to BBN.",
+      "novelty": "This hypothesis probes a low-mass sterile neutrino range (\u2272 0.05 MeV) where production mechanisms may differ from thermal expectations, potentially allowing \u0394N_eff to persist into the CMB era without violating BBN. The novelty lies in quantifying whether such a model can be compatible with all three constraints simultaneously (BBN, \u03b8_*, \u03b8_D), as most studies focus on eV-scale sterile neutrinos or ignore the CMB damping tail's sensitivity to low-mass relics.",
+      "proposer": "prop-r1-002",
+      "lens": "Leverage `sbbn__predict_sterile_nu` to compute the N_eff shift from a sterile neutrino model, then cross-check with `bbn__compute_bbn_abundances` and `solve_h0_fixed_theta` to test if the implied H0 reconciles local measurements with CMB damping scale constraints via `gaussian_tension`",
+      "round": 1,
+      "hid": "h-r1-002",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Provides constraints on sterile neutrino mixing and \u0394N_eff from BBN and CMB, but focuses on eV\u2011scale masses and does not address the sub\u20110.05\u202fMeV regime or the combined impact on the CMB damping tail and H0 tension."
+          },
+          {
+            "ref": "arXiv:1202.0725",
+            "title": "Atmospheric Sterile Neutrinos",
+            "relation": "Studies sterile neutrinos in the MeV range (1\u2013105\u202fMeV) and their cosmological implications, yet does not explore the ultra\u2011light (<0.05\u202fMeV) parameter space or detailed \u0394N_eff\u2011H0 linkage."
+          }
+        ],
+        "novel_angle": "A systematic assessment of sterile neutrinos with masses \u22720.05\u202fMeV and mixing sin\u00b22\u03b8 \u227310\u207b\u2075 that quantifies (i) their contribution \u0394N_eff \u22730.3 consistent with 95\u202f% CL BBN helium\u20114 and deuterium yields, (ii) compatibility with the CMB damping\u2011scale (\u03b8_D) measurements, and (iii) the resulting reduction of the H\u2080 tension to \u22643\u202f\u03c3, a combination not yet demonstrated in the literature.",
+        "note": "",
+        "scout": "scout-h-r1-002"
+      }
+    },
+    {
+      "title": "Sterile neutrino-driven Delta N_eff shifts reduce the BBN-CMB acoustic scale tension more effectively than constant N_eff deviations",
+      "statement": "The tension between BBN-derived and CMB-derived constraints on cosmological parameters (e.g., Omega_b h^2, H0, or theta_*) is altered differently when Delta N_eff arises from a sterile neutrino with varying mass (m_s) and mixing angle (sin\u00b22\u03b8) compared to a constant Delta N_eff. There exists a specific (m_s, sin\u00b22\u03b8) region where this tension is minimized beyond what is achievable with a constant Delta N_eff.",
+      "test_plan": [
+        "Use `bbn__scan_bbn_grid` to generate BBN predictions over a grid of Omega_b h^2 and Delta N_eff values, producing a CSV with joint constraints on these parameters for the primordial abundances of helium-4 (Y_p) and deuterium (D/H).",
+        "Apply `sbbn__predict_sterile_nu_grid` to compute Delta N_eff and other observables for a grid of sterile neutrino parameters (m_s, sin\u00b22\u03b8) spanning masses from 0.1 MeV to 10 MeV and mixing angles from 1e-5 to 1e-1, yielding a compact table of sterile neutrino predictions.",
+        "For each sterile neutrino prediction, extract Omega_b h^2 and Delta N_eff values and use `bbn__compute_bbn_abundances` to obtain Y_p and D/H, then compare these with the primordial abundance measurements using `gaussian_tension`.",
+        "Use `solve_h0_fixed_theta` to compute the corresponding H0 values for the sterile neutrino-driven Delta N_eff values while keeping the CMB acoustic angle theta_* fixed.",
+        "Compare the resulting H0 values from the sterile neutrino scenario with published H0 constraints using `cmb__compare_with_published_constraints` and compute the tension in sigma with `gaussian_tension`.",
+        "Map the tension in H0 (or theta_*) as a function of sterile neutrino parameters to identify regions where the tension is minimized or exacerbated.",
+        "Overlay the constant Delta N_eff results from the first step on the sterile neutrino parameter space to determine if sterile neutrino predictions offer a unique reduction in tension.",
+        "Quantify the tension reduction (in sigma) relative to the standard cosmological model for both constant Delta N_eff and sterile neutrino cases."
+      ],
+      "kill_criterion": "If the tension in sigma between BBN and CMB constraints for H0, Omega_b h^2, or theta_* is not reduced by more than 0.5 sigma in any region of the sterile neutrino parameter space compared to the best-fit constant Delta N_eff scenario, the hypothesis is falsified.",
+      "tools": [
+        "bbn__scan_bbn_grid",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "gaussian_tension",
+        "solve_h0_fixed_theta",
+        "cmb__compare_with_published_constraints"
+      ],
+      "expected": "A careful physicist might predict that sterile neutrino-driven Delta N_eff produces a negligible shift in the BBN-CMB tension compared to constant Delta N_eff, as the latter is often assumed to capture the primary effect of extra relativistic species. Alternatively, it may be speculated that sterile neutrino scenarios worsen the tension due to their coupling altering Neff in a non-trivial, energy-dependent way.",
+      "novelty": "While the effect of constant Neff on BBN-CMB tension is well studied, the potential role of sterile neutrinos with explicit mass and mixing dependencies in altering this tension has not been systematically quantified. This investigation focuses on the interplay between the *dynamics* of sterile neutrino production (thermally and non-thermally) and parameter tensions.",
+      "proposer": "prop-r1-001",
+      "lens": "Use `bbn__scan_bbn_grid` to generate BBN predictions for Omega_b h^2 and Delta N_eff, then apply `cmb__compare_with_published_constraints` to quantify how sterile neutrino-motivated deviations from standard N_eff alter the BBN-CMB acoustic scale tension in sigma when using `gaussian_tension`",
+      "round": 1,
+      "hid": "h-r1-003",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Analyzes sterile neutrino contributions to \u0394N_eff and combines BBN and CMB constraints, but does not evaluate how the mass\u2011mixing dependent \u0394N_eff alters the BBN\u2011CMB acoustic scale tension relative to a constant \u0394N_eff."
+          },
+          {
+            "ref": "arXiv:1208.4607",
+            "title": "Cosmology seeking friendship with sterile neutrinos",
+            "relation": "Derives joint BBN and CMB limits on sterile\u2011neutrino mass and effective number, without addressing the tension minimization hypothesis."
+          }
+        ],
+        "novel_angle": "A systematic study of the (m_s, sin\u00b22\u03b8) parameter space to identify regions where the sterile\u2011neutrino\u2011induced, mass\u2011dependent \u0394N_eff reduces the BBN\u2011CMB acoustic scale (\u03b8_*) tension more effectively than a constant \u0394N_eff shift, quantifying the tension improvement in sigma.",
+        "note": "",
+        "scout": "scout-h-r1-003"
+      }
+    }
+  ],
+  "dropped_as_established": []
+}

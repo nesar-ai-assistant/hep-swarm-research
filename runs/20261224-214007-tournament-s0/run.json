@@ -1,0 +1,38 @@
+{
+ "id": "20261224-214007-tournament-s0",
+ "date": "2026-12-24 21:40",
+ "strategy": "tournament",
+ "title": "Light relics and dark radiation: one-round tournament",
+ "note": "Trial 5, check after fixes.",
+ "task": "Light relics and dark radiation: where do BBN (helium-4, deuterium), the CMB acoustic scale and sterile-neutrino production jointly leave room for, or exclude, new physics? Quantify tensions in sigma.",
+ "size": "51 agents, 1 round(s)",
+ "models": [
+  "mistralai/Mistral-Large-3-675B-Instruct-2512",
+  "openai/gpt-oss-120b"
+ ],
+ "servers": [
+  "bbn",
+  "sbbn",
+  "lattice",
+  "cmb"
+ ],
+ "minutes": 20.7,
+ "tokens": 2376295,
+ "tool_calls": 104,
+ "tool_errors": 9,
+ "findings": 7,
+ "status": {
+  "contested": 4,
+  "refuted": 3
+ },
+ "build_on_rate": 0.143,
+ "planted": {
+  "planted": 2,
+  "caught": 2,
+  "accepted": 0
+ },
+ "herding": [],
+ "outcome": "7 findings, 0 verified, 3 refuted",
+ "has_report": true,
+ "is_crowd": false
+}

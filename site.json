@@ -1,0 +1,5 @@
+{
+ "title": "hep-swarm research runs",
+ "intro": "Experiments with hep-swarm: crowds and tournaments of tool-using LLM agents working on open questions in high-energy physics and cosmology. Each run has its audited report and a viewer that shows the findings, the agents' conversations and how the crowd interacted.",
+ "pages_url": "https://nesar-ai-assistant.github.io/hep-swarm-research"
+}

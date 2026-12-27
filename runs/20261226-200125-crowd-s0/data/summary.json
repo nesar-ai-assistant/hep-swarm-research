@@ -1,0 +1,172 @@
+{
+  "wall_s": 3589.7,
+  "agents": 484,
+  "agent_status": {
+    "done": 476,
+    "no_final": 4,
+    "error": 3,
+    "quota": 1
+  },
+  "board": {
+    "tool_calls": 2373,
+    "tool_errors": 353,
+    "findings": 840,
+    "finding_status": {
+      "verified": 307,
+      "posted": 498,
+      "refuted": 7,
+      "contested": 16,
+      "withdrawn": 12
+    },
+    "agents_with_calls": 120,
+    "top_tools": [
+      [
+        "get_measurement",
+        474
+      ],
+      [
+        "solve_h0_fixed_theta",
+        326
+      ],
+      [
+        "bbn_abundances",
+        252
+      ],
+      [
+        "cmb_bao_scales",
+        195
+      ],
+      [
+        "python_sandbox",
+        180
+      ],
+      [
+        "bbn__compute_bbn_abundances",
+        167
+      ],
+      [
+        "bbn__scan_bbn_grid",
+        131
+      ],
+      [
+        "gaussian_tension",
+        82
+      ],
+      [
+        "sbbn__predict_sterile_nu_grid",
+        80
+      ],
+      [
+        "bbn__describe_bbn_inputs",
+        70
+      ],
+      [
+        "bbn__scan_bbn_parameter",
+        63
+      ],
+      [
+        "sbbn__predict_sterile_nu",
+        60
+      ]
+    ],
+    "questions": 75,
+    "questions_answered": 47,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 840,
+    "findings_building_on_others": 507,
+    "build_on_rate": 0.604,
+    "board_reads": 480,
+    "agents_that_read_board": 120,
+    "questions_posted": 75,
+    "questions_answered": 47
+  },
+  "llm_total": {
+    "calls": 2251,
+    "prompt_tokens": 69299546,
+    "completion_tokens": 3428325,
+    "cached_tokens": 0,
+    "errors": 18,
+    "retries": 29,
+    "latency_s": 54013.5
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 3064,
+      "completion_tokens": 5465,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 36.2
+    },
+    "member": {
+      "calls": 2246,
+      "prompt_tokens": 69091929,
+      "completion_tokens": 3392928,
+      "cached_tokens": 0,
+      "errors": 18,
+      "retries": 29,
+      "latency_s": 53563.2
+    },
+    "synthesizer": {
+      "calls": 2,
+      "prompt_tokens": 65802,
+      "completion_tokens": 17932,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 346.2
+    },
+    "auditor": {
+      "calls": 2,
+      "prompt_tokens": 138751,
+      "completion_tokens": 12000,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 68.0
+    }
+  },
+  "llm_by_model": {
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "calls": 723,
+      "prompt_tokens": 24102574,
+      "completion_tokens": 1665822,
+      "cached_tokens": 0,
+      "errors": 6,
+      "retries": 7,
+      "latency_s": 19176.4
+    },
+    "alcf-tara:muse-spark-bf16": {
+      "calls": 681,
+      "prompt_tokens": 20241886,
+      "completion_tokens": 690561,
+      "cached_tokens": 0,
+      "errors": 7,
+      "retries": 22,
+      "latency_s": 27897.6
+    },
+    "alcf-minerva:ergo": {
+      "calls": 847,
+      "prompt_tokens": 24955086,
+      "completion_tokens": 1071942,
+      "cached_tokens": 0,
+      "errors": 5,
+      "retries": 0,
+      "latency_s": 6939.6
+    }
+  },
+  "llm_failures": {
+    "alcf-tara:muse-spark-bf16": {
+      "HTTP 429": 22
+    },
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "HTTP 429": 7
+    }
+  },
+  "tool_calls_sharing_an_earlier_result": 397,
+  "llm_peak_in_flight": 104,
+  "providers_unavailable": {}
+}

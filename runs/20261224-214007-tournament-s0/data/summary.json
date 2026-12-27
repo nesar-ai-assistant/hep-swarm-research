@@ -1,0 +1,199 @@
+{
+  "wall_s": 1244.6,
+  "agents": 51,
+  "agent_status": {
+    "done": 50,
+    "blocked": 1
+  },
+  "board": {
+    "tool_calls": 104,
+    "tool_errors": 9,
+    "findings": 7,
+    "finding_status": {
+      "contested": 4,
+      "refuted": 3
+    },
+    "agents_with_calls": 25,
+    "top_tools": [
+      [
+        "get_measurement",
+        20
+      ],
+      [
+        "arxiv_search",
+        11
+      ],
+      [
+        "sbbn__predict_sterile_nu",
+        11
+      ],
+      [
+        "gaussian_tension",
+        11
+      ],
+      [
+        "python_sandbox",
+        10
+      ],
+      [
+        "bbn_abundances",
+        10
+      ],
+      [
+        "solve_h0_fixed_theta",
+        9
+      ],
+      [
+        "inspire_search",
+        5
+      ],
+      [
+        "cmb_bao_scales",
+        5
+      ],
+      [
+        "bbn__scan_bbn_grid",
+        4
+      ],
+      [
+        "bbn__compute_bbn_abundances",
+        3
+      ],
+      [
+        "bbn__describe_bbn_inputs",
+        2
+      ]
+    ],
+    "questions": 0,
+    "questions_answered": 0,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 7,
+    "findings_building_on_others": 1,
+    "build_on_rate": 0.143,
+    "board_reads": 3,
+    "agents_that_read_board": 3,
+    "questions_posted": 0,
+    "questions_answered": 0
+  },
+  "llm_total": {
+    "calls": 138,
+    "prompt_tokens": 2336614,
+    "completion_tokens": 39681,
+    "cached_tokens": 0,
+    "errors": 1,
+    "retries": 2,
+    "latency_s": 2022.4
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 3110,
+      "completion_tokens": 303,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 5.3
+    },
+    "proposer": {
+      "calls": 4,
+      "prompt_tokens": 13113,
+      "completion_tokens": 6959,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 2,
+      "latency_s": 104.9
+    },
+    "scout": {
+      "calls": 20,
+      "prompt_tokens": 64098,
+      "completion_tokens": 3496,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 68.1
+    },
+    "investigator": {
+      "calls": 50,
+      "prompt_tokens": 1013508,
+      "completion_tokens": 13751,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 234.2
+    },
+    "verifier": {
+      "calls": 43,
+      "prompt_tokens": 1001689,
+      "completion_tokens": 7359,
+      "cached_tokens": 0,
+      "errors": 1,
+      "retries": 0,
+      "latency_s": 1190.0
+    },
+    "refuter": {
+      "calls": 9,
+      "prompt_tokens": 214637,
+      "completion_tokens": 2313,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 291.8
+    },
+    "judge": {
+      "calls": 8,
+      "prompt_tokens": 12347,
+      "completion_tokens": 348,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 40.1
+    },
+    "synthesizer": {
+      "calls": 2,
+      "prompt_tokens": 8033,
+      "completion_tokens": 3928,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 75.9
+    },
+    "auditor": {
+      "calls": 1,
+      "prompt_tokens": 6079,
+      "completion_tokens": 1224,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 12.2
+    }
+  },
+  "llm_by_model": {
+    "alcf-metis:mistralai/Mistral-Large-3-675B-Instruct-2512": {
+      "calls": 67,
+      "prompt_tokens": 1243048,
+      "completion_tokens": 22223,
+      "cached_tokens": 0,
+      "errors": 1,
+      "retries": 2,
+      "latency_s": 1714.3
+    },
+    "alcf-sophia:openai/gpt-oss-120b": {
+      "calls": 71,
+      "prompt_tokens": 1093566,
+      "completion_tokens": 17458,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 308.1
+    }
+  },
+  "llm_failures": {
+    "alcf-metis:mistralai/Mistral-Large-3-675B-Instruct-2512": {
+      "HTTP 502": 2
+    }
+  },
+  "llm_peak_in_flight": 8,
+  "providers_unavailable": {}
+}

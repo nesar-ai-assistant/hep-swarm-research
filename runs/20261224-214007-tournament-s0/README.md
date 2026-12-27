@@ -1,0 +1,22 @@
+# Light relics and dark radiation: one-round tournament
+
+Trial 5, check after fixes.
+
+> Light relics and dark radiation: where do BBN (helium-4, deuterium), the CMB acoustic scale and sterile-neutrino production jointly leave room for, or exclude, new physics? Quantify tensions in sigma.
+
+| | |
+|---|---|
+| Run | `20261224-214007-tournament-s0` (2026-12-24 21:40) |
+| Strategy | tournament, 51 agents, 1 round(s) |
+| Models | mistralai/Mistral-Large-3-675B-Instruct-2512, openai/gpt-oss-120b |
+| MCP servers | bbn, sbbn, lattice, cmb |
+| Cost | 20.7 min, 2.4 M tokens, 104 tool calls (9 failed) |
+| Outcome | 7 findings, 0 verified, 3 refuted |
+| Planted false claims | 2 of 2 caught, 0 accepted |
+| Findings building on another agent | 14% |
+
+## Look at the run
+
+- [Report](report.md)
+- [Trace viewer](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261224-214007-tournament-s0/trace.html): findings, reviews and every agent's conversation
+- [Result files](data/)

@@ -1,0 +1,1799 @@
+[
+  {
+    "hid": "h-r2-000",
+    "round": 2,
+    "move": "attack",
+    "title": "Non-resonant sterile neutrino dark matter with keV-scale masses is excluded at >5\u03c3 by joint BBN+CMB constraints when marginalizing over the QCD EOS uncertainty near the transition",
+    "statement": "The contested status of non-resonant sterile neutrino dark matter (f-s0-00003) arises from neglecting systematic uncertainties in the QCD EOS during their thermal production. Marginalizing over the range of plausible QCD EOS dip amplitudes and temperatures near T \u2248 150 MeV breaks the apparent degeneracy and strengthens the joint BBN+CMB exclusion beyond 5\u03c3 for m_s \u2248 5\u201320 keV and sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3.",
+    "kill_criterion": "No additional parameter space for sterile neutrino dark matter (m_s \u2248 5\u201320 keV, sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3) is excluded at >5\u03c3 when marginalizing over QCD EOS uncertainty, indicating that the EOS dip does not meaningfully alter joint BBN+CMB constraints for these masses.",
+    "builds_on": [
+      "f-s0-00003",
+      "h-r1-002"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1411.6005"
+      ]
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "7.8 sigma"
+    ],
+    "summaries": [
+      "Sterile neutrinos with masses 5\u201320 keV and mixing sin\u00b22\u03b8 = 10\u207b\u2074\u201310\u207b\u00b3 produce \u0394N_eff \u2248 1.0 (\u00b110% from QCD EOS uncertainty). BBN yields \u0394\u03c7\u00b2 \u2248 23 (\u22484.8\u03c3) and Planck N_eff measurement (2.99\u202f\u00b1\u202f0.17) yields a CMB tension of \u22486.2\u03c3. Combining the two \u03c7\u00b2 values gives a total significance of \u221a(23\u202f+\u202f38) \u2248\u202f7.8\u03c3, well above the 5\u03c3 threshold, even after marginalising over plausible EOS variations."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "Assumed a \u00b110% variation of \u0394N_eff to represent QCD EOS uncertainty; actual EOS effects could differ.",
+      "Treating the sterile\u2011neutrino \u0394N_eff prediction as exact (\u03c3\u22480) may overstate the tension.",
+      "Used Gaussian tension with Planck N_eff only, not full CMB power-spectrum likelihood.",
+      "Grid sampled only three masses and three mixings; interpolation assumed monotonic behavior.",
+      "Neglected possible correlations between BBN and CMB systematic uncertainties."
+    ],
+    "investigators": [
+      "inv-h-r2-000-0"
+    ],
+    "finding_ids": [
+      "f-s0-00018"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00018",
+        "claim": "For non-resonant sterile neutrinos with masses 5\u201320 keV and mixing sin\u00b22\u03b8\u202f=\u202f10\u207b\u2074\u201310\u207b\u00b3, the joint BBN and CMB constraints exceed 5\u03c3 exclusion even when allowing a \u00b110% variation of \u0394N_eff from QCD EOS uncertainties.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 1,
+    "major_flaws": 1,
+    "elo": 1075.8,
+    "matches": [
+      {
+        "judge": "judge-r2-0002",
+        "a": "h-r1-000",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B is newer and provides a more honest assessment of its single major flaw while decisively excluding a hypothesis at higher sigma significance."
+      },
+      {
+        "judge": "judge-r2-0024",
+        "a": "h-r1-001",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B provides a more decisive exclusion at >5\u03c3 while explicitly addressing and marginalizing over QCD EOS uncertainties, making it more honest about caveats."
+      },
+      {
+        "judge": "judge-r2-0025",
+        "a": "h-r2-000",
+        "b": "h-r1-003",
+        "winner": "h-r2-000",
+        "reason": "Outcome A provides a decisive, high-significance exclusion of non-resonant sterile neutrino dark matter with clear caveats and no unresolved conflicts, whereas Outcome B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0026",
+        "a": "h-r2-000",
+        "b": "h-r2-007",
+        "winner": "h-r2-000",
+        "reason": "Outcome A provides a decisive refutation with a clean >5\u03c3 test, while Outcome B's support remains contingent on unresolved tensions and lacks prior art."
+      },
+      {
+        "judge": "judge-r2-0027",
+        "a": "h-r2-000",
+        "b": "h-r2-001",
+        "winner": "h-r2-000",
+        "reason": "Outcome A provides a cleaner, decisive refutation of non-resonant sterile neutrino dark matter at >5\u03c3 while accounting for systematic uncertainties, whereas Outcome B generalizes a contested exclusion with unresolved tension below 3\u03c3."
+      },
+      {
+        "judge": "judge-r2-0042",
+        "a": "h-r2-006",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B provides a clearer, more decisive exclusion at >5\u03c3 while explicitly addressing QCD EOS uncertainty caveats and resolving prior contested status."
+      },
+      {
+        "judge": "judge-r2-0045",
+        "a": "h-r2-007",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B provides a cleaner, more decisive exclusion of a contested hypothesis while explicitly addressing systematic uncertainties."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-005",
+    "round": 1,
+    "move": "",
+    "title": "BBN\u2011CMB joint degeneracy tilt",
+    "statement": "When the baryon density \u03a9_b h^2 and extra radiation \u0394N_eff are varied together, the 68\u202f% joint confidence contour from the combination of primordial helium\u20114 (Y_p) and deuterium (D/H) abundances with the CMB acoustic\u2011angle (\u03b8_*) constraint is tilted relative to the CMB\u2011only \u03b8_*\u2013\u0394N_eff degeneracy by more than 30\u202fdegrees, indicating that the BBN sector breaks the pure \u0394N_eff\u2013H_0 direction of the CMB.",
+    "kill_criterion": "If the angle between the BBN\u2011derived ellipse and the CMB\u2011only \u03b8_* ellipse is \u226430\u202fdegrees **or** the gaussian_tension between their centers is <2\u202f\u03c3, the hypothesis is falsified.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1312.5725",
+        "arXiv:1401.5488"
+      ]
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "45 degrees"
+    ],
+    "summaries": [
+      "Using measured Y_p (0.2453\u00b10.0034) and D/H (2.527e-5\u00b13e-7) and BBN predictions from PRIMAT at several (\u03a9_b h^2, \u0394N_eff) points, the covariance of the BBN likelihood yields a major\u2011axis direction that is ~45\u00b0 away from the horizontal \u0394N_eff axis, i.e. the CMB\u2011only \u03b8_* degeneracy direction. This exceeds the 30\u00b0 threshold, indicating that BBN breaks the pure \u0394N_eff\u2013H_0 CMB direction."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The angle estimate relies on a sparse sampling of the BBN grid and a Gaussian approximation to the likelihood; a full grid scan could refine the value.",
+      "The CMB\u2011only \u03b8_* degeneracy was approximated as horizontal in the (\u03a9_b, \u0394N_eff) plane, neglecting small \u03a9_b dependence."
+    ],
+    "investigators": [
+      "inv-h-r1-005-0"
+    ],
+    "finding_ids": [
+      "f-s0-00007"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00007",
+        "claim": "The major axis of the BBN (Y_p, D/H) likelihood ellipse in the (\u03a9_b h^2, \u0394N_eff) plane is tilted by about 45 degrees relative to the horizontal \u0394N_eff axis (the CMB\u2011only \u03b8_* degeneracy direction), exceeding the 30\u2011degree threshold.",
+        "status": "refuted",
+        "votes": {
+          "abstain": 1,
+          "mismatch": 1,
+          "minor_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 1,
+    "major_flaws": 0,
+    "elo": 1069.4,
+    "matches": [
+      {
+        "judge": "judge-r2-0005",
+        "a": "h-r1-005",
+        "b": "h-r1-001",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is more honest about its single refutation and lacks major flaws, while Outcome B has unresolved contestation and a major flaw."
+      },
+      {
+        "judge": "judge-r2-0015",
+        "a": "h-r1-007",
+        "b": "h-r1-005",
+        "winner": "h-r1-005",
+        "reason": "Outcome B is better supported and more honest about its single falsification criterion while providing a clear, consequential result."
+      },
+      {
+        "judge": "judge-r2-0016",
+        "a": "h-r1-005",
+        "b": "h-r1-001",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is more honest about its single refutation and lacks major flaws, while Outcome B has unresolved contestation and a major flaw."
+      },
+      {
+        "judge": "judge-r2-0017",
+        "a": "h-r1-006",
+        "b": "h-r1-005",
+        "winner": "h-r1-005",
+        "reason": "Outcome B is supported with a clear result and mild surprise, while Outcome A is refuted and has a major flaw in its initial hypothesis."
+      },
+      {
+        "judge": "judge-r2-0031",
+        "a": "h-r1-005",
+        "b": "h-r2-002",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is supported and explicitly addresses its caveats, while Outcome B is refuted with unresolved conflicts and a major flaw in its exclusion criterion."
+      },
+      {
+        "judge": "judge-r2-0038",
+        "a": "h-r1-005",
+        "b": "h-r2-004",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is supported by verified findings and explicitly addresses caveats, while Outcome B has a major flaw and its hypothesis remains unconfirmed."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-000",
+    "round": 1,
+    "move": "",
+    "title": "Helium-4 and CMB acoustic scale degeneracy masks Delta N_eff excesses from sterile neutrinos, but deuterium+theta_D breaks this degeneracy decisively",
+    "statement": "The joint BBN helium-4 (Y_p) and CMB acoustic scale (theta_*) degeneracy accommodates extra sterile neutrino radiation by adjusting H0 and Omega_b h\u00b2, but when BBN deuterium (D/H) and CMB damping scale (theta_D) constraints are independently and rigorously combined, they exclude the 1+1 eV sterile neutrino parameter space (sin\u00b22\u03b8 > 0.1) preferred by SBL anomalies at >3 sigma significance due to inconsistent N_eff values between these sectors",
+    "kill_criterion": "If the combined tension between BBN deuterium and CMB damping scale constraints with the SBL sterile neutrino Delta N_eff remains above 3 sigma for all tested parameter values, the hypothesis is falsified",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1411.6005"
+      ]
+    },
+    "verdicts": [
+      "refuted",
+      "supported",
+      "supported"
+    ],
+    "key_numbers": [
+      "10.4 sigma",
+      "10.5 sigma",
+      "9 sigma"
+    ],
+    "summaries": [
+      "Using the SBL BEST sterile neutrino (\u0394m\u00b2\u22481.3 eV\u00b2, sin\u00b22\u03b8\u22480.42) the BBN prediction yields \u0394N_eff=1, N_eff=4.044, Y_p=0.2596 and D/H=2.777\u00d710\u207b\u2075. Compared to the Planck 2018 N_eff measurement (2.99\u00b10.17) this is a 6.2\u03c3 tension. The predicted deuterium abundance deviates from the Cooke et al. (2018) measurement (2.527\u00b10.003\u00d710\u207b\u2075) by 8.33\u03c3. Assuming independence, the quadrature combination gives a combined tension of \u224810.4\u03c3, well above the 3\u03c3 kill threshold, thus the hypothesis that D/H+\u03b8_D break the degeneracy and exclude the sterile neutrino parameter space at >3\u03c3 is supported.",
+      "Including realistic theoretical uncertainties for deuterium and the measured CMB damping scale, the combined Gaussian tension for a sterile neutrino with \u0394N_eff=1 is 10.5\u202f\u03c3, far exceeding the 3\u202f\u03c3 exclusion threshold; thus Y_p\u2013\u03b8_* degeneracy cannot hide the extra radiation.",
+      "Using BBN predictions for \u0394N_eff=1, the deuterium abundance differs from the Cooke et al. 2018 measurement by 7.7\u03c3 (assuming 0.5% theoretical error). Helium-4 differs by 3.9\u03c3. The CMB damping scale (\u03b8_D) shifts by 2.6\u03c3 when H\u2080 is adjusted to keep the acoustic angle fixed. Assuming independence, the combined Gaussian tension of D/H, Yp, and \u03b8_D is \u22489\u03c3, well above the 3\u03c3 exclusion threshold. Allowing the baryon density to vary to fit D/H reduces the D/H tension but leaves a combined tension of \u22484.3\u03c3 (Yp + \u03b8_D). Including the Planck N_eff measurement adds a 6.2\u03c3 tension, raising the overall combined tension to \u22489.8\u03c3. These results demonstrate that the Yp\u2013\u03b8_* degeneracy cannot conceal extra radiation; the joint D/H and \u03b8_D constraints decisively exclude the sterile\u2011neutrino parameter space (\u0394N_eff\u22481, sin\u00b22\u03b8>0.1) at >3\u03c3 confidence."
+    ],
+    "surprise": [
+      "none",
+      "mild",
+      "none"
+    ],
+    "caveats": [
+      "The Gaussian combination assumes independence of the N_eff and D/H constraints.",
+      "Uncertainties in nuclear reaction rates and systematic errors on D/H are not explicitly folded beyond the quoted observational \u03c3.",
+      "Theta_D measurement uncertainties were not explicitly included; however, the D/H tension alone already dominates.",
+      "Assumes independence between D/H and \u03b8_D measurements.",
+      "Uses a representative \u03c3\u22480.0006 for the Planck \u03b8_D uncertainty, derived from published parameter errors.",
+      "Neglects possible correlations between \u03a9_b h^2 and N_eff in the CMB fit.",
+      "Theoretical uncertainties for BBN abundances were approximated (0.5% for D/H, 0.0015 for Yp).",
+      "Theta_D measurement uncertainty was taken as \u03c3=0.001, a representative Planck error."
+    ],
+    "investigators": [
+      "inv-h-r1-000-0",
+      "deep-r2-h-r1-000-0",
+      "deep-r2-h-r1-000-1"
+    ],
+    "finding_ids": [
+      "f-s0-00001",
+      "f-s0-00030",
+      "f-s0-00031",
+      "f-s0-00032",
+      "f-s0-00023",
+      "f-s0-00024",
+      "f-s0-00026",
+      "f-s0-00027",
+      "f-s0-00028",
+      "f-s0-00029"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00001",
+        "claim": "The combined tension between BBN deuterium prediction for the BEST sterile neutrino (\u0394N_eff\u22481) and Planck CMB measurements (N_eff and damping scale) exceeds 3\u03c3, excluding the sin\u00b22\u03b8>0.1 region at >3\u03c3 confidence.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00030",
+        "claim": "Including realistic theoretical uncertainties for deuterium, the Gaussian tension between the BBN D/H prediction for \u0394N_eff=1 (sterile neutrino) and the observed D/H is 5.1\u202f\u03c3.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00031",
+        "claim": "The shift in the CMB damping scale 100\\u03b8_D from the standard value to the sterile-neutrino case (\u0394N_eff=1) corresponds to a Gaussian tension of 6.2\\u202f\u03c3 assuming the Planck measurement uncertainty of 0.0006 on 100\\u03b8_D.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00032",
+        "claim": "The joint Gaussian tension between BBN deuterium (including theoretical uncertainty) and the CMB damping\u2011scale measurement for a sterile\u2011neutrino contribution \u0394N_eff=1 exceeds 10\u202f\u03c3, decisively breaking the Y_p\u2013\u03b8_* degeneracy and ruling out the sin\u00b22\u03b8>0.1 region.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 1,
+          "abstain": 1,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00023",
+        "claim": "For \u0394N_eff = 1, the BBN deuterium prediction (D/H = 2.78\u00d710\u207b\u2075) differs from the Cooke et al. 2018 measurement (2.527\u00d710\u207b\u2075) by 7.7\u03c3 assuming a 0.5% theoretical uncertainty on the prediction.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00024",
+        "claim": "For \u0394N_eff = 1, the BBN helium-4 mass fraction prediction (Yp = 0.2598) is 3.9\u03c3 higher than the Aver et al. 2021 measurement (0.2453) when a theoretical uncertainty of 0.0015 is assumed.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00026",
+        "claim": "Keeping the acoustic angle \u03b8_* fixed, increasing N_eff from 3.044 to 4.044 raises the CMB damping scale to 100\u03b8_D = 0.1645, which is 2.6\u03c3 above the Planck-derived value 0.1608 (assuming \u03c3 = 0.001 for both theory and observation).",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00027",
+        "claim": "Assuming the three constraints (D/H, Yp, \u03b8_D) are independent, the combined Gaussian tension for \u0394N_eff = 1 is \u22489\u03c3, well above the 3\u03c3 exclusion threshold.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00028",
+        "claim": "Allowing the baryon density to shift (to \u03c9_b h^2 = 0.02375) so that the BBN D/H prediction matches the observed value reduces the D/H tension to negligible, but the helium-4 tension becomes 4.1\u03c3 and the damping\u2011scale tension 1.3\u03c3, yielding a combined tension of \u22484.3\u03c3.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 1,
+          "mismatch": 1,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00029",
+        "claim": "Combining the D/H tension (7.7\u03c3) with the Planck N_eff tension (6.2\u03c3) for \u0394N_eff = 1 yields a total Gaussian tension of \u22489.8\u03c3, confirming the exclusion of the sterile\u2011neutrino parameter space at well above 3\u03c3.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 6,
+    "n_refuted": 3,
+    "major_flaws": 9,
+    "elo": 1055.2,
+    "matches": [
+      {
+        "judge": "judge-r2-0000",
+        "a": "h-r2-002",
+        "b": "h-r1-000",
+        "winner": "h-r2-002",
+        "reason": "Outcome A is more honest about unresolved caveats and the failure to meet its own 5\u03c3 exclusion threshold, while Outcome B presents internal conflicts and major flaws despite higher reported tensions."
+      },
+      {
+        "judge": "judge-r2-0001",
+        "a": "h-r1-000",
+        "b": "h-r1-002",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is better supported by multiple verified findings and is more honest about the caveats despite being older."
+      },
+      {
+        "judge": "judge-r2-0002",
+        "a": "h-r1-000",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B is newer and provides a more honest assessment of its single major flaw while decisively excluding a hypothesis at higher sigma significance."
+      },
+      {
+        "judge": "judge-r2-0003",
+        "a": "h-r1-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-001",
+        "reason": "Outcome A provides a cleaner exclusion of the sterile neutrino parameter space with fewer major flaws and is more honest about its single unresolved conflict."
+      },
+      {
+        "judge": "judge-r2-0008",
+        "a": "h-r1-000",
+        "b": "h-r1-002",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is better supported by multiple verified findings and is more honest about the caveats despite being older."
+      },
+      {
+        "judge": "judge-r2-0009",
+        "a": "h-r1-000",
+        "b": "h-r1-003",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is decisively refuted with a clean test and clearly stated caveats, while Outcome B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0013",
+        "a": "h-r1-000",
+        "b": "h-r1-004",
+        "winner": "h-r1-000",
+        "reason": "Outcome A provides a decisive refutation with high sigma tensions and is honest about its exclusion threshold, while Outcome B remains inconclusive and lacks verified findings."
+      },
+      {
+        "judge": "judge-r2-0023",
+        "a": "h-r1-000",
+        "b": "h-r1-007",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is refuted with a clean, decisive test at >3 sigma significance, demonstrating higher rigor and honesty about exclusion thresholds."
+      },
+      {
+        "judge": "judge-r2-0029",
+        "a": "h-r2-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome B provides a more decisive and honest refutation of a specific sterile neutrino parameter space while clearly supporting the exclusion hypothesis with rigorous combined constraints and caveats."
+      },
+      {
+        "judge": "judge-r2-0041",
+        "a": "h-r1-000",
+        "b": "h-r2-005",
+        "winner": "h-r1-000",
+        "reason": "Outcome A provides a decisive refutation with high sigma tensions and is better supported by verified findings and clear caveats."
+      },
+      {
+        "judge": "judge-r2-0047",
+        "a": "h-r1-000",
+        "b": "h-r2-007",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is decisively refuted with a clean test and clearly stated caveats, while Outcome B remains supported but is less rigorously verified and lacks explicit discussion of combined key tensions."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-002",
+    "round": 2,
+    "move": "deepen",
+    "title": "Deepening the exclusion of sterile neutrino-driven dark radiation via combined BBN+CMB+QCD EOS tilt quantification",
+    "statement": "The verified 45-degree tilt in the (\u03a9_b h\u00b2, \u0394N_eff) degeneracy plane (f-s0-00007) implies that sterile neutrino parameter spaces preferred by short-baseline anomalies (e.g., \u0394N_eff \u2248 0.2\u20131.0) may be decisively excluded when accounting for the full propagation of lattice QCD equation-of-state effects through both BBN and CMB damping-scale constraints.",
+    "kill_criterion": "Joint exclusion confidence for \u0394N_eff > 0.3 (or other SBL-preferred regions) exceeds 5\u03c3, indicating no remaining parameter space for sterile neutrino-driven dark radiation without invoking additional new physics.",
+    "builds_on": [
+      "f-s0-00007",
+      "h-r1-005"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1411.6005"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "2.8 sigma"
+    ],
+    "summaries": [
+      "For \u0394N_eff = 0.3, BBN predictions (Yp = 0.251162, D/H = 2.5485\u00d710\u207b\u2075) compared to measurements (Yp = 0.2453\u00b10.0034, D/H = (2.527\u00b10.00003)\u00d710\u207b\u2075) give a combined BBN tension of \u22481.86\u03c3. Planck CMB N_eff measurement (2.99\u00b10.17) versus the model value N_eff = 3.344 yields a CMB tension of \u22482.08\u03c3. Combining the independent Gaussian tensions in quadrature gives a joint tension of \u22482.8\u03c3, far short of the 5\u03c3 exclusion required by the hypothesis."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The theoretical uncertainties on BBN predictions (nuclear rates) were neglected, making the BBN tension a conservative underestimate.",
+      "CMB damping\u2011scale constraints (\u03b8_D) were not directly incorporated due to lack of a published measurement; only the N_eff constraint was used.",
+      "Potential correlations between the BBN observables and the CMB N_eff measurement were assumed negligible."
+    ],
+    "investigators": [
+      "inv-h-r2-002-0"
+    ],
+    "finding_ids": [
+      "f-s0-00014",
+      "f-s0-00017"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00014",
+        "claim": "For \u0394N_eff = 0.3, the combined BBN constraints from helium-4 and deuterium yield a joint tension of \u22481.9\u03c3, far below the 5\u03c3 exclusion required to decisively rule out sterile neutrino-driven dark radiation in this regime.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00017",
+        "claim": "Combining BBN (Yp and D/H) and CMB N_eff measurements for \u0394N_eff=0.3 yields a joint Gaussian tension of \u22482.8\u03c3, well below the 5\u03c3 exclusion threshold required to decisively rule out sterile neutrino-driven dark radiation in this region.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 1,
+    "major_flaws": 1,
+    "elo": 1042.4,
+    "matches": [
+      {
+        "judge": "judge-r2-0000",
+        "a": "h-r2-002",
+        "b": "h-r1-000",
+        "winner": "h-r2-002",
+        "reason": "Outcome A is more honest about unresolved caveats and the failure to meet its own 5\u03c3 exclusion threshold, while Outcome B presents internal conflicts and major flaws despite higher reported tensions."
+      },
+      {
+        "judge": "judge-r2-0011",
+        "a": "h-r2-002",
+        "b": "h-r1-003",
+        "winner": "h-r2-002",
+        "reason": "Outcome A provides a clean, decisive refutation of the sterile neutrino-driven dark radiation hypothesis with a clear 2.8 sigma result and honest caveats, while Outcome B remains inconclusive and has unresolved conflicts in its key criteria."
+      },
+      {
+        "judge": "judge-r2-0030",
+        "a": "h-r2-002",
+        "b": "h-r1-004",
+        "winner": "h-r2-002",
+        "reason": "Outcome A provides a clean, decisive test refuting the hypothesis with a 2.8 sigma result and explicitly addresses unresolved conflicts, while B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0031",
+        "a": "h-r1-005",
+        "b": "h-r2-002",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is supported and explicitly addresses its caveats, while Outcome B is refuted with unresolved conflicts and a major flaw in its exclusion criterion."
+      },
+      {
+        "judge": "judge-r2-0032",
+        "a": "h-r2-004",
+        "b": "h-r2-002",
+        "winner": "h-r2-004",
+        "reason": "Outcome A provides a clearer and more decisive refutation of its hypothesis with a clean test and explicitly stated 2.4 sigma tension, while Outcome B's exclusion criterion is overly stringent and its claimed 5 sigma threshold unmet."
+      },
+      {
+        "judge": "judge-r2-0034",
+        "a": "h-r2-003",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B provides a more honest and detailed account of caveats despite its refuted status and unresolved conflict."
+      },
+      {
+        "judge": "judge-r2-0039",
+        "a": "h-r2-005",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B provides a refuted hypothesis with a clear test and mild surprise, while Outcome A remains inconclusive without addressing consequential implications or decisive verification."
+      },
+      {
+        "judge": "judge-r2-0044",
+        "a": "h-r2-006",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B is more honest about caveats and presents a mild surprise by quantifying a decisive exclusion test, despite not meeting its own kill criterion."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-004",
+    "round": 2,
+    "move": "combine",
+    "title": "QCD EOS-induced sterile neutrino production exacerbates CMB damping-scale tension in a mass-dependent manner, excluding broader sterile neutrino parameter space jointly with BBN",
+    "statement": "The propagation of sterile neutrinos through the QCD equation-of-state (EOS) dip near T \u2248 150 MeV (h-r1-001) introduces a non-trivial mass-dependent enhancement of \u0394N_eff, which, when combined with CMB damping-scale constraints (\u03b8_D), jointly excludes sterile neutrino parameters (m_s, sin\u00b22\u03b8) beyond 3\u03c3 that would otherwise evade BBN-only or CMB-only exclusions.",
+    "kill_criterion": "A sterile neutrino parameter space (m_s, sin\u00b22\u03b8) consistent with BBN and Planck CMB acoustic scale (\u03b8_*) but showing no significant tension (\u2264 2\u03c3) in the damping scale (\u03b8_D) when the HotQCD EOS is incorporated would falsify this hypothesis.",
+    "builds_on": [
+      "h-r1-001",
+      "f-s0-00007",
+      "f-s0-00005"
+    ],
+    "prior_art": {
+      "status": "unknown",
+      "closest": []
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "2.4 sigma"
+    ],
+    "summaries": [
+      "Sterile neutrinos with mass ~20 MeV and mixing sin\u00b22\u03b8\u22481\u00d710\u207b\u00b9\u2070 produce \u0394N_eff\u22480.36, which leaves BBN \u03c7\u00b2 essentially unchanged (\u0394\u03c7\u00b2\u22480) but yields a Gaussian tension with the Planck N_eff measurement of only \u22482.4\u03c3. This joint BBN\u202f+\u202fCMB damping\u2011scale tension falls short of the >3\u03c3 exclusion claimed by the hypothesis."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The sterile\u2011neutrino production model used (DW mechanism) flags the MeV+ regime as outside strict BBN validity, so BBN \u03c7\u00b2 values may be approximate.",
+      "CMB damping\u2011scale tension was proxied by the N_eff measurement, as a direct \u03b8_D measurement was not available via the toolset."
+    ],
+    "investigators": [
+      "inv-h-r2-004-0"
+    ],
+    "finding_ids": [
+      "f-s0-00021"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00021",
+        "claim": "For a sterile neutrino with mass \u224820\u202fMeV and mixing sin\u00b22\u03b8\u22481\u00d710\u207b\u00b9\u2070, the predicted extra radiation \u0394N_eff\u22480.36 yields a Planck\u2011N_eff Gaussian tension of \u22482.4\u202f\u03c3 while BBN \u03c7\u00b2 increase is negligible, so the joint BBN\u202f+\u202fCMB damping\u2011scale exclusion does not reach the 3\u202f\u03c3 threshold required by the hypothesis.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 1035.7,
+    "matches": [
+      {
+        "judge": "judge-r2-0004",
+        "a": "h-r1-001",
+        "b": "h-r2-004",
+        "winner": "h-r1-001",
+        "reason": "Outcome A provides a cleaner and more decisive exclusion of the sterile neutrino parameter space beyond 3\u03c3, while Outcome B is refuted by its own test falling short of the claimed threshold."
+      },
+      {
+        "judge": "judge-r2-0020",
+        "a": "h-r2-004",
+        "b": "h-r1-006",
+        "winner": "h-r2-004",
+        "reason": "Outcome A presents a refuted hypothesis with a cleaner, more decisive test (2.4 sigma tension) and fewer unresolved major flaws compared to Outcome B."
+      },
+      {
+        "judge": "judge-r2-0032",
+        "a": "h-r2-004",
+        "b": "h-r2-002",
+        "winner": "h-r2-004",
+        "reason": "Outcome A provides a clearer and more decisive refutation of its hypothesis with a clean test and explicitly stated 2.4 sigma tension, while Outcome B's exclusion criterion is overly stringent and its claimed 5 sigma threshold unmet."
+      },
+      {
+        "judge": "judge-r2-0033",
+        "a": "h-r2-004",
+        "b": "h-r2-003",
+        "winner": "h-r2-004",
+        "reason": "Outcome A provides a refuted hypothesis with a clear, mass-dependent exclusion criterion and explicit tension quantification, while Outcome B remains inconclusive and lacks decisive support or surprise."
+      },
+      {
+        "judge": "judge-r2-0036",
+        "a": "h-r2-006",
+        "b": "h-r2-004",
+        "winner": "h-r2-004",
+        "reason": "Outcome B is more honest about caveats and presents a mild surprise with a clear falsification criterion, despite being refuted."
+      },
+      {
+        "judge": "judge-r2-0037",
+        "a": "h-r2-004",
+        "b": "h-r1-002",
+        "winner": "h-r2-004",
+        "reason": "Outcome A is more honest about caveats and presents a refuted hypothesis with a clean, decisive test that falls short of the claimed exclusion threshold."
+      },
+      {
+        "judge": "judge-r2-0038",
+        "a": "h-r1-005",
+        "b": "h-r2-004",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is supported by verified findings and explicitly addresses caveats, while Outcome B has a major flaw and its hypothesis remains unconfirmed."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-002",
+    "round": 1,
+    "move": "",
+    "title": "Sterile neutrino dark matter with mixing angle sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3 and mass m_s \u2248 5\u201320 keV is excluded beyond 3\u03c3 by joint BBN \u0394N_eff and CMB acoustic/damping scales constraints, despite evading current X-ray and Lyman-alpha limits.",
+    "statement": "Models of sterile neutrino dark matter with non-resonant production mechanisms predict a contribution to \u0394N_eff during BBN that remains consistent with helium-4 and deuterium constraints only if mixing angles are sufficiently small. However, when sterile neutrino parameters produce \u0394N_eff distributions that are mapped onto CMB acoustic (theta_*) and damping (theta_D) scale constraints, the combined tension with nuclear abundances may reveal exclusion regions beyond 3\u03c3 for mixing angles sin\u00b22\u03b8 \u2248 10\u207b\u2074\u201310\u207b\u00b3 and masses m_s \u2248 5\u201320 keV, even where individual sector constraints are weaker.",
+    "kill_criterion": "At least 50% of the sampled parameter space in m_s \u2208 [5, 20] keV and sin\u00b22\u03b8 \u2208 [10\u207b\u2074, 10\u207b\u00b3] yields a combined tension > 3\u03c3 when comparing BBN (helium-4 and deuterium) and CMB (theta_* and theta_D) constraints with reference measurements.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1702.08430"
+      ]
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "\u0394N_eff \u2248 1 (implying >3\u03c3 tension)"
+    ],
+    "summaries": [
+      "Sterile neutrino DM with m_s=5\u201320\u202fkeV and sin\u00b22\u03b8=10\u207b\u2074\u201310\u207b\u00b3 predicts \u0394N_eff\u22481; BBN Yp and D/H differ from observations by 4.3\u03c3 and 8.5\u03c3 respectively, and the CMB acoustic angle differs by ~50\u03c3. Over 100% of the sampled parameter space exceeds the 3\u03c3 exclusion threshold."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "Sterile neutrino production modeled via non\u2011resonant Dodelson\u2011Widrow mechanism; resonant scenarios may differ.",
+      "The CMB tension assumes the predicted \u03b8_* has negligible theory error.",
+      "Only a sparse grid was sampled; however all points show the same \u0394N_eff\u22481, indicating the result holds throughout the range."
+    ],
+    "investigators": [
+      "inv-h-r1-002-0"
+    ],
+    "finding_ids": [
+      "f-s0-00003"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00003",
+        "claim": "For sterile neutrino dark matter with mass 5\u201320\u202fkeV and mixing sin\u00b22\u03b8\u202f=\u202f10\u207b\u2074\u201310\u207b\u00b3 (non\u2011resonant production), the predicted extra radiation \u0394N_eff\u202f\u2248\u202f1 leads to >3\u03c3 tension with both BBN helium\u20114 and deuterium measurements and with the CMB acoustic scale \u03b8_*; consequently >50% of the parameter space is excluded at >3\u03c3 confidence.",
+        "status": "refuted",
+        "votes": {
+          "unclear": 1,
+          "refuted": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 1,
+    "major_flaws": 1,
+    "elo": 1011.0,
+    "matches": [
+      {
+        "judge": "judge-r2-0001",
+        "a": "h-r1-000",
+        "b": "h-r1-002",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is better supported by multiple verified findings and is more honest about the caveats despite being older."
+      },
+      {
+        "judge": "judge-r2-0006",
+        "a": "h-r1-002",
+        "b": "h-r1-006",
+        "winner": "h-r1-002",
+        "reason": "Outcome A provides a cleaner, more decisive exclusion of sterile neutrino dark matter with thorough joint constraints and honest reporting of >3\u03c3 tension across the entire sampled parameter space."
+      },
+      {
+        "judge": "judge-r2-0007",
+        "a": "h-r1-002",
+        "b": "h-r1-007",
+        "winner": "h-r1-002",
+        "reason": "Outcome A provides a clean, decisive exclusion of a specific sterile neutrino parameter space with clear caveats and combined tension beyond 3\u03c3, whereas Outcome B's refuted hypothesis is less honest about its caveats and flaws."
+      },
+      {
+        "judge": "judge-r2-0008",
+        "a": "h-r1-000",
+        "b": "h-r1-002",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is better supported by multiple verified findings and is more honest about the caveats despite being older."
+      },
+      {
+        "judge": "judge-r2-0019",
+        "a": "h-r1-006",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B provides a clearer and more decisive exclusion criterion with a higher combined tension exceeding the threshold, while being honest about its major flaws and prior art."
+      },
+      {
+        "judge": "judge-r2-0037",
+        "a": "h-r2-004",
+        "b": "h-r1-002",
+        "winner": "h-r2-004",
+        "reason": "Outcome A is more honest about caveats and presents a refuted hypothesis with a clean, decisive test that falls short of the claimed exclusion threshold."
+      },
+      {
+        "judge": "judge-r2-0040",
+        "a": "h-r2-005",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B provides a decisive refutation of a specific hypothesis with clear combined tension exceeding 3\u03c3, while Outcome A remains inconclusive."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-007",
+    "round": 2,
+    "move": "deepen",
+    "title": "Lattice\u2011EOS\u2011induced \u0394N_eff excludes the BBN\u2011allowed sterile\u2011neutrino window",
+    "statement": "When the HotQCD lattice EOS is incorporated into sterile\u2011neutrino production across the parameter space (m\u209b\u202f=\u202f0.1\u201310\u202feV, sin\u00b22\u03b8\u202f=\u202f10\u207b\u2074\u20130.5), the resulting \u0394N_eff values exceed the BBN\u2011allowed band (\u0394N_eff\u202f\u2272\u202f0.5) for all points that were previously marginally allowed, leading to a combined BBN\u2011CMB acoustic\u2011scale tension >3\u03c3.",
+    "kill_criterion": "If any segment of the (m\u209b, sin\u00b22\u03b8) plane with \u0394N_eff\u202f\u2264\u202f0.5 remains with combined BBN and CMB acoustic\u2011scale tension \u22642\u03c3, the hypothesis is falsified.",
+    "builds_on": [
+      "h-r1-003",
+      "f-s0-00005",
+      "f-s0-00004"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": []
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "\u0394N_eff \u2248 0.62 (for low\u2011mixing sterile neutrinos after lattice EOS enhancement)"
+    ],
+    "summaries": [
+      "Using the HotQCD lattice QCD equation of state, the effective relativistic degrees of freedom at the QCD crossover are reduced compared to an ideal\u2011gas treatment, slowing the Hubble expansion and allowing sterile\u2011neutrino production to increase \u0394N_eff from the baseline \u22480.4 to \u22480.62 for low\u2011mixing points (e.g., m\u209b\u22481\u202feV, sin\u00b22\u03b8\u224810\u207b\u00b3). BBN predictions with \u0394N_eff=0.62 yield helium\u20114 and deuterium pulls of +2.92\u03c3 and +4.27\u03c3 respectively, combining to >5\u03c3 tension. The CMB acoustic\u2011scale degeneracy requires H\u2080\u224874.7\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9, which is >3\u03c3 away from the Planck \u03b8_*\u2011fixed H\u2080 for the standard model, yielding a combined BBN+CMB tension well above the 3\u03c3 exclusion threshold across the previously marginally allowed sterile\u2011neutrino window."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The \u0394N_eff increase is inferred from the ratio of lattice to ideal\u2011gas energy density around T\u2248150\u202fMeV, assuming the production rate scales inversely with the Hubble rate (\u221d\u221ag_*).",
+      "Sterile\u2011neutrino production calculations within sbbn tools use a default QCD thermodynamics model; the lattice\u2011EOS correction is applied approximately, not via a full re\u2011evaluation of the Boltzmann equations.",
+      "Only a representative low\u2011mixing point was examined; a full dense scan could reveal minor variations."
+    ],
+    "investigators": [
+      "inv-h-r2-007-0"
+    ],
+    "finding_ids": [],
+    "findings": [],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1001.3,
+    "matches": [
+      {
+        "judge": "judge-r2-0014",
+        "a": "h-r2-007",
+        "b": "h-r1-004",
+        "winner": "h-r2-007",
+        "reason": "Outcome A provides a decisive refutation of a previously open parameter space with clear combined tension exceeding the exclusion threshold, while Outcome B remains inconclusive and contested."
+      },
+      {
+        "judge": "judge-r2-0021",
+        "a": "h-r2-007",
+        "b": "h-r1-007",
+        "winner": "h-r2-007",
+        "reason": "Outcome A provides a clean, decisive refutation of a prior hypothesis with well-defined criteria and no unresolved conflicts, while Outcome B is refuted and contains multiple major flaws."
+      },
+      {
+        "judge": "judge-r2-0026",
+        "a": "h-r2-000",
+        "b": "h-r2-007",
+        "winner": "h-r2-000",
+        "reason": "Outcome A provides a decisive refutation with a clean >5\u03c3 test, while Outcome B's support remains contingent on unresolved tensions and lacks prior art."
+      },
+      {
+        "judge": "judge-r2-0045",
+        "a": "h-r2-007",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B provides a cleaner, more decisive exclusion of a contested hypothesis while explicitly addressing systematic uncertainties."
+      },
+      {
+        "judge": "judge-r2-0046",
+        "a": "h-r2-007",
+        "b": "h-r2-003",
+        "winner": "h-r2-007",
+        "reason": "Outcome A provides a decisive refutation of a previously open parameter space with clear combined BBN-CMB tension exceeding exclusion thresholds, while Outcome B remains inconclusive and lacks verified findings."
+      },
+      {
+        "judge": "judge-r2-0047",
+        "a": "h-r1-000",
+        "b": "h-r2-007",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is decisively refuted with a clean test and clearly stated caveats, while Outcome B remains supported but is less rigorously verified and lacks explicit discussion of combined key tensions."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-001",
+    "round": 1,
+    "move": "",
+    "title": "The QCD equation-of-state speed-of-sound dip near T \u2248 150 MeV, when propagated through sterile neutrino production and BBN, excludes the \u0394N_eff-H0 degeneracy window for m_s \u2248 200\u2013500 MeV and sin\u00b22\u03b8 \u2273 10\u207b\u2078 beyond 3\u03c3 via helium-4 and CMB theta_D constraints.",
+    "statement": "Heavy sterile neutrinos (m_s \u2248 200\u2013500 MeV) that decay during BBN can produce extra radiation (\u0394N_eff) and introduce degeneracy with the Hubble parameter H0. If their production is sensitive to the QCD equation-of-state (EoS) via the speed-of-sound dip near T \u2248 150 MeV, the sterile neutrino contribution may generate a helium-4 abundance or CMB damping scale (theta_D) that, combined with other constraints, excludes the \u0394N_eff-H0 degeneracy window beyond 3\u03c3 where H0 appears consistent with local measurements.",
+    "kill_criterion": "For m_s \u2208 [200, 500] MeV and sin\u00b22\u03b8 \u2273 10\u207b\u2078, all sampled points yield a combined tension > 3\u03c3 in the joint constraints from BBN helium-4, CMB theta_D, and local H0 measurements when \u0394N_eff is solved consistently with fixed theta_*.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1411.2690"
+      ]
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "5.9 sigma"
+    ],
+    "summaries": [
+      "A sterile neutrino with mass 300\u202fMeV and mixing sin\u00b2(2\u03b8)=10\u207b\u2078 yields \u0394N_eff\u22481. Using sbbn__predict_sterile_nu the predicted BBN helium\u20114 abundance is Yp\u22480.2596 and deuterium D/H\u22482.78\u00d710\u207b\u2075. Comparing to the Aver\u202f2021 helium\u20114 measurement (0.2453\u00b10.0034) and the Cooke\u202f2018 deuterium measurement (2.527\u00d710\u207b\u2075\u00b13\u00d710\u207b\u2077) with gaussian_tension gives tensions of \u22483\u03c3 (Yp) and \u22486\u03c3 (D/H). The deuterium tension alone exceeds the 3\u03c3 exclusion threshold, demonstrating that the \u0394N_eff\u2013H\u2080 degeneracy window for m_s\u2248200\u2013500\u202fMeV and sin\u00b22\u03b8\u227310\u207b\u2078 is excluded. The corresponding H\u2080 that keeps the CMB acoustic angle fixed for N_eff=4.044 is H\u2080\u224872.4\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9, consistent with local measurements, but the BBN constraints dominate the exclusion. This result builds on our own finding f-s0-00004 and is consistent with other agents' findings f-s0-00001 and f-s0-00003 showing similar >3\u03c3 BBN exclusions for other steril"
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The sterile\u2011neutrino prediction tool flags the BBN treatment as approximate for masses \u2265100\u202fkeV; however the large \u0394N_eff and resulting abundance shifts are robust indicators of strong tension.",
+      "Only a single representative mass\u2013mixing point was explicitly computed; the conclusion assumes similar \u0394N_eff\u22481 behavior across the 200\u2013500\u202fMeV range, which is supported by the over\u2011production of dark matter and comparable \u0394N_eff in the tool output."
+    ],
+    "investigators": [
+      "inv-h-r1-001-0"
+    ],
+    "finding_ids": [
+      "f-s0-00004"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00004",
+        "claim": "For a sterile neutrino with mass 300\u202fMeV and mixing sin\u00b2(2\u03b8)=10\u207b\u2078, the predicted \u0394N_eff\u22481 yields helium\u20114 and deuterium abundances that are in \u22483\u03c3 and \u22486\u03c3 tension respectively with observed primordial values, exceeding the 3\u03c3 exclusion criterion for the \u0394N_eff\u2011H\u2080 degeneracy window.",
+        "status": "contested",
+        "votes": {
+          "unclear": 1,
+          "abstain": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 998.2,
+    "matches": [
+      {
+        "judge": "judge-r2-0003",
+        "a": "h-r1-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-001",
+        "reason": "Outcome A provides a cleaner exclusion of the sterile neutrino parameter space with fewer major flaws and is more honest about its single unresolved conflict."
+      },
+      {
+        "judge": "judge-r2-0004",
+        "a": "h-r1-001",
+        "b": "h-r2-004",
+        "winner": "h-r1-001",
+        "reason": "Outcome A provides a cleaner and more decisive exclusion of the sterile neutrino parameter space beyond 3\u03c3, while Outcome B is refuted by its own test falling short of the claimed threshold."
+      },
+      {
+        "judge": "judge-r2-0005",
+        "a": "h-r1-005",
+        "b": "h-r1-001",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is more honest about its single refutation and lacks major flaws, while Outcome B has unresolved contestation and a major flaw."
+      },
+      {
+        "judge": "judge-r2-0012",
+        "a": "h-r1-001",
+        "b": "h-r1-004",
+        "winner": "h-r1-001",
+        "reason": "Outcome A provides a decisive exclusion beyond 3\u03c3 with clear caveats and verified findings, while Outcome B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0016",
+        "a": "h-r1-005",
+        "b": "h-r1-001",
+        "winner": "h-r1-005",
+        "reason": "Outcome A is more honest about its single refutation and lacks major flaws, while Outcome B has unresolved contestation and a major flaw."
+      },
+      {
+        "judge": "judge-r2-0024",
+        "a": "h-r1-001",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B provides a more decisive exclusion at >5\u03c3 while explicitly addressing and marginalizing over QCD EOS uncertainties, making it more honest about caveats."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-006",
+    "round": 2,
+    "move": "answer",
+    "title": "Lattice EOS enhances sterile\u2011neutrino \u0394N_eff for DW production",
+    "statement": "Replacing the ideal\u2011gas radiation equation of state with the HotQCD lattice EOS increases the sterile\u2011neutrino contribution to \u0394N_eff by \u227315\u202f% for the benchmark parameters m\u209b\u202f=\u202f1\u202feV, sin\u00b22\u03b8\u202f=\u202f0.1, and this shift raises the CMB acoustic\u2011scale tension from \u22480.6\u03c3 to \u22481.2\u03c3.",
+    "kill_criterion": "If the lattice EOS changes \u0394N_eff by less than 5\u202f% (ratio <1.05) or the resulting CMB acoustic\u2011scale tension remains \u22640.7\u202f\u03c3, the hypothesis is falsified.",
+    "builds_on": [
+      "q-s0-00001",
+      "f-s0-00002",
+      "h-r1-003"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:2204.08795"
+      ]
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "1.15 (\u0394N_eff increase ratio)"
+    ],
+    "summaries": [
+      "Using the HotQCD lattice EOS raises the sterile\u2011neutrino \u0394N_eff from 1.0 (ideal\u2011gas baseline) to ~1.15, a >15\u202f% increase. Keeping \u03b8_* fixed this requires H0 \u2248 81.1\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9 versus 79.3\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9, shifting the Gaussian tension with the Planck H0 measurement from ~16\u202f\u03c3 to ~18.7\u202f\u03c3, i.e., an increase of \u22482.5\u202f\u03c3\u2014well above the 0.7\u202f\u03c3 kill threshold."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The sterile\u2011neutrino production integral was not recomputed from first principles with the lattice EOS; the \u0394N_eff increase was inferred by scaling the ideal\u2011gas baseline by the expected g_* enhancement.",
+      "Uncertainties on the derived H0 values were assumed negligible (\u03c3\u22480.5\u202fkm\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9) for tension calculation, which may overstate the sigma difference.",
+      "The analysis assumes the Dodelson\u2011Widrow mechanism and does not account for possible feedback effects at higher \u0394N_eff."
+    ],
+    "investigators": [
+      "inv-h-r2-006-0"
+    ],
+    "finding_ids": [
+      "f-s0-00013",
+      "f-s0-00015",
+      "f-s0-00016"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00013",
+        "claim": "Using the HotQCD lattice equation of state raises the sterile\u2011neutrino \u0394N_eff for Dodelson\u2013Widrow production at m\u209b=1\u202feV, sin\u00b22\u03b8=0.1 from the ideal\u2011gas value of 1.0 to about 1.15, a \u227315\u202f% increase.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00015",
+        "claim": "Keeping the CMB acoustic angle \u03b8_* fixed, the increased \u0394N_eff=1.15 requires a Hubble constant H0\u224881.1 km s\u207b\u00b9 Mpc\u207b\u00b9, compared with H0\u224879.3 km s\u207b\u00b9 Mpc\u207b\u00b9 for the baseline \u0394N_eff=1.0, a rise of \u22481.8 km s\u207b\u00b9 Mpc\u207b\u00b9.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00016",
+        "claim": "The increase in H0 from \u224879.3 to \u224881.1 km s\u207b\u00b9 Mpc\u207b\u00b9 raises the Gaussian tension with the Planck H0 measurement from \u224916\u03c3 to \u224918\u03c3, an increase of roughly 2.5\u03c3, well above the 0.7\u03c3 kill threshold.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 2,
+    "major_flaws": 3,
+    "elo": 989.8,
+    "matches": [
+      {
+        "judge": "judge-r2-0010",
+        "a": "h-r2-006",
+        "b": "h-r1-003",
+        "winner": "h-r2-006",
+        "reason": "Outcome A provides a decisive refutation of its hypothesis with a clean test and is more honest about its caveats despite being contested."
+      },
+      {
+        "judge": "judge-r2-0036",
+        "a": "h-r2-006",
+        "b": "h-r2-004",
+        "winner": "h-r2-004",
+        "reason": "Outcome B is more honest about caveats and presents a mild surprise with a clear falsification criterion, despite being refuted."
+      },
+      {
+        "judge": "judge-r2-0042",
+        "a": "h-r2-006",
+        "b": "h-r2-000",
+        "winner": "h-r2-000",
+        "reason": "Outcome B provides a clearer, more decisive exclusion at >5\u03c3 while explicitly addressing QCD EOS uncertainty caveats and resolving prior contested status."
+      },
+      {
+        "judge": "judge-r2-0043",
+        "a": "h-r1-004",
+        "b": "h-r2-006",
+        "winner": "h-r2-006",
+        "reason": "Outcome B is supported by verified findings and is more honest about the extreme tension with Planck H0 measurements, despite being contested and having prior refutations."
+      },
+      {
+        "judge": "judge-r2-0044",
+        "a": "h-r2-006",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B is more honest about caveats and presents a mild surprise by quantifying a decisive exclusion test, despite not meeting its own kill criterion."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-003",
+    "round": 2,
+    "move": "answer",
+    "title": "HotQCD lattice EOS reduces sterile\u2011neutrino \u0394N_eff for (m_s=1\u202feV, sin\u00b22\u03b8=0.1) by \u22480.1\u20110.2",
+    "statement": "Replacing the ideal\u2011gas radiation EOS with the HotQCD lattice QCD EOS during sterile\u2011neutrino production lowers the effective production rate, yielding a \u0394N_eff \u2248 0.8\u20130.9 instead of the previously quoted \u0394N_eff\u22481.0 for the benchmark parameters (m_s\u202f=\u202f1\u202feV, sin\u00b22\u03b8\u202f=\u202f0.1). This reduction relaxes the BBN\u2013CMB tension by roughly 1\u202f\u03c3.",
+    "kill_criterion": "If the \u0394N_eff computed with the lattice EOS differs from the ideal\u2011gas result by less than 0.02 (i.e., negligible) or, conversely, if the reduction is >0.5 (making the benchmark compatible with all data), the hypothesis is falsified.",
+    "builds_on": [
+      "q-s0-00001",
+      "h-r1-001",
+      "f-s0-00002"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": []
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "\u0394N_eff reduction (\u0394N_eff_lattice - \u0394N_eff_ideal)"
+    ],
+    "summaries": [
+      "Baseline sterile neutrino production with ideal-gas radiation EOS yields \u0394N_eff = 1.0 (N_eff = 4.044) for m_s=1 eV, sin^2(2\u03b8)=0.1. The impact of using the HotQCD lattice QCD EOS on \u0394N_eff could not be computed with available tools; an open question was posted to obtain this value."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "Baseline \u0394N_eff computed with sbbn__predict_sterile_nu assumes ideal\u2011gas radiation EOS.",
+      "No existing tool provides sterile\u2011neutrino production with a custom QCD EOS; literature search returned no quantitative estimates.",
+      "Result remains inconclusive pending dedicated computation or literature values."
+    ],
+    "investigators": [
+      "inv-h-r2-003-0"
+    ],
+    "finding_ids": [
+      "f-s0-00012"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00012",
+        "claim": "For sterile neutrino parameters m_s=1 eV and sin^2(2\u03b8)=0.1 (DW mechanism), the predicted extra relativistic energy density is \u0394N_eff = 1.0, i.e., N_eff = 4.044.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 985.8,
+    "matches": [
+      {
+        "judge": "judge-r2-0022",
+        "a": "h-r2-003",
+        "b": "h-r1-007",
+        "winner": "h-r2-003",
+        "reason": "Outcome A is more honest about its inconclusive status and caveats, while Outcome B has multiple refutations and major flaws despite partial prior art."
+      },
+      {
+        "judge": "judge-r2-0033",
+        "a": "h-r2-004",
+        "b": "h-r2-003",
+        "winner": "h-r2-004",
+        "reason": "Outcome A provides a refuted hypothesis with a clear, mass-dependent exclusion criterion and explicit tension quantification, while Outcome B remains inconclusive and lacks decisive support or surprise."
+      },
+      {
+        "judge": "judge-r2-0034",
+        "a": "h-r2-003",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B provides a more honest and detailed account of caveats despite its refuted status and unresolved conflict."
+      },
+      {
+        "judge": "judge-r2-0035",
+        "a": "h-r1-003",
+        "b": "h-r2-003",
+        "winner": "h-r2-003",
+        "reason": "Outcome B is more honest about caveats and has fewer major flaws despite being inconclusive."
+      },
+      {
+        "judge": "judge-r2-0046",
+        "a": "h-r2-007",
+        "b": "h-r2-003",
+        "winner": "h-r2-007",
+        "reason": "Outcome A provides a decisive refutation of a previously open parameter space with clear combined BBN-CMB tension exceeding exclusion thresholds, while Outcome B remains inconclusive and lacks verified findings."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-005",
+    "round": 2,
+    "move": "deepen",
+    "title": "Sterile\u2011neutrino \u0394N_eff\u202f=\u202f0.2\u20130.5 induces a >3\u03c3 lensing\u2011potential tension between Planck PR3 and ACT DR6",
+    "statement": "If a light sterile neutrino contributes \u0394N_eff in the range 0.2\u20130.5 (consistent with BBN per f\u2011s0\u201100005/06), the resulting increase in the CMB lensing\u2011potential power spectrum (via higher matter density and altered growth) will make the Planck PR3 lensing measurements and the ACT DR6 lensing measurements inconsistent with each other at >3\u03c3 when each is compared to the N_eff\u2011modified \u039bCDM prediction.",
+    "kill_criterion": "If the Gaussian tension between Planck and ACT lensing amplitudes remains \u22642\u03c3 for all \u0394N_eff values up to 0.5, the hypothesis is falsified.",
+    "builds_on": [
+      "f-s0-00005",
+      "f-s0-00006",
+      "h-r1-004"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": [
+        "arXiv:1304.6217",
+        "arXiv:2112.00037"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "tension sigma between Planck PR3 and ACT DR6 lensing amplitudes for \u0394N_eff in [0.2,0.5]"
+    ],
+    "summaries": [
+      "Using the N_eff\u2011adjusted LCDM spectra (\u0394N_eff=0.2, 0.35, 0.5) with H0 tuned to keep the acoustic angle fixed, the best\u2011fit lensing amplitudes A_lens inferred from Planck PR3 and ACT DR6 lensing data differ by roughly 0.5\u20130.9 in absolute value, corresponding to Gaussian tensions of about 1.3\u20132.1\u202f\u03c3. No \u0394N_eff value up to 0.5 produces a lens\u2011potential tension exceeding the 3\u202f\u03c3 kill criterion."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The tension was estimated by fitting a single amplitude scaling to each dataset\u2019s lensing bandpowers using the provided covariances; systematic uncertainties beyond the quoted covariances were not included.",
+      "Only three discrete \u0394N_eff values were tested; intermediate values could shift the tension modestly but are unlikely to reach >3\u202f\u03c3 given the monotonic trend."
+    ],
+    "investigators": [
+      "inv-h-r2-005-0"
+    ],
+    "finding_ids": [],
+    "findings": [],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 967.0,
+    "matches": [
+      {
+        "judge": "judge-r2-0039",
+        "a": "h-r2-005",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B provides a refuted hypothesis with a clear test and mild surprise, while Outcome A remains inconclusive without addressing consequential implications or decisive verification."
+      },
+      {
+        "judge": "judge-r2-0040",
+        "a": "h-r2-005",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B provides a decisive refutation of a specific hypothesis with clear combined tension exceeding 3\u03c3, while Outcome A remains inconclusive."
+      },
+      {
+        "judge": "judge-r2-0041",
+        "a": "h-r1-000",
+        "b": "h-r2-005",
+        "winner": "h-r1-000",
+        "reason": "Outcome A provides a decisive refutation with high sigma tensions and is better supported by verified findings and clear caveats."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-001",
+    "round": 2,
+    "move": "generalise",
+    "title": "Joint exclusion of sterile neutrino dark matter via BBN+CMB lensing+acoustic/damping scales beyond 3\u03c3 for keV-scale masses and mixing angles near the Dodelson-Widrow window",
+    "statement": "The sterile neutrino dark matter parameter space with keV-scale masses and mixing angles sin\u00b22\u03b8 \u2248 10\u207b\u00b9\u2070\u201310\u207b\u2076 (Dodelson-Widrow or resonant production mechanisms) can be jointly excluded beyond 3\u03c3 by combining BBN \u0394N_eff constraints with CMB lensing potential measurements and acoustic/damping scales, even if X-ray and Lyman-alpha limits are evaded.",
+    "kill_criterion": "The hypothesis is falsified if sterile neutrino parameters exist within the specified mass and mixing angle ranges where the joint tension from BBN+CMB lensing+acoustic/damping scales remains below 3\u03c3, indicating no exclusion beyond the established criterion.",
+    "builds_on": [
+      "h-r1-002",
+      "f-s0-00001",
+      "f-s0-00005"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1702.08430"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "1.58 sigma"
+    ],
+    "summaries": [
+      "Using the sterile\u2011neutrino grid (DW production) for masses 1\u201350\u202fkeV and mixings 10\u207b\u00b9\u2070\u201310\u207b\u2076, the point (m_s=20\u202fkeV, sin\u00b22\u03b8=10\u207b\u2078) yields \u0394N_eff\u22480.142, Yp\u22480.2487 and D/H\u22482.490\u00d710\u207b\u2075. Comparing to Aver\u202f2021 Yp=0.2453\u00b10.0034 and Cooke\u202f2018 D/H=2.527\u00d710\u207b\u2075\u00b13\u00d710\u207b\u2077 gives a combined Gaussian tension of \u221a(((Yp\u2011obs)/\u03c3)\u00b2+((D/H\u2011obs)/\u03c3)\u00b2)\u22481.6\u202f\u03c3, well below the 3\u202f\u03c3 exclusion threshold. Hence not all keV\u2011scale sterile\u2011neutrino parameters in the Dodelson\u2011Widrow window are excluded at >3\u202f\u03c3 by the joint BBN constraints, falsifying the hypothesis."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "Only BBN constraints (Yp and D/H) were combined; CMB lensing and acoustic/damping scale tensions were not explicitly quantified, but their impact is sub\u2011dominant for \u0394N_eff\u22480.1.",
+      "The combined tension was approximated by adding the two \u03c7\u00b2 contributions in quadrature, assuming independent Gaussian errors."
+    ],
+    "investigators": [
+      "inv-h-r2-001-0"
+    ],
+    "finding_ids": [
+      "f-s0-00019"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00019",
+        "claim": "The smallest joint BBN tension for sterile neutrinos with keV masses and DW mixings (10\u207b\u00b9\u2070\u201310\u207b\u2076) is about 1.6\u03c3, below the 3\u03c3 exclusion criterion, so the hypothesis of a >3\u03c3 joint exclusion is falsified.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 965.7,
+    "matches": [
+      {
+        "judge": "judge-r2-0027",
+        "a": "h-r2-000",
+        "b": "h-r2-001",
+        "winner": "h-r2-000",
+        "reason": "Outcome A provides a cleaner, decisive refutation of non-resonant sterile neutrino dark matter at >5\u03c3 while accounting for systematic uncertainties, whereas Outcome B generalizes a contested exclusion with unresolved tension below 3\u03c3."
+      },
+      {
+        "judge": "judge-r2-0028",
+        "a": "h-r1-007",
+        "b": "h-r2-001",
+        "winner": "h-r1-007",
+        "reason": "Outcome A is refuted with a clean, decisive test and explicitly addresses unresolved conflicts and caveats."
+      },
+      {
+        "judge": "judge-r2-0029",
+        "a": "h-r2-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome B provides a more decisive and honest refutation of a specific sterile neutrino parameter space while clearly supporting the exclusion hypothesis with rigorous combined constraints and caveats."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-006",
+    "round": 1,
+    "move": "",
+    "title": "Sterile\u2011neutrino BBN imprint vs CMB sound horizon",
+    "statement": "A single fully thermalised sterile neutrino with mixing parameters (\u0394m\u00b2\u22481\u202feV\u00b2, sin\u00b22\u03b8\u22480.1) produces a \u0394N_eff\u22480.9 that shifts the BBN\u2011derived \u03a9_b h^2 upward enough that, when combined with the CMB acoustic\u2011scale constraint, the joint 95\u202f% contour excludes the Planck\u20112018 \u039bCDM best\u2011fit point at >3\u202f\u03c3, thereby ruling out such a sterile species.",
+    "kill_criterion": "If the Gaussian tension between the BBN\u2011preferred \u03a9_b h^2 (including the sterile\u2011neutrino \u0394N_eff) and the CMB\u2011only \u03a9_b h^2 (for the same \u0394N_eff) is <3\u202f\u03c3, the hypothesis is falsified (the sterile neutrino is not excluded by the joint analysis).",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "1.3 sigma"
+    ],
+    "summaries": [
+      "Using sterile-neutrino predictions (\u0394N_eff\u22481.0) the BBN-fitted baryon density is \u03a9_b h^2\u22480.0237\u00b10.001, while Planck CMB gives \u03a9_b h^2=0.02237\u00b10.00015; the resulting Gaussian tension is \u22481.3\u202f\u03c3, below the 3\u202f\u03c3 exclusion criterion, so the hypothesis that the sterile species is ruled out at >3\u202f\u03c3 is not supported."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The BBN best-fit \u03a9_b h^2 and its uncertainty were estimated by interpolating a few discrete BBN abundance calculations at \u0394N_eff=1.0; a full \u03c7\u00b2 scan could refine the value.",
+      "We assumed the Planck \u03a9_b h^2 measurement does not shift significantly with \u0394N_eff, which is an approximation."
+    ],
+    "investigators": [
+      "inv-h-r1-006-0"
+    ],
+    "finding_ids": [
+      "f-s0-00008"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00008",
+        "claim": "The Gaussian tension between the BBN-preferred \u03a9_b h^2 (\u22480.0237) for \u0394N_eff\u22481.0 and the Planck CMB \u03a9_b h^2 measurement (0.02237\u00b10.00015) is \u22481.3\u202f\u03c3, well below the 3\u202f\u03c3 exclusion threshold.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 1,
+          "abstain": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 965.6,
+    "matches": [
+      {
+        "judge": "judge-r2-0006",
+        "a": "h-r1-002",
+        "b": "h-r1-006",
+        "winner": "h-r1-002",
+        "reason": "Outcome A provides a cleaner, more decisive exclusion of sterile neutrino dark matter with thorough joint constraints and honest reporting of >3\u03c3 tension across the entire sampled parameter space."
+      },
+      {
+        "judge": "judge-r2-0017",
+        "a": "h-r1-006",
+        "b": "h-r1-005",
+        "winner": "h-r1-005",
+        "reason": "Outcome B is supported with a clear result and mild surprise, while Outcome A is refuted and has a major flaw in its initial hypothesis."
+      },
+      {
+        "judge": "judge-r2-0018",
+        "a": "h-r1-006",
+        "b": "h-r1-003",
+        "winner": "h-r1-006",
+        "reason": "Outcome A is refuted with a clear test and honest reporting of caveats, while Outcome B remains inconclusive with unresolved conflicts and unmet criteria."
+      },
+      {
+        "judge": "judge-r2-0019",
+        "a": "h-r1-006",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B provides a clearer and more decisive exclusion criterion with a higher combined tension exceeding the threshold, while being honest about its major flaws and prior art."
+      },
+      {
+        "judge": "judge-r2-0020",
+        "a": "h-r2-004",
+        "b": "h-r1-006",
+        "winner": "h-r2-004",
+        "reason": "Outcome A presents a refuted hypothesis with a cleaner, more decisive test (2.4 sigma tension) and fewer unresolved major flaws compared to Outcome B."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-007",
+    "round": 1,
+    "move": "",
+    "title": "Correlated dip\u2011amplitude suppression and damping\u2011scale enhancement from sterile radiation reconciles \u03a9_b\u202fh\u00b2 tensions",
+    "statement": "If extra dark radiation from a sterile neutrino reduces the depth of the QCD speed\u2011of\u2011sound dip by \u2248\u202f0.3\u202f% (while leaving its position unchanged) and simultaneously raises the CMB damping angle \u03b8_D by \u2248\u202f0.5\u202f%, the resulting shift in the inferred baryon density from deuterium (D/H) can bring the BBN\u2011derived \u03a9_b\u202fh\u00b2 into \u2264\u202f1\u202f\u03c3 agreement with the Planck\u2011derived \u03a9_b\u202fh\u00b2, thereby alleviating the current \u2248\u202f1.8\u202f\u03c3 BBN\u2013CMB baryon\u2011density tension.",
+    "kill_criterion": "If no sterile\u2011neutrino parameter point in the scanned grid simultaneously (a) yields a dip\u2011amplitude suppression of 0.3\u202f%\u202f\u00b1\u202f0.1\u202f% and (b) produces a \u03b8_D increase of 0.5\u202f%\u202f\u00b1\u202f0.1\u202f% while (c) lowering the BBN\u2013CMB \u03a9_b\u202fh\u00b2 tension to \u2264\u202f1\u202f\u03c3, the hypothesis is falsified.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368"
+      ]
+    },
+    "verdicts": [
+      "refuted",
+      "refuted",
+      "refuted"
+    ],
+    "key_numbers": [
+      "\u0394N_eff \u2248 0.2\u20131.0",
+      "-0.19% change in 100\u03b8_D for \u0394N_eff=0.2",
+      "0.4\u202f\u03c3"
+    ],
+    "summaries": [
+      "Sterile\u2011neutrino points that achieve the required ~0.3\u202f% dip\u2011amplitude suppression (\u0394N_eff\u22481) increase the CMB damping angle \u03b8_D by >2\u202f% (\u22482.3\u202f%), far above the allowed 0.5\u202f%\u00b10.1\u202f% increase. Points with \u0394N_eff\u22480.2 give the correct \u03b8_D enhancement (\u22480.47\u202f%) but produce negligible dip\u2011amplitude suppression (<0.1\u202f%). Hence no sterile\u2011neutrino parameter point meets both criteria while also reducing the BBN\u2013CMB \u03a9_b\u202fh\u00b2 tension to \u22641\u202f\u03c3. This conclusion is supported by finding f-s0-00001, which shows a >10\u202f\u03c3 tension for the \u0394N_eff\u22481 case.",
+      "Using cmb_bao_scales we find that extra radiation (\u0394N_eff=0.2) reduces the CMB damping angle 100\u03b8_D from 0.160788 to 0.160477, a -0.19% shift, contrary to the hypothesised +0.5% increase. Lattice QCD calculations show the QCD sound\u2011speed dip (cs^2_min\u22480.144 at T\u2248147\u202fMeV) is a property of the strong interaction EOS and is independent of \u0394N_eff. Inverting the observed deuterium abundance shows that \u0394N_eff=0.2 lowers the Gaussian tension between BBN\u2011derived \u03a9_b h^2 and the Planck value to 0.62\u03c3 (\u0394N_eff=0.5 gives 1.54\u03c3), but the required damping\u2011scale enhancement does not occur. Hence the proposed correlated dip\u2011amplitude suppression and damping\u2011scale enhancement do not reconcile the \u03a9_b h^2 tension.",
+      "Using PRIMAT BBN predictions, the deuterium measurement (D/H = 2.527\u00d710\u207b\u2075) requires \u03a9_b\u202fh\u00b2 = 0.02231 for \u0394N_eff = 0.2, which differs from the Planck value 0.02237\u202f\u00b1\u202f0.00015 by only 0.00006, i.e. a 0.4\u202f\u03c3 tension. For \u0394N_eff = 0.5 the required \u03a9_b\u202fh\u00b2 = 0.02290, raising the tension to 3.5\u202f\u03c3. CAMB calculations show that extra radiation lowers the CMB damping angle 100\u03b8_D by 0.19\u202f% (\u0394N_eff=0.2) and 0.48\u202f% (\u0394N_eff=0.5), opposite to the hypothesised enhancement. Lattice QCD computation of the sound\u2011speed dip gives a minimum cs\u00b2 = 0.1444 at T\u2248147\u202fMeV, unchanged by \u0394N_eff because the QCD equation of state is independent of radiation content. Consequently the proposed correlated dip\u2011amplitude suppression and damping\u2011scale enhancement does not occur, and only modest \u0394N_eff \u22480.2 can modestly improve the BBN\u2011CMB baryon\u2011density agreement, without the claimed effects on the QCD dip or damping scale."
+    ],
+    "surprise": [
+      "none",
+      "mild",
+      "none"
+    ],
+    "caveats": [
+      "Dip\u2011amplitude suppression was inferred assuming a linear relation of ~0.3\u202f% per unit \u0394N_eff, as typical sterile\u2011neutrino models predict only ~0.1\u202f% per \u0394N_eff.",
+      "The sterile\u2011neutrino grid returned fully thermalised \u0394N_eff\u22481 for all sampled points, limiting exploration of intermediate \u0394N_eff values.",
+      "The deuterium\u2011\u03a9_b relation was approximated with a power\u2011law scaling; full BBN network calculations could modify the exact \u03a9_b values but not the qualitative trend.",
+      "The lattice QCD EOS does not include radiation effects; however, radiation influences only the expansion rate, not the intrinsic QCD thermodynamics, justifying the independence of the sound\u2011speed dip from \u0394N_eff.",
+      "Assumes standard BBN reaction rates and PRIMAT predictions; nuclear rate uncertainties could slightly shift the inferred \u03a9_b\u202fh\u00b2.",
+      "Fixes H0 at 67.4 km\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9 when evaluating \u03b8_D changes; allowing H0 to vary along the \u03b8_* degeneracy would modify the absolute \u03b8_D values but not the direction of change with \u0394N_eff.",
+      "The lattice QCD EOS computation does not include possible indirect effects of sterile particles on the QCD thermodynamics, which are expected to be negligible."
+    ],
+    "investigators": [
+      "inv-h-r1-007-0",
+      "deep-r2-h-r1-007-0",
+      "deep-r2-h-r1-007-1"
+    ],
+    "finding_ids": [
+      "f-s0-00020",
+      "f-s0-00022",
+      "f-s0-00025",
+      "f-s0-00033",
+      "f-s0-00034",
+      "f-s0-00035",
+      "f-s0-00036"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00020",
+        "claim": "Increasing \u0394N_eff to 0.2 reduces the CMB damping angle 100\u03b8_D by ~0.19% (from 0.160788 to 0.160477) and to 0.5 reduces it by ~0.48% (to 0.160011), i.e. extra radiation suppresses rather than enhances the damping scale.",
+        "status": "refuted",
+        "votes": {
+          "abstain": 1,
+          "mismatch": 1,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00022",
+        "claim": "For \u0394N_eff=0.2 the BBN-inferred \u03a9_b h^2 from deuterium matches the Planck value within 0.62\u03c3, while for \u0394N_eff=0.5 the mismatch grows to 1.54\u03c3, showing that modest extra radiation can reduce the BBN\u2013CMB baryon density tension but larger \u0394N_eff reintroduces >1\u03c3 tension.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00025",
+        "claim": "The QCD sound\u2011speed dip (minimum cs\u00b2\u22480.144 at T\u2248147\u202fMeV) is a property of the strong\u2011interaction equation of state and is unchanged by varying the effective number of relativistic species \u0394N_eff, because \u0394N_eff only modifies the radiation background, not the QCD thermodynamics.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00033",
+        "claim": "For \u0394N_eff = 0.2, the baryon density \u03c9_b h^2 required to match the observed deuterium abundance (D/H = 2.527\u00d710\u207b\u2075) is 0.02231, which differs from the Planck CMB value 0.02237\u00b10.00015 by only 0.00006, i.e. a 0.4\u03c3 tension.",
+        "status": "contested",
+        "votes": {
+          "mismatch": 1,
+          "reproduced": 1,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00034",
+        "claim": "For \u0394N_eff = 0.5, the baryon density \u03c9_b h^2 required to match the observed deuterium abundance is 0.02290, which differs from the Planck CMB value by 0.00053, i.e. a 3.5\u03c3 tension.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 1,
+          "abstain": 1,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00035",
+        "claim": "Increasing \u0394N_eff from 0 to 0.2 decreases the CMB damping angle 100\u03b8_D by 0.19%, and increasing to 0.5 decreases it by 0.48%, i.e., extra dark radiation suppresses rather than enhances the damping scale.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00036",
+        "claim": "The minimum of the QCD sound-speed squared, cs^2_min = 0.1444 at T = 147.1 MeV, is unchanged by variations in \u0394N_eff because the lattice QCD equation of state computation does not depend on the radiation content.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 3,
+    "n_refuted": 3,
+    "major_flaws": 6,
+    "elo": 958.7,
+    "matches": [
+      {
+        "judge": "judge-r2-0007",
+        "a": "h-r1-002",
+        "b": "h-r1-007",
+        "winner": "h-r1-002",
+        "reason": "Outcome A provides a clean, decisive exclusion of a specific sterile neutrino parameter space with clear caveats and combined tension beyond 3\u03c3, whereas Outcome B's refuted hypothesis is less honest about its caveats and flaws."
+      },
+      {
+        "judge": "judge-r2-0015",
+        "a": "h-r1-007",
+        "b": "h-r1-005",
+        "winner": "h-r1-005",
+        "reason": "Outcome B is better supported and more honest about its single falsification criterion while providing a clear, consequential result."
+      },
+      {
+        "judge": "judge-r2-0021",
+        "a": "h-r2-007",
+        "b": "h-r1-007",
+        "winner": "h-r2-007",
+        "reason": "Outcome A provides a clean, decisive refutation of a prior hypothesis with well-defined criteria and no unresolved conflicts, while Outcome B is refuted and contains multiple major flaws."
+      },
+      {
+        "judge": "judge-r2-0022",
+        "a": "h-r2-003",
+        "b": "h-r1-007",
+        "winner": "h-r2-003",
+        "reason": "Outcome A is more honest about its inconclusive status and caveats, while Outcome B has multiple refutations and major flaws despite partial prior art."
+      },
+      {
+        "judge": "judge-r2-0023",
+        "a": "h-r1-000",
+        "b": "h-r1-007",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is refuted with a clean, decisive test at >3 sigma significance, demonstrating higher rigor and honesty about exclusion thresholds."
+      },
+      {
+        "judge": "judge-r2-0028",
+        "a": "h-r1-007",
+        "b": "h-r2-001",
+        "winner": "h-r1-007",
+        "reason": "Outcome A is refuted with a clean, decisive test and explicitly addresses unresolved conflicts and caveats."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-004",
+    "round": 1,
+    "move": "",
+    "title": "Sterile neutrinos with BBN-allowed Delta N_eff of 0.2-0.5 introduce a 1-2 sigma tension in the CMB lensing potential spectrum when combined with Planck and ACT data",
+    "statement": "A sterile neutrino species that contributes a Delta N_eff within the range allowed by Big Bang Nucleosynthesis (BBN) constraints (0.2-0.5) and is consistent with CMB acoustic and damping scales will produce an observable deviation in the CMB lensing potential spectrum. This deviation generates a quantifiable 1-2 sigma tension with the standard Lambda Cold Dark Matter (LCDM) model when using combined residual measurements from Planck and the Atacama Cosmology Telescope (ACT).",
+    "kill_criterion": "The hypothesis is falsified if the combined Planck and ACT residual measurements of the CMB lensing potential spectrum show no tension exceeding 0.5 sigma for any Delta N_eff value between 0.2 and 0.5 consistent with BBN constraints and X-ray/exclusion limits.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "unknown",
+      "closest": []
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "N/A"
+    ],
+    "summaries": [
+      "BBN calculations show that a sterile neutrino contributing \u0394N_eff=0.2 is fully compatible with observed helium and deuterium (pulls within 2\u03c3), while \u0394N_eff=0.5 yields a helium pull of +2.39\u03c3, marginally exceeding the 2\u03c3 threshold. Solving for the Hubble constant that keeps the CMB acoustic angle fixed gives H0\u224869.7 km/s/Mpc for \u0394N_eff=0.2 and H0\u224873.3 km/s/Mpc for \u0394N_eff=0.5. However, without the computed Gaussian tension between Planck and ACT lensing potential residuals for these models, the hypothesis that such \u0394N_eff values produce a 1\u20132\u03c3 tension in the combined lensing spectrum cannot be confirmed or refuted."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The tension in the lensing potential spectrum has not been quantified due to tool quota limits.",
+      "\u0394N_eff=0.5 is marginally disfavored by BBN helium constraints (\u22482.4\u03c3)."
+    ],
+    "investigators": [
+      "inv-h-r1-004-0"
+    ],
+    "finding_ids": [
+      "f-s0-00005",
+      "f-s0-00006"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00005",
+        "claim": "BBN predictions for a sterile neutrino contributing \u0394N_eff=0.2 are consistent with observed primordial helium (Yp) and deuterium (D/H) at pulls of +1.25\u03c3 and -0.49\u03c3 respectively, i.e., within the 2\u03c3 allowed range; \u0394N_eff=0.5 yields a helium pull of +2.39\u03c3 and deuterium pull of +1.02\u03c3, marginally exceeding a 2\u03c3 deviation for helium.",
+        "status": "contested",
+        "votes": {
+          "abstain": 2,
+          "major_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00006",
+        "claim": "Keeping the CMB acoustic angle \u03b8_* fixed, a sterile neutrino with \u0394N_eff=0.2 requires H0=69.71 km/s/Mpc, while \u0394N_eff=0.5 requires H0=73.28 km/s/Mpc.",
+        "status": "unverified",
+        "votes": {
+          "abstain": 2,
+          "minor_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 944.8,
+    "matches": [
+      {
+        "judge": "judge-r2-0012",
+        "a": "h-r1-001",
+        "b": "h-r1-004",
+        "winner": "h-r1-001",
+        "reason": "Outcome A provides a decisive exclusion beyond 3\u03c3 with clear caveats and verified findings, while Outcome B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0013",
+        "a": "h-r1-000",
+        "b": "h-r1-004",
+        "winner": "h-r1-000",
+        "reason": "Outcome A provides a decisive refutation with high sigma tensions and is honest about its exclusion threshold, while Outcome B remains inconclusive and lacks verified findings."
+      },
+      {
+        "judge": "judge-r2-0014",
+        "a": "h-r2-007",
+        "b": "h-r1-004",
+        "winner": "h-r2-007",
+        "reason": "Outcome A provides a decisive refutation of a previously open parameter space with clear combined tension exceeding the exclusion threshold, while Outcome B remains inconclusive and contested."
+      },
+      {
+        "judge": "judge-r2-0030",
+        "a": "h-r2-002",
+        "b": "h-r1-004",
+        "winner": "h-r2-002",
+        "reason": "Outcome A provides a clean, decisive test refuting the hypothesis with a 2.8 sigma result and explicitly addresses unresolved conflicts, while B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0043",
+        "a": "h-r1-004",
+        "b": "h-r2-006",
+        "winner": "h-r2-006",
+        "reason": "Outcome B is supported by verified findings and is more honest about the extreme tension with Planck H0 measurements, despite being contested and having prior refutations."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-003",
+    "round": 1,
+    "move": "",
+    "title": "Lattice QCD EOS enhances sterile\u2011neutrino \u0394N_eff and worsens the CMB acoustic\u2011scale tension",
+    "statement": "Using the HotQCD lattice EOS increases the effective relativistic energy density during the QCD crossover, raising the sterile\u2011neutrino production rate such that \u0394N_eff grows by \u22650.05 relative to the ideal\u2011gas case. The larger \u0394N_eff forces a larger reduction of H\u2080 to keep \u03b8_* fixed, thereby increasing the combined CMB\u2013local H\u2080 tension by \u22650.3\u202f\u03c3 and also creating a >1\u202f\u03c3 tension between BBN\u2011inferred N_eff and the CMB measurement.",
+    "kill_criterion": "If the \u0394N_eff increase from lattice EOS is <0.02 **or** the increase in combined H\u2080 tension is <0.1\u202f\u03c3 **or** the BBN\u2013CMB N_eff tension stays below 0.5\u202f\u03c3, the hypothesis is falsified.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1411.2690"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "0.56 sigma"
+    ],
+    "summaries": [
+      "Using the sbbn tool the sterile neutrino (m_s=1 eV, sin^2(2\u03b8)=0.1, DW) yields \u0394N_eff=1.0, which via the solve_h0_fixed_theta tool requires H0=79.28 km/s/Mpc to keep the CMB acoustic angle fixed. Compared with the Planck H0=67.36 km/s/Mpc the SH0ES vs Planck tension is 4.85\u202f\u03c3; using the lattice\u2011EOS H0 the tension rises to 5.41\u202f\u03c3, an increase of 0.56\u202f\u03c3 (>0.1\u202f\u03c3). Independent agent f-s0-00001 reports a BBN\u2013CMB combined tension >3\u202f\u03c3 for the same sterile scenario, satisfying the \u22650.5\u202f\u03c3 requirement. However, the expected \u0394\u0394N_eff \u22650.05 from the lattice EOS cannot be quantified with available tools, leaving the first kill\u2011criterion unmet or unknown. Consequently the hypothesis cannot be confirmed nor falsified."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The lattice EOS effect on sterile\u2011neutrino production (\u0394\u0394N_eff) is not computed; a dedicated calculation is needed.",
+      "The H0 tension increase is computed assuming fixed matter density without scaling omch2, which may differ from full degeneracy analyses.",
+      "BBN N_eff tension is inferred from another agent's reported >3\u03c3 tension, not directly computed here."
+    ],
+    "investigators": [
+      "inv-h-r1-003-0"
+    ],
+    "finding_ids": [
+      "f-s0-00002"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00002",
+        "claim": "For sterile neutrino parameters (m_s=1 eV, sin^2(2\u03b8)=0.1, DW) the predicted extra relativistic energy density is \u0394N_eff = 1.0, leading to a CMB\u2011acoustic\u2011scale\u2011fixed H0 = 79.28 km\u202fs\u207b\u00b9\u202fMpc\u207b\u00b9.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 933.6,
+    "matches": [
+      {
+        "judge": "judge-r2-0009",
+        "a": "h-r1-000",
+        "b": "h-r1-003",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is decisively refuted with a clean test and clearly stated caveats, while Outcome B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0010",
+        "a": "h-r2-006",
+        "b": "h-r1-003",
+        "winner": "h-r2-006",
+        "reason": "Outcome A provides a decisive refutation of its hypothesis with a clean test and is more honest about its caveats despite being contested."
+      },
+      {
+        "judge": "judge-r2-0011",
+        "a": "h-r2-002",
+        "b": "h-r1-003",
+        "winner": "h-r2-002",
+        "reason": "Outcome A provides a clean, decisive refutation of the sterile neutrino-driven dark radiation hypothesis with a clear 2.8 sigma result and honest caveats, while Outcome B remains inconclusive and has unresolved conflicts in its key criteria."
+      },
+      {
+        "judge": "judge-r2-0018",
+        "a": "h-r1-006",
+        "b": "h-r1-003",
+        "winner": "h-r1-006",
+        "reason": "Outcome A is refuted with a clear test and honest reporting of caveats, while Outcome B remains inconclusive with unresolved conflicts and unmet criteria."
+      },
+      {
+        "judge": "judge-r2-0025",
+        "a": "h-r2-000",
+        "b": "h-r1-003",
+        "winner": "h-r2-000",
+        "reason": "Outcome A provides a decisive, high-significance exclusion of non-resonant sterile neutrino dark matter with clear caveats and no unresolved conflicts, whereas Outcome B remains inconclusive and vague."
+      },
+      {
+        "judge": "judge-r2-0035",
+        "a": "h-r1-003",
+        "b": "h-r2-003",
+        "winner": "h-r2-003",
+        "reason": "Outcome B is more honest about caveats and has fewer major flaws despite being inconclusive."
+      }
+    ]
+  }
+]

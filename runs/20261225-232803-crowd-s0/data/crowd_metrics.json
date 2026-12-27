@@ -1,0 +1,106 @@
+[
+  {
+    "cycle": 1,
+    "members": 24,
+    "members_active": 22,
+    "findings_total": 50,
+    "findings_new": 50,
+    "new_building_on_another_member": 0,
+    "checks": 0,
+    "checks_agree": 0,
+    "checks_differ": 0,
+    "objections": {},
+    "questions": 4,
+    "questions_answered": 0,
+    "status": {
+      "posted": 50
+    },
+    "threads": 0,
+    "largest_thread_findings": 0,
+    "largest_thread_members": 0,
+    "deepest_chain": 0,
+    "findings_in_threads": 0
+  },
+  {
+    "cycle": 2,
+    "members": 24,
+    "members_active": 23,
+    "findings_total": 90,
+    "findings_new": 40,
+    "new_building_on_another_member": 17,
+    "checks": 39,
+    "checks_agree": 38,
+    "checks_differ": 1,
+    "objections": {
+      "open": 2
+    },
+    "questions": 8,
+    "questions_answered": 3,
+    "status": {
+      "posted": 81,
+      "verified": 8,
+      "contested": 1
+    },
+    "threads": 11,
+    "largest_thread_findings": 13,
+    "largest_thread_members": 10,
+    "deepest_chain": 3,
+    "findings_in_threads": 59
+  },
+  {
+    "cycle": 3,
+    "members": 24,
+    "members_active": 24,
+    "findings_total": 131,
+    "findings_new": 41,
+    "new_building_on_another_member": 36,
+    "checks": 43,
+    "checks_agree": 38,
+    "checks_differ": 5,
+    "objections": {
+      "conceded": 1,
+      "open": 4
+    },
+    "questions": 8,
+    "questions_answered": 7,
+    "status": {
+      "verified": 29,
+      "posted": 99,
+      "contested": 2,
+      "withdrawn": 1
+    },
+    "threads": 5,
+    "largest_thread_findings": 97,
+    "largest_thread_members": 23,
+    "deepest_chain": 4,
+    "findings_in_threads": 107
+  },
+  {
+    "cycle": 4,
+    "members": 24,
+    "members_active": 24,
+    "findings_total": 173,
+    "findings_new": 42,
+    "new_building_on_another_member": 36,
+    "checks": 42,
+    "checks_agree": 37,
+    "checks_differ": 5,
+    "objections": {
+      "conceded": 1,
+      "open": 8
+    },
+    "questions": 13,
+    "questions_answered": 8,
+    "status": {
+      "verified": 48,
+      "posted": 122,
+      "contested": 2,
+      "withdrawn": 1
+    },
+    "threads": 3,
+    "largest_thread_findings": 145,
+    "largest_thread_members": 24,
+    "deepest_chain": 5,
+    "findings_in_threads": 150
+  }
+]

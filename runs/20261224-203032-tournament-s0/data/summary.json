@@ -1,0 +1,207 @@
+{
+  "wall_s": 3739.7,
+  "agents": 242,
+  "agent_status": {
+    "done": 235,
+    "inconclusive": 1,
+    "blocked": 4,
+    "error": 2
+  },
+  "board": {
+    "tool_calls": 492,
+    "tool_errors": 57,
+    "findings": 33,
+    "finding_status": {
+      "contested": 17,
+      "refuted": 12,
+      "unverified": 1,
+      "verified": 3
+    },
+    "agents_with_calls": 128,
+    "top_tools": [
+      [
+        "get_measurement",
+        105
+      ],
+      [
+        "python_sandbox",
+        101
+      ],
+      [
+        "arxiv_search",
+        59
+      ],
+      [
+        "gaussian_tension",
+        50
+      ],
+      [
+        "bbn_abundances",
+        50
+      ],
+      [
+        "solve_h0_fixed_theta",
+        30
+      ],
+      [
+        "cmb_bao_scales",
+        26
+      ],
+      [
+        "inspire_search",
+        12
+      ],
+      [
+        "sbbn__predict_sterile_nu",
+        12
+      ],
+      [
+        "sbbn__predict_sterile_nu_grid",
+        9
+      ],
+      [
+        "lattice__compute_qcd_eos",
+        7
+      ],
+      [
+        "cmb__compute_lcdm_theory_spectrum",
+        6
+      ]
+    ],
+    "questions": 3,
+    "questions_answered": 0,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 33,
+    "findings_building_on_others": 1,
+    "build_on_rate": 0.03,
+    "board_reads": 15,
+    "agents_that_read_board": 15,
+    "questions_posted": 3,
+    "questions_answered": 0
+  },
+  "llm_total": {
+    "calls": 775,
+    "prompt_tokens": 12481899,
+    "completion_tokens": 189509,
+    "cached_tokens": 0,
+    "errors": 208,
+    "retries": 985,
+    "latency_s": 8062.5
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 3160,
+      "completion_tokens": 338,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 5.1
+    },
+    "proposer": {
+      "calls": 12,
+      "prompt_tokens": 49545,
+      "completion_tokens": 25432,
+      "cached_tokens": 0,
+      "errors": 6,
+      "retries": 30,
+      "latency_s": 464.8
+    },
+    "scout": {
+      "calls": 80,
+      "prompt_tokens": 234478,
+      "completion_tokens": 13805,
+      "cached_tokens": 0,
+      "errors": 3,
+      "retries": 0,
+      "latency_s": 372.2
+    },
+    "investigator": {
+      "calls": 299,
+      "prompt_tokens": 6136412,
+      "completion_tokens": 69632,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 1125.2
+    },
+    "verifier": {
+      "calls": 215,
+      "prompt_tokens": 4096920,
+      "completion_tokens": 36415,
+      "cached_tokens": 0,
+      "errors": 137,
+      "retries": 661,
+      "latency_s": 3305.0
+    },
+    "refuter": {
+      "calls": 92,
+      "prompt_tokens": 1802828,
+      "completion_tokens": 33372,
+      "cached_tokens": 0,
+      "errors": 60,
+      "retries": 289,
+      "latency_s": 1670.1
+    },
+    "judge": {
+      "calls": 72,
+      "prompt_tokens": 122803,
+      "completion_tokens": 3511,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 988.2
+    },
+    "consistency": {
+      "calls": 1,
+      "prompt_tokens": 436,
+      "completion_tokens": 11,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 1.3
+    },
+    "synthesizer": {
+      "calls": 2,
+      "prompt_tokens": 18942,
+      "completion_tokens": 4151,
+      "cached_tokens": 0,
+      "errors": 1,
+      "retries": 0,
+      "latency_s": 71.4
+    },
+    "auditor": {
+      "calls": 1,
+      "prompt_tokens": 16375,
+      "completion_tokens": 2842,
+      "cached_tokens": 0,
+      "errors": 1,
+      "retries": 5,
+      "latency_s": 59.3
+    }
+  },
+  "llm_by_model": {
+    "alcf-metis:mistralai/Mistral-Large-3-675B-Instruct-2512": {
+      "calls": 198,
+      "prompt_tokens": 2875262,
+      "completion_tokens": 32881,
+      "cached_tokens": 0,
+      "errors": 203,
+      "retries": 980,
+      "latency_s": 5242.6
+    },
+    "alcf-sophia:openai/gpt-oss-120b": {
+      "calls": 577,
+      "prompt_tokens": 9606637,
+      "completion_tokens": 156628,
+      "cached_tokens": 0,
+      "errors": 5,
+      "retries": 5,
+      "latency_s": 2820.0
+    }
+  },
+  "llm_peak_in_flight": 42,
+  "providers_unavailable": {}
+}

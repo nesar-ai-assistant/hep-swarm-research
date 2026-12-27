@@ -1,0 +1,47 @@
+{
+ "id": "20261225-232803-crowd-s0",
+ "date": "2026-12-25 23:28",
+ "strategy": "crowd",
+ "title": "Light relics and dark radiation: 24-member crowd",
+ "note": "Trial 6: first crowd of persistent members.",
+ "task": "Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Quantify degeneracies and tensions in sigma.",
+ "size": "24 members x 4 cycles",
+ "models": [
+  "ergo",
+  "mistral-large-4-nvfp4",
+  "muse-spark-bf16"
+ ],
+ "servers": [
+  "bbn",
+  "sbbn",
+  "lattice",
+  "cmb"
+ ],
+ "minutes": 55.5,
+ "tokens": 15266031,
+ "tool_calls": 474,
+ "tool_errors": 63,
+ "findings": 173,
+ "status": {
+  "verified": 48,
+  "posted": 122,
+  "contested": 2,
+  "withdrawn": 1
+ },
+ "build_on_rate": 0.607,
+ "planted": {
+  "planted": 6,
+  "caught": 5,
+  "accepted": 0
+ },
+ "herding": [
+  "Too few follow-ups of shown findings to compare verified with popular (smallest group: 8, needs 20).",
+  "97% of follow-ups bring a tool call their parent did not use.",
+  "1% of follow-ups rest on a finding that later failed checking.",
+  "1 follow-up(s) built on a planted false claim (1 members).",
+  "Breadth: 8.56 effective angles in cycle 1, 4.57 in cycle 4 (the crowd narrowed)."
+ ],
+ "outcome": "173 findings, 48 verified, 0 refuted",
+ "has_report": true,
+ "is_crowd": true
+}

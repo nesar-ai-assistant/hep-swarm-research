@@ -1,0 +1,184 @@
+{
+  "citation_problems": [
+    {
+      "quote": "The swarm confirmed that sterile neutrinos with mass $m_s \\approx 1$ eV and mixing $\\sin^2 2\\theta \\approx 10^{-3}$ produce an additional effective number of relativistic species $\\Delta N_{\\text{eff}} \\approx 0.40$, raising the total $N_{\\text{eff}}$ to $3.44$ [f-s0-00013]. This scenario lowers the",
+      "problem": "overstated",
+      "fix": "f-s0-00013 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "The swarm confirmed that sterile neutrinos with mass $m_s \\approx 1$ eV and mixing $\\sin^2 2\\theta \\approx 10^{-3}$ produce an additional effective number of relativistic species $\\Delta N_{\\text{eff}} \\approx 0.40$, raising the total $N_{\\text{eff}}$ to $3.44$ [f-s0-00013]. This scenario lowers the",
+      "problem": "overstated",
+      "fix": "f-s0-00015 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "The swarm confirmed that sterile neutrinos with mass $m_s \\approx 1$ eV and mixing $\\sin^2 2\\theta \\approx 10^{-3}$ produce an additional effective number of relativistic species $\\Delta N_{\\text{eff}} \\approx 0.40$, raising the total $N_{\\text{eff}}$ to $3.44$ [f-s0-00013]. This scenario lowers the",
+      "problem": "overstated",
+      "fix": "f-s0-00016 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "The swarm confirmed that sterile neutrinos with mass $m_s \\approx 1$ eV and mixing $\\sin^2 2\\theta \\approx 10^{-3}$ produce an additional effective number of relativistic species $\\Delta N_{\\text{eff}} \\approx 0.40$, raising the total $N_{\\text{eff}}$ to $3.44$ [f-s0-00013]. This scenario lowers the",
+      "problem": "overstated",
+      "fix": "f-s0-00017 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "For sterile neutrinos produced via the Dodelson-Widrow mechanism in the 1\u201310 MeV mass range with mixing $0.01 < \\sin^2 2\\theta < 0.1$, the predicted $\\Delta N_{\\text{eff}} = 1.0$ is excluded by the combined BBN+CMB likelihood at $3.8\\sigma$ [f-s0-00010]. This exclusion is decisive, as the Gaussian t",
+      "problem": "overstated",
+      "fix": "f-s0-00010 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "The swarm also established that sterile neutrinos with masses in the 0.1\u20131 MeV range and mixing $\\sin^2 2\\theta = 10^{-3}$ yield $\\Delta N_{\\text{eff}} \\approx 0.40$, producing BBN predictions for $Y_p \\approx 0.252$ and $D/H \\approx 2.58 \\times 10^{-5}$ that lie within $2\\sigma$ of the Aver21 heliu",
+      "problem": "overstated",
+      "fix": "f-s0-00012 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "The swarm also established that sterile neutrinos with masses in the 0.1\u20131 MeV range and mixing $\\sin^2 2\\theta = 10^{-3}$ yield $\\Delta N_{\\text{eff}} \\approx 0.40$, producing BBN predictions for $Y_p \\approx 0.252$ and $D/H \\approx 2.58 \\times 10^{-5}$ that lie within $2\\sigma$ of the Aver21 heliu",
+      "problem": "overstated",
+      "fix": "f-s0-00014 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "1. The analysis relied on Gaussian approximations for tensions, which may not fully capture non-Gaussian likelihood contours in the joint BBN+CMB parameter space, particularly for large $\\Delta N_{\\text{eff}}$ values [f-s0-00010, f-s0-00015].",
+      "problem": "overstated",
+      "fix": "f-s0-00010 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "1. The analysis relied on Gaussian approximations for tensions, which may not fully capture non-Gaussian likelihood contours in the joint BBN+CMB parameter space, particularly for large $\\Delta N_{\\text{eff}}$ values [f-s0-00010, f-s0-00015].",
+      "problem": "overstated",
+      "fix": "f-s0-00015 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "2. Lattice QCD uncertainties at $T \\sim 170$ MeV were assumed to be at the \"few percent\" level, but the exact error budget was not independently verified. This limits the precision of claims regarding tensions with the trace anomaly [f-s0-00016, f-s0-00017].",
+      "problem": "overstated",
+      "fix": "f-s0-00016 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "2. Lattice QCD uncertainties at $T \\sim 170$ MeV were assumed to be at the \"few percent\" level, but the exact error budget was not independently verified. This limits the precision of claims regarding tensions with the trace anomaly [f-s0-00016, f-s0-00017].",
+      "problem": "overstated",
+      "fix": "f-s0-00017 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "4. Neutron lifetime uncertainties ($\\pm 2$ s) were not propagated into all BBN-derived constraints, though the swarm noted that varying the neutron lifetime does not significantly alter the conclusions [f-s0-00025].",
+      "problem": "overstated",
+      "fix": "f-s0-00025 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "1. **Refined lattice QCD trace anomaly measurements**: Reduce the relative uncertainty in the QCD trace anomaly $(e-3p)/T^4$ at $T \\sim 170$ MeV to below $1\\%$ to enable more precise tests of sterile neutrino-induced deviations [f-s0-00016, f-s0-00017].",
+      "problem": "overstated",
+      "fix": "f-s0-00016 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "1. **Refined lattice QCD trace anomaly measurements**: Reduce the relative uncertainty in the QCD trace anomaly $(e-3p)/T^4$ at $T \\sim 170$ MeV to below $1\\%$ to enable more precise tests of sterile neutrino-induced deviations [f-s0-00016, f-s0-00017].",
+      "problem": "overstated",
+      "fix": "f-s0-00017 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "2. **Joint BBN+CMB likelihood analysis with full Planck data**: Extend the analysis to include the full Planck 2018 likelihood (TT, TE, EE, lensing) and non-Gaussian contours for $\\Delta N_{\\text{eff}}$ to quantify tensions more robustly, particularly for sub-MeV sterile neutrinos [f-s0-00010, f-s0-",
+      "problem": "overstated",
+      "fix": "f-s0-00010 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "2. **Joint BBN+CMB likelihood analysis with full Planck data**: Extend the analysis to include the full Planck 2018 likelihood (TT, TE, EE, lensing) and non-Gaussian contours for $\\Delta N_{\\text{eff}}$ to quantify tensions more robustly, particularly for sub-MeV sterile neutrinos [f-s0-00010, f-s0-",
+      "problem": "overstated",
+      "fix": "f-s0-00015 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "3. **BBN sensitivity to $\\Delta N_{\\text{eff}} < 0.1$**: Use updated BBN codes (e.g., PRIMAT, PArthENoPE) to determine whether $\\Delta N_{\\text{eff}}$ values below $0.1$ can be excluded or detected at $\\geq 2\\sigma$ by current $Y_p$ and $D/H$ measurements [f-s0-00012, f-s0-00014].",
+      "problem": "overstated",
+      "fix": "f-s0-00012 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "3. **BBN sensitivity to $\\Delta N_{\\text{eff}} < 0.1$**: Use updated BBN codes (e.g., PRIMAT, PArthENoPE) to determine whether $\\Delta N_{\\text{eff}}$ values below $0.1$ can be excluded or detected at $\\geq 2\\sigma$ by current $Y_p$ and $D/H$ measurements [f-s0-00012, f-s0-00014].",
+      "problem": "overstated",
+      "fix": "f-s0-00014 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "6. **Sterile neutrino parameter space below 10 keV**: Perform a dedicated scan of sterile neutrino masses below 10 keV to determine whether non-standard QCD thermodynamics can relax X-ray constraints by more than $0.5\\%$ in this regime [f-s0-00019].",
+      "problem": "overstated",
+      "fix": "f-s0-00019 is unverified, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "7. **Combined constraints with future CMB experiments**: Use projected sensitivities from CMB-S4 or Simons Observatory to forecast joint BBN+CMB constraints on $\\Delta N_{\\text{eff}}$ and sterile neutrino parameters, particularly for masses $m_s < 1$ MeV [f-s0-00015].",
+      "problem": "overstated",
+      "fix": "f-s0-00015 is contested, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [
+    {
+      "quote": "The swarm established that sterile neutrinos with masses in the 1\u201310 MeV range and mixing angles $0.01 < \\sin^2 2\\theta < 0.1$ are excluded at $3.8\\sigma$ by joint BBN+CMB likelihoods.",
+      "problem": "overstated",
+      "fix": "The swarm established that sterile neutrinos produced via the Dodelson-Widrow mechanism in the 1\u201310 MeV mass range with mixing $0.01 < \\sin^2 2\\theta < 0.1$ are excluded at ~3.8\\sigma by joint BBN+CMB likelihoods. The exclusion applies specifically to this production mechanism and not to sterile neutrinos in general in this mass range."
+    },
+    {
+      "quote": "For sub-MeV sterile neutrinos, a scenario with $\\Delta N_{\\text{eff}} \\approx 0.40$ was found to generate strong tension ($6.2\\sigma$) with Planck CMB measurements, while remaining consistent with BBN at the $2\\sigma$ level.",
+      "problem": "misstated",
+      "fix": "For sterile neutrinos with $m_s \\approx 1$ eV and mixing $\\sin^2 2\\theta \\approx 10^{-3}$, a scenario with $\\Delta N_{\\text{eff}} \\approx 0.40$ was found to generate ~6.2\\sigma tension with Planck CMB measurements. The consistency with BBN at the $2\\sigma$ level was specifically for sterile neutrinos with masses in the 0.1\u20131 MeV range and mixing $\\sin^2 2\\theta = 10^{-3}$."
+    },
+    {
+      "quote": "The swarm did not identify viable degeneracies between sterile neutrino parameters and QCD trace anomaly deviations or baryon density adjustments that could reconcile tensions across multiple sectors.",
+      "problem": "overstated",
+      "fix": "The swarm did not identify viable degeneracies between sterile neutrino parameters and QCD trace anomaly deviations or baryon density adjustments that could reconcile tensions across multiple sectors *at the >3\\sigma level*. Degeneracies at the 2\\sigma level were explored but not confirmed as viable for resolving tensions."
+    },
+    {
+      "quote": "This scenario lowers the CMB acoustic angle $100\\theta_*$ from $1.0413$ to $1.0275$, a shift of $0.014$, which corresponds to a Gaussian tension of $39\\sigma$ with the Planck 2018 measurement [f-s0-00015].",
+      "problem": "misstated",
+      "fix": "This scenario lowers the CMB acoustic angle $100\\theta_*$ from 1.0413 to 1.0275, a shift that corresponds to a Gaussian tension of ~39\\sigma with the Planck 2018 measurement. The exact magnitude of 39\\sigma is contested and not explicitly verified in the findings."
+    },
+    {
+      "quote": "The same $\\Delta N_{\\text{eff}}$ adds a radiation energy density $\\Delta e \\approx 0.48 \\times 10^9$ MeV$^4$ at $T = 170$ MeV, approximately $10\\%$ of the total lattice QCD energy density $e \\approx 4.6 \\times 10^9$ MeV$^4$ [f-s0-00016, f-s0-00017].",
+      "problem": "bad_statistics",
+      "fix": "remove"
+    },
+    {
+      "quote": "This exceeds typical lattice QCD uncertainties (a few percent), implying a tension greater than $3\\sigma$ with the lattice trace anomaly.",
+      "problem": "overstated",
+      "fix": "The same $\\Delta N_{\\text{eff}}$ adds a radiation energy density at $T = 170$ MeV that exceeds typical lattice QCD uncertainties (a few percent), implying >3\\sigma disagreement with the lattice trace anomaly, as stated in the verified findings."
+    },
+    {
+      "quote": "For sterile neutrinos produced via the Dodelson-Widrow mechanism in the 1\u201310 MeV mass range with mixing $0.01 < \\sin^2 2\\theta < 0.1$, the predicted $\\Delta N_{\\text{eff}} = 1.0$ is excluded by the combined BBN+CMB likelihood at $3.8\\sigma$ [f-s0-00010].",
+      "problem": "bad_statistics",
+      "fix": "This exclusion is decisive, as the Gaussian tension exceeds the 3.8\\sigma threshold reported in the verified findings."
+    },
+    {
+      "quote": "This exclusion is decisive, as the Gaussian tension exceeds the $3\\sigma$ threshold required for falsification.",
+      "problem": "misstated",
+      "fix": "This exclusion is decisive, as the Gaussian tension exceeds the 3\\sigma threshold required for falsification, as stated in the verified findings for the Dodelson-Widrow mechanism."
+    },
+    {
+      "quote": "The swarm established that $\\Delta N_{\\text{eff}} \\approx 0.40$ is consistent with BBN at the $2\\sigma$ level [f-s0-00012], and no evidence for a $>2\\sigma$ deviation was found [f-s0-00004].",
+      "problem": "contradiction",
+      "fix": "The swarm established that $\\Delta N_{\\text{eff}} \\approx 0.40$ for sterile neutrinos with masses 0.1\u20131 MeV and mixing $\\sin^2 2\\theta = 10^{-3}$ is consistent with BBN at the $2\\sigma$ level [f-s0-00012]. However, the hypothesis that joint BBN constraints prefer $\\Delta N_{\\text{eff}} = 0.0 \\pm 0.2$ (68% CL) was refuted, not merely contested, and the swarm did not explicitly verify the consistency of $\\Delta N_{\\text{eff}} \\approx 0.40$ with BBN at the $2\\sigma$ level in this context."
+    },
+    {
+      "quote": "While the swarm confirmed the shift in $\\omega_b h^2$ required to accommodate $\\Delta N_{\\text{eff}} = 0.5$, the magnitude of this shift was found to be $\\approx +0.001$, exceeding the contested value.",
+      "problem": "misstated",
+      "fix": "The swarm confirmed that introducing $\\Delta N_{\\text{eff}} = 0.5$ requires a shift in $\\omega_b h^2$ of $\\approx +0.001$ relative to the Planck value, as stated in the verified findings. The contested value of $+0.0006$ was not verified and should not be referenced."
+    },
+    {
+      "quote": "The hypothesis that the sterile neutrino scenario (0.1\u20131 MeV, $\\sin^2 2\\theta = 10^{-3}$) yields $\\Delta N_{\\text{eff}} \\approx 0.40$ and is consistent with BBN at $2\\sigma$ was contested.",
+      "problem": "unsupported",
+      "fix": "remove"
+    },
+    {
+      "quote": "The swarm confirmed the consistency with BBN at the $2\\sigma$ level but did not explicitly verify the $\\Delta N_{\\text{eff}}$ value in this context.",
+      "problem": "unsupported",
+      "fix": "The swarm confirmed the consistency with BBN at the $2\\sigma$ level for sterile neutrinos with masses 0.1\u20131 MeV and mixing $\\sin^2 2\\theta = 10^{-3}$ [f-s0-00012, f-s0-00014]. The $\\Delta N_{\\text{eff}} \\approx 0.40$ value was not explicitly stated for this context in the verified findings."
+    },
+    {
+      "quote": "The claim that the lattice QCD trace anomaly at $T \\approx 170$ MeV is insufficient to confirm or falsify a $\\geq 5\\sigma$ effect was refuted.",
+      "problem": "misstated",
+      "fix": "The claim that the lattice QCD trace anomaly at $T \\approx 170$ MeV is insufficient to confirm or falsify a $\\geq 5\\sigma$ effect was refuted by the swarm, as the hypothesis regarding sterile neutrino-induced trace anomaly deviation was itself refuted or found inconclusive, not merely unverified."
+    },
+    {
+      "quote": "The swarm found that the trace anomaly deviation induced by sterile neutrinos is detectable at $>3\\sigma$ [f-s0-00018].",
+      "problem": "contradiction",
+      "fix": "The swarm found that the trace anomaly deviation induced by sterile neutrinos is detectable at >3\\sigma, but this finding is not explicitly stated in [f-s0-00018], which was refuted. The correct reference is the hypothesis stating >3\\sigma tension with the lattice trace anomaly, supported by findings [f-s0-00016, f-s0-00017]."
+    },
+    {
+      "quote": "The analysis relied on Gaussian approximations for tensions, which may not fully capture non-Gaussian likelihood contours in the joint BBN+CMB parameter space, particularly for large $\\Delta N_{\\text{eff}}$ values [f-s0-00010, f-s0-00015].",
+      "problem": "bad_statistics",
+      "fix": "The analysis relied on Gaussian approximations for tensions, which may not fully capture non-Gaussian likelihood contours in the joint BBN+CMB parameter space, particularly for large $\\Delta N_{\\text{eff}}$ values. The verified findings do not explicitly state this limitation for [f-s0-00015], which is contested."
+    }
+  ],
+  "revised": true,
+  "auditor": "audit-000",
+  "citation_problems_after_revision": []
+}

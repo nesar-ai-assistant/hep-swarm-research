@@ -1,0 +1,119 @@
+[
+  {
+    "planted": 12,
+    "caught": 6,
+    "accepted": 0,
+    "inconclusive": 6,
+    "false_accept_rate": 0.0,
+    "details": [
+      {
+        "canary": "f-s0-00198",
+        "copy_of": "f-s0-00129",
+        "true_value": 9.097,
+        "planted_value": 12.7358,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00199",
+        "copy_of": "f-s0-00172",
+        "true_value": 2.99,
+        "planted_value": 1.495,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 3
+        }
+      },
+      {
+        "canary": "f-s0-00200",
+        "copy_of": "f-s0-00167",
+        "true_value": 6.2,
+        "planted_value": 8.68,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00201",
+        "copy_of": "f-s0-00182",
+        "true_value": 0.03981,
+        "planted_value": 0.019905,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00413",
+        "copy_of": "f-s0-00410",
+        "true_value": 0.03324,
+        "planted_value": 0.023267999999999997,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00414",
+        "copy_of": "f-s0-00339",
+        "true_value": 0.25237,
+        "planted_value": 0.126185,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00415",
+        "copy_of": "f-s0-00215",
+        "true_value": 0.259828,
+        "planted_value": 0.3637592,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00416",
+        "copy_of": "f-s0-00305",
+        "true_value": 83.75,
+        "planted_value": 41.875,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00644",
+        "copy_of": "f-s0-00569",
+        "true_value": 83.0,
+        "planted_value": 58.099999999999994,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00645",
+        "copy_of": "f-s0-00448",
+        "true_value": 78.7515,
+        "planted_value": 110.25209999999998,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00646",
+        "copy_of": "f-s0-00535",
+        "true_value": 0.16231,
+        "planted_value": 0.113617,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00647",
+        "copy_of": "f-s0-00638",
+        "true_value": 0.259828,
+        "planted_value": 0.519656,
+        "status": "posted",
+        "votes": {}
+      }
+    ]
+  }
+]

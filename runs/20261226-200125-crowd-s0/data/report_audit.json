@@ -1,0 +1,43 @@
+{
+  "citation_problems": [
+    {
+      "quote": "* o-s0-00012 on f-s0-00339: $0.25237$ is CAMB $Y_{\\rm He}$ (CMB damping parameter) not physical PRIMAT $Y_p=0.253721$ at same $N_{\\rm eff}=3.544$, offset $\\sim0.00135$ \u2014 label ambiguity acknowledged.",
+      "problem": "overstated",
+      "fix": "f-s0-00339 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00033 on f-s0-00460: deuterium pulls recomputed with registry $2.527\\pm0.030\\times10^{-5}$ give $2.45\\sigma$ at $\\Delta N_{\\rm eff}=0.456$ and $7.99\\sigma$ at $0.956$, not $2.14\\sigma$/$8.79\\sigma$.",
+      "problem": "overstated",
+      "fix": "f-s0-00460 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00034 on f-s0-00609: fixed-$\\Omega_c h^2$ branch quoted as $2.32\\%$ per unit mixes $100\\theta_D$ and ratio; recomputed ratio change is $+2.23\\%$ per unit ($0.154429\\to0.157869$ at $N_{\\rm eff}=4.0$) [f-s0-00247].",
+      "problem": "overstated",
+      "fix": "f-s0-00609 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00037 on f-s0-00429: $Y_p$-only $-0.166\\pm0.288$ and D/H-only $+0.296\\pm0.075$ split $1.55\\sigma$ vs claimed $1.378\\sigma$ \u2014 error-combination dependence.",
+      "problem": "overstated",
+      "fix": "f-s0-00429 is refuted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00038/o-s0-00039 on f-s0-00537: $0.443$ is $\\Delta\\chi^2=3.84$ $95\\%$ upper limit, not best-fit; best-fit $\\sim0.13$\u2013$0.14$.",
+      "problem": "overstated",
+      "fix": "f-s0-00537 is refuted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00027 on f-s0-00141: with observational errors only $Y_p=0.2449\\pm0.004$, D/H$=2.547\\pm0.025\\times10^{-5}$, $\\Delta\\chi^2=85.93$ at $\\Delta N_{\\rm eff}=1$ vs $23.1$ with nuclear theory errors added in quadrature \u2014 both correct under declared errors.",
+      "problem": "overstated",
+      "fix": "f-s0-00141 is refuted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00040 on f-s0-00588: $m_s/(93\\,{\\rm eV})$ at $1.14$ eV is $0.01226$, not $0.0121$.",
+      "problem": "overstated",
+      "fix": "f-s0-00588 is refuted, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [],
+  "revised": true,
+  "auditor": "audit-000",
+  "citation_problems_after_revision": []
+}

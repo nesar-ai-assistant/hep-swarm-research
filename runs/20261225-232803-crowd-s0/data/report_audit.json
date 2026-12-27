@@ -1,0 +1,18 @@
+{
+  "citation_problems": [],
+  "auditor_issues": [
+    {
+      "quote": "In a $100\\,{\\rm eV}$ to $1\\,{\\rm MeV}$ DW scan $1120/3600$ points are $BBN$-excluded and $1986/3600$ overclose, with $BBN$ $95\\%$ upper bound on $\\sin^22\\theta$ falling from $\\sim2\\times10^{-6}$ at $100\\,{\\rm eV}$ to $\\sim7.61\\times10^{-9}$ at $100\\,{\\rm keV}$ [f-s0-00020].",
+      "problem": "misstated",
+      "fix": "f-s0-00020's 3600-point scan spans 100 eV to 100 keV, not 100 eV to 1 MeV (the 100 eV-1 MeV range belongs to the separate 200-point grid of f-s0-00064). Rewrite as: 'In a 100 eV to 100 keV DW scan 1120/3600 points are BBN-excluded and 1986/3600 overclose, with the BBN 95% upper bound on sin^22theta falling from ~2x10^-6 at 100 eV to ~7.6x10^-9 at 100 keV [f-s0-00020].'"
+    },
+    {
+      "quote": "and $8.33\\sigma$ above $(2.527\\pm0.030)\\times10^5$ with the same [f-s0-00088].",
+      "problem": "contradiction",
+      "fix": "The deuterium anchor is D/H = (2.527 +/- 0.030) x 10^-5 (f-s0-00002, f-s0-00015); the x10^5 in f-s0-00088 is a sign typo, and writing x10^5 here contradicts every other abundance in this report and makes the 8.33-sigma pull impossible. Write (2.527 +/- 0.030) x 10^-5."
+    }
+  ],
+  "revised": true,
+  "auditor": "audit-000",
+  "citation_problems_after_revision": []
+}

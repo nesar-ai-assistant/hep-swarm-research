@@ -1,0 +1,34 @@
+[
+  {
+    "round": 1,
+    "planted": 2,
+    "caught": 2,
+    "accepted": 0,
+    "inconclusive": 0,
+    "false_accept_rate": 0.0,
+    "details": [
+      {
+        "canary": "f-s0-00008",
+        "copy_of": "f-s0-00006",
+        "true_value": 0.19,
+        "planted_value": 0.26599999999999996,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "canary": "f-s0-00009",
+        "copy_of": "f-s0-00001",
+        "true_value": 1.0,
+        "planted_value": 0.7,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2,
+          "major_flaw": 1
+        }
+      }
+    ]
+  }
+]

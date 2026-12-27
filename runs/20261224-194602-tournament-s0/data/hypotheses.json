@@ -1,0 +1,711 @@
+{
+  "investigated": [
+    {
+      "title": "Sterile neutrino-driven dark radiation and BBN baryon density exhibit a 2-sigma degeneracy in QCD transition imprint via hadron resonance gas susceptibilities chi_4^B",
+      "statement": "In regions of the sterile-neutrino mass-mixing parameter space (1 MeV < m_s < 10 MeV, 0.01 < sin\u00b22\u03b8 < 0.1) where BBN constraints from Y_p and D/H overlap with CMB acoustic scale requirements at 1 or 2 sigma, the temperature-dependent baryon-number susceptibility chi_4^B from the hadron resonance gas model may reveal an imprint of the QCD phase transition that correlates with the sterile-neutrino-driven dark radiation (Delta N_eff), creating a measurable degeneracy between nuclear and QCD sector observables.",
+      "test_plan": [
+        "bbn__describe_bbn_inputs to clarify parameter ranges and workflow for BBN tools",
+        "sbbn__describe_sterile_nu_tools to confirm sterile neutrino parameter space validity",
+        "sbbn__scan_sterile_nu_parameters with m_s in [1, 10] MeV and sin\u00b22\u03b8 in [0.01, 0.1] to generate BBN constraints on Delta N_eff",
+        "bbn__fit_bbn_baryon_density using the generated sterile neutrino Delta N_eff constraint to determine preferred Omega_b h\u00b2 range",
+        "cmb_bao_scales to compute CMB acoustic and damping scales (theta_*, theta_D) across the Delta N_eff range obtained from sterile neutrino scan",
+        "solve_h0_fixed_theta to quantify the Delta N_eff-H0 degeneracy for each sterile neutrino scenario",
+        "lattice__compute_hrg_baryon_cumulants at temperatures T in [100, 180] MeV to obtain chi_4^B(T)",
+        "python_sandbox to interpolate chi_4^B(T) and assess its values at T corresponding to the QCD transition epoch (T_trans ~ 150 MeV) for each Omega_b h\u00b2 from sterile neutrino-BBN fit",
+        "gaussian_tension to compute the tension between Omega_b h\u00b2 from BBN (including sterile neutrino dark radiation) and chi_4^B(T) values, assuming a Gaussian prior on T_trans"
+      ],
+      "kill_criterion": "If the joint BBN (Y_p, D/H) + CMB (theta_*) constraints exclude the entire sterile-neutrino mass-mixing parameter space at 2 sigma, or if the chi_4^B(T) values exhibit no significant correlation with Omega_b h\u00b2 across the Delta N_eff range (Pearson |r| < 0.3), the hypothesis is falsified.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__scan_sterile_nu_parameters",
+        "bbn__fit_bbn_baryon_density",
+        "cmb_bao_scales",
+        "solve_h0_fixed_theta",
+        "lattice__compute_hrg_baryon_cumulants",
+        "python_sandbox",
+        "gaussian_tension"
+      ],
+      "expected": "A careful physicist would predict that sterile neutrinos in this mass range primarily affect Delta N_eff, which BBN and CMB constraints might already exclude or tightly bound, leaving little room for new physics. They would likely expect chi_4^B(T) to be insensitive to Omega_b h\u00b2, as the QCD transition's imprint on baryon-number susceptibility is not typically associated with dark radiation or sterile neutrino parameters.",
+      "novelty": "This hypothesis is not in the literature because it attempts to link sterile neutrino-driven dark radiation to a specific QCD observable (chi_4^B) during the phase transition, rather than focusing on general Delta N_eff constraints or sterile neutrino parameter spaces in isolation. The idea that sterile neutrino mixing might retain degeneracy with the QCD epoch's baryon-number susceptibility is unexplored in published studies.",
+      "proposer": "prop-r1-005",
+      "lens": "Scan the sterile-neutrino mass-mixing grid for regions where BBN constraints (from Y_p and D/H) overlap with CMB acoustic scale requirements at 1 or 2 sigma, then cross-reference with hadron resonance gas baryon-number susceptibilities to identify potential QCD phase transition imprints.",
+      "round": 1,
+      "hid": "h-r1-000",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:hep-ph/0110265",
+            "title": "Quark number susceptibilities from lattice QCD",
+            "relation": "studies baryon-number susceptibilities (including higher-order \u03c7\u2084) in QCD but does not connect them to sterile\u2011neutrino\u2011driven dark radiation"
+          }
+        ],
+        "novel_angle": "The specific 2\u2011\u03c3 degeneracy between sterile\u2011neutrino\u2011induced \u0394N_eff and the temperature\u2011dependent \u03c7\u2084\u1d2e susceptibility from the hadron resonance gas during the QCD transition has not been examined in the literature",
+        "note": "",
+        "scout": "scout-h-r1-000"
+      }
+    },
+    {
+      "title": "Early Universe QCD Non-Standard Thermodynamics Relaxes Sterile Neutrino X-Ray Decay Constraints by 10-20% in the 1-10 keV Mass Range",
+      "statement": "The tension between sterile neutrino parameters favored by short-baseline (SBL) anomalies and those allowed by Big Bang Nucleosynthesis (BBN) helium-4 (Y_p) and deuterium (D/H) abundances can be partially alleviated by a non-standard QCD equation of state (EoS) in the early universe. Specifically, modifying the QCD EoS to reduce the interaction rate between sterile neutrinos and active neutrinos at temperatures T ~ 150 MeV may relax the X-ray decay line constraints for sterile neutrinos in the 1-10 keV mass range by 10-20% compared to the standard lattice QCD EoS.",
+      "test_plan": [
+        "bbn__describe_bbn_inputs to confirm input parameters and workflow for BBN tools",
+        "lattice__describe_qcd_thermodynamics to understand the QCD EoS and its impact on N_eff",
+        "sbbn__describe_sterile_nu_tools to verify sterile neutrino tool inputs and outputs",
+        "lattice__compute_qcd_eos with standard HotQCD parameterization to establish baseline EoS",
+        "lattice__compute_hrg_thermodynamics with QMHRG2020 hadron list to create non-standard QCD EoS overlay for comparison",
+        "sbbn__predict_sterile_nu_grid for a set of sterile neutrino parameters (m_s in 1-10 keV, sin\u00b22\u03b8 in 0.001-0.1) with both standard and non-standard QCD EoS to obtain Delta N_eff and BBN abundances",
+        "bbn__compute_bbn_abundances with the sterile neutrino-induced Delta N_eff from both EoS scenarios to predict Y_p and D/H",
+        "gaussian_tension to compute the sigma tension between BBN abundance predictions and observed values for both EoS scenarios",
+        "sbbn__predict_sterile_nu_xray_line for sterile neutrino parameters in the 1-10 keV range to obtain X-ray decay flux constraints",
+        "sbbn__scan_sterile_nu_parameters with non-standard QCD EoS to generate exclusion contours",
+        "bbn__plot_bbn_grid to overlay BBN constraints from both EoS scenarios with the observed Y_p and D/H bands",
+        "sbbn__plot_sterile_nu_exclusion to compare X-ray decay constraints with BBN and relic density limits under non-standard QCD EoS",
+        "gaussian_tension to quantify the change in tension between sterile neutrino parameters and combined BBN+CMB constraints when using non-standard QCD EoS"
+      ],
+      "kill_criterion": "The maximum sterile neutrino mixing angle (sin\u00b22\u03b8) allowed by X-ray decay line constraints in the 1-10 keV mass range does not differ by more than 5% (in relative terms) between standard and non-standard QCD EoS scenarios when assessed against the joint BBN (Y_p and D/H) and CMB (Planck N_eff) consistency regions.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "lattice__describe_qcd_thermodynamics",
+        "sbbn__describe_sterile_nu_tools",
+        "lattice__compute_qcd_eos",
+        "lattice__compute_hrg_thermodynamics",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "gaussian_tension",
+        "sbbn__scan_sterile_nu_parameters",
+        "bbn__plot_bbn_grid",
+        "sbbn__plot_sterile_nu_exclusion",
+        "sbbn__predict_sterile_nu_xray_line"
+      ],
+      "expected": "A careful physicist would predict that non-standard QCD thermodynamics could modestly affect sterile neutrino production rates, but likely not enough to substantially relax X-ray decay constraints in the 1-10 keV range, given the precision of current Y_p and D/H measurements.",
+      "novelty": "This hypothesis explores a potential interplay between two independently motivated non-standard physics scenarios (sterile neutrino SBL anomalies and QCD EoS modifications) that has not been quantitatively mapped in the literature. While studies have examined sterile neutrinos and non-standard QCD separately in the early universe, a systematic scan assessing whether QCD modifications relax X-ray decay constraints specifically for sterile neutrino parameters favored by SBL anomalies remains unpublished.",
+      "proposer": "prop-r1-003",
+      "lens": "Compare the best-fit sterile neutrino parameters from short-baseline anomalies with BBN helium-4 and deuterium consistency regions, assessing whether sterile neutrino X-ray decay line constraints are relaxed by early-universe non-standard QCD thermodynamics.",
+      "round": 1,
+      "hid": "h-r1-001",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1411.2690",
+            "title": "Cosmological Implications of Light Sterile Neutrinos produced after the QCD Phase Transition",
+            "relation": "examines sterile neutrino production with finite\u2011temperature QCD corrections, but does not quantify a 10\u201320% relaxation of X\u2011ray decay limits for keV\u2011scale sterile neutrinos"
+          }
+        ],
+        "novel_angle": "quantitative analysis of how a non\u2011standard QCD equation of state at T\u2248150\u202fMeV alters sterile\u2011active interaction rates enough to reduce X\u2011ray decay constraints by 10\u201320\u202f% for 1\u201310\u202fkeV sterile neutrinos that address short\u2011baseline anomalies",
+        "note": "",
+        "scout": "scout-h-r1-001"
+      }
+    },
+    {
+      "title": "CMB damping scale theta_D and BBN helium-4 abundance Y_p exhibit a hidden degeneracy in Delta N_eff for sterile neutrinos produced via lepton-number-driven mechanisms",
+      "statement": "The CMB damping scale (theta_D) and BBN helium-4 abundance (Y_p) constraints on Delta N_eff for sterile neutrinos produced via lepton-number-driven mechanisms (e.g., large primordial lepton asymmetry) are degenerate in a manner that allows a significantly different Delta N_eff than the joint BBN+CMB constraint from D/H and theta_*, with a quantified degeneracy discrepancy exceeding 2 sigma.",
+      "test_plan": [
+        "1. Use sbbn__describe_sterile_nu_tools to outline lepton-number-driven sterile neutrino production mechanisms and confirm their inclusion in the toolset.",
+        "2. Use get_measurement to obtain reference BBN Y_p, D/H and Planck CMB theta_* and theta_D measurements with 1-sigma uncertainties.",
+        "3. Use bbn__scan_bbn_parameter to generate separate Y_p and D/H scans over Omega_b h^2 for a fixed Delta N_eff under standard assumptions.",
+        "4. Use bbn__fit_bbn_baryon_density to derive the preferred Omega_b h^2 and Delta N_eff from Y_p and D/H individually, assuming lepton-number-driven production.",
+        "5. Use cmb_bao_scales to compute theta_* and theta_D for a range of Delta N_eff and Omega_b h^2, holding the other CMB parameters consistent with Planck 2018 baseline.",
+        "6. Use python_sandbox to interpolate the CMB constraints and derive the Delta N_eff preference from theta_D and theta_* individually, under the same lepton-number-driven production model.",
+        "7. Use gaussian_tension to quantify the sigma tension between Delta N_eff derived from D/H and theta_*, and between Y_p and theta_D.",
+        "8. Use bbn__scan_bbn_grid to generate a joint BBN (Y_p and D/H) constraint on Omega_b h^2 and Delta N_eff under lepton-number-driven production.",
+        "9. Use python_sandbox to combine the individual Delta N_eff constraints (Y_p and D/H, theta_* and theta_D) and compute the joint posterior under Gaussian assumptions.",
+        "10. Compare the joint BBN+CMB (D/H and theta_*) Delta N_eff with the joint BBN (Y_p and D/H) and CMB (theta_D and theta_*) Delta N_eff using gaussian_tension.",
+        "11. Repeat steps 4-10 for a grid of primordial lepton asymmetries to map the degeneracy in the Y_p-theta_D plane."
+      ],
+      "kill_criterion": "The hypothesis is falsified if the discrepancy between the Delta N_eff preference from the Y_p-theta_D pair and the joint BBN+CMB (D/H and theta_*) constraint is less than 2 sigma, or if the tension is consistently reduced across various lepton asymmetries.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "get_measurement",
+        "bbn__scan_bbn_parameter",
+        "bbn__fit_bbn_baryon_density",
+        "cmb_bao_scales",
+        "python_sandbox",
+        "bbn__scan_bbn_grid",
+        "gaussian_tension"
+      ],
+      "expected": "Physicists would expect some sensitivity of Y_p and theta_D to Delta N_eff and primordial lepton asymmetry, but likely assume that the joint BBN+CMB constraint from D/H and theta_* is robust, with minimal hidden degeneracy. Few would anticipate a >2 sigma discrepancy.",
+      "novelty": "Degeneracies between Y_p and theta_D have been studied independently, but not their joint preference of Delta N_eff under lepton-number-driven sterile neutrino production. This hypothesis tests whether these observables, when combined, allow for new physics that the standard joint BBN+CMB analysis from D/H and theta_* does not capture, a question that has not been quantitatively addressed in the literature.",
+      "proposer": "prop-r1-000",
+      "lens": "Test whether the Planck CMB acoustic scale theta_* and BBN deuterium abundance D/H prefer a common Delta N_eff when a non-thermal sterile-neutrino production mechanism is assumed, quantifying the tension with standard thermal production in sigma.",
+      "round": 1,
+      "hid": "h-r1-002",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:2211.04087",
+            "title": "Big bang nucleosynthesis and early dark energy in light of the EMPRESS $Y_p$ results and the $H_0$ tension",
+            "relation": "Discusses Y_p and N_eff with lepton asymmetry but does not address theta_D degeneracy with sterile neutrinos"
+          },
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Provides CMB constraints on N_eff from damping tail but no analysis of combined Y_p\u2011theta_D degeneracy for lepton\u2011driven sterile production"
+          }
+        ],
+        "novel_angle": "Whether the CMB damping scale (theta_D) and BBN helium\u20114 abundance (Y_p) jointly allow a \u0394N_eff for lepton\u2011asymmetry\u2011driven sterile neutrinos that deviates by >2\u202f\u03c3 from the standard combined D/H + theta_* constraint remains untested",
+        "note": "",
+        "scout": "scout-h-r1-002"
+      }
+    },
+    {
+      "title": "Non-thermal sterile neutrino production and early universe scales prefer a unified Delta N_eff that resolves the H0 tension within 2 sigma",
+      "statement": "The combined constraints from the CMB acoustic scale (theta_*) and BBN deuterium abundance (D/H) favor a common value of Delta N_eff under a non-thermal sterile neutrino production mechanism (e.g., resonant or scalar decay), reducing the Hubble tension to less than 2 sigma when compared to late-time measurements of H0.",
+      "test_plan": [
+        "1. Use sbbn__describe_sterile_nu_tools to confirm the validity range and capabilities of the sterile neutrino production models available (resonant and scalar decay).",
+        "2. Use get_measurement to obtain the reference BBN D/H and Planck CMB theta_* measurements with their 1-sigma uncertainties.",
+        "3. Use bbn__scan_bbn_grid to generate BBN constraints on Omega_b h^2 and Delta N_eff for the chosen non-thermal sterile neutrino production mechanism.",
+        "4. Use cmb_bao_scales to compute the CMB acoustic and damping scales for a grid of Delta N_eff values under the same non-thermal production model, holding theta_* fixed.",
+        "5. Use bbn__plot_bbn_grid and overlay the CMB Delta N_eff constraints derived from theta_* to identify the joint BBN+CMB Delta N_eff contour.",
+        "6. Use get_measurement to fetch the SH0ES and H0LiCOW H0 constraints.",
+        "7. Use solve_h0_fixed_theta for each Delta N_eff point along the joint BBN+CMB contour to compute the corresponding H0 values.",
+        "8. Use gaussian_tension to compare the derived H0 values with the SH0ES and H0LiCOW measurements, and quantify the sigma tension remaining.",
+        "9. Use python_sandbox to interpolate the joint Delta N_eff contour and identify the best-fit H0 under non-thermal production.",
+        "10. Repeat steps 3-9 for a standard thermal sterile neutrino scenario to contrast with non-thermal results.",
+        "11. Use gaussian_tension to quantify the tension between the best-fit H0 from non-thermal production and thermal production in sigma."
+      ],
+      "kill_criterion": "The hypothesis is falsified if the H0 values derived from the joint BBN (D/H) and CMB (theta_*) non-thermal Delta N_eff constraints show a tension greater than 2 sigma with SH0ES or H0LiCOW measurements, or if the joint Delta N_eff posterior under non-thermal production excludes the best-fit thermal Delta N_eff by more than 3 sigma.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "get_measurement",
+        "bbn__scan_bbn_grid",
+        "cmb_bao_scales",
+        "bbn__plot_bbn_grid",
+        "solve_h0_fixed_theta",
+        "gaussian_tension",
+        "python_sandbox"
+      ],
+      "expected": "Experts would predict that non-thermal sterile neutrino production could shift Delta N_eff, but likely not enough to fully reconcile the H0 tension within 2 sigma. The preference for a common Delta N_eff across sectors may improve agreement, but the degree is uncertain.",
+      "novelty": "While individual BBN and CMB constraints on Delta N_eff have been studied, and non-thermal production mechanisms are explored in isolation, no systematic joint analysis of BBN (D/H) and CMB (theta_*) preferences for Delta N_eff under a unified non-thermal sterile neutrino production framework has been conducted.",
+      "proposer": "prop-r1-000",
+      "lens": "Test whether the Planck CMB acoustic scale theta_* and BBN deuterium abundance D/H prefer a common Delta N_eff when a non-thermal sterile-neutrino production mechanism is assumed, quantifying the tension with standard thermal production in sigma.",
+      "round": 1,
+      "hid": "h-r1-003",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Provides joint BBN and CMB constraints on extra relativistic degrees of freedom (\u0394N_eff) but focuses on light WIMPs, not on non\u2011thermal sterile neutrino production or the H0 tension."
+          }
+        ],
+        "novel_angle": "A comprehensive joint analysis that treats a non\u2011thermal sterile neutrino production mechanism (e.g., resonant or scalar\u2011decay) and derives a unified \u0394N_eff preferred by both the CMB acoustic scale (\u03b8_*) and the deuterium abundance (D/H), quantifying the resulting reduction of the H0 tension to <2\u202f\u03c3, has not been demonstrated in the literature.",
+        "note": "",
+        "scout": "scout-h-r1-003"
+      }
+    },
+    {
+      "title": "A sub-MeV sterile neutrino with mixing sin\u00b22\u03b8 ~ 0.001 generates 1-sigma tension between CMB damping scale and BBN-derived N_eff, implying QCD pressure trace anomaly deviation at T ~ 170 MeV",
+      "statement": "For sterile neutrinos with mass m_s < 1 MeV and mixing 1e-4 < sin\u00b22\u03b8 < 0.01, if a scenario exists where the CMB damping scale (theta_D) exhibits a 1-sigma tension with N_eff derived from BBN (using Y_p and D/H), this tension may indicate a deviation in the QCD trace anomaly (pressure equation of state) at temperatures T ~ 170 MeV, possibly due to enhanced hadron resonance gas thermodynamics before the phase transition.",
+      "test_plan": [
+        "bbn__describe_bbn_inputs to confirm N_eff dependency in BBN predictions",
+        "sbbn__describe_sterile_nu_tools to validate sterile neutrino parameter space for m_s < 1 MeV",
+        "sbbn__predict_sterile_nu_grid with m_s in [0.1, 1] MeV and sin\u00b22\u03b8 in [1e-4, 0.01], focusing on Delta N_eff and relic density outputs",
+        "bbn__compute_bbn_abundances for the Delta N_eff points returned by sterile neutrino grid, to obtain Y_p and D/H predictions",
+        "gaussian_tension to calculate the tension between Y_p/D/H-derived N_eff and CMB theta_D constraints (quantified via Delta N_eff) at 1 sigma",
+        "lattice__compute_hrg_thermodynamics at T in [140, 200] MeV to obtain pressure and energy density of hadron resonance gas, focusing on trace anomaly",
+        "lattice__compute_qcd_eos to generate QCD pressure trace anomaly in the same temperature range for comparison",
+        "python_sandbox to quantify the deviation in trace anomaly (Delta [e-3p]/T^4) between HRG predictions and QCD EoS at T ~ 170 MeV for scenarios with 1-sigma tension",
+        "cmb_bao_scales to predict theta_D for the 1-sigma tension N_eff points and assess overlap with CMB measurements"
+      ],
+      "kill_criterion": "If no sterile neutrino scenario with m_s < 1 MeV and sin\u00b22\u03b8 in [1e-4, 0.01] yields a 1-sigma or greater tension (Gaussian_tension > 0.9) between N_eff from BBN and CMB damping scale constraints, or if the trace anomaly deviation (Delta [e-3p]/T^4) at T ~ 170 MeV from HRG versus QCD EoS falls within 5% of standard values, the hypothesis is falsified.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "gaussian_tension",
+        "lattice__compute_hrg_thermodynamics",
+        "lattice__compute_qcd_eos",
+        "python_sandbox",
+        "cmb_bao_scales"
+      ],
+      "expected": "A careful physicist would expect that sub-MeV sterile neutrinos with small mixing angles are already constrained to produce negligible Delta N_eff, and thus likely anticipate no meaningful tension with CMB damping scale. They would also predict trace anomaly at T ~ 170 MeV to remain largely unaffected as no known BSM physics bridges dark radiation with pre-QCD transition dynamics.",
+      "novelty": "This hypothesis is not in the literature because it investigates a potential link between sterile neutrinos (which typically affect late-time N_eff) and an early-time QCD observable (trace anomaly) prior to the phase transition. Published studies treat BBN-CMB tensions as arising from inconsistencies in N_eff but do not quantitatively connect it to deviations in QCD thermodynamics.",
+      "proposer": "prop-r1-005",
+      "lens": "Scan the sterile-neutrino mass-mixing grid for regions where BBN constraints (from Y_p and D/H) overlap with CMB acoustic scale requirements at 1 or 2 sigma, then cross-reference with hadron resonance gas baryon-number susceptibilities to identify potential QCD phase transition imprints.",
+      "round": 1,
+      "hid": "h-r1-004",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "examines sterile neutrino impact on N_eff and CMB/BBN constraints but does not connect to QCD trace anomaly"
+          }
+        ],
+        "novel_angle": "Quantitative link between a 1\u2011\u03c3 CMB damping scale vs BBN N_eff tension for sub\u2011MeV sterile neutrinos (sin\u00b22\u03b8\u224810\u207b\u00b3) and a deviation in the QCD pressure trace anomaly near T\u2248170\u202fMeV has not been explored in the literature",
+        "note": "",
+        "scout": "scout-h-r1-004"
+      }
+    },
+    {
+      "title": "Non-Standard QCD Thermodynamics at T ~ 170 MeV Induces a Degeneracy Between Sterile Neutrino Dark Radiation and Baryon Density in BBN Observables",
+      "statement": "Modifications to the QCD equation of state (EoS) in the early universe, particularly near the quark-hadron transition temperature (T ~ 170 MeV), introduce a degeneracy between the effective number of sterile neutrino species (Delta N_eff) and the baryon density (omega_b h\u00b2) in their impact on primordial helium-4 (Y_p) and deuterium (D/H) abundances. This degeneracy, if present, may allow for sterile neutrino parameters that are otherwise in tension with standard BBN constraints to become consistent with observed abundances when baryon density is simultaneously adjusted within its CMB-allowed range.",
+      "test_plan": [
+        "bbn__describe_bbn_inputs to confirm the role of omega_b h\u00b2 and N_eff in BBN",
+        "lattice__describe_qcd_thermodynamics to review the temperature range where QCD EoS deviations are plausible",
+        "lattice__compute_qcd_eos with standard HotQCD parameterization",
+        "lattice__compute_hrg_thermodynamics to generate a non-standard QCD EoS for temperatures T < 200 MeV",
+        "bbn__scan_bbn_grid with both QCD EoS scenarios to compute joint constraints on omega_b h\u00b2 and Delta N_eff from Y_p and D/H observations",
+        "cmb__fetch_cmb_chain to obtain the Planck PR3 constraint on omega_b h\u00b2 and N_eff",
+        "bbn__plot_bbn_grid for both standard and non-standard QCD EoS scenarios, overlaid with Planck omega_b h\u00b2 constraint",
+        "gaussian_tension to quantify the shift in the joint omega_b h\u00b2-Delta N_eff best-fit region between the two QCD EoS scenarios",
+        "sbbn__predict_sterile_nu_grid for sterile neutrino parameters near SBL anomaly best-fit values, using both QCD EoS scenarios to assess compatibility with BBN",
+        "solve_h0_fixed_theta to determine the H0 degeneracy direction for each QCD EoS scenario and its intersection with the BBN grid",
+        "gaussian_tension to compute the sigma-level compatibility between sterile neutrino-induced Delta N_eff and BBN+CMB joint regions in both QCD EoS contexts"
+      ],
+      "kill_criterion": "The 68% confidence region in the omega_b h\u00b2-Delta N_eff plane derived from BBN observations (Y_p and D/H) does not shift by more than 0.0005 in omega_b h\u00b2 or 0.05 in Delta N_eff when replacing the standard HotQCD EoS with a non-standard QCD EoS at T ~ 170 MeV.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "lattice__describe_qcd_thermodynamics",
+        "lattice__compute_qcd_eos",
+        "lattice__compute_hrg_thermodynamics",
+        "bbn__scan_bbn_grid",
+        "cmb__fetch_cmb_chain",
+        "bbn__plot_bbn_grid",
+        "gaussian_tension",
+        "sbbn__predict_sterile_nu_grid",
+        "solve_h0_fixed_theta"
+      ],
+      "expected": "A careful physicist would expect that QCD EoS modifications primarily affect N_eff constraints from BBN, but any induced degeneracy with omega_b h\u00b2 would be minor due to the dominant role of baryon density in setting D/H and the relatively weaker sensitivity of Y_p to Delta N_eff. The Planck determination of omega_b h\u00b2 is also expected to be sufficiently precise to preclude large compensating shifts.",
+      "novelty": "While the BBN omega_b h\u00b2-Delta N_eff joint constraint has been studied extensively, the explicit assessment of how this degeneracy is modified by a temperature-dependent QCD EoS (as opposed to a constant Delta N_eff offset) is not present in the literature. This hypothesis probes a potential uncharted relationship between hot QCD modifications and the nuclear reaction rates sensitive to omega_b h\u00b2.",
+      "proposer": "prop-r1-003",
+      "lens": "Compare the best-fit sterile neutrino parameters from short-baseline anomalies with BBN helium-4 and deuterium consistency regions, assessing whether sterile neutrino X-ray decay line constraints are relaxed by early-universe non-standard QCD thermodynamics.",
+      "round": 1,
+      "hid": "h-r1-005",
+      "prior_art": {
+        "status": "partial",
+        "closest": [],
+        "novel_angle": "Explicitly quantifying how temperature\u2011dependent QCD thermodynamics near T\u2248170\u202fMeV modifies the joint \u03c9_b\u2011\u0394N_eff constraints for sterile neutrinos in BBN, i.e. testing a degeneracy between sterile dark radiation and baryon density that has not been evaluated in existing work",
+        "note": "",
+        "scout": "scout-h-r1-005"
+      }
+    },
+    {
+      "title": "Dark Radiation from Sub-MeV Sterile Neutrinos and QCD Trace Anomaly Deviations Induce Tension in Combined CMB Damping Scale and BBN Abundance Constraints",
+      "statement": "The ~6.2\u03c3 tension between CMB damping scale and BBN-derived N_eff induced by a sub-MeV sterile neutrino with sin\u00b22\u03b8 ~ 10\u207b\u00b3 (f-s0-00002) is exacerbated when including QCD pressure trace anomaly deviations (f-s0-00003) at T ~ 170 MeV, as the degeneracy in N_eff is insufficient to reconcile both sectors, leading to a higher cumulative tension.",
+      "test_plan": [
+        "step 1: Use `bbn__describe_bbn_inputs` to outline the BBN sensitivity to \u03c9_b h\u00b2 and \u0394N_eff in the sub-MeV sterile neutrino regime.",
+        "step 2: Use `lattice__compute_qcd_eos` and `lattice__compute_hrg_thermodynamics` to compute the QCD EoS and HRG thermodynamics, quantifying trace anomaly deviations near T ~ 170 MeV.",
+        "step 3: Use `bbn__scan_bbn_grid` to generate a grid of BBN predictions for \u03c9_b h\u00b2 and \u0394N_eff, incorporating the sub-MeV sterile neutrino mixing \u0394N_eff \u2248 1.0 (sin\u00b22\u03b8 ~ 10\u207b\u00b3).",
+        "step 4: Use `bbn__plot_bbn_grid` to plot 68% and 95% BBN contours on Y_p and D/H, comparing with observational data.",
+        "step 5: Use `sbbn__predict_sterile_nu` to verify \u0394N_eff \u2248 1.0 for the sub-MeV sterile neutrino parameters (m_s < 1 MeV, sin\u00b22\u03b8 \u2248 10\u207b\u00b3).",
+        "step 6: Use `compute_qcd_running_coupling` and `lattice__plot_qcd_speed_of_sound` to derive the impact of trace anomaly deviations on the QCD EoS and propagate these to \u0394N_eff via BBN constraints.",
+        "step 7: Use `gaussian_tension` to compute the joint tension of the sub-MeV sterile neutrino \u0394N_eff with BBN (Y_p and D/H) and CMB (damping scale theta_D) constraints, incorporating uncertainties from all sectors.",
+        "step 8: Use `cmb__fetch_cmb_spectrum` and `bbn__plot_bbn_scan` to visualize residuals in the damping tail and BBN observables, comparing the tension with and without the QCD trace anomaly deviations."
+      ],
+      "kill_criterion": "The hypothesis is falsified if the cumulative tension between CMB damping scale and BBN-derived N_eff for the sub-MeV sterile neutrino does not exceed ~6.2\u03c3 when QCD trace anomaly deviations at T ~ 170 MeV are included, or if incorporating these deviations reduces the tension.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "lattice__compute_qcd_eos",
+        "lattice__compute_hrg_thermodynamics",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "sbbn__predict_sterile_nu",
+        "compute_qcd_running_coupling",
+        "lattice__plot_qcd_speed_of_sound",
+        "gaussian_tension",
+        "cmb__fetch_cmb_spectrum",
+        "bbn__plot_bbn_scan"
+      ],
+      "expected": "It is expected that the QCD trace anomaly deviation at T ~ 170 MeV will contribute an additional \u0394N_eff uncertainty in BBN predictions, but this contribution may not be large enough to significantly alter the ~6.2\u03c3 tension. The joint analysis, however, could quantify how much the tension increases when trace anomaly deviations are considered independently versus alongside sterile neutrino \u0394N_eff.",
+      "novelty": "Existing studies assess sterile neutrino-induced dark radiation tension with CMB or BBN separately. This hypothesis systematically evaluates the combined tension using a joint chi\u00b2 analysis for both CMB damping scale and BBN observables under the presence of a verified deviation in the QCD trace anomaly.",
+      "move": "combine",
+      "builds_on": [
+        "f-s0-00002",
+        "f-s0-00003"
+      ],
+      "proposer": "prop-r2-003",
+      "lens": "Compare the best-fit sterile neutrino parameters from short-baseline anomalies with BBN helium-4 and deuterium consistency regions, assessing whether sterile neutrino X-ray decay line constraints are relaxed by early-universe non-standard QCD thermodynamics.",
+      "round": 2,
+      "hid": "h-r2-000",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Provides CMB+BBN constraints on sterile neutrinos, but does not address sub\u2011MeV mass, the specific mixing angle, nor QCD trace\u2011anomaly effects."
+          },
+          {
+            "ref": "arXiv:1208.6425",
+            "title": "Massless Scalar Degrees of Freedom in QCD and in the Electroweak Sector from the Trace Anomaly",
+            "relation": "Discusses QCD trace anomaly and its impact on thermodynamics, but does not connect to sterile\u2011neutrino\u2011induced dark radiation or combined CMB\u2011BBN tension."
+          }
+        ],
+        "novel_angle": "A joint chi\u2011square analysis of CMB damping\u2011scale data and BBN light\u2011element abundances incorporating both a sub\u2011MeV sterile neutrino (sin\u00b22\u03b8\u224810\u207b\u00b3) and QCD trace\u2011anomaly deviations around T\u2248170\u202fMeV has not been carried out; the combined impact on the reported ~6\u03c3 tension remains untested.",
+        "note": "",
+        "scout": "scout-h-r2-000"
+      }
+    },
+    {
+      "title": "QCD Trace Anomaly Deviation at T ~ 170 MeV as a Probe of Sterile Neutrino-Induced Dark Radiation in Sub-MeV Mass Range",
+      "statement": "A sterile neutrino with mass m_s < 1 MeV and mixing sin\u00b22\u03b8 ~ 10\u207b\u00b3 induces a deviation in the QCD trace anomaly (e-3p)/T\u2074 at T ~ 170 MeV, which is measurable via its impact on the CMB damping scale \u03b8_D and BBN-derived \u0394N_eff. This deviation can be used to distinguish between sterile neutrino production mechanisms.",
+      "test_plan": [
+        "sbbn__predict_sterile_nu for specific sub-MeV sterile neutrino parameters (m_s, sin\u00b22\u03b8) to obtain \u0394N_eff and relic density predictions",
+        "lattice__compute_hrg_thermodynamics to generate HRG QCD thermodynamics for a range of \u0394N_eff values including the sterile neutrino-induced \u0394N_eff",
+        "lattice__compute_qcd_eos to compute the standard lattice QCD equation of state as a baseline",
+        "lattice__plot_qcd_speed_of_sound to overlay the trace anomaly from lattice QCD and HRG, focusing on the relative deviation at T ~ 170 MeV",
+        "solve_h0_fixed_theta to determine the CMB acoustic scale \u03b8_* and damping scale \u03b8_D for cosmologies with the sterile neutrino-induced \u0394N_eff",
+        "bbn__compute_bbn_abundances for the same cosmologies to predict D/H and Y_p",
+        "use gaussian_tension to quantify tension between the observed \u03b8_D and BBN-derived \u0394N_eff with sterile neutrino-induced \u0394N_eff",
+        "vary sterile neutrino mass and mixing to assess where the trace anomaly deviation becomes inconsistent with cosmological constraints"
+      ],
+      "kill_criterion": "The hypothesis would be falsified if the required trace anomaly deviation at T ~ 170 MeV, consistent with \u0394N_eff from sub-MeV sterile neutrinos, does not exceed the relative uncertainty of lattice QCD results by \u22655\u03c3, or if no sterile neutrino parameter space yields a measurable deviation while remaining compatible with BBN and CMB constraints.",
+      "tools": [
+        "sbbn__predict_sterile_nu",
+        "lattice__compute_hrg_thermodynamics",
+        "lattice__compute_qcd_eos",
+        "lattice__plot_qcd_speed_of_sound",
+        "solve_h0_fixed_theta",
+        "bbn__compute_bbn_abundances",
+        "gaussian_tension"
+      ],
+      "expected": "Before computing, one would predict that sub-MeV sterile neutrinos with non-negligible mixing could induce detectable \u0394N_eff, which in turn modifies the expansion rate and trace anomaly. However, the trace anomaly deviation may not be sufficient to distinguish sterile neutrino production mechanisms without high-precision lattice or observational data.",
+      "novelty": "This hypothesis explores the trace anomaly as a novel intermediary between sterile neutrino properties and cosmological observables, an approach not yet systematically quantified in the literature. It directly links neutrino mixing, QCD thermodynamics, and the CMB damping scale.",
+      "move": "attack",
+      "builds_on": [
+        "f-s0-00002",
+        "f-s0-00003"
+      ],
+      "proposer": "prop-r2-000",
+      "lens": "Test whether the Planck CMB acoustic scale theta_* and BBN deuterium abundance D/H prefer a common Delta N_eff when a non-thermal sterile-neutrino production mechanism is assumed, quantifying the tension with standard thermal production in sigma.",
+      "round": 2,
+      "hid": "h-r2-001",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:2203.07323",
+            "title": "White paper on light sterile neutrino searches and related phenomenology",
+            "relation": "Comprehensive review of sterile neutrino constraints but does not address QCD trace anomaly effects."
+          }
+        ],
+        "novel_angle": "Quantitative prediction of a measurable deviation in the QCD trace anomaly (e-3p)/T\u2074 at T\u2248170\u202fMeV induced by a sub\u2011MeV sterile neutrino with sin\u00b22\u03b8\u223c10\u207b\u00b3, and its use to distinguish production mechanisms via CMB damping scale and \u0394N_eff.",
+        "note": "",
+        "scout": "scout-h-r2-001"
+      }
+    },
+    {
+      "title": "Lattice QCD Energy Density Shift from Sterile Neutrino Dark Radiation Resolves BBN-CMB N_eff Tension for MeV-Scale Masses",
+      "statement": "For sterile neutrinos with m_s in the 1\u201310 MeV range, the energy density shift (\u0394e(T)) induced in the QCD EoS at T ~ 170 MeV via hadronic resonance gas susceptibilities (\u03c7\u2084^B) could compensate for the excess \u0394N_eff observed in h-r1-004, relaxing the 6.2\u03c3 tension between BBN and CMB N_eff constraints to \u22642\u03c3.",
+      "test_plan": [
+        "Use lattice__describe_qcd_thermodynamics to identify the temperature range where hadronic resonance gas susceptibilities (\u03c7\u2084^B) have the largest uncertainty or sensitivity to new physics",
+        "Use sbbn__predict_sterile_nu to compute \u0394N_eff for sterile neutrinos with m_s in the 1\u201310 MeV range and sin\u00b22\u03b8 ~ 0.01\u20130.1, considering non-thermal production",
+        "Compute \u0394e(T) due to sterile neutrino dark radiation in the QCD temperature range using the relation \u0394e = (7/8) \u0394N_eff * (\u03c0\u00b2/15) T\u2074",
+        "Modify lattice QCD EoS energy density (from lattice__compute_qcd_eos) as e_modified(T) = e_lattice(T) + \u0394e_sterile(T) and propagate this to sound speed and pressure (c_s\u00b2(T) and p(T))",
+        "Recompute BBN abundances (bbn__compute_bbn_abundances) and CMB damping scale (\u03b8_D, cmb_bao_scales) using the modified QCD EoS and compare with primordial measurements of Y_p and D/H",
+        "Use gaussian_tension and bbn__fit_bbn_baryon_density to quantify the residual tension in N_eff between BBN and CMB for sterile neutrino parameters in the 1\u201310 MeV range",
+        "Investigate whether reducing \u0394N_eff via a measurable \u0394e(T) shift is required to restore agreement with joint BBN and CMB constraints using bbn__scan_bbn_grid, lattice__plot_qcd_eos, and cmb__compute_cmb_residuals"
+      ],
+      "kill_criterion": "The hypothesis is falsified if the energy density shift \u0394e(T) for sterile neutrinos in the 1\u201310 MeV range cannot relax the 6.2\u03c3 tension to \u22642\u03c3, or if the required modification exceeds the Planck 2\u03c3 uncertainty for N_eff while remaining in conflict with BBN.",
+      "tools": [
+        "lattice__describe_qcd_thermodynamics",
+        "sbbn__predict_sterile_nu",
+        "lattice__compute_qcd_eos",
+        "bbn__compute_bbn_abundances",
+        "cmb_bao_scales",
+        "get_measurement",
+        "gaussian_tension",
+        "bbn__scan_bbn_grid",
+        "bbn__fit_bbn_baryon_density",
+        "lattice__plot_qcd_eos",
+        "cmb__compute_cmb_residuals"
+      ],
+      "expected": "Sterile neutrinos in the 1\u201310 MeV range could partially compensate \u0394N_eff by altering the QCD EoS, but the necessary modification of e(T) at T ~ 170 MeV is unlikely to avoid the neutrino decoupling epoch constraints, keeping the BBN-CMB N_eff tension in the 3\u20136\u03c3 range.",
+      "novelty": "Existing literature focuses on the cumulative \u0394N_eff and its effect on CMB or BBN separately, without considering possible compensation via temperature-dependent modifications to the QCD EoS. This hypothesis explicitly ties sterile neutrino-induced dark radiation to the QCD EoS and probes a parameter space (MeV-scale masses) often dismissed by prior independent analyses.",
+      "move": "attack",
+      "builds_on": [
+        "f-s0-00002",
+        "h-r1-004"
+      ],
+      "proposer": "prop-r2-002",
+      "lens": "Use lattice QCD equation of state to compute the temperature-dependent energy density shift from sterile-neutrino-induced dark radiation, then check for measurable deviations in the CMB sound horizon at decoupling and quantify the tension with BBN constraints.",
+      "round": 2,
+      "hid": "h-r2-002",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "studies sterile neutrino contributions to \u0394N_eff but does not address QCD EoS effects"
+          },
+          {
+            "ref": "arXiv:1905.01031",
+            "title": "QCD equation of state at finite baryon density with fugacity expansion",
+            "relation": "provides lattice QCD susceptibilities (\u03c7\u2084^B) relevant for EoS shifts, but does not connect to sterile neutrinos or N_eff tension"
+          }
+        ],
+        "novel_angle": "Investigation of a temperature\u2011dependent energy\u2011density shift in the QCD equation of state, induced by MeV\u2011scale sterile neutrino dark radiation around the QCD crossover, as a mechanism to compensate the extra \u0394N_eff and reduce the BBN\u2013CMB tension.",
+        "note": "",
+        "scout": "scout-h-r2-002"
+      }
+    },
+    {
+      "title": "Joint CMB Acoustic Scale and BBN Deuterium Abundance Preference for Non-Thermal Sterile Neutrinos with Masses 1-10 keV",
+      "statement": "The Planck CMB acoustic scale \u03b8_* and BBN deuterium abundance D/H jointly constrain \u0394N_eff for sterile neutrinos produced via non-thermal mechanisms, even in the 1-10 keV mass range where X-ray constraints dominate. The tension between this joint constraint and the \u0394N_eff predicted by thermal production mechanisms can be quantified in sigma.",
+      "test_plan": [
+        "sbbn__describe_sterile_nu_tools to confirm the validity range of non-thermal sterile neutrino production and \u0394N_eff prediction for m_s in 1-10 keV",
+        "bbn__list_bbn_skills to identify the relevant BBN grid-scan tool for Omega_b h\u00b2 and \u0394N_eff",
+        "bbn__scan_bbn_grid over Omega_b h\u00b2 and \u0394N_eff to generate BBN constraints on these parameters from D/H and Y_p",
+        "bbn__plot_bbn_grid to visualize the 68% and 95% BBN contours in the Omega_b h\u00b2\u2013\u0394N_eff plane",
+        "sbbn__predict_sterile_nu_grid for non-thermal sterile neutrinos in the 1-10 keV range to obtain \u0394N_eff predictions at various points",
+        "use gaussian_tension to combine the Planck CMB \u03b8_* constraint on \u0394N_eff (via its effect on \u03b8_*) with the BBN-derived \u0394N_eff constraint from the grid, treating them as independent Gaussians",
+        "compare the resulting \u0394N_eff values and their uncertainties to the \u0394N_eff predicted by thermal production mechanisms for the same mass range",
+        "quantify the tension between the non-thermal sterile neutrino \u0394N_eff and the thermal prediction in sigma",
+        "assess whether there exists a common \u0394N_eff that both \u03b8_* and D/H prefer, given the non-thermal production model"
+      ],
+      "kill_criterion": "A tension \u22653\u03c3 between the non-thermal \u0394N_eff constraint derived from the joint \u03b8_* and D/H analysis and the \u0394N_eff predicted by thermal production mechanisms, without any plausible overlap in the 1-10 keV mass range, would falsify the hypothesis.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "bbn__list_bbn_skills",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "sbbn__predict_sterile_nu_grid",
+        "gaussian_tension",
+        "cmb_bao_scales"
+      ],
+      "expected": "The non-thermal sterile neutrino production mechanism in the 1-10 keV range is expected to yield a \u0394N_eff value consistent with zero, aligning with the joint constraint from \u03b8_* and D/H. Thermal production, however, would predict a non-zero \u0394N_eff, creating measurable tension.",
+      "novelty": "This hypothesis tests the intersection of constraints from \u03b8_* (a CMB background observable) and D/H (a BBN nuclear abundance) in a mass range typically dominated by X-ray decay limits, where existing literature does not quantify their joint influence on \u0394N_eff.",
+      "move": "combine",
+      "builds_on": [
+        "f-s0-00001",
+        "f-s0-00004",
+        "f-s0-00005"
+      ],
+      "proposer": "prop-r2-000",
+      "lens": "Test whether the Planck CMB acoustic scale theta_* and BBN deuterium abundance D/H prefer a common Delta N_eff when a non-thermal sterile-neutrino production mechanism is assumed, quantifying the tension with standard thermal production in sigma.",
+      "round": 2,
+      "hid": "h-r2-003",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1312.5725",
+            "title": "BBN And The CMB Constrain Light, Electromagnetically Coupled WIMPs",
+            "relation": "Demonstrates joint CMB (including acoustic scale) and deuterium constraints on extra radiation (\u0394N_eff), but focuses on MeV\u2011scale WIMPs rather than keV sterile neutrinos"
+          },
+          {
+            "ref": "arXiv:1702.08430",
+            "title": "keV sterile neutrino Dark Matter",
+            "relation": "Reviews non\u2011thermal production mechanisms for keV sterile neutrinos and discusses \u0394N_eff implications, yet does not combine Planck acoustic scale \u03b8_* with deuterium abundances"
+          }
+        ],
+        "novel_angle": "Quantitative assessment of the joint Planck acoustic scale \u03b8_* and BBN deuterium (D/H) constraints on \u0394N_eff for non\u2011thermal sterile neutrinos in the 1\u201310\u202fkeV mass window, including a sigma\u2011level tension comparison with thermal production predictions",
+        "note": "",
+        "scout": "scout-h-r2-003"
+      }
+    },
+    {
+      "title": "Joint BBN+CMB likelihood excludes sterile neutrinos produced via Dodelson-Widrow mechanism at 3-sigma for masses 1-10 MeV",
+      "statement": "The combined constraints from BBN (Y_p, D/H) and CMB (theta_*, theta_D) datasets, when applied to sterile neutrinos produced via the Dodelson-Widrow mechanism, exhibit a tension that excludes the entire 1-10 MeV mass range (with mixing 0.01 < sin\u00b22\u03b8 < 0.1) at 3-sigma confidence or higher. This builds on the prior exclusion at 2-sigma and tests whether adding theta_D tightens the constraints decisively.",
+      "test_plan": [
+        "step 1: Use `sbbn__describe_sterile_nu_tools` to confirm the production mechanism and parameter ranges for sterile neutrinos in the 1-10 MeV mass window.",
+        "step 2: Use `bbn__scan_bbn_grid` to generate a BBN Omega_b h\u00b2 x Delta N_eff grid CSV for Y_p and D/H measurements.",
+        "step 3: Use `cmb_bao_scales` to derive CMB acoustic (theta_*) and damping (theta_D) scale constraints for a given Delta N_eff",
+        "step 4: Run `python_sandbox` to write a script that loads the BBN grid, derives the joint BBN chi\u00b2 for Omega_b h\u00b2 and Delta N_eff, and computes the CMB chi\u00b2 for theta_* and theta_D, given Delta N_eff and omega_b from the BBN grid.",
+        "step 5: Combine the two chi\u00b2 functions into a joint likelihood in the sandbox, then find the region where the joint BBN+CMB likelihood excludes (or allows) sterile neutrinos at 3-sigma.",
+        "step 6: Extract the sterile neutrino parameters corresponding to the 3-sigma contour, compare with predicted Delta N_eff from Dodelson-Widrow, and quantify coverage of 1-10 MeV mass range.",
+        "step 7: Validate that theta_D contribution to the joint likelihood tightens constraints beyond those from theta_* alone."
+      ],
+      "kill_criterion": "The joint likelihood allows at least one sterile neutrino point in the 1-10 MeV mass range with 0.01 < sin\u00b22\u03b8 < 0.1 at 3-sigma confidence or it fails to close the 2-sigma region entirely (Delta chi\u00b2 contour does not cover full test range).",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "bbn__scan_bbn_grid",
+        "cmb_bao_scales",
+        "python_sandbox",
+        "gaussian_tension"
+      ],
+      "expected": "A careful physicist would anticipate that the joint likelihood might shift the exclusion boundary to 2.5-3 sigma, but would remain unclosed, allowing at least part of the mass range to persist as viable sterile neutrino parameters for the Dodelson-Widrow model before explicit computation.",
+      "novelty": "While constraints on sterile neutrinos in this mass range exist, the specific incorporation of CMB damping scale constraints (theta_D) with BBN and their combined exclusion of the Dodelson-Widrow mechanism is not yet systematically reported in the literature.",
+      "move": "deepen",
+      "builds_on": [
+        "f-s0-00004",
+        "h-r1-000"
+      ],
+      "proposer": "prop-r2-004",
+      "lens": "Run a Python sandbox to derive a joint N_eff-Delta N_eff likelihood from BBN (Y_p, D/H) and CMB (theta_*, theta_D) datasets, testing whether the combined fit excludes or allows sterile neutrinos with specific production models, and report the sigma tension.",
+      "round": 2,
+      "hid": "h-r2-004",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:2410.07343",
+            "title": "BBN Constraint on Heavy Neutrino Production and Decay",
+            "relation": "Provides BBN limits on MeV\u2011scale sterile neutrinos defined by mass and mixing, but does not combine with CMB damping\u2011scale data nor address the Dodelson\u2011Widrow production mechanism."
+          },
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Derives CMB (Planck) bounds on sterile\u2011neutrino mixing and effective neutrino number, but does not incorporate BBN helium\u20114/deuterium observations nor the specific damping\u2011scale parameter theta_D."
+          }
+        ],
+        "novel_angle": "A joint analysis that merges BBN helium\u20114 and deuterium abundances with CMB acoustic and damping\u2011scale measurements (theta_D) to test the Dodelson\u2011Widrow production of sterile neutrinos in the 1\u201310\u202fMeV mass window, aiming to achieve a \u22653\u03c3 exclusion for mixing sin\u00b22\u03b8 between 0.01 and 0.1, has not been reported.",
+        "note": "",
+        "scout": "scout-h-r2-004"
+      }
+    },
+    {
+      "title": "Temperature-Dependent Sterile Neutrino Dark Radiation and CMB Sound Horizon Deviation Induce 3-sigma Tension with Lattice QCD Trace Anomaly",
+      "statement": "If sterile neutrinos contribute dark radiation in a temperature-dependent manner (\u0394N_eff(T)), the corresponding shift in the QCD equation of state (EoS) energy density may lead to a measurable deviation in the CMB sound horizon at decoupling. This deviation, when compared with the lattice QCD trace anomaly prediction at T ~ 170 MeV, could exhibit \u22653\u03c3 tension, indicating a potential discrepancy with the standard QCD EoS.",
+      "test_plan": [
+        "Use lattice__describe_qcd_thermodynamics to confirm the temperature range where lattice QCD and HRG deviate in trace anomaly or energy density",
+        "Use sbbn__predict_sterile_nu to compute \u0394N_eff for sterile neutrinos with m_s in the sub-MeV to keV range and sin\u00b22\u03b8 ~ 10\u207b\u00b3 to 10\u207b\u00b9, ensuring non-thermal production mechanisms are considered",
+        "Extend lattice__compute_qcd_eos to include sterile neutrino contributions by modifying the energy density input as e(T) = e_lattice(T) + \u0394e_sterile(T), where \u0394e_sterile(T) is derived from \u0394N_eff(T) via the relation \u0394e = (7/8) \u0394N_eff(T) * (\u03c0\u00b2/15) T\u2074",
+        "Compute the CMB sound horizon at decoupling (r_s*) using cmb_bao_scales for both the standard lattice QCD EoS and the modified EoS with sterile neutrino-induced \u0394e(T)",
+        "Compare the predicted r_s* with the Planck 2018 measurement (get_measurement for r_s* or \u03b8_*) and quantify the deviation in sigma using gaussian_tension",
+        "Combine the CMB-derived N_eff tension (from h-r1-004) with the BBN constraints (from bbn__scan_bbn_parameter or bbn__scan_bbn_grid) to assess whether the temperature-dependent sterile neutrino \u0394N_eff induces \u22653\u03c3 tension in the lattice QCD trace anomaly at T ~ 170 MeV",
+        "Validate the temperature range where the trace anomaly shift is significant by comparing lattice__compute_qcd_eos and lattice__compute_hrg_thermodynamics outputs for e(T) and p(T)"
+      ],
+      "kill_criterion": "The hypothesis is falsified if the deviation in the CMB sound horizon at decoupling due to sterile neutrino-induced \u0394e(T) does not exceed the Planck 2\u03c3 uncertainty, or if the tension between the modified QCD EoS and BBN constraints remains <3\u03c3.",
+      "tools": [
+        "lattice__describe_qcd_thermodynamics",
+        "sbbn__predict_sterile_nu",
+        "lattice__compute_qcd_eos",
+        "cmb_bao_scales",
+        "get_measurement",
+        "gaussian_tension",
+        "bbn__scan_bbn_grid",
+        "lattice__compute_hrg_thermodynamics",
+        "bbn__plot_bbn_grid"
+      ],
+      "expected": "A sterile neutrino contribution to dark radiation that is temperature-dependent should perturb the QCD EoS energy density, but the effect on the CMB sound horizon may be modest given Planck\u2019s precision. The tension with the trace anomaly at T ~ 170 MeV might lie in the 1\u20133\u03c3 range depending on the mixing parameters and the robustness of the lattice QCD data.",
+      "novelty": "Most studies of sterile neutrino dark radiation assume a constant \u0394N_eff, but the active-sterile mixing angle may induce temperature-dependent production, altering the QCD EoS\u2019s imprint on observables. This hypothesis examines that dependence and its propagation to the CMB sound horizon, a combination not explicitly quantified in existing literature.",
+      "move": "combine",
+      "builds_on": [
+        "f-s0-00002",
+        "f-s0-00003",
+        "h-r1-004"
+      ],
+      "proposer": "prop-r2-002",
+      "lens": "Use lattice QCD equation of state to compute the temperature-dependent energy density shift from sterile-neutrino-induced dark radiation, then check for measurable deviations in the CMB sound horizon at decoupling and quantify the tension with BBN constraints.",
+      "round": 2,
+      "hid": "h-r2-005",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1702.08430",
+            "title": "keV sterile neutrino Dark Matter",
+            "relation": "Reviews sterile neutrino production mechanisms and their impact on dark radiation (\u0394N_eff), but assumes a constant contribution rather than a temperature\u2011dependent \u0394N_eff(T) and does not connect to QCD trace anomaly or CMB sound\u2011horizon tension."
+          }
+        ],
+        "novel_angle": "Quantitative assessment of how a temperature\u2011dependent sterile\u2011neutrino contribution to \u0394N_eff modifies the QCD equation\u2011of\u2011state around the crossover (T\u2248170\u202fMeV) and propagates to a predicted \u22653\u03c3 discrepancy between the CMB\u2011inferred sound horizon and lattice QCD trace\u2011anomaly calculations.",
+        "note": "",
+        "scout": "scout-h-r2-005"
+      }
+    },
+    {
+      "title": "Extended Sterile Neutrino Parameter Space Degeneracy with QCD Thermodynamics and CMB-BBN N_eff Constraints Beyond 10 keV",
+      "statement": "The degeneracy between sterile neutrino parameters and non-standard QCD thermodynamics, which relaxes X-ray decay constraints in the 1-10 keV mass range, may persist or evolve for sterile neutrino masses above 10 keV, potentially opening new regions of parameter space where X-ray line constraints are relaxed without conflicting with BBN or CMB-derived N_eff.",
+      "test_plan": [
+        "step 1: Use `bbn__describe_bbn_inputs` to confirm the validity range of the BBN tools for sterile neutrino masses above 10 keV.",
+        "step 2: Use `lattice__describe_qcd_thermodynamics` to verify the temperature coverage and precision of the QCD EoS tools, ensuring relevance to sterile neutrino production for higher masses.",
+        "step 3: Use `sbbn__predict_sterile_nu_grid` to scan sterile neutrino parameters in the mass range 10 keV < m_s < 1 MeV and mixing angles 10\u207b\u2076 < sin\u00b22\u03b8 < 10\u207b\u00b2, predicting \u0394N_eff and relic density for each point.",
+        "step 4: Use `bbn__compute_bbn_abundances` to compute Y_p and D/H for the same grid points, assessing consistency with observational BBN constraints.",
+        "step 5: Use `sbbn__plot_sterile_nu_exclusion` to overlay X-ray line constraints (NuSTAR/XMM) and identify regions where non-standard QCD relaxes them above 10 keV.",
+        "step 6: Use `gaussian_tension` to quantify the tension between BBN-derived N_eff and CMB N_eff (Planck) in the identified regions, accounting for uncertainties in both sectors.",
+        "step 7: Use `bbn__fit_bbn_baryon_density` to determine the preferred \u03c9_b h\u00b2 for the best-fit sterile neutrino points, comparing with Planck CMB constraints."
+      ],
+      "kill_criterion": "The hypothesis is falsified if no sterile neutrino points above 10 keV exhibit a relaxation of X-ray constraints beyond the already tested 5% while maintaining \u0394N_eff values consistent with BBN and CMB measurements at the 95% confidence level.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "lattice__describe_qcd_thermodynamics",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "sbbn__plot_sterile_nu_exclusion",
+        "gaussian_tension",
+        "bbn__fit_bbn_baryon_density"
+      ],
+      "expected": "It is expected that for sterile neutrino masses above 10 keV, the production mechanism's sensitivity to \u0394N_eff will remain negligible relative to BBN, and X-ray constraints may not benefit significantly from QCD-driven relaxation due to increased phase space suppression in sterile neutrino production or tighter observational limits at higher decay energies.",
+      "novelty": "Previous literature has focused on the 1-10 keV mass range for sterile neutrinos and QCD-driven relaxation of constraints. This hypothesis explores whether the relaxation effect extends to higher masses, where observational constraints and production mechanisms differ.",
+      "move": "generalise",
+      "builds_on": [
+        "f-s0-00001"
+      ],
+      "proposer": "prop-r2-003",
+      "lens": "Compare the best-fit sterile neutrino parameters from short-baseline anomalies with BBN helium-4 and deuterium consistency regions, assessing whether sterile neutrino X-ray decay line constraints are relaxed by early-universe non-standard QCD thermodynamics.",
+      "round": 2,
+      "hid": "h-r2-006",
+      "prior_art": {
+        "status": "open",
+        "closest": [
+          {
+            "ref": "arXiv:1702.08430",
+            "title": "keV sterile neutrino Dark Matter",
+            "relation": "Reviews sterile neutrino constraints and production mechanisms in the keV mass range, including discussion of QCD-related effects, but does not address masses above 10 keV."
+          },
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Analyzes CMB and BBN N_eff constraints on sterile neutrinos, without exploring QCD thermodynamics or masses >10 keV."
+          }
+        ],
+        "novel_angle": "Whether the QCD\u2011driven relaxation of X\u2011ray decay limits identified for 1\u201310\u202fkeV sterile neutrinos extends to higher masses (>10\u202fkeV), preserving compatibility with BBN and CMB N_eff constraints.",
+        "note": "",
+        "scout": "scout-h-r2-006"
+      }
+    },
+    {
+      "title": "Sub-MeV Sterile Neutrinos with Non-Standard QCD Thermodynamics Generate 2-Sigma Resolvable Degeneracy in CMB Damping Scale and BBN Helium-4 Abundance",
+      "statement": "If the QCD equation of state deviates from lattice QCD predictions at temperatures relevant to sterile neutrino production (T < 10 MeV), there exists a sterile-neutrino parameter space (m_s < 1 MeV, sin\u00b22\u03b8) where the BBN helium-4 abundance remains consistent with observations at the 2\u03c3 level, but the CMB damping scale requires a non-zero Delta N_eff to address the H0 tension. This would exploit the degeneracy between sterile neutrino-driven dark radiation and QCD thermodynamics in both BBN and CMB sectors.",
+      "test_plan": [
+        "Use lattice__describe_qcd_thermodynamics to confirm the temperature range where non-standard QCD effects may persist (T < 10 MeV).",
+        "Use lattice__compute_hrg_thermodynamics to compute the HRG model thermodynamics down to T = 1 MeV, extending beyond the default range.",
+        "Modify the HRG CSV to introduce small deviations (\u226410%) in (e-3p)/T^4 at T < 10 MeV, parameterized as a function of temperature to test sensitivity.",
+        "Use sbbn__describe_sterile_nu_tools to validate the sterile neutrino production mechanism for m_s < 1 MeV.",
+        "Run sbbn__predict_sterile_nu_grid for a grid of sterile neutrino parameters (m_s = 0.1\u20131 MeV, sin\u00b22\u03b8 = 10\u207b\u2075\u201310\u207b\u00b2) to predict Delta N_eff at BBN and matter power spectrum suppression.",
+        "For each sterile neutrino parameter, use bbn__compute_bbn_abundances with the modified QCD EoS to predict Y_p and D/H abundances.",
+        "Use gaussian_tension to quantify the 2\u03c3 allowed region for Y_p from BBN observations, excluding points inconsistent with D/H.",
+        "Use cmb_bao_scales to compute the CMB damping scale theta_D and acoustic scale theta_* for each sterile neutrino Delta N_eff, fixing other parameters to Planck LCDM values.",
+        "Use solve_h0_fixed_theta to determine the corresponding H0 values that maintain consistency with the CMB acoustic scale, assessing the resolution of the H0 tension.",
+        "Identify overlapping regions where BBN Y_p and D/H are within 2\u03c3 of observations, and the CMB damping scale requires Delta N_eff to resolve H0 tension within 2\u03c3."
+      ],
+      "kill_criterion": "No sterile neutrino parameters (m_s < 1 MeV, sin\u00b22\u03b8) satisfy BBN 2\u03c3 consistency with both Y_p and D/H while generating a non-zero Delta N_eff resolvable by CMB damping scale constraints, or the required QCD EoS deviation is ruled out by independent low-temperature QCD probes.",
+      "tools": [
+        "lattice__describe_qcd_thermodynamics",
+        "lattice__compute_hrg_thermodynamics",
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__compute_bbn_abundances",
+        "gaussian_tension",
+        "cmb_bao_scales",
+        "solve_h0_fixed_theta"
+      ],
+      "expected": "The overlap region is likely to be small or nonexistent, as sub-MeV sterile neutrinos with significant mixing tend to produce Delta N_eff values that exceed both BBN and CMB constraints. However, non-standard QCD thermodynamics at lower temperatures may introduce partial degeneracy, shifting baryon density or altering neutrino freeze-out, potentially opening a narrow window.",
+      "novelty": "Most literature focuses on QCD deviations near the MeV scale for their impact on neutrino freeze-out or the 170 MeV range for baryon susceptibilities. Systematic exploration of non-standard QCD effects at T < 10 MeV in conjunction with sub-MeV sterile neutrino parameters and CMB damping scale is lacking, particularly for sterile neutrinos with sin\u00b22\u03b8 < 0.1.",
+      "move": "generalise",
+      "builds_on": [
+        "h-r1-004",
+        "f-s0-00002",
+        "f-s0-00003"
+      ],
+      "proposer": "prop-r2-001",
+      "lens": "Map the sterile-neutrino parameter space where the BBN helium-4 prediction remains consistent with measurement at 2 sigma, but the CMB damping scale theta_D requires a non-zero Delta N_eff to resolve the H0 tension, identifying overlapping regions.",
+      "round": 2,
+      "hid": "h-r2-007",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1411.2690",
+            "title": "Cosmological Implications of Light Sterile Neutrinos produced after the QCD Phase Transition",
+            "relation": "examines sub\u2011MeV sterile neutrinos produced after the QCD transition with finite\u2011temperature QCD corrections, computes effects on He\u20114 and \u0394N_eff, but does not establish the specific 2\u2011\u03c3 CMB damping\u2011scale degeneracy tied to the H\u2080 tension"
+          }
+        ],
+        "novel_angle": "Systematic exploration of how non\u2011standard QCD thermodynamics below 10\u202fMeV, together with sub\u2011MeV sterile neutrinos (sin\u00b22\u03b8\u202f<\u202f0.1), can create a resolvable 2\u2011\u03c3 degeneracy between \u0394N_eff needed for the CMB damping scale and BBN He\u20114 consistency, specifically to address the H\u2080 tension",
+        "note": "",
+        "scout": "scout-h-r2-007"
+      }
+    }
+  ],
+  "dropped_as_established": []
+}

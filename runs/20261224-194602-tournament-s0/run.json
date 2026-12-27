@@ -1,0 +1,40 @@
+{
+ "id": "20261224-194602-tournament-s0",
+ "date": "2026-12-24 19:46",
+ "strategy": "tournament",
+ "title": "Light relics and dark radiation: two-round tournament (run A)",
+ "note": "Trial 5, run A: verified nothing; reviewers died on rate limits.",
+ "task": "Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Prefer tests that combine at least two independent sectors (nuclear/BBN, CMB background, neutrino mixing, QCD equation of state) and that quantify a degeneracy or a tension in sigma.",
+ "size": "189 agents, 2 round(s)",
+ "models": [
+  "mistralai/Mistral-Large-3-675B-Instruct-2512",
+  "openai/gpt-oss-120b"
+ ],
+ "servers": [
+  "bbn",
+  "sbbn",
+  "lattice",
+  "cmb"
+ ],
+ "minutes": 42.1,
+ "tokens": 6408728,
+ "tool_calls": 248,
+ "tool_errors": 44,
+ "findings": 22,
+ "status": {
+  "contested": 4,
+  "unverified": 15,
+  "refuted": 2,
+  "posted": 1
+ },
+ "build_on_rate": 0.091,
+ "planted": {
+  "planted": 6,
+  "caught": 1,
+  "accepted": 0
+ },
+ "herding": [],
+ "outcome": "22 findings, 0 verified, 2 refuted",
+ "has_report": true,
+ "is_crowd": false
+}

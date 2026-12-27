@@ -1,0 +1,74 @@
+{
+  "citation_problems": [
+    {
+      "quote": "- Sterile neutrinos with masses in the 0.1\u20131 MeV range and mixing angles $\\sin^2 2\\theta \\geq 10^{-4}$ fully thermalize, producing $\\Delta N_{\\mathrm{eff}} \\approx 1$ [f-s0-00003].",
+      "problem": "overstated",
+      "fix": "f-s0-00003 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- The $\\Delta N_{\\mathrm{eff}} \\approx 1$ scenario yields a BBN chi-square value of $\\chi^2 \\approx 26$, which corresponds to a $\\Delta \\chi^2 \\gg 4$ and is excluded at far more than 95% confidence level [f-s0-00003].",
+      "problem": "overstated",
+      "fix": "f-s0-00003 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- If $\\Delta N_{\\mathrm{eff}} = 0.3$ were allowed, the Hubble constant required to keep the CMB acoustic scale fixed would be $H_0 = 70.9$ km/s/Mpc [f-s0-00004].",
+      "problem": "overstated",
+      "fix": "f-s0-00004 is refuted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- The baseline tension between BBN-inferred $N_{\\mathrm{eff}}$ ($3.04 \\pm 0.23$) and Planck 2018 $N_{\\mathrm{eff}}$ ($2.99 \\pm 0.17$) is $0.19\\sigma$ [f-s0-00006].",
+      "problem": "overstated",
+      "fix": "f-s0-00006 is refuted, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [
+    {
+      "quote": "The swarm established that sterile neutrino models in the explored mass and mixing angle ranges are strongly excluded by BBN, leaving no viable parameter space that could reconcile $H_0$ or other cosmological tensions within the stated sigma thresholds.",
+      "problem": "overstated",
+      "fix": "The swarm established that sterile neutrino models in the explored mass (0.1\u20131 MeV) and mixing angle (sin\u00b22\u03b8 \u2265 10\u207b\u2074) ranges are strongly excluded by BBN, leaving no viable parameter space for these specific scenarios to reconcile cosmological tensions."
+    },
+    {
+      "quote": "The swarm verified the following findings through tool-based calculations:",
+      "problem": "misstated",
+      "fix": "remove"
+    },
+    {
+      "quote": "- Sterile neutrinos with masses in the 0.1\u20131 MeV range and mixing angles $\\sin^2 2\\theta \\geq 10^{-4}$ fully thermalize, producing $\\Delta N_{\\mathrm{eff}} \\approx 1$ [f-s0-00003].",
+      "problem": "bad_statistics",
+      "fix": "Sterile neutrinos with masses in the 0.1\u20131 MeV range and mixing angles sin\u00b22\u03b8 \u2265 10\u207b\u2074 fully thermalize, producing \u0394N_eff \u2248 1, but this finding (f-s0-00003) is contested and not verified."
+    },
+    {
+      "quote": "- The $\\Delta N_{\\mathrm{eff}} \\approx 1$ scenario yields a BBN chi-square value of $\\chi^2 \\approx 26$, which corresponds to a $\\Delta \\chi^2 \\gg 4$ and is excluded at far more than 95% confidence level [f-s0-00003].",
+      "problem": "misstated",
+      "fix": "The \u0394N_eff \u2248 1 scenario from sterile neutrinos yields a BBN chi-square value of \u03c7\u00b2 \u2248 26, which is excluded at far more than 95% confidence level (\u0394\u03c7\u00b2 \u2264 4). However, this finding (f-s0-00003) is contested and not verified."
+    },
+    {
+      "quote": "- If $\\Delta N_{\\mathrm{eff}} = 0.3$ were allowed, the Hubble constant required to keep the CMB acoustic scale fixed would be $H_0 = 70.9$ km/s/Mpc [f-s0-00004].",
+      "problem": "unsupported",
+      "fix": "If \u0394N_eff = 0.3 were allowed, the Hubble constant required to keep the CMB acoustic scale fixed would be H\u2080 = 70.9 km/s/Mpc. However, this finding (f-s0-00004) is refuted and not verified."
+    },
+    {
+      "quote": "- The baseline tension between BBN-inferred $N_{\\mathrm{eff}}$ ($3.04 \\pm 0.23$) and Planck 2018 $N_{\\mathrm{eff}}$ ($2.99 \\pm 0.17$) is $0.19\\sigma$ [f-s0-00006].",
+      "problem": "unsupported",
+      "fix": "The baseline tension between BBN-inferred N_eff (\u22483.04\u00b10.23) and Planck 2018 N_eff (2.99\u00b10.17) is 0.19\u03c3. However, this finding (f-s0-00006) is refuted and not verified."
+    },
+    {
+      "quote": "- **f-s0-00004**: The claim that $\\Delta N_{\\mathrm{eff}} = 0.3$ raises $H_0$ to 70.9 km/s/Mpc and reduces the SH0ES tension to $\\sim 1.9\\sigma$ was refuted.",
+      "problem": "misstated",
+      "fix": "The claim that \u0394N_eff = 0.3 raises H\u2080 to 70.9 km/s/Mpc and reduces the SH0ES tension to ~1.9\u03c3 was refuted by the swarm, as the sterile neutrino scenario required to produce \u0394N_eff = 0.3 is excluded by BBN. However, the finding itself (f-s0-00004) is refuted, not verified, and should not be cited as a result."
+    },
+    {
+      "quote": "The swarm relied on tool-based outputs to resolve these disagreements, with exclusion criteria based on chi-square values and sigma tensions used to falsify hypotheses.",
+      "problem": "overstated",
+      "fix": "The swarm used tool-based outputs and exclusion criteria to assess hypotheses, but no verified findings were established to support conclusions."
+    },
+    {
+      "quote": "The baseline BBN\u2013Planck $N_{\\mathrm{eff}}$ tension was found to be negligible and not meaningfully amplified by the inclusion of sterile neutrino priors.",
+      "problem": "overstated",
+      "fix": "The baseline BBN\u2013Planck N_eff tension is reported as 0.19\u03c3, and the inclusion of sterile neutrino priors does not amplify it beyond the 0.4\u03c3 threshold. However, these findings are not verified."
+    }
+  ],
+  "revised": true,
+  "auditor": "audit-000",
+  "citation_problems_after_revision": []
+}

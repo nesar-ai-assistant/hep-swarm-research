@@ -12,4 +12,6 @@ Browse the runs: https://nesar-ai-assistant.github.io/hep-swarm-research/
 | 2026-12-24 | [Light relics and dark radiation: two-round tournament (run B)](runs/20261224-203032-tournament-s0/) | tournament | 242 agents, 2 round(s) | 33 findings, 3 verified, 12 refuted | 6 of 6 caught, 0 accepted | 12.7 M | [report](runs/20261224-203032-tournament-s0/report.md) · [trace](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261224-203032-tournament-s0/trace.html) |
 | 2026-12-24 | [Light relics and dark radiation: two-round tournament (run A)](runs/20261224-194602-tournament-s0/) | tournament | 189 agents, 2 round(s) | 22 findings, 0 verified, 2 refuted | 1 of 6 caught, 0 accepted | 6.4 M | [report](runs/20261224-194602-tournament-s0/report.md) · [trace](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261224-194602-tournament-s0/trace.html) |
 
+Questions to try next: [questions.md](questions.md).
+
 Each run folder holds its report, the trace viewer (`trace.html`) and the small result files. Raw ledgers and transcripts stay with whoever ran it. This page is written by `hepswarm publish`; do not edit it by hand.

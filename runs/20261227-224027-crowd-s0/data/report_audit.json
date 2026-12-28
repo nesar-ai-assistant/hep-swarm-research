@@ -1,0 +1,54 @@
+{
+  "citation_problems": [
+    {
+      "quote": "| T2 | m-0088 | f-s0-00285, f-s0-00427 | shallow | Cached SN-only $w_0w_a$ grids for Pantheon+, DES-SN5YR and DES-Dovekie use one common coarse grid and are reusable only as SN terms, not as joint BAO+CMB+SN fits [f-s0-00285]. |",
+      "problem": "overstated",
+      "fix": "f-s0-00427 is posted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "| T7 | m-0060 | f-s0-00107, f-s0-00298 | shallow | Confirmed the Pantheon+ $z>0$, calibrator-excluded base sample used for cut tests; the verified count is $1624$ SNe over $z=0.00299$\u2013$2.26137$ [f-s0-00039, f-s0-00051]. |",
+      "problem": "overstated",
+      "fix": "f-s0-00107 is posted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "| T7 | m-0060 | f-s0-00107, f-s0-00298 | shallow | Confirmed the Pantheon+ $z>0$, calibrator-excluded base sample used for cut tests; the verified count is $1624$ SNe over $z=0.00299$\u2013$2.26137$ [f-s0-00039, f-s0-00051]. |",
+      "problem": "overstated",
+      "fix": "f-s0-00298 is posted, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [],
+  "revised": true,
+  "auditor": "audit-000",
+  "citation_problems_after_revision": [
+    {
+      "quote": "- **Posted, not verified:** f-s0-00427, f-s0-00107 and f-s0-00298 were posted but not verified; they are not used as established results in the lines of work above [f-s0-00427 \u2014 posted, not verified; f-s0-00107 \u2014 posted, not verified; f-s0-00298 \u2014 posted, not verified].",
+      "problem": "overstated",
+      "fix": "f-s0-00427 is posted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- **Posted, not verified:** f-s0-00427, f-s0-00107 and f-s0-00298 were posted but not verified; they are not used as established results in the lines of work above [f-s0-00427 \u2014 posted, not verified; f-s0-00107 \u2014 posted, not verified; f-s0-00298 \u2014 posted, not verified].",
+      "problem": "overstated",
+      "fix": "f-s0-00107 is posted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- **Posted, not verified:** f-s0-00427, f-s0-00107 and f-s0-00298 were posted but not verified; they are not used as established results in the lines of work above [f-s0-00427 \u2014 posted, not verified; f-s0-00107 \u2014 posted, not verified; f-s0-00298 \u2014 posted, not verified].",
+      "problem": "overstated",
+      "fix": "f-s0-00298 is posted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- **Posted, not verified:** f-s0-00427, f-s0-00107 and f-s0-00298 were posted but not verified; they are not used as established results in the lines of work above [f-s0-00427 \u2014 posted, not verified; f-s0-00107 \u2014 posted, not verified; f-s0-00298 \u2014 posted, not verified].",
+      "problem": "overstated",
+      "fix": "f-s0-00427 is posted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- **Posted, not verified:** f-s0-00427, f-s0-00107 and f-s0-00298 were posted but not verified; they are not used as established results in the lines of work above [f-s0-00427 \u2014 posted, not verified; f-s0-00107 \u2014 posted, not verified; f-s0-00298 \u2014 posted, not verified].",
+      "problem": "overstated",
+      "fix": "f-s0-00107 is posted, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "- **Posted, not verified:** f-s0-00427, f-s0-00107 and f-s0-00298 were posted but not verified; they are not used as established results in the lines of work above [f-s0-00427 \u2014 posted, not verified; f-s0-00107 \u2014 posted, not verified; f-s0-00298 \u2014 posted, not verified].",
+      "problem": "overstated",
+      "fix": "f-s0-00298 is posted, not verified; move it to the contested section or remove it"
+    }
+  ]
+}

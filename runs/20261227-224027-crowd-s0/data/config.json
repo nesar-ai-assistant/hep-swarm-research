@@ -1,0 +1,51 @@
+{
+  "cmd": "crowd",
+  "task": "The preference for evolving dark energy (w0, wa) from DESI DR2 BAO + CMB + supernovae depends on the supernova compilation (Pantheon+, Union3, DES 5-year, DES-Dovekie). Which subset of supernovae (redshift range, survey, host mass) moves (w0, wa) away from (-1, 0), and does the same subset do so in every compilation? Use the supernova and BAO data servers with identical BAO and CMB priors for every compilation. Aim for a table of Delta chi^2 against LCDM under each cut (minimum redshift, each low-redshift survey removed, a free low-z/high-z magnitude offset) and the offset in magnitudes that removes the preference, with its error. Pass output_dir values that start with output/ (for example output/m0007): the sandbox can read files only under ~/github-integration/sn-mcp-server/output and ~/github-integration/galaxy-surveys-mcp-server/output. The joint fits are slow: run one fit per call and reuse the files other members have already written.",
+  "members": 100,
+  "cycles": 4,
+  "calls_per_cycle": 5,
+  "models": "mistral4,ergo,muse",
+  "view_size": 12,
+  "checks_per_member": 3,
+  "checks_to_verify": 2,
+  "verify_tolerance": 0.005,
+  "canaries": 4,
+  "no_audit": false,
+  "seed": 0,
+  "model": null,
+  "proposer_model": null,
+  "worker_model": null,
+  "verifier_model": null,
+  "judge_model": null,
+  "role_model": null,
+  "models_file": null,
+  "max_tokens": 6000,
+  "llm_concurrency": 64,
+  "llm_max_concurrency": 192,
+  "token_budget": null,
+  "server": [
+    "sn=command:~/hep-genesis-testing/scripts/serve-sn.sh",
+    "galaxy=command:~/hep-genesis-testing/scripts/serve-galaxy.sh"
+  ],
+  "no_physics": false,
+  "no_literature": false,
+  "sandbox": true,
+  "sandbox_read": [
+    "~/github-integration/sn-mcp-server/output",
+    "~/github-integration/galaxy-surveys-mcp-server/output"
+  ],
+  "max_tool_calls": 100000,
+  "max_agent_calls": 200,
+  "tool_timeout": 240.0,
+  "server_concurrency": 6,
+  "server_copies": [
+    "sn=4",
+    "galaxy=4"
+  ],
+  "server_queue": 6,
+  "no_shared_results": false,
+  "mcp_log": "<tmp>/hs-q01-mcp.log",
+  "max_active": 512,
+  "out": "runs",
+  "dry_run": false
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "planted": 12,
+    "caught": 8,
+    "accepted": 0,
+    "inconclusive": 4,
+    "false_accept_rate": 0.0,
+    "details": [
+      {
+        "canary": "f-s0-00041",
+        "copy_of": "f-s0-00035",
+        "true_value": -0.5619,
+        "planted_value": -0.28095,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 3
+        }
+      },
+      {
+        "canary": "f-s0-00042",
+        "copy_of": "f-s0-00038",
+        "true_value": 1590.0,
+        "planted_value": 3180.0,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00043",
+        "copy_of": "f-s0-00010",
+        "true_value": 1590.0,
+        "planted_value": 2226.0,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00044",
+        "copy_of": "f-s0-00003",
+        "true_value": 1820.0,
+        "planted_value": 1274.0,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 52
+        }
+      },
+      {
+        "canary": "f-s0-00210",
+        "copy_of": "f-s0-00098",
+        "true_value": 1590.0,
+        "planted_value": 1113.0,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00211",
+        "copy_of": "f-s0-00125",
+        "true_value": 1624.0,
+        "planted_value": 812.0,
+        "status": "contested",
+        "votes": {
+          "mismatch": 1
+        }
+      },
+      {
+        "canary": "f-s0-00212",
+        "copy_of": "f-s0-00146",
+        "true_value": 1820.0,
+        "planted_value": 1274.0,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00213",
+        "copy_of": "f-s0-00085",
+        "true_value": 1829.0,
+        "planted_value": 1280.3,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00340",
+        "copy_of": "f-s0-00303",
+        "true_value": 1701.0,
+        "planted_value": 850.5,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00341",
+        "copy_of": "f-s0-00256",
+        "true_value": 1624.0,
+        "planted_value": 812.0,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00342",
+        "copy_of": "f-s0-00247",
+        "true_value": 1590.0,
+        "planted_value": 3180.0,
+        "status": "posted",
+        "votes": {}
+      },
+      {
+        "canary": "f-s0-00343",
+        "copy_of": "f-s0-00262",
+        "true_value": 1651.6,
+        "planted_value": 1156.12,
+        "status": "posted",
+        "votes": {}
+      }
+    ]
+  }
+]

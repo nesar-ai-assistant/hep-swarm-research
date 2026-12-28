@@ -1,0 +1,23 @@
+{
+  "citation_problems": [
+    {
+      "quote": "* o-s0-00075 on [f-s0-00114]: notes that `des_dovekie` also exposes a per-SN Hubble diagram ($1820$ rows) so $3$ compilations have per-object HD data, not $2$ if catalog is read strictly \u2014 open.",
+      "problem": "overstated",
+      "fix": "f-s0-00114 is withdrawn, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00076 on [f-s0-00245]: `getsize` succeeds but `open` raises `PermissionError`, so readability of BAO CSV content is not verified \u2014 open.",
+      "problem": "overstated",
+      "fix": "f-s0-00245 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "* o-s0-00077 on [f-s0-00226]: direct sandbox open of a freshly written Pantheon+ CSV failed with `PermissionError`, supporting isolation \u2014 open.",
+      "problem": "overstated",
+      "fix": "f-s0-00226 is contested, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [],
+  "revised": true,
+  "auditor": "audit-000",
+  "citation_problems_after_revision": []
+}

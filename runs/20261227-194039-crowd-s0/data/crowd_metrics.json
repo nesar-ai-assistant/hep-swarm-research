@@ -1,0 +1,113 @@
+[
+  {
+    "cycle": 1,
+    "members": 100,
+    "members_active": 39,
+    "findings_total": 44,
+    "findings_new": 44,
+    "new_building_on_another_member": 0,
+    "checks": 0,
+    "checks_agree": 0,
+    "checks_differ": 0,
+    "objections": {},
+    "objections_to_planted_claims": 0,
+    "questions": 3,
+    "questions_answered": 0,
+    "status": {
+      "posted": 44
+    },
+    "threads": 0,
+    "largest_thread_findings": 0,
+    "largest_thread_members": 0,
+    "deepest_chain": 0,
+    "findings_in_threads": 0
+  },
+  {
+    "cycle": 2,
+    "members": 100,
+    "members_active": 94,
+    "findings_total": 172,
+    "findings_new": 128,
+    "new_building_on_another_member": 45,
+    "checks": 181,
+    "checks_agree": 78,
+    "checks_differ": 103,
+    "objections": {
+      "open": 1
+    },
+    "objections_to_planted_claims": 65,
+    "questions": 8,
+    "questions_answered": 2,
+    "status": {
+      "verified": 17,
+      "posted": 152,
+      "contested": 3
+    },
+    "threads": 5,
+    "largest_thread_findings": 83,
+    "largest_thread_members": 55,
+    "deepest_chain": 2,
+    "findings_in_threads": 92
+  },
+  {
+    "cycle": 3,
+    "members": 100,
+    "members_active": 89,
+    "findings_total": 287,
+    "findings_new": 115,
+    "new_building_on_another_member": 50,
+    "checks": 139,
+    "checks_agree": 127,
+    "checks_differ": 12,
+    "objections": {
+      "conceded": 1,
+      "open": 2
+    },
+    "objections_to_planted_claims": 70,
+    "questions": 15,
+    "questions_answered": 5,
+    "status": {
+      "verified": 50,
+      "posted": 229,
+      "refuted": 2,
+      "contested": 5,
+      "withdrawn": 1
+    },
+    "threads": 10,
+    "largest_thread_findings": 158,
+    "largest_thread_members": 73,
+    "deepest_chain": 3,
+    "findings_in_threads": 185
+  },
+  {
+    "cycle": 4,
+    "members": 100,
+    "members_active": 92,
+    "findings_total": 429,
+    "findings_new": 142,
+    "new_building_on_another_member": 77,
+    "checks": 133,
+    "checks_agree": 123,
+    "checks_differ": 10,
+    "objections": {
+      "conceded": 2,
+      "replied": 1,
+      "open": 3
+    },
+    "objections_to_planted_claims": 73,
+    "questions": 32,
+    "questions_answered": 15,
+    "status": {
+      "verified": 99,
+      "posted": 318,
+      "refuted": 2,
+      "withdrawn": 2,
+      "contested": 8
+    },
+    "threads": 9,
+    "largest_thread_findings": 291,
+    "largest_thread_members": 85,
+    "deepest_chain": 5,
+    "findings_in_threads": 320
+  }
+]

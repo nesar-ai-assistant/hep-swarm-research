@@ -260,7 +260,10 @@ function crowdModel() {
     }
     if (f.canary) continue;
     const parents = [...new Set((f.builds_on || []).map(p => (D.findings[p] || {}).agent).filter(a => a && a !== f.agent))];
-    if (parents.length) parents.forEach((author, i) => i ? edges.push({kind: "build", from: f.agent, to: author, cycle: f.cycle}) : edge("build", f.agent, author, f.cycle));
+    if (parents.length) parents.forEach((author, i) => {   // the parent's author may be no member: a planted claim has none
+      if (!i) edge("build", f.agent, author, f.cycle);
+      else if (info[author]) edges.push({kind: "build", from: f.agent, to: author, cycle: f.cycle});
+    });
     else did(f.agent, f.cycle, "own");
   }
   for (const o of Object.values(D.objections || {})) edge("objection", o.by, (D.findings[o.finding] || {}).agent, o.cycle || cycleAt(o.ts));
@@ -273,7 +276,7 @@ function crowdModel() {
     const t = totals[f.agent]; if (!t || f.canary) continue;
     t.findings += 1; t.verified += f.status === "verified"; t.failed += ["refuted", "contested", "withdrawn"].includes(f.status);
   }
-  edges.filter(e => e.kind === "build").forEach(e => totals[e.to].followers.add(e.from));
+  edges.filter(e => e.kind === "build" && totals[e.to]).forEach(e => totals[e.to].followers.add(e.from));
   return crowdModel.cache = {cycles, angles, info, members, activity, edges, totals};
 }
 

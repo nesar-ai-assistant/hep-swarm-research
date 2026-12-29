@@ -43,5 +43,6 @@
  ],
  "outcome": "173 findings, 48 verified, 0 refuted",
  "has_report": true,
- "is_crowd": true
+ "is_crowd": true,
+ "redacted_calls": []
 }

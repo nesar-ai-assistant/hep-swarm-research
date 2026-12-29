@@ -2,6 +2,8 @@
 
 Trial 7: a 120-member crowd on a laptop, with planted false claims.
 
+*Title and note above were written by the person who published the run, not by the swarm.*
+
 > Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Quantify degeneracies and tensions in sigma.
 
 | | |
@@ -25,7 +27,7 @@ Trial 7: a 120-member crowd on a laptop, with planted false claims.
 
 ## Look at the run
 
-- [Report](report.md)
+- [Report](report.md): what the swarm did and how far it got
 - [Crowd dynamics](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261226-200125-crowd-s0/trace.html#dynamics): who built on, checked and objected to whom, per cycle
 - [Trace viewer](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261226-200125-crowd-s0/trace.html): findings, reviews and every agent's conversation
 - [Result files](data/)

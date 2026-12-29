@@ -1,0 +1,207 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{Are eROSITA, Planck, SPT, ACT and DES cluster abundances consistent at a common mass scale?}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We ask whether eROSITA, Planck, SPT, ACT and DES cluster abundances are consistent at a fixed Planck 2018 background and common $M_{500c}$. We use harmonised mass- and redshift-complete samples of eRASS1 primary (10441 clusters) and cosmology (5012), PSZ2 (1093), SPT-SZ (516), SPT-ECS (448), ACT DR6 (10040) and DES Y6 WaZP (33304), cross-matched within $2$--$3$ arcmin to measure median $M_{500}$ ratios and compared counts per deg$^2$ at $M_{500c}>5\times10^{14}\,M_{\odot}$, with preliminary Poisson $\sigma_8$ profiles from a Tinker mass function with no selection, scatter or Eddington correction. PSZ2 masses are low by $0.756\pm0.009$\src{f-s0-00024} relative to eRASS1 and $0.827\pm0.026$\src{f-s0-00307} relative to SPT-SZ, requiring bias $1.21$\src{f-s0-00257} to reach the weak-lensing scale, with mass dependence $-0.39\pm0.08$\src{f-s0-00258}; eRASS1 agrees with SPT-SZ at $0.947\pm0.014$\src{f-s0-00310} and $0.974\pm0.019$\src{f-s0-00280}, ACT at $0.979\pm0.012$\src{f-s0-00238}. At $>5\times10^{14}\,M_{\odot}$ surface densities agree for ACT $0.0538$\src{f-s0-00227}, eRASS1 $0.0531$\src{f-s0-00227}, SPT-SZ $0.0512$\src{f-s0-00227} deg$^{-2}$ while PSZ2 is $0.0142$\src{f-s0-00227} deg$^{-2}$. Preliminary $\sigma_8$ on native scales are $0.763\pm0.003$\src{f-s0-00224} for eRASS1, $0.7635\pm0.0057$\src{f-s0-00297} for SPT-SZ and $0.722\pm0.004$\src{f-s0-00393} for PSZ2, statistical only. We do not incorporate full selection functions, scatter or DES richness calibration, so these are not cosmological $S_8$ constraints.
+\end{abstract}
+\section{Introduction}
+Recent cluster cosmology results have drawn apparently different conclusions about the amplitude of structure. The SRG/eROSITA all-sky survey cluster abundance analysis finds a high $S_{8}$ consistent with the Planck CMB \cite{Ghirardini:2024yni,Planck:2018vyg}, while the Planck SZ cluster counts have historically preferred a lower amplitude \cite{Planck:2015koh}, with SPT and ACT results lying between \cite{SPT:2018njh,SPT:2019hnt}. This raises the question whether the offset reflects cosmology or differences in mass calibration and selection.
+
+A direct test requires comparing cluster abundances at a fixed background cosmology and a common $M_{500c}$ definition, so that cosmological parameters are held constant and remaining differences can be isolated to survey selection and mass scale. Such a comparison must account for how each survey defines mass, its redshift and mass coverage, and its effective area, before interpreting any difference in counts as cosmological.
+
+In this paper we use harmonised catalogues for eRASS1 primary and eRASS1 cosmology \cite{Ghirardini:2024yni}, Planck PSZ2 \cite{Planck:2015koh}, SPT-SZ \cite{SPT:2018njh}, SPT-ECS \cite{SPT:2019hnt}, ACT DR6 and DES Y6 WaZP, all placed on a common $M_{500c}$ definition. We cross-match catalogues to measure median mass ratios and their scatter as a function of redshift and mass, and we compare counts per area at common nominal thresholds to remove area differences. Predicted counts at a common Planck background are evaluated with the halo mass function \cite{Tinker:2008ff} and transfer function \cite{Eisenstein:1997ik} and profiled over $\sigma_{8}$ for each selection, as illustrated in Fig.~\ref{fig:mz_samples}, Fig.~\ref{fig:mass_ratios}, Fig.~\ref{fig:abundance_density} and Fig.~\ref{fig:sigma8_profiles}.
+
+We outline the samples and cross-match and counts methodology, present the mass-ratio and abundance results including preliminary $\sigma_{8}$ profiles, and discuss the implied relative mass bias and remaining systematics. Full incorporation of the PSZ2, ACT and eRASS1 selection functions, log-normal mass scatter and its covariance with selection, Eddington bias, photometric redshift uncertainties and a richness--$M_{500c}$ calibration for the optical sample is not established in this analysis. In particular, a fit without the selection function and without scatter or Eddington correction is not a cosmological constraint, and offsets in preliminary profiles reflect a combination of calibration and incompleteness rather than a tested discrepancy in $S_{8}$.
+\section{Data}
+We harmonise all catalogues to a common mass definition of $M_{500c}$ in units of $10^{14}\,M_{\odot}$\src{f-s0-00107}. In these units the NFW $M_{500c}$-to-$M_{500c}$ conversion factor is $1.00$\src{f-s0-00107}, so apparent inter-catalogue offsets are mass-calibration differences and not overdensity-convention conversions\src{f-s0-00190}. SPT-SZ masses are reported as $10^{14}\,M_{\odot}/h_{70}$, equal to $10^{14}\,M_{\odot}$ at $h=0.7$, while PSZ2, ACT DR6, eRASS1 and SPT-ECS are reported as $10^{14}\,M_{\odot}$\src{f-s0-00107}. No $500c$ versus $500m$ versus $200c$ conversion is required for inter-catalogue comparison.
+
+We use the eRASS1 primary X-ray catalogue \cite{Ghirardini:2024yni} requiring both redshift and $M_{500}$. This yields $10441$ of $12247$ clusters over $13116$ deg$^{2}$\src{f-s0-00006}, spanning $0.003<z<1.32$ with median $z=0.297$ and median $M_{500}=1.95\times10^{14}\,M_{\odot}$\src{f-s0-00006}. The full mass and redshift distribution spans $M_{500}=0.05$--$16.2\times10^{14}\,M_{\odot}$\src{f-s0-00009}, and this mass- and redshift-complete sample is the eRASS1 side of all cross-matches and counts shown in Fig.~\ref{fig:mz_samples}.
+
+The eRASS1 cosmology subsample \cite{Ghirardini:2024yni} with the same calibration and restricted to $0.10<z<0.80$ contains $5012$ clusters over $12791$ deg$^{2}$\src{f-s0-00010}. It spans $z=0.10$--$0.80$ with median $z=0.288$, median $M_{500c}=2.43\times10^{14}\,M_{\odot}$ and $M_{500c}=0.08$--$16.2\times10^{14}\,M_{\odot}$\src{f-s0-00147}, and is used for abundance comparison at fixed calibration.
+
+The Planck PSZ2 catalogue \cite{Planck:2015koh} after requiring redshift and mass retains $1093$ of $1653$ clusters over $34487$ deg$^{2}$\src{f-s0-00249}, spanning $0.011<z<0.97$ with median $z=0.224$ and median $M_{500c}=4.73\times10^{14}\,M_{\odot}$\src{f-s0-00249}. The mass-complete sample covers $M_{500c}=0.79$--$16.1\times10^{14}\,M_{\odot}$\src{f-s0-00124} with $z=0.011$--$0.97$ and median $z=0.224$\src{f-s0-00124}.
+
+The SPT-SZ catalogue \cite{SPT:2018njh} with $\xi>4.5$ retains $516$ of $677$ candidates over $2500$ deg$^{2}$\src{f-s0-00005}, spanning $z=0.055$--$1.70$ with median $z=0.55$ and median $M_{500c}=4.07\times10^{14}\,M_{\odot}$\src{f-s0-00005}. The complete mass and redshift range is $M_{500c}=2.47$--$15.7\times10^{14}\,M_{\odot}$ and $z=0.055$--$1.70$\src{f-s0-00256}, and this weak-lensing-anchored scale is the reference for all comparisons.
+
+The SPT-ECS extension \cite{SPT:2019hnt} retains $448$ of $470$ candidates over $2770$ deg$^{2}$\src{f-s0-00128}, with $z=0.045$--$1.39$ and median $z=0.49$, $M_{500c}=2.88$--$14.5\times10^{14}\,M_{\odot}$ and median $M_{500c}=4.41\times10^{14}\,M_{\odot}$\src{f-s0-00128}. It is shallower in redshift but higher in median mass than SPT-SZ.
+
+The ACT DR6 sample retains $10040$ clusters with redshift and $M_{500c}$ over $16293$ deg$^{2}$\src{f-s0-00129}, with $M_{500c}=1.31$--$22.9\times10^{14}\,M_{\odot}$ and median $M_{500c}=2.80\times10^{14}\,M_{\odot}$\src{f-s0-00129}. It spans $z=0.028$--$2.0$ with median $z=0.58$ and median $M_{500c}=2.80\times10^{14}\,M_{\odot}$\src{f-s0-00182}, bridging low- and high-mass selections\src{f-s0-00129}.
+
+The DES Y6 WaZP optical catalogue with {\tt IN\_COSMO} and $N_{\rm gals}\ge25$ contains $33304$ clusters from $416947$ total with $N_{\rm gals}\ge5$ over an effective $4544.7$ deg$^{2}$\src{f-s0-00123}. It spans $z=0.057$--$0.94$ with median $z=0.55$ and richness $25.0$--$308.8$ with median $34.9$\src{f-s0-00123}. No $M_{500}$ is provided, so its use in abundance tests requires a richness--$M_{500}$ calibration via cross-match to SZ and X-ray.
+
+For count predictions we adopt a common Planck 2018 background \cite{Planck:2018vyg} with $H_{0}=67.36$ km s$^{-1}$ Mpc$^{-1}$, $\Omega_{b}h^{2}=0.02237$ and $\Omega_{c}h^{2}=0.12$\src{f-s0-00030}, and vary $\sigma_{8}$ in the profiles. Samples are defined here as mass- and redshift-complete in the sense of availability of both quantities; we do not establish survey detection completeness, purity or selection-function corrections in this section, we do not infer $M_{500}$ for DES Y6, and we do not apply additional mass-bias corrections. A preliminary fit that does not include the selection function, mass scatter or Eddington bias is not a cosmological constraint.
+
+\begin{table}[ht]
+\centering
+\caption{Harmonised mass- and redshift-complete cluster samples used in this work. $M_{500c}$ is in $10^{14}\,M_{\odot}$; SPT-SZ masses are $10^{14}\,M_{\odot}/h_{70}$, equal to $10^{14}\,M_{\odot}$ at $h=0.7$. Values are those quoted in the text; DES richness is $N_{\rm gals}$. See Fig.~\ref{fig:mz_samples} for the distribution in mass and redshift.}
+\label{tab:samples}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcccccc}
+\toprule
+Catalogue & $N$ ($z+M$ / total) & Area [deg$^{2}$] & $z$ range (median) & $M_{500c}$ range (median) [$10^{14}M_{\odot}$] & Selection & Reference \\
+\midrule
+eRASS1 primary & 10441 / 12247 & 13116 & 0.003--1.32 (0.30) & 0.05--16.2 (1.95) & WL-calibrated X-ray & \cite{Ghirardini:2024yni} \\
+eRASS1 cosmology & 5012 & 12791 & 0.10--0.80 (0.29) & 0.08--16.2 (2.43) & WL-calibrated X-ray & \cite{Ghirardini:2024yni} \\
+PSZ2 & 1093 / 1653 & 34487 & 0.011--0.97 (0.22) & 0.79--16.1 (4.73) & SZ, hydro. $Y$--$M$ & \cite{Planck:2015koh} \\
+SPT-SZ & 516 / 677 & 2500 & 0.055--1.70 (0.55) & 2.47--15.7 (4.07) & $\xi>4.5$, WL anchor & \cite{SPT:2018njh} \\
+SPT-ECS & 448 / 470 & 2770 & 0.045--1.39 (0.49) & 2.88--14.5 (4.41) & SPT extension & \cite{SPT:2019hnt} \\
+ACT DR6 & 10040 / 10040 & 16293 & 0.028--2.0 (0.58) & 1.31--22.9 (2.80) & SZ SNR$>$4 & --- \\
+DES Y6 WaZP & 33304 / 416947$^{a}$ & 4544.7 & 0.057--0.94 (0.55) & $^{b}$25--309 (34.9) & $N_{\rm gals}\ge25$, IN\_COSMO & --- \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\\
+{\footnotesize $^{a}$Thresholds $N_{\rm gals}\ge25$ / $N_{\rm gals}\ge5$. $^{b}$Richness $N_{\rm gals}$, no $M_{500}$; requires cross-calibration.}
+\end{table}
+\section{Methods}
+We use harmonised cluster catalogues for eRASS1 primary and eRASS1 cosmology \cite{Ghirardini:2024yni}, Planck PSZ2 \cite{Planck:2015koh}, SPT-SZ \cite{SPT:2018njh}, SPT-ECS \cite{SPT:2019hnt}, ACT DR6 and DES Y6 WaZP, all placed on a common $M_{500c}$ definition in units of $10^{14}\,M_{\odot}$ with $M_{500c}$ to $M_{500c}$ NFW conversion factor $1.00$. Predictions adopt a fixed Planck 2018 background cosmology \cite{Planck:2018vyg} and vary only $\sigma_{8}$.
+
+Positional cross-matches are performed as a one-to-one nearest neighbour within $2$ to $3$ arcmin with an absolute redshift agreement $|\Delta z|/(1+z) < 0.05$ to $0.1$. For each catalogue pair $A$ and $B$ we report the median mass ratio $B/A$, its bootstrap uncertainty on the median, and the log-normal scatter $\sigma_{\ln}$ about the median. We also fit the log-log relation $\ln M_{B}$ versus $\ln M_{A}$ with a bisector slope and examine the median ratio binned in redshift and in mass to test for trends. Survey mass scales are illustrated in Fig.~\ref{fig:mz_samples} and the resulting ratios in Fig.~\ref{fig:mass_ratios}.
+
+Selection information is retained per survey for forward modelling. For Planck PSZ2 the MMF3 cosmology completeness is provided on a $32 \times 30$ grid in $\theta_{500} \times Y_{500}$ at $12$\src{f-s0-00048} signal-to-noise thresholds from $4.5$ to $10.0$ in steps of $0.5$\src{f-s0-00062}\src{f-s0-00254}, of which the $q\ge 6$ completeness is used as reference. For ACT DR6 the SZ selection covers $12590$\src{f-s0-00074}~deg$^{2}$ total area as quoted in the selection products. For DES Y6 WaZP the effective footprint at $N_{\rm side}=4096$ nested is $4544.7$\src{f-s0-00045}~deg$^{2}$\src{f-s0-00213}, falling to $3176.0$\src{f-s0-00045}~deg$^{2}$ at $Z_{\rm MAX}>0.8$ and to $93.0$\src{f-s0-00045}~deg$^{2}$ at $Z_{\rm MAX}>0.9$ due to depth, which is used to renormalise optical counts per deg$^{2}$. Completeness of the other catalogues is taken from their published selection functions where available.
+
+Abundance comparison is performed at a common nominal mass threshold $M_{500c}>3\times10^{14}\,M_{\odot}$ over $0<z<1.6$ and in sub-intervals, using harmonised $M_{500c}$ estimates without 1-b correction for PSZ2. As illustration, for Planck PSZ2 the harmonised mass-complete count in $0<z<1.6$ and $M_{500c}>3\times10^{14}\,M_{\odot}$ is $884$\src{f-s0-00154} clusters over $34487$~deg$^{2}$ compared over the same interval to the other surveys. Counts are examined both as total numbers $N$ and as surface densities $N$~deg$^{-2}$ to remove area differences, as shown in Fig.~\ref{fig:abundance_density}. The DES richness sample enters only via its effective area and richness distribution, requiring a richness to $M_{500c}$ calibration via cross-matches for any mass-threshold count.
+
+Preliminary count predictions are obtained at fixed background with the Tinker et al.\ halo mass function \cite{Tinker:2008ff} convolved with the Eisenstein and Hu no-wiggle transfer function \cite{Eisenstein:1997ik}. The mass function is integrated above the nominal threshold in each redshift bin with no survey selection, no log-normal mass scatter and no Eddington correction applied. The observed count in each bin is compared to the predicted mean $\lambda(\sigma_{8})$ via a Poisson likelihood, and $-2\ln L(\sigma_{8})$ is profiled over $\sigma_{8}$ to obtain a statistical-only best fit, its Poisson error, and the observed-to-predicted ratio. These profiles are shown in Fig.~\ref{fig:sigma8_profiles}. Because selection incompleteness, mass scatter, correlated scatter and Eddington bias are not included in this preliminary scan, the resulting $\sigma_{8}$ values are not cosmological constraints and serve only to quantify relative calibration and completeness offsets at a common mass definition.
+
+As an internal control we assess the SPT-SZ versus SPT-ECS overlap and the SPT-SZ versus its weak-lensing anchor.
+
+\begin{table}[ht]
+\centering
+\caption{Survey products used for harmonised abundance comparison. Areas and counts are for the harmonised $M_{500c}$ definition; completeness grids are as provided.}
+\label{tab:surveys}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcc}
+\toprule
+Survey & Selection product & Reference \\
+\midrule
+Planck PSZ2 & $32\times30$ $\theta_{500}\times Y_{500}$ grid at $12$\src{f-s0-00062} thresholds $4.5$--$10.0$ & \cite{Planck:2015koh} \\
+ACT DR6 & $12590$\src{f-s0-00074}~deg$^{2}$ & \\
+DES Y6 WaZP & $4544.7$\src{f-s0-00213}~deg$^{2}$ ($4524.3$\src{f-s0-00213} at $z>0.6$, $3176.0$\src{f-s0-00045} at $z>0.8$, $93.0$\src{f-s0-00045} at $z>0.9$) & \\
+eRASS1 & primary and cosmology mass-complete samples & \cite{Ghirardini:2024yni} \\
+SPT-SZ / SPT-ECS & WL-anchored & \cite{SPT:2018njh}, \cite{SPT:2019hnt} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Limitations not established in this analysis include full incorporation of the PSZ2, ACT and eRASS1 selection functions with mass-dependent completeness, treatment of log-normal mass scatter and its covariance with selection, Eddington bias correction, and photometric redshift uncertainties for the optical sample. Without these, offsets in the preliminary $\sigma_{8}$ profiles reflect a combination of mass-scale differences and missing completeness rather than a tested cosmological discrepancy.
+\section{Results}
+We cross-matched the catalogues at a common nominal $M_{500c}$ threshold without completeness correction using positional nearest neighbours of $2$--$3$ arcmin with $|\Delta z|/(1+z) < 0.05$--$0.1$ and report the median mass ratio $M_{500}(B)/M_{500}(A)$ with bootstrap error on the median and log-normal scatter $\sigma_{\ln}$ \cite{Ghirardini:2024yni,Planck:2015koh,SPT:2018njh,SPT:2019hnt}. The median mass versus median redshift distribution of the samples is shown in Fig.~\ref{fig:mz_samples} and the ensemble of mass ratios in Fig.~\ref{fig:mass_ratios}.
+
+\begin{table}[t]
+\centering
+\caption{Median $M_{500c}$ ratios from one-to-one cross-matches. N is the number of pairs with both masses where available. Scatters are log-normal $\sigma_{\ln}$.}
+\label{tab:ratios}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lccccl}
+\toprule
+Pair $A$--$B$ & Radius & $N$ & Median $B/A$ & $\sigma_{\ln}$ & Note \\
+\midrule
+eRASS1 -- PSZ2 & $5$ arcmin & $469$\src{f-s0-00024} & $0.756 \pm 0.009$\src{f-s0-00024} & $0.23$\src{f-s0-00024} & $1.2$ arcmin median sep.\src{f-s0-00024} \\
+eRASS1 -- PSZ2 & $3$ arcmin & $437$\src{f-s0-00063} & $0.755 \pm 0.009$\src{f-s0-00063} & $0.22$\src{f-s0-00063} &  \\
+eRASS1 cosmo -- PSZ2 & $3$ arcmin & $281$\src{f-s0-00285} & $0.764 \pm 0.014$\src{f-s0-00285} & $0.21$\src{f-s0-00285} & $279$ with masses\src{f-s0-00285} \\
+PSZ2 -- SPT-SZ & $3$ arcmin & $81$\src{f-s0-00257} & $0.827 \pm 0.026$\src{f-s0-00307} & $0.26$\src{f-s0-00257}--$0.28$\src{f-s0-00307} & SPT-SZ/PSZ2 $1.21 \pm 0.04$\src{f-s0-00288} \\
+eRASS1 -- SPT-SZ & $3$ arcmin & $335$\src{f-s0-00310} & $0.947 \pm 0.014$\src{f-s0-00310} & $0.26$\src{f-s0-00310} & $330$ with masses\src{f-s0-00310} \\
+eRASS1 cosmo -- SPT-SZ & $2$ arcmin & $259$\src{f-s0-00280} & $0.974 \pm 0.019$\src{f-s0-00280} & $0.24$\src{f-s0-00280} & $256$ with masses\src{f-s0-00280} \\
+SPT-SZ -- eRASS1 cosmo & $2$ arcmin & $256$\src{f-s0-00320} & $1.03 \pm 0.02$\src{f-s0-00320} & $0.24$\src{f-s0-00320} & reciprocal \\
+SPT-SZ -- ACT DR6 & $2$ arcmin & $405$\src{f-s0-00238} & $0.979 \pm 0.012$\src{f-s0-00238} & $0.16$\src{f-s0-00238} &  \\
+SPT-SZ -- ACT DR6 & $2$ arcmin & $419$\src{f-s0-00278} & $0.968 \pm 0.012$\src{f-s0-00278} & $0.17$\src{f-s0-00278} & alternate anchor \\
+eRASS1 -- ACT DR6 & $2$ arcmin & $1990$\src{f-s0-00230} & $1.01 \pm 0.01$\src{f-s0-00230} & $0.31$\src{f-s0-00230} & $1945$ with masses\src{f-s0-00230} \\
+eRASS1 cosmo -- ACT DR6 & $2$ arcmin & $1441$\src{f-s0-00287} & $0.957 \pm 0.008$\src{f-s0-00287} & $0.28$\src{f-s0-00287} & $1430$ with masses\src{f-s0-00287} \\
+SPT-SZ -- SPT-ECS & $2$ arcmin & $2$\src{f-s0-00223} & $1.09 \pm 0.12$\src{f-s0-00093} & $0.23$\src{f-s0-00093} & $3$ without $z$ cut\src{f-s0-00322} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Positional matching of eRASS1 to Planck PSZ2 yields $469$ pairs within $5$ arcmin and $|\Delta z|/(1+z)<0.05$\src{f-s0-00024} with median $M_{500}({\rm PSZ2})/M_{500}({\rm eRASS1})=0.756 \pm 0.009$\src{f-s0-00024} and scatter $0.23$\src{f-s0-00024}, median separation $1.2$ arcmin\src{f-s0-00024} and $|\Delta z|/(1+z)$ NMAD $0.002$\src{f-s0-00024}. Within $3$ arcmin and $|\Delta z|/(1+z)<0.1$ the eRASS1 cosmology sample gives $281$ matches\src{f-s0-00285} with median $0.764 \pm 0.014$\src{f-s0-00285} and scatter $0.21$\src{f-s0-00285}, and the primary eRASS1 sample gives $437$ matches\src{f-s0-00063} with median $0.755 \pm 0.009$\src{f-s0-00063} and scatter $0.22$\src{f-s0-00063}. PSZ2 masses are thus about $24\%$\src{f-s0-00024} low relative to eRASS1, corresponding to a bias factor $1.31$\src{f-s0-00285} to rescale PSZ2 onto eRASS1. The same trend is seen in Fig.~\ref{fig:mass_ratios}.
+
+For the weak-lensing-anchored comparison, $81$ SPT-SZ--PSZ2 pairs within $3$ arcmin\src{f-s0-00257} give median $M_{500}({\rm PSZ2})/M_{500}({\rm SPT\!-\!SZ})=0.827 \pm 0.026$\src{f-s0-00307} with scatter $0.26$\src{f-s0-00257} to $0.28$\src{f-s0-00307} and mean $0.85$\src{f-s0-00307}. The reciprocal is $1.21 \pm 0.04$\src{f-s0-00288} with scatter $0.28$\src{f-s0-00288}, requiring a mass-bias correction $1/0.827 = 1.21$\src{f-s0-00257} to place PSZ2 on the SPT-SZ weak-lensing $M_{500c}$ scale \cite{SPT:2018njh}. The $|\Delta z|/(1+z)<0.1$ matching shows no significant redshift dependence when split at $z=0.3$, median $0.827$ at $z<0.3$ versus $0.804$ at $z\ge 0.3$\src{f-s0-00258}, OLS slope of $\ln$ ratio versus $z$ $0.34 \pm 0.16$\src{f-s0-00258}. The ratio depends strongly on mass, OLS slope of $\ln$ ratio versus $\ln M_{\rm SPT}$ $-0.39 \pm 0.08$\src{f-s0-00258}, a $5.2\sigma$ decline, with Planck masses increasingly low at high mass.
+
+In contrast, eRASS1 versus SPT-SZ shows agreement at the few percent level. Within $3$ arcmin, $335$ pairs\src{f-s0-00310} with $330$ having masses\src{f-s0-00310} give $M_{500}({\rm eRASS1})/M_{500}({\rm SPT\!-\!SZ})=0.947 \pm 0.014$\src{f-s0-00310} with scatter $0.26$\src{f-s0-00310}. For the cosmology subsample, $259$ positional pairs\src{f-s0-00280} with $256$ having masses\src{f-s0-00280} give $0.974 \pm 0.019$\src{f-s0-00280} with scatter $0.24$\src{f-s0-00280}, and the reciprocal $256$ matches\src{f-s0-00320} give $1.03 \pm 0.02$\src{f-s0-00320} with scatter $0.24$\src{f-s0-00320}.
+
+ACT DR6 versus SPT-SZ gives $405$ matches within $2$ arcmin\src{f-s0-00238} with median $M_{500}({\rm ACT})/M_{500}({\rm SPT\!-\!SZ})=0.979 \pm 0.012$\src{f-s0-00238} and scatter $0.16$\src{f-s0-00238}, and $419$ matches\src{f-s0-00278} give $0.968 \pm 0.012$\src{f-s0-00278} with scatter $0.17$\src{f-s0-00278}, i.e. within $2$--$3\%$ of the SPT-SZ scale. ACT DR6 versus eRASS1 gives $1990$ matches\src{f-s0-00230} with $1945$ having masses\src{f-s0-00230} and median $1.01 \pm 0.01$\src{f-s0-00230} with scatter $0.31$\src{f-s0-00230}, rising from $0.87 \pm 0.02$ at $z<0.2$ with $232$ objects\src{f-s0-00230} to $1.17 \pm 0.03$ at $0.8<z<1.2$ with $106$ objects\src{f-s0-00230} and bisector log-log slope $0.83$\src{f-s0-00230} normalised to $3.17\times10^{14}\,M_{\odot}$ at $M_{500}=3\times10^{14}\,M_{\odot}$\src{f-s0-00230}. For the cosmology sample, $1441$ matches\src{f-s0-00287} with $1430$ having masses\src{f-s0-00287} give $0.957 \pm 0.008$\src{f-s0-00287} with scatter $0.28$\src{f-s0-00287}.
+
+The internal SPT-SZ versus SPT-ECS overlap is negligible: $2$ common clusters within $2$ arcmin and $|\Delta z|/(1+z)<0.1$\src{f-s0-00223}, $0.3\%$ of SPT-SZ\src{f-s0-00223}, with median $M_{500}({\rm ECS})/M_{500}({\rm SZ})=1.09 \pm 0.12$\src{f-s0-00093} and scatter $0.23$\src{f-s0-00093}. Removing the redshift cut increases the match to $3$ pairs\src{f-s0-00322}, $0.44\%$ of SPT-SZ\src{f-s0-00322} and $0.64\%$ of SPT-ECS\src{f-s0-00322}, confirming the tiny overlap is geometric and a pairwise mass anchor is not available.
+
+Harmonised counts at common nominal thresholds without completeness corrections are shown in Fig.~\ref{fig:abundance_density} and Table~\ref{tab:counts}.
+
+\begin{table}[t]
+\centering
+\caption{Harmonised counts at common mass thresholds over $0<z<1.6$. $N_{\rm tot}$ is total detections, $N_{>3}$ and $N_{>5}$ are counts above $M_{500c}>3\times10^{14}\,M_{\odot}$ and $>5\times10^{14}\,M_{\odot}$ in the quoted redshift interval. Area in deg$^{2}$. Surface density $n=N/A$ in deg$^{-2}$.}
+\label{tab:counts}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcccccc}
+\toprule
+Catalogue & Area & $N_{\rm tot}$ & $N_{>3}$ & $n_{>3}$ & $N_{>5}$ & $n_{>5}$ \\
+\midrule
+PSZ2 & $34487$\src{f-s0-00087} & $1653$\src{f-s0-00087} & $884$\src{f-s0-00087} & $0.0256$\src{f-s0-00464} & $489$\src{f-s0-00227} & $0.0142$\src{f-s0-00227} \\
+ACT DR6 & $16293$\src{f-s0-00087} & $10040$\src{f-s0-00087} & $4158$\src{f-s0-00087} & $0.255$\src{f-s0-00464} & $876$\src{f-s0-00227} & $0.0538$\src{f-s0-00227} \\
+SPT-SZ & $2500$\src{f-s0-00087} & $677$\src{f-s0-00087} & $507$\src{f-s0-00087} & $0.203$\src{f-s0-00464} & $128$\src{f-s0-00227} & $0.0512$\src{f-s0-00227} \\
+SPT-ECS & $2770$\src{f-s0-00087} & $470$\src{f-s0-00087} & $446$\src{f-s0-00087} & $0.161$\src{f-s0-00464} & $136$\src{f-s0-00227} & $0.0491$\src{f-s0-00227} \\
+eRASS1 primary & $13116$\src{f-s0-00087} & $12247$\src{f-s0-00087} & $2680$\src{f-s0-00087} & $0.204$\src{f-s0-00464} & --- & --- \\
+eRASS1 cosmo & $12791$\src{f-s0-00087} & $5259$\src{f-s0-00087} & $1897$\src{f-s0-00087} & $0.148$\src{f-s0-00464} & $679$\src{f-s0-00227} & $0.0531$\src{f-s0-00227} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+At $M_{500c}>3\times10^{14}\,M_{\odot}$ and $0<z<1.6$ the observed abundances differ by a factor about $10$\src{f-s0-00464} in raw surface density before mass calibration: PSZ2 $0.0256$\src{f-s0-00464}, eRASS1-cosmo $0.148$\src{f-s0-00464}, SPT-ECS $0.161$\src{f-s0-00464}, SPT-SZ $0.203$\src{f-s0-00464}, eRASS1 $0.204$\src{f-s0-00464} and ACT DR6 $0.255$\src{f-s0-00464} deg$^{-2}$\src{f-s0-00464}. At $M_{500c}>5.0\times10^{14}\,M_{\odot}$ over $0<z<1.6$ the WL-calibrated SZ and X-ray samples converge: ACT DR6 $0.0538$ per deg$^{2}$ from $876/16293$\src{f-s0-00227}, eRASS1-cosmo $0.0531$ per deg$^{2}$ from $679/12791$\src{f-s0-00227}, SPT-SZ $0.0512$ per deg$^{2}$ from $128/2500$\src{f-s0-00227} and SPT-ECS $0.0491$ per deg$^{2}$ from $136/2770$\src{f-s0-00227}, mutually consistent within Poisson errors, while PSZ2 remains $0.0142$ per deg$^{2}$ from $489/34487$\src{f-s0-00227}, a factor about $3.6$ lower.
+
+Preliminary Poisson $-2\ln L$ profiles were evaluated at a fixed Planck background \cite{Planck:2018vyg} with a Tinker halo mass function \cite{Tinker:2008ff} times Eisenstein-Hu no-wiggle power spectrum \cite{Eisenstein:1997ik}, varying $\sigma_{8}$ and without selection, completeness, scatter or Eddington corrections. These are raw-count statements, not cosmological constraints, as shown in Fig.~\ref{fig:sigma8_profiles} and Table~\ref{tab:sigma8}.
+
+\begin{table}[t]
+\centering
+\caption{Preliminary Poisson $\sigma_{8}$ profiles at fixed background with no selection, scatter or Eddington correction. $N_{\rm obs}$ versus $N_{\rm pred}$ at the input $\sigma_{8}$ and statistical-only best fit $\sigma_{8}$.}
+\label{tab:sigma8}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcccccc}
+\toprule
+Sample & Threshold & $z$ range & $N_{\rm pred}$ vs $N_{\rm obs}$ & Obs/pred & $\sigma_{8}$ & Stat. error \\
+\midrule
+SPT-SZ & $>5\times10^{14}$ & $0.25$--$1.4$ & $182.5$ vs $105$\src{f-s0-00297} & $0.575$\src{f-s0-00297} & $0.7635$\src{f-s0-00297} & $0.0057$\src{f-s0-00297} \\
+SPT-SZ & $>5\times10^{14}$ & $0.25$--$1.3$ & $213.0$ vs $104$\src{f-s0-00448} & $0.49$\src{f-s0-00448} & $0.763$\src{f-s0-00448} & $0.0057$\src{f-s0-00448} \\
+SPT-ECS & $>5\times10^{14}$ & $0.1$--$1.3$ & $275.8$ vs $135$\src{f-s0-00475} & $0.49$\src{f-s0-00475} & $0.759$\src{f-s0-00475} & $0.0055$\src{f-s0-00475} \\
+eRASS1 cosmo & $>5\times10^{14}$ & $0.0$--$1.6$ & $1230$ vs $679$\src{f-s0-00224} & $0.55$\src{f-s0-00224} & $0.763$\src{f-s0-00224} & $0.003$\src{f-s0-00224} \\
+eRASS1 cosmo & $>3\times10^{14}$ & $0.10$--$0.80$ & $4012$ vs $1897$\src{f-s0-00291} & $0.47$\src{f-s0-00291} & $0.734$\src{f-s0-00291} & $0.0017$\src{f-s0-00291} \\
+eRASS1 cosmo & $>3\times10^{14}$ & $0.0$--$1.6$ & $5680$ vs $1897$\src{f-s0-00411} & $0.334$\src{f-s0-00411} & $0.70$\src{f-s0-00411} & --- \\
+ACT DR6 & $>5\times10^{14}$ & $0.1$--$1.3$ & $1621$ vs $856$\src{f-s0-00459} & $0.528$\src{f-s0-00459} & $0.768$\src{f-s0-00459} & $0.0021$\src{f-s0-00459} \\
+PSZ2 & $>6\times10^{14}$ & $0.05$--$0.50$ & $685$ vs $201$\src{f-s0-00393} & $0.29$\src{f-s0-00393} & $0.722$\src{f-s0-00393} & $0.0038$\src{f-s0-00393} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+At fixed input $\sigma_{8}=0.811$ the no-selection prediction for eRASS1-cosmo $M_{500c}>5\times10^{14}\,M_{\odot}$ over $0<z<1.6$ is $1230$ versus $679$ observed\src{f-s0-00224}, ratio $0.55$\src{f-s0-00224} with best-fit $\sigma_{8}=0.763 \pm 0.003$\src{f-s0-00224} statistical only. For SPT-SZ $M_{500c}>5\times10^{14}\,M_{\odot}$ over $0.25<z<1.4$ in $2500$ deg$^{2}$\src{f-s0-00297} the prediction is $182.5$ versus $105$ observed\src{f-s0-00297}, ratio $0.575$\src{f-s0-00297} with $\sigma_{8}=0.7635 \pm 0.0057$\src{f-s0-00297}, and over $0.25<z<1.3$ the prediction is $213.0$ versus $104$ observed\src{f-s0-00448} with $\sigma_{8}=0.763 \pm 0.0057$\src{f-s0-00448}. SPT-ECS $M_{500c}>5\times10^{14}\,M_{\odot}$ over $0.1<z<1.3$ in $2770$ deg$^{2}$\src{f-s0-00475} predicts $275.8$ versus $135$ observed\src{f-s0-00475}, ratio $0.49$\src{f-s0-00475} with $\sigma_{8}=0.759 \pm 0.0055$\src{f-s0-00475}. ACT DR6 $M_{500c}>5\times10^{14}\,M_{\odot}$ over $0.1<z<1.3$\src{f-s0-00459} predicts $1621$ versus $856$ observed\src{f-s0-00459}, ratio $0.528$\src{f-s0-00459} with $\sigma_{8}=0.768 \pm 0.0021$\src{f-s0-00459}. PSZ2 $M_{500c}>6\times10^{14}\,M_{\odot}$ over $0.05<z<0.50$ in $34487$ deg$^{2}$\src{f-s0-00393} predicts $685$ versus $201$ observed\src{f-s0-00393}, ratio $0.29$\src{f-s0-00393} with $\sigma_{8}=0.722 \pm 0.0038$\src{f-s0-00393}. eRASS1-cosmo $M_{500c}>3\times10^{14}\,M_{\odot}$ over $0.10<z<0.80$\src{f-s0-00291} predicts $4012$ versus $1897$ observed\src{f-s0-00291}, ratio $0.47$\src{f-s0-00291} with $\sigma_{8}=0.734 \pm 0.0017$\src{f-s0-00291}; over $0<z<1.6$ in $12791$ deg$^{2}$\src{f-s0-00411} the prediction is $5680$ versus $1897$ observed\src{f-s0-00411}, ratio $0.334$\src{f-s0-00411}, where the likelihood scan is monotonically minimized at the lower edge $0.70$\src{f-s0-00411}. All profiles lie well below the input $0.811$ and the quoted errors are statistical only and exclude systematics from selection, completeness, mass scatter and calibration; the small formal errors do not include selection or mass-calibration systematics.
+
+The analysis did not incorporate the Planck PSZ2 MMF3 cosmology completeness grid, the ACT DR6 tile-dependent selection, or the eRASS1 selection function, nor mass scatter and Eddington bias, and did not establish a richness--$M_{500}$ calibration for DES Y6. Without forward modelling of completeness and scatter the $\sigma_{8}$ values are not cosmological constraints and cannot be directly compared to $S_{8}$ from abundance cosmology.
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/mz_samples.pdf}
+\caption{Median mass versus median redshift for harmonised mass-complete samples shows PSZ2 and SPT probes are high mass low and high redshift respectively while eRASS1 cosmology and ACT probe lower median mass. \src{f-s0-00147,f-s0-00249,f-s0-00129,f-s0-00005,f-s0-00128}}\label{fig:mz_samples}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/mass_ratios.pdf}
+\caption{Cross-match median mass ratios with bootstrap errors and log scatter show Planck masses low by about 20 percent while ACT, SPT and eRASS1 agree within a few percent. \src{f-s0-00480,f-s0-00307,f-s0-00238,f-s0-00425,f-s0-00310}}\label{fig:mass_ratios}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/abundance_density.pdf}
+\caption{Counts per area at common mass thresholds show order of magnitude raw spread shrinking to mutual agreement among WL calibrated surveys at high mass with Planck remaining low. \src{f-s0-00087,f-s0-00464,f-s0-00227}}\label{fig:abundance_density}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/sigma8_profiles.pdf}
+\caption{Preliminary sigma8 profiles without selection or scatter show WL calibrated catalogues cluster near 0.76 and Planck near 0.72, all below the Planck CMB value before mass bias correction. \src{f-s0-00393,f-s0-00224,f-s0-00297,f-s0-00459,f-s0-00475}}\label{fig:sigma8_profiles}\end{figure}
+\section{Discussion}
+We find that the inter-catalogue mass scale, not cosmology, dominates the apparent abundance offsets. Cross-matching at $2$--$3$~arcmin with $|dz|/(1+z)<0.1$ shows Planck PSZ2 \cite{Planck:2015koh} hydrostatic $Y$--$M$ masses are low by $\sim 17$--$24\%$ relative to weak-lensing calibrated scales. For $81$ PSZ2--SPT-SZ pairs \cite{SPT:2018njh} the median $M_{500}({\rm PSZ2})/M_{500}({\rm SPT\!-\!SZ})$ is $0.83$\src{f-s0-00257}, requiring a bias correction $1/0.827 = 1.21$\src{f-s0-00257} to place PSZ2 on the SPT-SZ lensing $M_{500c}$ scale, and for $279$ eRASS1 cosmology--PSZ2 pairs \cite{Ghirardini:2024yni} the median $M_{500}({\rm PSZ2})/M_{500}({\rm eRASS1})$ is $0.76$\src{f-s0-00426} with bootstrap error $0.014$\src{f-s0-00426} and log scatter $0.21$\src{f-s0-00426}~dex, as summarized in Fig.~\ref{fig:mass_ratios}. At $M_{500c}>5.0\times10^{14}\,M_{\odot}$ the per-area densities of ACT DR6, eRASS1 cosmology, SPT-SZ and SPT-ECS are mutually consistent within Poisson errors \src{f-s0-00227}.
+
+The offset is mass dependent. The PSZ2 to SPT-SZ log ratio declines with mass as $-0.39\pm0.08$\src{f-s0-00258}, $5.2\sigma$, with PSZ2 increasingly low at high mass, which explains why raw high-mass counts diverge more than low-mass surface densities in Fig.~\ref{fig:abundance_density}. There is no significant redshift-driven deficit: split at $z=0.3$ the median ratio is $0.83$\src{f-s0-00258} at $z<0.3$ versus $0.80$ at $z\ge 0.3$, with a log-ratio versus $z$ slope $0.34\pm0.16$\src{f-s0-00258}, consistent with no trend once the small $z<0.2$ bin is accounted for. The deficit is therefore not high-$z$ incompleteness but a calibration that steepens with true mass.
+
+Per-area densities at a common nominal threshold remove area differences and make this explicit (Fig.~\ref{fig:abundance_density}). At $M_{500c}>3\times10^{14}\,M_{\odot}$ and $0<z<1.6$ the raw surface density spans a factor $\sim10$, from $0.026$\src{f-s0-00464}~deg$^{-2}$ for PSZ2 to $0.25$\src{f-s0-00464}~deg$^{-2}$ for ACT DR6, with eRASS1 cosmology $0.148$\src{f-s0-00464}~deg$^{-2}$ in between. At $M_{500c}>5.0\times10^{14}\,M_{\odot}$ the WL-calibrated SZE and X-ray samples converge to $\sim0.05$~deg$^{-2}$: $0.054$\src{f-s0-00227} for ACT DR6, $0.053$\src{f-s0-00227} for eRASS1 cosmology, $0.051$\src{f-s0-00227} for SPT-SZ and $0.049$\src{f-s0-00227} for SPT-ECS, mutually consistent within Poisson errors, while PSZ2 remains $0.014$\src{f-s0-00227}~deg$^{-2}$, a factor $\sim3.6$ low. This residual reflects different selection/completeness rather than a true abundance deficit at this threshold \src{f-s0-00227}.
+
+Our preliminary $\sigma_{8}$ profiles with a Tinker mass function \cite{Tinker:2008ff} and Eisenstein-Hu power spectrum \cite{Eisenstein:1997ik}, evaluated with no selection function, no log-normal scatter and no Eddington correction, quantify this calibration sensitivity but are not cosmological constraints. On native scales eRASS1 cosmology $M_{500c}>5\times10^{14}\,M_{\odot}$ over $0<z<1.6$ at fixed Planck 2018 background \cite{Planck:2018vyg} prefers $0.763\pm0.003$\src{f-s0-00224} with $679$ observed versus $1230$ predicted and observed-to-predicted $0.55$\src{f-s0-00224}, while PSZ2 $M_{500c}>6\times10^{14}\,M_{\odot}$ over $0.05<z<0.50$ recomputed at $\Omega_{m0}=0.3$, $\Omega_{b0}=0.049$, $h=0.7$, $n_{s}=0.965$ prefers $0.722\pm0.004$\src{f-s0-00393} with $201$ observed versus $685$ predicted at $\sigma_{8}=0.8$ and ratio $0.29$\src{f-s0-00393}, well below the input $0.811$ for the eRASS1 comparison and $0.8$ for the PSZ2 comparison. Applying the $1.21$\src{f-s0-00257} PSZ2 mass-bias factor to raise its effective threshold moves its preferred $\sigma_{8}$ toward the WL-calibrated values, but without forward modelling the change is illustrative only; the small formal Poisson errors exclude mass-calibration systematics. The profiles are shown in Fig.~\ref{fig:sigma8_profiles}.
+
+We did not establish a richness--$M_{500}$ cross-calibration to SZE and X-ray for DES Y6 WaZP, so its abundance does not enter the mass-scale comparison. Similarly, the SPT-SZ and SPT-ECS mass-complete samples have different depth distributions, median $z=0.55$ versus $0.49$ \cite{SPT:2018njh,SPT:2019hnt}, and only $2$ common clusters within $2$~arcmin \src{f-s0-00093} with median $M_{500}({\rm ECS})/M_{500}({\rm SZ})=1.09\pm0.12$\src{f-s0-00093}, confirming negligible geometric overlap so their relative scale cannot be anchored pairwise and must be set through joint counts with each survey's own selection function.
+
+Limitations of this analysis are that we did not incorporate the full Planck PSZ2 MMF3 $\theta_{500}\times Y_{500}$ completeness grid, the ACT DR6 tile-dependent $y_{0}$ selection, or the eRASS1 selection functions, we did not model log-normal mass scatter, its covariance with selection, Eddington bias, or photometric redshift uncertainties for the optical sample, and we did not fit a richness--$M_{500}$ relation for DES Y6. Without these, offsets in the preliminary $\sigma_{8}$ profiles reflect a combination of mass-scale differences and missing completeness rather than a tested $S_{8}$ discrepancy between eROSITA, Planck, SPT and ACT.
+\section{Conclusions}
+We have placed masses on a common $M_{500c}$ definition as a preparatory step; without selection functions, mass scatter/Eddington corrections and DES richness calibration this does not yet provide a baseline that isolates selection and mass-scale differences for abundance comparison.
+
+Preliminary $\sigma_8$ profiles computed without selection functions, mass scatter or Eddington bias are not cosmological constraints and serve only to illustrate sensitivity to mass scale and completeness.
+
+We have not incorporated the full PSZ2, ACT and eRASS1 selection functions with scatter and Eddington corrections, have not performed a joint mass-bias and cosmology likelihood, and have not calibrated the DES richness to $M_{500c}$ relation; these steps remain for a consistent abundance test.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

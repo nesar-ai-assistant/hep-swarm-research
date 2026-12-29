@@ -2,8 +2,8 @@
  "id": "20261227-194039-crowd-s0",
  "date": "2026-12-27 19:40",
  "strategy": "crowd",
- "title": "Q1: which supernovae carry the w0wa preference (100-member crowd, first attempt)",
- "note": "Question 1 of the question list. The crowd staged and verified the inputs but did not reach the joint fits: members' sandbox code could not read files the data servers wrote outside their output folders, and the supernova server's queue refused many calls.",
+ "title": "Do supernova compilations drive evolving dark energy under identical BAO+CMB priors",
+ "note": "The requested identical-prior \u0394\u03c7\u00b2 against \u039bCDM versus redshift, survey-removal and low-/high-z offset cuts was not computed, so the supernova-driven (w0, wa) preference remains untested. Inputs were staged: 1590 Pantheon+ and 1829 DES-SN5YR SNe with 13-point DESI DR2 BAO and 100\u03b8*=1.0411\u00b10.00031 CMB prior; SN-only fits are consistent with \u039bCDM.",
  "task": "The preference for evolving dark energy (w0, wa) from DESI DR2 BAO + CMB + supernovae depends on the supernova compilation (Pantheon+, Union3, DES 5-year, DES-Dovekie). Which subset of supernovae (redshift range, survey, host mass) moves (w0, wa) away from (-1, 0), and does the same subset do so in every compilation? Use the supernova and BAO data servers with identical BAO and CMB priors for every compilation. Aim for a table of Delta chi^2 against LCDM under each cut (minimum redshift, each low-redshift survey removed, a free low-z/high-z magnitude offset) and the offset in magnitudes that removes the preference, with its error.",
  "size": "100 members x 4 cycles",
  "models": [
@@ -42,6 +42,8 @@
  ],
  "outcome": "429 findings, 99 verified, 2 refuted",
  "has_report": true,
+ "paper": "paper.pdf",
  "is_crowd": true,
+ "words_by": "swarm",
  "redacted_calls": []
 }

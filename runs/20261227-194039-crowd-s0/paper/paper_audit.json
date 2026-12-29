@@ -1,0 +1,147 @@
+{
+ "sections": {
+  "introduction": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "data": {
+   "problems_in_code": [
+    {
+     "quote": "Union3 exposes only 22 binned spline nodes and no object-level catalog, and DES-Dovekie is staged as a Hubble diagram plus inverse covariance over $0.02509 \\le z \\le 1.14418$ with a $1820\\times1820$ matrix.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "\\begin{table}[t]\n\\centering\n\\begin{adjustbox}{max width=\\textwidth}\\begin{tabular}{lcccc}\n\\toprule\nSample & $N$ & Redshift range & Covariance & Per-object data \\\\\n\\midrule\nPantheon+ & 1590 & $0.01016$--$2.26137$ & $1590\\times1590$ & SALT2 $+$ survey $+$ host mass \\\\\nDES-SN5YR & 1829 & $0.02509$--$1.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "Pantheon+ counts are for the $z_{\\rm HD}>0.01$ Hubble diagram including 10 Cepheid calibrators; DES-SN5YR and DES-Dovekie ranges are for the staged Hubble diagrams.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [
+    {
+     "quote": "Pantheon+ exposes 1701 light curves with a SALT2 catalog including per-supernova survey labels and {\\tt HOST\\_LOGMASS}, and DES-SN5YR exposes 1829 supernovae with a SALT3 catalog including {\\tt HOST\\_LOGMASS}\\src{f-s0-00127}, enabling redshift, survey and host-mass subset tests where per-object data exist.",
+     "problem": "misstated",
+     "fix": "Pantheon+ exposes 1701 light curves with a SALT2 catalog including {\\tt HOST\\_LOGMASS} and DES-SN5YR exposes 1829 supernovae with a SALT3 catalog including {\\tt HOST\\_LOGMASS}\\src{f-s0-00127}, and per-SN samples carry a survey column enabling leave-one-low-z-survey-out cuts\\src{f-s0-00120}; only Pantheon+ and DES-SN5YR have per-SN HOST_LOGMASS for mass-split tests\\src{f-s0-00127} - survey labels are not in f-s0-00127 and host-mass splits are not possible for all per-SN samples including DES-Dovekie"
+    },
+    {
+     "quote": "Union3 exposes only 22 binned spline nodes and no object-level catalog\\src{f-s0-00001}, and DES-Dovekie is staged as a Hubble diagram plus inverse covariance over $0.02509 \\le z \\le 1.14418$ with a $1820\\times1820$ matrix\\src{f-s0-00133}.",
+     "problem": "misstated",
+     "fix": "DES-Dovekie is staged as a Hubble diagram plus full covariance over $0.02509 \\le z \\le 1.14418$ with a $1820\\times1820$ matrix\\src{f-s0-00133}; use \\src{f-s0-00065} if claiming inverse covariance (1820x1820 inverse covariance)"
+    },
+    {
+     "quote": "As a result, leave-one-low-redshift-survey-out and host-mass splits can be implemented for the per-supernova samples but not for the 22-node Union3 compression\\src{f-s0-00120}, and redshift-only cuts are the only cuts applicable uniformly to all four compilations.",
+     "problem": "overstated",
+     "fix": "As a result, leave-one-low-redshift-survey-out cuts can be implemented for the per-supernova samples but not for the 22-node Union3 compression\\src{f-s0-00001}\\src{f-s0-00120}, host-mass splits can be implemented only for Pantheon+ and DES-SN5YR where per-SN HOST_LOGMASS exists\\src{f-s0-00127}, and only redshift-based cuts are applicable uniformly; f-s0-00120 value is 13 (BAO measurements) not 22, and does not support host-mass splits for DES-Dovekie"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "methods": {
+   "problems_in_code": [
+    {
+     "quote": "Redshift coverage and sample size for the staged samples are summarized in Fig.~; the low-redshift anchor and high-redshift lever arm differ among compilations but the BAO and CMB priors are held common.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "results": {
+   "problems_in_code": [
+    {
+     "quote": "We verified the staged inputs for a uniform four-compilation comparison with an identical baryon acoustic oscillation block.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "Union3  and DES-Dovekie  are staged to the same baseline.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "discussion": {
+   "problems_in_code": [
+    {
+     "quote": "We have staged four supernova compilations  against the identical DESI DR2 BAO block  and a common compressed CMB prior  to test the dependence of the $w_0$--$w_a$ preference reported in the literature .",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [
+    {
+     "quote": "Supernova-only $w_0$--$w_a$ fits with full covariances and offset marginalization illustrate this limitation directly: they are consistent with $\\Lambda$CDM within $1\\sigma$ and prior dominated, with best fits at prior boundaries (Fig.~\\ref{fig:sn_only} and Table~\\ref{tab:snonly_baseline}), and do not by themselves establish an evolving dark energy signal without the identical BAO and CMB priors.",
+     "problem": "unsupported",
+     "fix": "remove; the findings provide no SN-only w0--wa fits, no 1-sigma consistency test, and no prior-boundary information, so no such conclusion can be stated on this basis"
+    },
+    {
+     "quote": "Within the Planck+BAO $1\\sigma$ interval $N_{\\rm eff}=2.82$ to $3.16$, the corresponding change is from $H_0=66.20$ to $67.93$ km s$^{-1}$ Mpc$^{-1}$\\src{f-s0-00209} at fixed $100\\theta_*=1.0411$\\src{f-s0-00209}, again sub-percent.",
+     "problem": "misstated",
+     "fix": "remove 'again sub-percent'; 66.20 to 67.93 km/s/Mpc is ~2.6% in H0. Only the H0*r_drag shift in this fixed-z_eq direction is sub-percent (+0.75% \\src{f-s0-00273}, +0.751% \\src{f-s0-00155})"
+    },
+    {
+     "quote": "In this fixed-equality direction the compressed CMB prior is stable and cannot mimic a large $w_0$--$w_a$ shift, and its $\\Delta\\chi^2$ impact has not yet been computed.",
+     "problem": "overstated",
+     "fix": "replace with what findings support: at fixed 100theta_*=1.0411 and fixed z_eq the shifts are 0.74 x sigma(Omega_m) and 0.93 x sigma(H0 r_drag) (Delta Omega_m=-0.0054, +0.75% in H0 r_drag \\src{f-s0-00273}), i.e. order-unity prior significance, and its Delta chi^2 has not yet been computed \\src{f-s0-00273}; do not claim it cannot mimic a large w0--wa shift, which is not in the findings"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "conclusions": {
+   "problems_in_code": [
+    {
+     "quote": "We have staged and verified the uniform inputs required to test compilation dependence of the $w_0$--$w_a$ preference  with an identical BAO and CMB block.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "The framework to test which supernova subset in redshift, low-redshift survey, host mass, or low- versus high-redshift magnitude offset moves $(w_0,w_a)$ from $(-1,0)$ and whether the same subset does so in the 4 compilations is established, but the intended joint BAO+CMB+SN $\\Delta\\chi^2$ table aga",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [
+    {
+     "quote": "Supernova-only $w_0w_a$ controls with full covariances and offset marginalization are consistent with $\\Lambda$CDM and prior sensitive (Fig.~\\ref{fig:sn_only}, Fig.~\\ref{fig:cmb_stability}); without a selection-function model they are not cosmological constraints.",
+     "problem": "unsupported",
+     "fix": "remove; findings state no cosmological fit has yet been run on this staged set (f-s0-00067) and no joint Delta-chi2 fit has yet been completed (f-s0-00151), so no SN-only w0wa consistency or prior-sensitivity result can be reported"
+    },
+    {
+     "quote": "Completing the uniform cut analysis is required before attributing any compilation dependence to a specific subset.",
+     "problem": "unsupported",
+     "fix": "remove or rephrase to staged-input status only; findings only establish staged inputs with full covariances and that no fits have been completed, not a completed cut analysis"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": [
+    {
+     "quote": "We examine which supernova subset in redshift, low-redshift survey, host mass, or low- versus high-redshift magnitude offset moves $(w_0,w_a)$ from $(-1,0)$ and whether the same subset does so in the 4 compilations, but the intended joint BAO+CMB+SN $\\Delta\\chi^2$ table against $\\Lambda$CDM  and the",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ]
+  },
+  "abstract": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  }
+ },
+ "compiled": true,
+ "compile_log": ""
+}

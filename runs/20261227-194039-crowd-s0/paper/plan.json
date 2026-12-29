@@ -1,0 +1,216 @@
+{
+ "title": "Supernova compilation dependence of evolving dark energy preference",
+ "sections": {
+  "introduction": {
+   "points": [
+    "DESI DR2 BAO combined with CMB and supernovae has been reported to favor w0-wa over LambdaCDM, with significance that appears to depend on the chosen supernova compilation.",
+    "The variation motivates a controlled test of which supernova subset (minimum redshift, low-redshift survey, host mass, low versus high redshift magnitude offset) moves w0 and wa away from -1 and 0, and whether the same subset does so in every compilation.",
+    "This study was designed to use identical DESI BAO and compressed CMB priors for Pantheon+, DES-SN5YR, Union3 and DES-Dovekie to isolate supernova differences.",
+    "At present only the input inventory and analysis framework are verified; the joint BAO+CMB+SN Delta chi2 table under cuts remains open and is reported as such."
+   ],
+   "findings": [
+    "f-s0-00024",
+    "f-s0-00054",
+    "f-s0-00132"
+   ]
+  },
+  "data": {
+   "points": [
+    "Four supernova compilations are staged with full statistical plus systematic covariances and differing redshift coverage, with the low-redshift anchor below z 0.05 in every sample and differing high-redshift lever arm.",
+    "DESI DR2 BAO provides the identical BAO block for every compilation, consisting of DM over rd, DH over rd and DV over rd measurements with full covariance.",
+    "Union3 is available only as compressed spline-node distance moduli without a per-object catalog or survey and host labels, so survey-level and host-mass cuts cannot be applied uniformly to all four compilations.",
+    "Pantheon+ and DES-SN5YR and DES-Dovekie expose per-supernova SALT2/SALT3 parameters, survey labels and host mass, enabling redshift, survey and host-mass subset tests where per-object data exist.",
+    "The common per-supernova redshift interval for direct comparison is limited by the DES samples, while Pantheon+ and Union3 extend to higher redshift."
+   ],
+   "findings": [
+    "f-s0-00008",
+    "f-s0-00015",
+    "f-s0-00023",
+    "f-s0-00051",
+    "f-s0-00065",
+    "f-s0-00081",
+    "f-s0-00098",
+    "f-s0-00120",
+    "f-s0-00133",
+    "f-s0-00175",
+    "f-s0-00001",
+    "f-s0-00014",
+    "f-s0-00037",
+    "f-s0-00127",
+    "f-s0-00130"
+   ]
+  },
+  "methods": {
+   "points": [
+    "All joint fits are intended to share an identical compressed CMB prior on the acoustic angle 100 theta star with fixed Omega_b h2, so compilation differences trace only the supernova subset.",
+    "Joint BAO+CMB+SN likelihood uses the full supernova magnitude covariance and analytic marginalization over the absolute magnitude and H0 offset where applicable.",
+    "Planned subset experiments include raising the minimum redshift, removing each low-redshift survey in turn, splitting by host mass, and fitting a free low-redshift versus high-redshift magnitude offset with its error.",
+    "Validation of the Pantheon+ covariance shows it is positive definite but highly non-uniform, requiring the full off-diagonal structure rather than an average correlation.",
+    "The compressed CMB scale is held at fixed theta star and, for early-universe tests, at fixed matter-radiation equality, to evaluate prior stability against variations in N_eff. This section does not claim any joint Delta chi2 has been computed."
+   ],
+   "findings": [
+    "f-s0-00029",
+    "f-s0-00080",
+    "f-s0-00224",
+    "f-s0-00295",
+    "f-s0-00042",
+    "f-s0-00168",
+    "f-s0-00069",
+    "f-s0-00172",
+    "f-s0-00207"
+   ]
+  },
+  "results": {
+   "points": [
+    "Baseline supernova-only w0wa fits with full covariances and offset marginalization show no significant preference for evolving dark energy; the Pantheon+ posterior is consistent with LambdaCDM and wa is prior dominated.",
+    "Supernova-only best fits for both Pantheon+ and DES-SN5YR lie at prior boundaries in matter density or wa, illustrating prior sensitivity and that supernovae alone cannot drive the reported DESI+CMB+SN preference without BAO and CMB.",
+    "No table of Delta chi2 against LambdaCDM under minimum-redshift, low-z survey removal, or free magnitude offset cuts has yet been produced, and the magnitude offset that would remove any preference with its error is not yet measured.",
+    "Custom per-supernova likelihood execution is currently blocked by filesystem permissions preventing the Python sandbox from opening the staged covariance files, despite verified staging of all inputs."
+   ],
+   "findings": [
+    "f-s0-00142",
+    "f-s0-00153",
+    "f-s0-00167",
+    "f-s0-00176",
+    "f-s0-00262",
+    "f-s0-00013",
+    "f-s0-00147",
+    "f-s0-00163",
+    "f-s0-00251",
+    "f-s0-00289"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "Because joint fits are not yet complete, the compilation dependence reported in the literature cannot yet be attributed to a specific redshift range, survey, host-mass bin or calibration offset on the basis of this study.",
+    "Union3's compression to binned nodes fundamentally limits comparability: only redshift-node cuts and offset tests are possible for Union3, while per-survey and per-object tests are limited to Pantheon+, DES-SN5YR and DES-Dovekie.",
+    "Tests of early-universe shifts at fixed theta star and fixed equality show only sub-percent changes in H0 times rdrag and millimagnitude-level shifts in Omega_m, of order the prior width, indicating the compressed CMB prior is stable against this degeneracy and cannot mimic a large w0wa signal.",
+    "When Omega_c h2 is held fixed instead of equality, the same N_eff change produces a much larger shift in H0 times rdrag, emphasizing that the choice of what is held fixed must not be conflated when interpreting BAO+CMB stability."
+   ],
+   "findings": [
+    "f-s0-00026",
+    "f-s0-00077",
+    "f-s0-00109",
+    "f-s0-00113",
+    "f-s0-00117",
+    "f-s0-00273",
+    "f-s0-00044",
+    "f-s0-00155",
+    "f-s0-00201",
+    "f-s0-00209"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "The uniform input set for a four-compilation comparison is verified and staged: Pantheon+, DES-SN5YR, Union3, DES-Dovekie and the identical DESI DR2 BAO vector with a common Planck compressed CMB prior.",
+    "The framework to test which supernova subset moves w0 and wa away from -1 and 0 and whether the effect is common across compilations is established, but the required Delta chi2 and offset measurements are not yet available.",
+    "Supernova-only controls show consistency with LambdaCDM, reinforcing that any evolving dark energy signal must be assessed jointly with the identical BAO and CMB priors.",
+    "Future work must resolve data access and complete the uniform cut analysis to produce the intended table of Delta chi2 versus LambdaCDM and the low versus high redshift magnitude offsets with errors."
+   ],
+   "findings": [
+    "f-s0-00067",
+    "f-s0-00071",
+    "f-s0-00083",
+    "f-s0-00119",
+    "f-s0-00151",
+    "f-s0-00158"
+   ]
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:redshift_coverage",
+   "shows": "supernova count and redshift span plotted against compilation, comparing low-redshift anchor and high-redshift lever arm across Pantheon+, DES-SN5YR, DES-Dovekie and Union3",
+   "caption": "Redshift coverage and sample size for the four supernova compilations staged with identical DESI DR2 BAO, showing the low redshift anchor below 0.05 and differing high redshift reach.",
+   "findings": [
+    "f-s0-00023",
+    "f-s0-00051",
+    "f-s0-00081",
+    "f-s0-00015"
+   ]
+  },
+  {
+   "label": "fig:bao_inventory",
+   "shows": "number of DESI DR2 BAO distance measurements plotted against supernova baseline sizes for each compilation",
+   "caption": "Inventory of the identical BAO block and supernova Hubble diagrams used for the uniform comparison, highlighting the fixed 13 BAO distance measurements paired with each supernova sample.",
+   "findings": [
+    "f-s0-00014",
+    "f-s0-00065",
+    "f-s0-00054",
+    "f-s0-00120"
+   ]
+  },
+  {
+   "label": "fig:sn_only",
+   "shows": "supernova-only chi2 minima and w0 versus wa best fits compared to LambdaCDM for Pantheon+ and DES-SN5YR with full covariance",
+   "caption": "Pantheon+ and DES-SN5YR supernova only w0wa fits with full covariance marginalized over absolute magnitude, showing consistency with cosmological constant and prior edge sensitivity.",
+   "findings": [
+    "f-s0-00142",
+    "f-s0-00153",
+    "f-s0-00167",
+    "f-s0-00262"
+   ]
+  },
+  {
+   "label": "fig:cmb_stability",
+   "shows": "H0, H0 times rdrag, rdrag and Omega_m plotted against N_eff at fixed theta star with fixed equality",
+   "caption": "Stability of the compressed CMB acoustic scale prior under variations in effective neutrino number when the epoch of matter radiation equality is held fixed.",
+   "findings": [
+    "f-s0-00069",
+    "f-s0-00172",
+    "f-s0-00207",
+    "f-s0-00273"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "Pantheon+ Type Ia supernova compilation and cosmology",
+   "query": "Scolnic Pantheon+ 2022 supernova Hubble diagram"
+  },
+  {
+   "topic": "DES-SN5YR 5-year supernova compilation",
+   "query": "DES collaboration 5-year supernova DES-SN5YR 2024"
+  },
+  {
+   "topic": "Union3 supernova compilation binned spline analysis",
+   "query": "Rubin Union3 supernova 2023 compilation 22 spline nodes"
+  },
+  {
+   "topic": "DES-Dovekie recalibration of DES-SN5YR",
+   "query": "Popovic DES Dovekie recalibration DES-SN5YR 2025"
+  },
+  {
+   "topic": "DESI DR2 BAO distance measurements DM/rd DH/rd DV/rd",
+   "query": "DESI collaboration DR2 BAO 2025 distance measurements"
+  },
+  {
+   "topic": "Planck 2018 cosmological parameters and compressed CMB prior theta star",
+   "query": "Planck 2018 VI cosmological parameters 100 theta star"
+  },
+  {
+   "topic": "Chevallier-Polarski-Linder w0-wa parametrization for evolving dark energy",
+   "query": "Chevallier Polarski Linder w0 wa dark energy parametrization"
+  },
+  {
+   "topic": "Joint BAO CMB supernova constraints on w0wa versus LambdaCDM",
+   "query": "DESI BAO CMB supernova w0 wa LambdaCDM Delta chi2 2024 2025"
+  },
+  {
+   "topic": "Tripp standardization and SALT2 SALT3 light-curve fitters",
+   "query": "Tripp supernova standardization SALT2 SALT3 Guy Kenworthy"
+  },
+  {
+   "topic": "Type Ia supernova systematic covariance and host-mass step",
+   "query": "supernova systematic covariance host mass step Brout Scolnic"
+  },
+  {
+   "topic": "Baryon acoustic oscillation physics and rdrag calibration",
+   "query": "Eisenstein Hu baryon acoustic oscillations rdrag sound horizon"
+  },
+  {
+   "topic": "CMB acoustic scale degeneracy with N_eff and matter density",
+   "query": "CMB acoustic scale theta star Neff Omega_m degeneracy Planck"
+  }
+ ]
+}

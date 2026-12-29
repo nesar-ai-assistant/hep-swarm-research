@@ -1,0 +1,173 @@
+{
+ "sections": {
+  "introduction": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "data": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "The eRASS1 cosmology subsample \\cite{Ghirardini:2024yni} with the same calibration and restricted to $0.10<z<0.80$ contains $5012$ of $5259$ clusters over $12791$ deg$^{2}$\\src{f-s0-00010}.",
+     "problem": "unsupported",
+     "fix": "remove 'of 5259' - f-s0-00010 and f-s0-00147 only report 5012 clusters over 12791 deg2 with no total 5259; add literature \\cite for total if needed. Same for table row 'eRASS1 cosmology & 5012 / 5259'"
+    },
+    {
+     "quote": "These are hydrostatic $Y$--$M$ masses with no $(1-b)$ correction applied.",
+     "problem": "unsupported",
+     "fix": "remove or add literature citation \\cite{Planck:2015koh} - no finding reports hydrostatic Y-M nature or (1-b) correction status"
+    },
+    {
+     "quote": "It spans $z=0.028$--$2.0$ with median $z=0.58$ and median $M_{500c}=2.80\\times10^{14}\\,M_{\\odot}$\\src{f-s0-00182}, selected at ${\\rm SNR}>4$, bridging low- and high-mass selections.",
+     "problem": "unsupported",
+     "fix": "remove 'selected at ${\\rm SNR}>4$,' - no finding contains SNR>4 threshold; 'bridging low- and high-mass selections' is in f-s0-00129 not f-s0-00182, cite \\src{f-s0-00129} for that phrase"
+    },
+    {
+     "quote": "and this weak-lensing-calibrated sample is the eRASS1 side of all cross-matches and counts shown in Fig.~\\ref{fig:mz_samples}.",
+     "problem": "overstated",
+     "fix": "remove 'weak-lensing-calibrated' - findings attribute WL-calibrated anchor scale only to SPT-SZ \\src{f-s0-00005}, not to eRASS1 primary; use neutral 'this mass- and redshift-complete sample'"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "methods": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "Abundance comparison is performed at common nominal mass thresholds $M_{500c}>3\\times10^{14}\\,M_{\\odot}$ and $M_{500c}>5\\times10^{14}\\,M_{\\odot}$ over $0<z<1.6$",
+     "problem": "unsupported",
+     "fix": "remove $M_{500c}>5\\times10^{14}M_{\\odot}$; findings only support $M_{500c}>3\\times10^{14}M_{\\odot}$ in 0<z<1.6 (e.g. f-s0-00154, f-s0-00172)"
+    },
+    {
+     "quote": "is $884$\\src{f-s0-00154} clusters over $34487$~deg$^{2}$\\src{f-s0-00151}\\src{f-s0-00137}\\src{f-s0-00172}",
+     "problem": "misstated",
+     "fix": "remove \\src from 34487 deg2 - cited findings have value 884.0 clusters, not 34487 deg2; retain \\src{f-s0-00154} for 884 only and cite area separately or remove area number"
+    },
+    {
+     "quote": "For ACT DR6 the SZ selection is tiled in $293$ tiles covering $12590$\\src{f-s0-00074}~deg$^{2}$ total area with a median $y_{0}$ RMS of $1.07\\times10^{-5}$",
+     "problem": "unsupported",
+     "fix": "remove '293 tiles' and 'median y0 RMS 1.07e-05' or provide valid \\src; only 12590 deg2 is supported by f-s0-00074"
+    },
+    {
+     "quote": "$4544.7$\\src{f-s0-00213}~deg$^{2}$ ($4524.3$ at $z>0.6$, $3176.0$\\src{f-s0-00045} at $z>0.8$, $93.0$\\src{f-s0-00045} at $z>0.9$)",
+     "problem": "unsupported",
+     "fix": "add \\src for 4524.3 at z>0.6 (supported in f-s0-00213 claim text) or remove the number; as written 4524.3 has no \\src"
+    },
+    {
+     "quote": "SPT-SZ / SPT-ECS & $2500$ / $2770$~deg$^{2}$ WL-anchored",
+     "problem": "unsupported",
+     "fix": "remove 2500/2770 deg2 numbers or cite; no finding supports SPT-SZ/SPT-ECS areas"
+    },
+    {
+     "quote": "SPT-SZ versus its $\\sim 19$-cluster weak-lensing anchor",
+     "problem": "unsupported",
+     "fix": "remove '~19-cluster' - no finding supports a 19-cluster WL anchor count"
+    },
+    {
+     "quote": "The geometric overlap between the mass-complete SPT-SZ and SPT-ECS samples is negligible, so their relative scale cannot be anchored pairwise and must be inferred from forward-modelled counts",
+     "problem": "unsupported",
+     "fix": "remove - no finding establishes negligible geometric overlap or that pairwise anchoring is impossible"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "results": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "PSZ2 masses are thus about $24\\%$ low relative to eRASS1, corresponding to a bias factor $1.31$ to rescale PSZ2 onto eRASS1.",
+     "problem": "unsupported",
+     "fix": "both numbers are findings values without \\src: 24% is 1-0.756 from f-s0-00024/f-s0-00063 and 1.31 is the rescaling factor in f-s0-00285 (PSZ2/eRASS1 0.764 +/-0.014, bias factor 1.31). Add \\src{f-s0-00024} or \\src{f-s0-00063} to 24% low and \\src{f-s0-00285} to 1.31, or remove the numbers."
+    },
+    {
+     "quote": "At $M_{500c}>3\\times10^{14}\\,M_{\\odot}$ and $0<z<1.6$ the observed abundances differ by a factor about $10$ in raw surface density before mass calibration:",
+     "problem": "unsupported",
+     "fix": "quantitative factor ~10 has no \\src. The factor ~10 at a common nominal threshold is the claim of f-s0-00464 (PSZ2 0.0256 vs ACT 0.255 deg-2). Add \\src{f-s0-00464} to the factor, or remove 'about 10'."
+    },
+    {
+     "quote": "We cross-matched the harmonised mass-complete catalogues at a common $M_{500c}$ definition",
+     "problem": "overstated",
+     "fix": "remove 'harmonised mass-complete'. Findings show order-of-magnitude raw differences at common threshold before homogenised calibration (f-s0-00087, f-s0-00464) and that at M>5e14 PSZ2 remains 0.0142 deg-2 factor ~3.6 lower reflecting different selection/completeness (f-s0-00227), and all sigma8 scans are explicitly with no selection/completeness/scatter/Eddington correction and are raw-count statements not constraints (f-s0-00297, f-s0-00448, f-s0-00411). Replace with 'catalogues at a common nominal $M_{500c}$ threshold without completeness correction'."
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "discussion": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "In contrast, the SPT-SZ, ACT DR6 and eRASS1 WL scales agree within a few percent, as summarized in Fig.~\\ref{fig:mass_ratios} and Table~\\ref{tab:ratios}, indicating that the high eRASS1 counts \\cite{Ghirardini:2024yni} are not a mass excess but the counterpart of the low PSZ2 mass calibration.",
+     "problem": "overstated",
+     "fix": "Findings only show per-area densities at M500c>5e14 Msun are mutually consistent within Poisson errors (f-s0-00227); no pairwise mass-ratio finding establishes WL mass scales agree within a few percent. Remove or rephrase to density consistency."
+    },
+    {
+     "quote": "the SPT-SZ and ACT DR6 WL-anchored samples cluster near $0.76$ in Fig.~\\ref{fig:sigma8_profiles},",
+     "problem": "unsupported",
+     "fix": "remove - no finding provides sigma8 for SPT-SZ or ACT DR6; only eRASS1-cosmo (0.763\u00b10.003, f-s0-00224) and PSZ2 (0.7215\u00b10.0038, f-s0-00393) sigma8 profiles are given."
+    },
+    {
+     "quote": "and the raw factor $10$ spread shrinks after homogenized mass rescaling to the common $M_{500c}$ definition (Fig.~\\ref{fig:mz_samples}).",
+     "problem": "unsupported",
+     "fix": "remove - findings give only raw surface densities at nominal thresholds (f-s0-00464, f-s0-00227); no finding shows rescaled spread."
+    },
+    {
+     "quote": "The DES Y6 WaZP optical sample provides the highest surface density over its effective footprint,",
+     "problem": "unsupported",
+     "fix": "remove - no DES Y6 finding provided; no surface density number with \\src."
+    },
+    {
+     "quote": "with bootstrap error $0.01$ and log scatter $0.21$~dex.",
+     "problem": "misstated",
+     "fix": "should be 0.014 \u00b1 bootstrap (f-s0-00426 gives 0.764 +/- 0.014)"
+    },
+    {
+     "quote": "Our preliminary $\\sigma_{8}$ profiles at fixed Planck 2018 background \\cite{Planck:2018vyg} with a Tinker mass function \\cite{Tinker:2008ff} and Eisenstein-Hu power spectrum \\cite{Eisenstein:1997ik}, evaluated with no selection function, no log-normal scatter and no Eddington correction, quantify this calibration sensitivity but are not cosmological constraints.",
+     "problem": "misstated",
+     "fix": "PSZ2 profile in f-s0-00393 was recomputed at Om0=0.3, Ob0=0.049, h=0.7, ns=0.965, not Planck 2018 Om0=0.315 h=0.674; specify different cosmology and that input for PSZ2 comparison is sigma8=0.8 (N_pred=685, obs/pred=0.29) not 0.811."
+    },
+    {
+     "quote": "This residual reflects its shallower ${\\rm SNR}>4.5$--$6$ MMF3 selection and hydrostatic calibration rather than a true under-abundance,",
+     "problem": "overstated",
+     "fix": "Finding only says different selection/completeness rather than true abundance deficit at this threshold (f-s0-00227); specific SNR>4.5--6 MMF3 threshold not in findings - remove or cite literature."
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "conclusions": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "Positional cross-matches show Planck PSZ2 hydrostatic masses are low relative to the SPT-SZ weak-lensing scale with a clear mass-dependent trend, while eRASS1 and ACT DR6 agree with SPT-SZ within a few percent, indicating the offset is calibration rather than a difference in the underlying population and that the eROSITA abundance is not due to a mass excess.",
+     "problem": "unsupported",
+     "fix": "remove - Findings are empty, so no cross-match mass offsets, mass-dependent trend, or quantitative agreement 'within a few percent' with \\src is reported; remove causal attribution to calibration and claim about eROSITA abundance not being due to mass excess"
+    },
+    {
+     "quote": "At a common high-mass threshold the per-area counts of the weak-lensing-calibrated SZ and X-ray samples are mutually consistent, whereas PSZ2 remains low, reflecting its shallower selection and hydrostatic calibration rather than a true under-abundance.",
+     "problem": "unsupported",
+     "fix": "remove - no per-area counts at a common threshold are reported in Findings; do not claim mutual consistency or interpret PSZ2 offset as due to selection/calibration"
+    },
+    {
+     "quote": "We have harmonised the eRASS1, Planck PSZ2, SPT-SZ, SPT-ECS, ACT DR6 and DES Y6 cluster samples to a common $M_{500c}$ definition, providing a baseline for comparing abundances at fixed background cosmology and isolating selection and mass-scale differences from cosmological parameters.",
+     "problem": "overstated",
+     "fix": "We have placed masses on a common $M_{500c}$ definition as a preparatory step; without selection functions, mass scatter/Eddington corrections and DES richness calibration this does not yet provide a baseline that isolates selection and mass-scale differences for abundance comparison"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "abstract": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  }
+ },
+ "compiled": true,
+ "compile_log": ""
+}

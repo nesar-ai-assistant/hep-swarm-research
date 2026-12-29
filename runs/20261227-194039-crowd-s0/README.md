@@ -1,6 +1,6 @@
-# Q1: which supernovae carry the w0wa preference (100-member crowd, first attempt)
+# Do supernova compilations drive evolving dark energy under identical BAO+CMB priors
 
-Question 1 of the question list. The crowd staged and verified the inputs but did not reach the joint fits: members' sandbox code could not read files the data servers wrote outside their output folders, and the supernova server's queue refused many calls.
+The requested identical-prior Δχ² against ΛCDM versus redshift, survey-removal and low-/high-z offset cuts was not computed, so the supernova-driven (w0, wa) preference remains untested. Inputs were staged: 1590 Pantheon+ and 1829 DES-SN5YR SNe with 13-point DESI DR2 BAO and 100θ*=1.0411±0.00031 CMB prior; SN-only fits are consistent with ΛCDM.
 
 > The preference for evolving dark energy (w0, wa) from DESI DR2 BAO + CMB + supernovae depends on the supernova compilation (Pantheon+, Union3, DES 5-year, DES-Dovekie). Which subset of supernovae (redshift range, survey, host mass) moves (w0, wa) away from (-1, 0), and does the same subset do so in every compilation? Use the supernova and BAO data servers with identical BAO and CMB priors for every compilation. Aim for a table of Delta chi^2 against LCDM under each cut (minimum redshift, each low-redshift survey removed, a free low-z/high-z magnitude offset) and the offset in magnitudes that removes the preference, with its error.
 
@@ -25,7 +25,8 @@ Question 1 of the question list. The crowd staged and verified the inputs but di
 
 ## Look at the run
 
-- [Report](report.md)
+- [Paper](paper/paper.pdf): the scientific content of the run, written as a physics paper ([LaTeX source and figures](paper/))
+- [Report](report.md): what the swarm did and how far it got
 - [Crowd dynamics](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261227-194039-crowd-s0/trace.html#dynamics): who built on, checked and objected to whom, per cycle
 - [Trace viewer](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261227-194039-crowd-s0/trace.html): findings, reviews and every agent's conversation
 - [Result files](data/)

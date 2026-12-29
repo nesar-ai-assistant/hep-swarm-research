@@ -1,0 +1,182 @@
+{
+ "sections": {
+  "introduction": {
+   "problems_in_code": [
+    {
+     "quote": "In this paper we report the staged infrastructure with full statistical plus systematic supernova covariances and the established supernova-only consistency checks, and we identify the joint results as open and to be obtained on a shared cosmological grid with the common baryon acoustic oscillation ",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "data": {
+   "problems_in_code": [
+    {
+     "quote": "$N$ is number of SNe or nodes; $z$ span is observed heliocentric/CMB redshift range; $N(z<0.1)$ and median $z$ quantify the low-$z$ anchor.}\n\n\\begin{adjustbox}{max width=\\textwidth}\\begin{tabular}{lccccc}\n\\toprule\nSample & $N$ & $z$ span & Covariance & $N(z<0.1)$ & median $z$ \\\\\n\\midrule\nPantheon+ &",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "No validated joint BAO+CMB+SN $\\Delta\\chi^{2}$ against $\\Lambda$CDM under minimum-redshift, survey-removal, or free low-$z$/high-$z$ magnitude-offset cuts has been established from these staged files alone; such tables require the common $H_{0}r_{d}$-profiled BAO+CMB term to be added to the offset-m",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [
+    {
+     "quote": "DESI DR2 BAO provides 13\\src{f-s0-00099} distance measurements $D_{V}/r_{d}$ at $z=0.295$ and $D_{M}/r_{d}$ plus $D_{H}/r_{d}$ at $z=0.51,0.706,0.934,1.321,1.484$ and at $z=2.33$",
+     "problem": "unsupported",
+     "fix": "Generalize to findings: DESI DR2 BAO provides 13\\src{f-s0-00099} distance measurements ($D_{M}/r_{d}$, $D_{H}/r_{d}$, $D_{V}/r_{d}$ across redshifts)\\src{f-s0-00027} spanning $0.295$\\src{f-s0-00099} to $2.33$\\src{f-s0-00099}; remove per-redshift observable-to-z assignment or move breakdown to \\cite{DESI:2025zgx}"
+    },
+    {
+     "quote": "with a symmetric $13 \\times 13$\\src{f-s0-00027} covariance",
+     "problem": "misstated",
+     "fix": "with a symmetric $13 \\times 13$\\src{f-s0-00099} covariance (max |C - C^T| = 0 per f-s0-00099); f-s0-00027 only supports 13 measurements with full covariance, not symmetric"
+    },
+    {
+     "quote": "with a $1829 \\times 1829$ covariance, DES-Dovekie contains 1820\\src{f-s0-00045} SNe spanning $0.02509$\\src{f-s0-00045} to $1.14418$\\src{f-s0-00045} with a $1820 \\times 1820$ covariance, and Union3 is provided as 22\\src{f-s0-00045} compressed spline nodes spanning $0.05$\\src{f-s0-00045} to $2.26226$\\src{f-s0-00045} with a $22 \\times 22$ covariance",
+     "problem": "unsupported",
+     "fix": "Add \\src for covariance sizes or note inference: with a $1829 \\times 1829$\\src{f-s0-00045} covariance (inferred from 1829 SNe) ... with a $1820 \\times 1820$\\src{f-s0-00045} covariance ... with a $22 \\times 22$\\src{f-s0-00045} covariance; as written the three N x N covariance numbers have no \\src"
+    },
+    {
+     "quote": "We use four SN compilations together with DESI DR2 BAO\\cite{DESI:2025zgx}",
+     "problem": "unsupported",
+     "fix": "We use 4\\src{f-s0-00031} SN compilations together with DESI DR2 BAO\\cite{DESI:2025zgx}"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "methods": {
+   "problems_in_code": [
+    {
+     "quote": "Four supernova Hubble diagrams with full statistical plus systematic covariances are staged with identical BAO and used for every cut.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "\\begin{table}[t]\n\\centering\n\\caption{Staged supernova and BAO samples used with the identical BAO plus CMB prior.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "Coarse supernova-only grids staged for reuse are $21\\times21\\times21$ in $\\Omega_m=0.15$--$0.55$, $w_0=-2$ to $0.5$, $w_a=-6$ to $3$ with $201$-point $\\Lambda$CDM $\\Omega_m$ profiles and offset-marginalised $\\chi^2$.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "No validated joint DESI DR2 BAO plus CMB plus supernova $w_0 w_a$ grid yet exists in the staged area; only $\\Lambda$CDM $\\Omega_m$--$H_0 r_{\\rm d}$ BAO grids with $\\chi^2_{\\rm min}=10.35$ are established.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "Without a selection function and survey-specific calibration model the offset-marginalised fits are not cosmological constraints on evolving dark energy, and provenance of earlier coarse supernova-only $\\Delta\\chi^2$ minima must be regarded as unverified until recomputed on the common $H_0 r_{\\rm d}",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [
+    {
+     "quote": "Pantheon+ in the standard cut contains 1590 SNe spanning $0.01016$ to $2.26137$ and including $10$ calibrators\\src{f-s0-00108}",
+     "problem": "misstated",
+     "fix": "the '10 calibrators' detail is not in f-s0-00108; change to \\src{f-s0-00150} which states 'Pantheon+ 1590 rows incl. 10 calibrators' or remove the calibrator count"
+    },
+    {
+     "quote": "Four supernova Hubble diagrams with full statistical plus systematic covariances are staged with identical BAO and used for every cut.",
+     "problem": "unsupported",
+     "fix": "remove or add \\src - findings state four compilations (Pantheon+ 1590 \\src{f-s0-00108}/\\src{f-s0-00150}, DES-SN5YR 1829 \\src{f-s0-00108}, DES-Dovekie 1820 \\src{f-s0-00076}, Union3 22 \\src{f-s0-00108}) with full covariance; number 'Four' currently has no \\src"
+    },
+    {
+     "quote": "DES-SN5YR and DES-Dovekie share low-$z$ external codes totaling of order 200 SNe each, while Union3 has no per-supernova survey information.",
+     "problem": "unsupported",
+     "fix": "replace vague 'of order 200' with exact finding: DES-SN5YR and DES-Dovekie share low-z codes {5,63,64,65,66,150} holding 194 and 197 SNe respectively and Union3 is 22 nodes all coded survey 0 so survey cuts are impossible \\src{f-s0-00131}"
+    },
+    {
+     "quote": "Without a selection function and survey-specific calibration model the offset-marginalised fits are not cosmological constraints on evolving dark energy, and provenance of earlier coarse supernova-only $\\Delta\\chi^2$ minima must be regarded as unverified until recomputed on the common $H_0 r_{\\rm d}$-profiled grid reusing the staged vectors and covariances.",
+     "problem": "overstated",
+     "fix": "remove - findings only establish that no validated joint DESI DR2 BAO+CMB+SNe w0wa grid exists yet and only LCDM Om-H0rd BAO grids with chi2_min=10.35 are established \\src{f-s0-00078}, and that SN-only 21x21x21 grids exist \\src{f-s0-00251}; they do not support claims about selection functions, calibration models, or unverified earlier minima as cosmological constraints"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "results": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "discussion": {
+   "problems_in_code": [
+    {
+     "quote": "The staged BAO vector and the four supernova Hubble diagrams with full statistical plus systematic covariances are summarized in Fig.~ and Fig.~.",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    },
+    {
+     "quote": "Its size for each $z_{\\rm min}$, leave-one-low-$z$-survey-out, and free low-$z$/high-$z$ offset cut, and the per-compilation offset magnitude that would remove any preference with its uncertainty, remain to be measured on the common $H_{0}r_{d}$-profiled grid reusing the staged vectors and covarianc",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [
+    {
+     "quote": "Nevertheless the supernova-only Hubble-residual low minus high redshift offsets have the same positive sign in all three per-supernova compilations in the full-covariance offset-marginalised test (Fig.~\\ref{fig:lowz_offset}).",
+     "problem": "unsupported",
+     "fix": "remove - no finding provides Hubble-residual low-minus-high offsets; findings f-s0-00179/f-s0-00069/f-s0-00247 give opposite fiducial Tripp population terms (-0.139 to -0.151 mag for Pantheon+ vs +0.049 mag for DES-SN5YR)"
+    },
+    {
+     "quote": "Opposite mean colour and stretch shifts therefore do not map into opposite distance offsets, indicating that the bias corrections and covariance weighting do not preserve a simple $0.15\\Delta x_{1}-3\\Delta c$ translation into distance.",
+     "problem": "unsupported",
+     "fix": "remove - findings do not evaluate bias corrections, covariance weighting, or Hubble-residual distances; they only show opposite \u0394c/\u0394x1 and Tripp terms and that a common selection cannot be assumed"
+    },
+    {
+     "quote": "The Dovekie recalibration reduces the supernova-only low-$z$ offset but does not remove it, indicating recalibration alone does not explain the compilation dependence seen in Fig.~\\ref{fig:lowz_offset}.",
+     "problem": "unsupported",
+     "fix": "remove - no finding quantifies a Dovekie supernova-only low-z offset or its change; f-s0-00247 and f-s0-00089 only give counts 1820 vs 1829 SNe and 197 vs 194 low-z SNe"
+    },
+    {
+     "quote": "DES-SN5YR $z<0.1$\\src{f-s0-00179} & $-0.018$\\src{f-s0-00179} & $+0.18$\\src{f-s0-00179} & $+0.02$ to $+0.12$\\src{f-s0-00280} \\\\",
+     "problem": "misstated",
+     "fix": "remove Tripp entry or replace with 'no overall population Tripp term established for z<0.1' - f-s0-00280 gives survey-specific Tripp terms for codes 63,64,65,150 (+0.020,+0.067,+0.059,+0.118) and code 5 -0.050 relative to z>=0.1, not an overall DES-SN5YR z<0.1 term; the only overall DES Tripp term in findings is +0.049 mag for z<0.05 f-s0-00069/f-s0-00247"
+    },
+    {
+     "quote": "Pantheon+ in the $z>0.01$ cut contains $1590$\\src{f-s0-00247} SNe spanning the full $z>0.01$ range, compared to $1829$\\src{f-s0-00247} SNe in DES-SN5YR and $1820$\\src{f-s0-00247} SNe in DES-Dovekie \\cite{Popovic:2025glk}, as shown in Fig.~\\ref{fig:redshift_inventory}.",
+     "problem": "misstated",
+     "fix": "specify per finding f-s0-00247: Pantheon+ 1590 SNe z=0.01016-2.26137 (1590x1590 covariance, 10 calibrators) vs DES-SN5YR 1829 SNe z=0.02509-1.12132 and DES-Dovekie 1820 SNe z=0.02509-1.14418; DES samples do not span z>0.01"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "conclusions": {
+   "problems_in_code": [
+    {
+     "quote": "We have staged a standardized DESI DR2 BAO  sample with Planck 2018  prior $\\Omega_m = 0.315 \\pm 0.007$ and $H_0 r_{\\rm d} = 99.2 \\pm 0.8$ km s$^{-1}$ held identical for $4$ SN compilations with full statistical plus systematic covariances, including Pantheon+ with $1590$ SNe, for identical-prior jo",
+     "problem": "process",
+     "fix": "describe the physics, not who did the work or how it was organised"
+    }
+   ],
+   "auditor_issues": [
+    {
+     "quote": "and the significance of a low-$z$ magnitude step and the $w_0,w_a$ response to removing low-$z$ nodes differ between compilations.",
+     "problem": "unsupported",
+     "fix": "remove - findings in f-s0-00206 only document the host-mass selection difference (Pantheon+ -0.15359 dex, KS p=0.012 vs DES-SN5YR -0.01047 dex, KS p=0.30); no finding validates a low-z magnitude step significance or w0,wa response to removing low-z nodes."
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "abstract": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  }
+ },
+ "compiled": true,
+ "compile_log": ""
+}

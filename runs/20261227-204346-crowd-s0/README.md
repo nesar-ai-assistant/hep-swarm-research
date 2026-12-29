@@ -1,6 +1,6 @@
-# Q41: are cluster counts consistent across catalogues (100-member crowd)
+# Are cluster catalog abundances consistent on a common mass scale?
 
-Reached pairwise mass ratios between catalogues and raw-count sigma8 per catalogue; no joint fit with selection functions. The report writer failed at the end of the run and the report was rewritten from the ledgers afterwards; the model audit of the report did not complete (citations were checked in code: 0 problems).
+No joint abundance likelihood with selection functions and scatter was established. Harmonised raw counts per area differ by about a factor of ten at M500c>3e14 Msun, and positional matches give PSZ2 masses 0.764±0.014 of eRASS1-cosmo, while raw-count sigma8 values remain Poisson-only and below Planck.
 
 > eROSITA's first-survey cluster cosmology gives a high S8 consistent with the CMB, the Planck SZ counts historically gave a low value, and SPT and ACT lie between. At a common cosmology and mass definition, are the abundances of the cluster catalogues (eRASS1, PSZ2, ACT DR6, SPT-SZ, SPT-ECS, DES Y6) mutually consistent, and what relative mass bias reconciles them? Use the cluster data server: cross-match catalogues and measure mass ratios against redshift and mass, predict counts at a Planck cosmology for each selection function, and profile sigma8 per catalogue. Aim for sigma8 per catalogue under one mass scale and the mass-bias factor per catalogue that brings them together, with errors. Pass output_dir values that start with output/ (for example output/m0007): the sandbox can read files only under ~/github-integration/clusters-mcp-server/output.
 
@@ -25,7 +25,8 @@ Reached pairwise mass ratios between catalogues and raw-count sigma8 per catalog
 
 ## Look at the run
 
-- [Report](report.md)
+- [Paper](paper/paper.pdf): the scientific content of the run, written as a physics paper ([LaTeX source and figures](paper/))
+- [Report](report.md): what the swarm did and how far it got
 - [Crowd dynamics](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261227-204346-crowd-s0/trace.html#dynamics): who built on, checked and objected to whom, per cycle
 - [Trace viewer](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261227-204346-crowd-s0/trace.html): findings, reviews and every agent's conversation
 - [Result files](data/)

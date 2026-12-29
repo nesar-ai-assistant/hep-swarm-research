@@ -2,6 +2,8 @@
 
 Trial 5, check after fixes.
 
+*Title and note above were written by the person who published the run, not by the swarm.*
+
 > Light relics and dark radiation: where do BBN (helium-4, deuterium), the CMB acoustic scale and sterile-neutrino production jointly leave room for, or exclude, new physics? Quantify tensions in sigma.
 
 | | |
@@ -17,6 +19,6 @@ Trial 5, check after fixes.
 
 ## Look at the run
 
-- [Report](report.md)
+- [Report](report.md): what the swarm did and how far it got
 - [Trace viewer](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261224-214007-tournament-s0/trace.html): findings, reviews and every agent's conversation
 - [Result files](data/)

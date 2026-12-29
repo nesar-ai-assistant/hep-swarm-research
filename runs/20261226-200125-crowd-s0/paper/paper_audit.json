@@ -1,0 +1,111 @@
+{
+ "sections": {
+  "introduction": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "data": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "$\\sum m_{\\nu}=0.06$~eV and BBN-consistent $Y_{\\rm He}=0.24586$",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00044} after $\\sum m_{\\nu}=0.06$~eV (finding gives sum m_nu = 0.06 eV) and add \\src{f-s0-00057} or \\src{f-s0-00004} after $Y_{\\rm He}=0.24586$ (finding gives Y_He=0.24586)"
+    },
+    {
+     "quote": "This model reproduces the Planck 2018 measured $100\\theta_{*}$ to $0.25\\sigma$",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00004} after $0.25\\sigma$ - finding states the model 100theta_* agrees with Planck 2018 measured 1.04110 +/- 0.00031 to 0.25 sigma"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "methods": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "results": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "rising to $84.8$~km~s$^{-1}$~Mpc$^{-1}$ at $4.5$ and $91.5$~km~s$^{-1}$~Mpc$^{-1}$ at $5.044$",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00001} for 84.81 at 4.5 and \\src{f-s0-00016} for 91.46 at 5.044 - study H0 endpoints have no src"
+    },
+    {
+     "quote": "reaching $74.6$~km~s$^{-1}$~Mpc$^{-1}$ at $N_{\\rm eff}=4.5$ and $77.0$\\src{f-s0-00006}~km~s$^{-1}$~Mpc$^{-1}$ at $N_{\\rm eff}=5.0$, with $r_{\\rm drag}$ shrinking from $147.1$ to $130.6$~Mpc on that track.",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00013} for 74.59 at 4.5 and \\src{f-s0-00006} for r_drag 147.1 to 130.6 Mpc"
+    },
+    {
+     "quote": "while $H_0$ moves from $67.36$ to $79.28$~km~s$^{-1}$~Mpc$^{-1}$ and $r_{\\rm drag}$ shrinks from $147.10$ to $142.35$~Mpc and $z_{\\rm eq}$ drops from $3403$ to $3000$",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00135} for H0 79.28, r_drag 147.10->142.35 and z_eq 3403->3000 - only 2.32% has src"
+    },
+    {
+     "quote": "the $83$ Planck PR3 binned $TT$ bandpowers at $47.7\\le\\ell\\le2499$ were used only for an indicative diagonal $\\chi^2$ with $S/N=846$ without covariance",
+     "problem": "unsupported",
+     "fix": "remove - S/N=846 and 83 bandpowers not in any finding and have no \\src"
+    },
+    {
+     "quote": "($Y_p=0.25956$, $D/H\\times10^5=2.7769$), Planck $N_{\\rm eff}$ is $6.2$\\src{f-s0-00020}~$\\sigma$ high, and $\\Omega_s h^2=29.3$ overcloses by a factor $244$ relative to $0.12$",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00042} for Y_p, D/H, Omega_s h^2=29.3 and overclosure factor 244, or remove unsourced numbers"
+    },
+    {
+     "quote": "$\\Delta N_{\\rm eff}=0.32$ is $2.22$~$\\sigma$ high and $\\Delta N_{\\rm eff}=1.0$ is $6.20$~$\\sigma$ high",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00255} for 2.22 sigma and 6.20 sigma - study Planck tensions have no src"
+    },
+    {
+     "quote": "The acoustic-scale degeneracy would allow large $N_{\\rm eff}$ only at higher $H_0$, but the measured damping-to-acoustic ratio \\cite{Hu:1996mn} and helium abundance together require $|\\Delta N_{\\rm eff}|\\lesssim0.3$ at $2$~$\\sigma$, with no evidence for extra radiation.",
+     "problem": "overstated",
+     "fix": "remove - no finding states |Delta N_eff|\u22720.3 at 2 sigma from damping+helium; findings give BBN-only Delta N_eff=-0.095 [-0.325,0.14] and inverse-variance combined -0.068 +/-0.137"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "discussion": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": false,
+   "problems_in_code_after_revision": []
+  },
+  "conclusions": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "and by overclosure (Fig.~\\ref{fig:sterile_tension} and Fig.~\\ref{fig:bbn_abundances})",
+     "problem": "unsupported",
+     "fix": "remove"
+    },
+    {
+     "quote": "Only low-mixing partial thermalization can remain allowed by BBN and is then limited by Planck.",
+     "problem": "unsupported",
+     "fix": "remove or replace with what was tested: \u0394N_eff=1 is excluded at 3.9\u03c3 (BBN) and 6.2\u03c3 (CMB) and \u0394N_eff=0.5 is disfavored at 3.4\u03c3 at fixed \u03a9_b h^2, with Planck limiting |\u0394N_eff|\u22720.3 at 2\u03c3"
+    },
+    {
+     "quote": "Modest extra radiation can ease but not fully resolve the $H_0$ tension without BBN penalty.",
+     "problem": "overstated",
+     "fix": "remove or limit to findings: at fixed 100\u03b8_* \u0394N_eff=1 requires H0=79.3 km/s/Mpc and \u0394N_eff=0.5 is disfavored at 3.4\u03c3 at fixed \u03a9_b h^2; no joint H0-tension analysis was performed"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "abstract": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  }
+ },
+ "compiled": true,
+ "compile_log": ""
+}

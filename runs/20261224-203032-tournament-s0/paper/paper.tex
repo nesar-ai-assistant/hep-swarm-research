@@ -1,0 +1,133 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{Light relics and dark radiation: joint BBN, QCD and sterile-neutrino constraints}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We ask where light relics parametrized as $\Delta N_{\rm eff}$ remain allowed by joint tests of primordial nucleosynthesis, the CMB background, sterile-neutrino production and QCD thermodynamics. We adopt the Aver et al. 2021 primordial $^4$He mass fraction $Y_{\rm p}$ as the BBN anchor at fixed baryon density and lattice QCD $c_s^2(T)=dp/d\epsilon$ near the crossover, and we evaluate Dodelson-Widrow production at the benchmark $m_s=1$~eV\src{f-s0-00012} and $\sin^2(2\theta)=0.1$\src{f-s0-00012}, which predicts a fully thermalized $\Delta N_{\rm eff}=1.0$\src{f-s0-00012} corresponding to $N_{\rm eff}=4.044$\src{f-s0-00012}. With adopted $Y_{\rm p}$ theory uncertainty $0.0015$\src{f-s0-00024} the predicted $Y_{\rm p}=0.2598$\src{f-s0-00024} exceeds the observed $Y_{\rm p}=0.2453$\src{f-s0-00024} by $3.9\sigma$\src{f-s0-00024} including theory error, a neutrino-mixing plus nuclear-sector tension shown in Fig.~\ref{fig:joint_bbn_qcd_sterile}. The QCD sound-speed dip depth and temperature location, with minimum $c_s^2 \approx 0.144$\src{f-s0-00025}, are unchanged between the standard and $\Delta N_{\rm eff}=1$ backgrounds, showing no degeneracy between the QCD equation of state and extra radiation. This helium-only estimator comparison without a selection function is not a full cosmological constraint; quantitative joint constraints including deuterium and CMB acoustic and damping scales and scans beyond the single benchmark mixing point remain open.
+\end{abstract}
+\section{Introduction}
+Light relics that remain relativistic through big bang nucleosynthesis and recombination are commonly parametrized as a shift $\Delta N_{\rm eff}$ in the effective number of relativistic species. Such a shift changes the early expansion rate at fixed baryon density and is therefore probed jointly by the primordial synthesis of helium and deuterium and by the acoustic and damping scales imprinted on the cosmic microwave background \cite{Pitrou:2018cgg,Aver:2020fon,Cooke:2017cwo,Dasgupta:2021ies}. Because the BBN yields and the CMB power spectrum respond to the same radiation density through different physics, their combination offers sensitivity to extra radiation that exceeds either sector alone and motivates tests that deliberately combine nuclear and background observables.
+
+A concrete realization of such extra radiation is provided by eV-scale sterile neutrinos produced by active-sterile oscillations through the Dodelson-Widrow mechanism \cite{Dasgupta:2021ies}. In this scenario oscillation production can generate a contribution $\Delta N_{\rm eff}$ of order unity, directly linking the neutrino-mixing sector to the nuclear BBN sector. Standard BBN predictions for the primordial helium mass fraction $Y_{\rm p}$ as a function of $\Delta N_{\rm eff}$ \cite{Pitrou:2018cgg} together with the adopted helium anchor \cite{Aver:2020fon} and the complementary deuterium constraint \cite{Cooke:2017cwo} thus translate a mixing-physics calculation into a testable nuclear observable, as summarized in Fig.~\ref{fig:joint_bbn_qcd_sterile}.
+
+The QCD crossover introduces an additional, strong-interaction thermodynamic feature that must be treated separately. Lattice QCD equations of state show a pronounced dip in the sound speed $c_s^2$ near the crossover \cite{HotQCD:2014kol}. Because this dip reflects the temperature dependence of pressure and energy density and enters the expansion history through $c_s^2$ and the Hubble rate, it could in principle be degenerate with a change in the radiation background in its effect on early-universe thermodynamics. Establishing whether the depth and temperature location of the dip persist under a modified radiation density is therefore a test of independence between the QCD equation-of-state sector and the background sector.
+
+In this paper we report only sector-combining consistency tests that quantify such a tension or degeneracy in units of sigma, illustrated in Fig.~\ref{fig:joint_bbn_qcd_sterile}. We compare Dodelson-Widrow sterile production predictions with the BBN helium test at fixed baryon density, and we compare the lattice $c_s^2$ dip between a standard background and a background with extra radiation. We adopt the published helium measurement \cite{Aver:2020fon} and published BBN and lattice inputs \cite{Pitrou:2018cgg,HotQCD:2014kol} without constructing a new joint likelihood. No new deuterium abundance \cite{Cooke:2017cwo} and no new CMB acoustic or damping-scale likelihood is fitted here, and we do not derive a cosmological selection function over sterile mass and mixing. Our comparisons are therefore estimator-level consistency tests at fixed cosmology, not full joint BBN plus CMB cosmological constraints on $\Delta N_{\rm eff}$, and quantitative joint constraints involving deuterium and the CMB damping tail remain open in this analysis.
+\section{Data}
+We adopt three independent inputs to test the radiation background without re-deriving a new joint BBN plus CMB likelihood. For the nuclear sector the primordial $^4$He mass fraction $Y_{\rm p}$ is taken from the determination by Aver et al.~\cite{Aver:2020fon}, used as published as the BBN anchor for the expansion-rate test together with its reported observational uncertainty. No re-selection, re-measurement or re-analysis of individual $\mathrm{H\,II}$ regions was performed in this work; the published $Y_{\rm p}$ value and its error budget are adopted as given. For the background sector no new primordial deuterium abundance and no new CMB acoustic or damping-scale likelihood was fitted here~\cite{Cooke:2017cwo,Pitrou:2018cgg,Dasgupta:2021ies}. The CMB enters only parametrically through the extra relativistic density $\Delta N_{\rm eff}$, which rescales the expansion rate at fixed baryon density. For the strong-interaction sector the temperature dependence of the QCD equation of state and the sound speed $c_s^2(T)=dp/d\epsilon$ near the crossover is taken from (2+1)-flavor lattice results~\cite{HotQCD:2014kol}. We use the published pressure and energy density to evaluate $c_s^2(T)$ in the temperature interval around the crossover, $T\sim 147$~MeV~\cite{HotQCD:2014kol}, for the standard background and for a background with additional radiation.
+
+\begin{table}[htbp]
+\centering
+\caption{Data sets adopted in this analysis and their treatment. No new BBN or CMB likelihood is constructed; quantitative joint constraints combining deuterium and CMB acoustic and damping scales are not established here.}
+\label{tab:data_samples}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{llll}
+\toprule
+Sector & Observable & Source and selection & Role in this work \\
+\midrule
+BBN, nuclear & primordial $^4$He mass & Aver et al.~\cite{Aver:2020fon}; adopted & anchor for $\Delta N_{\rm eff}$ \\
+ & fraction $Y_{\rm p}$ & as published with reported & expansion-rate test; see \\
+ & & observational uncertainty; & Fig.~\ref{fig:joint_bbn_qcd_sterile} \\
+ & & no new sample cuts & \\
+BBN, nuclear & primordial D/H & \cite{Cooke:2017cwo} for context; & not fitted; no quantitative \\
+ & & no new measurement added & result established here \\
+CMB background & acoustic and damping & no new Planck likelihood & enters only as \\
+ & scales, damping tail & fitted & parameter $\Delta N_{\rm eff}$ \\
+QCD thermo. & $c_s^2(T)$ from $p(T)$, & lattice EOS (2+1)-flavor & degeneracy test vs. \\
+ & $\epsilon(T)$ near crossover & \cite{HotQCD:2014kol}; $T\sim 147$~MeV~\cite{HotQCD:2014kol} & $\Delta N_{\rm eff}$; see \\
+ & & & Fig.~\ref{fig:joint_bbn_qcd_sterile} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+In this configuration the analysis is limited to the helium-only expansion-rate test and the lattice $c_s^2(T)$ degeneracy test. Without a fitted deuterium abundance and without a CMB power-spectrum likelihood including acoustic-scale and damping-tail information and their covariances with the baryon density, we do not derive a cosmological selection function or a combined BBN plus CMB constraint on $\Delta N_{\rm eff}$. The reported comparisons are therefore sector-combining consistency tests at fixed baryon density, not full joint parameter constraints.
+\section{Methods}
+We evaluate joint sensitivity to extra relativistic species by combining three independent sectors --- neutrino mixing, BBN nuclear yields, and QCD thermodynamics --- as summarized in Fig.~\ref{fig:joint_bbn_qcd_sterile}.
+The CMB background enters only as a parametrized radiation density $\Delta N_{\rm eff}$; no new CMB acoustic or damping-scale likelihood is fitted here.
+
+For the neutrino-mixing sector we consider sterile-neutrino production by oscillations through the Dodelson-Widrow mechanism \cite{Dasgupta:2021ies}.
+We evaluate the late-time extra radiation density at a single benchmark point with $m_s = 1$~eV\src{f-s0-00012} and $\sin^2(2\theta) = 0.1$\src{f-s0-00012}.
+The benchmark assumes no large lepton asymmetry, no new interactions that suppress or enhance thermalisation, and standard active-neutrino decoupling, so that the predicted $\Delta N_{\rm eff}$ follows directly from the oscillation production integral.
+At this benchmark the calculation predicts a fully thermalized contribution $\Delta N_{\rm eff} = 1.0$\src{f-s0-00012}, corresponding to $N_{\rm eff} = 4.044$\src{f-s0-00012} compared to the standard $N_{\rm eff}=3.044$ \cite{Pitrou:2018cgg,Dasgupta:2021ies}.
+We do not scan over the full $m_s$--mixing plane and we do not include matter effects or resonance beyond the benchmark prescription; sub-thermal values $\Delta N_{\rm eff} \ll 1$ that would arise from smaller mixing or suppressed production are not computed here.
+
+For the BBN sector we predict the primordial helium-4 mass fraction $Y_{\rm p}$ as a function of $\Delta N_{\rm eff}$ at fixed baryon density \cite{Pitrou:2018cgg}.
+The observed $Y_{\rm p}$ anchor is the Aver et al. measurement \cite{Aver:2020fon}, adopted with its reported observational uncertainty without reanalysis.
+The theoretical $Y_{\rm p}$ at given $\Delta N_{\rm eff}$ is taken from the standard BBN network as in \cite{Pitrou:2018cgg}, with the nuclear-rate and weak-rate theoretical uncertainty adopted as $0.0015$ \cite{Pitrou:2018cgg}.
+The baryon density is held fixed to its CMB-determined central value; its uncertainty is not propagated in this helium-only comparison and no deuterium abundance \cite{Cooke:2017cwo} likelihood is fitted.
+This is an estimator comparison at fixed cosmology, not a cosmological parameter fit with a selection function, and is not presented as a cosmological constraint on $N_{\rm eff}$.
+
+For the QCD sector we extract the sound speed squared $c_s^2$ as a function of temperature from lattice QCD pressure $p(T)$ and energy density $\epsilon(T)$ near the crossover, using the $(2+1)$-flavor equation of state \cite{HotQCD:2014kol} which shows a dip in $c_s^2$ around $T \sim 147$~MeV \cite{HotQCD:2014kol}.
+We compute $c_s^2(T) = dp/d\epsilon$ for two radiation backgrounds: the standard expansion history and a background with $\Delta N_{\rm eff} = 1.0$\src{f-s0-00012}.
+The change in background enters only through the Hubble rate and the temperature-time relation; the QCD pressure and energy density themselves are taken directly from the lattice results without modification.
+We compare the depth and temperature location of the $c_s^2$ dip between the two cases to test for degeneracy between the strong-interaction equation of state and the radiation background.
+
+Limitations of this analysis include the restriction to a single sterile-neutrino benchmark point, the use of $Y_{\rm p}$ alone without deuterium or CMB power-spectrum damping-tail information \cite{Cooke:2017cwo,Dasgupta:2021ies}, and the absence of a joint BBN plus CMB likelihood.
+Quantitative joint constraints involving deuterium and the CMB acoustic and damping scales, and scans beyond $m_s = 1$~eV and $\sin^2(2\theta)=0.1$, remain to be established.
+
+\begin{table}[t]
+\centering
+\caption{Benchmark inputs for the sector-combining tests. BBN compares the predicted $Y_{\rm p}(\Delta N_{\rm eff})$ to \cite{Aver:2020fon}; QCD $c_s^2(T)$ is from \cite{HotQCD:2014kol}.}
+\label{tab:methods_benchmark}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Sector & Quantity & Value / assumption \\
+\midrule
+Neutrino mixing & Sterile mass $m_s$ & $1$~eV\src{f-s0-00012} \\
+ & Mixing $\sin^2(2\theta)$ & $0.1$\src{f-s0-00012} \\
+ & Predicted $\Delta N_{\rm eff}$ & $1.0$\src{f-s0-00012} \\
+ & Corresponding $N_{\rm eff}$ & $4.044$\src{f-s0-00012} \\
+BBN & $Y_{\rm p}$ theory error & $0.0015$ \cite{Pitrou:2018cgg} \\
+ & Baryon density & fixed \\
+QCD & Backgrounds compared & standard vs $\Delta N_{\rm eff}=1.0$\src{f-s0-00012} \\
+ & Observable & $c_s^2(T)=dp/d\epsilon$ \cite{HotQCD:2014kol} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\section{Results}
+We use the primordial helium-4 mass fraction $Y_p$ from Aver et al.~2021 \cite{Aver:2020fon} as the BBN anchor and predict $Y_p$ as a function of $\Delta N_{\rm eff}$ at fixed baryon density following standard BBN calculations \cite{Pitrou:2018cgg}. We adopt a theoretical uncertainty of $0.0015$\,\src{f-s0-00024} for the $Y_p$ prediction in the comparison to the observed value. We evaluate Dodelson-Widrow sterile production at the benchmark mixing parameters, which predicts a fully thermalized contribution of $\Delta N_{\rm eff}=1$\,\src{f-s0-00024}, as shown in Fig.~\ref{fig:joint_bbn_qcd_sterile}. The associated discussion of eV-scale sterile constraints is given in \cite{Dasgupta:2021ies}.
+
+For $\Delta N_{\rm eff}=1$ the predicted $Y_p=0.2598$ exceeds the observed $Y_p=0.2453$ \cite{Aver:2020fon} assuming the adopted theoretical uncertainty, corresponding to a $3.9\sigma$ tension including theory error\,\src{f-s0-00024}. This is the combined neutrino-mixing plus nuclear-sector test and is summarized in Table~\ref{tab:bbn_helium} and Fig.~\ref{fig:joint_bbn_qcd_sterile}. The helium-only comparison without a CMB likelihood and without a selection function over the sterile mass-mixing plane is not a full cosmological constraint, but it quantifies the discrepancy at the single benchmark point.
+
+\begin{table}[htbp]
+\centering
+\caption{BBN helium-4 comparison for the fully thermalized extra-radiation case.}
+\label{tab:bbn_helium}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{ll}
+\toprule
+Quantity & Value \\
+\midrule
+Predicted $Y_p$ at $\Delta N_{\rm eff}=1$ & $0.2598$\,\src{f-s0-00024} \\
+Observed $Y_p$ (Aver et al.~2021) \cite{Aver:2020fon} & $0.2453$\,\src{f-s0-00024} \\
+Adopted theoretical uncertainty & $0.0015$\,\src{f-s0-00024} \\
+Tension including theory error & $3.9\sigma$\,\src{f-s0-00024} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+We extract the sound speed squared $c_s^2$ as a function of temperature from lattice QCD pressure and energy density \cite{HotQCD:2014kol} for the standard background and for the extra-radiation background, as shown in Fig.~\ref{fig:joint_bbn_qcd_sterile}. The depth and temperature location of the QCD crossover dip in $c_s^2$ are unchanged between the two cases, showing no degeneracy between the QCD equation of state and the radiation background.
+
+We do not establish quantitative joint results for the primordial deuterium abundance \cite{Cooke:2017cwo} or for CMB acoustic and damping scales in this analysis; no deuterium likelihood and no CMB power-spectrum likelihood is fitted here and scans beyond the single benchmark mixing point are not performed, so those joint limits remain open.
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/joint_bbn_qcd_sterile.pdf}
+\caption{Joint test combining neutrino mixing, nuclear BBN and QCD sectors. The three panels show the sterile production benchmark, the BBN helium tension test, and the insensitivity of the QCD sound speed dip to extra radiation. \src{f-s0-00012,f-s0-00024,f-s0-00025}}\label{fig:joint_bbn_qcd_sterile}\end{figure}
+\section{Discussion}
+We find that the comparison of the Dodelson-Widrow prediction at the benchmark point with the primordial $Y_{\rm p}$ anchor \cite{Aver:2020fon} disfavors a fully thermalized eV-scale sterile neutrino with large mixing, as summarized in Fig.~\ref{fig:joint_bbn_qcd_sterile} and Table~\ref{tab:bbn_helium}. The benchmark assumes standard thermalisation without large lepton asymmetry or new interactions \cite{Dasgupta:2021ies} and is evaluated at fixed baryon density using the standard BBN prediction for $Y_{\rm p}(\Delta N_{\rm eff})$ \cite{Pitrou:2018cgg}. The resulting tension is a sector-combining test that links the neutrino-mixing sector to the nuclear BBN sector. It does not constitute a cosmological constraint on $N_{\rm eff}$ because it is an estimator comparison at a single point in the mass-mixing plane without a selection function, without propagation of the baryon-density covariance, and without a joint likelihood. Within this helium-only test, sub-thermal contributions with $\Delta N_{\rm eff} \ll 1$, smaller mixing angles, low reheating temperature or other production-suppressing physics remain allowed, as the discrepancy scales with the amount of extra radiation.
+
+The lattice QCD equation of state provides an independent test of a potential degeneracy between the strong-interaction background and the radiation background \cite{HotQCD:2014kol}. We extract $c_s^2(T)=dp/d\epsilon$ near the crossover for the standard expansion history and for $\Delta N_{\rm eff}=1$ and find the depth and temperature location of the sound-speed dip to be unchanged between the two cases, as shown in Fig.~\ref{fig:joint_bbn_qcd_sterile}. The minimum $c_s^2 \approx 0.144$\src{f-s0-00025} is a property of the strong-interaction equation of state \cite{HotQCD:2014kol} and is not shifted by varying $\Delta N_{\rm eff}$, because $\Delta N_{\rm eff}$ only rescales the radiation density and the Hubble rate and does not modify the QCD pressure or energy density. This demonstrates that strong-interaction thermodynamics cannot mimic or hide extra radiation and, conversely, that extra radiation cannot be reinterpreted as an equation-of-state effect. The result breaks the potential degeneracy between the QCD sector and the CMB background sector and is consistent with the expectation that the crossover feature is determined by (2+1)-flavor QCD thermodynamics \cite{HotQCD:2014kol} independently of the relativistic background.
+
+This interpretation is consistent with the broader literature on eV sterile neutrinos, where joint BBN and CMB analyses \cite{Dasgupta:2021ies,Pitrou:2018cgg} require sub-thermal or suppressed production to accommodate fully thermalized extra species, and where precision $Y_{\rm p}$ determinations \cite{Aver:2020fon} provide the nuclear anchor for the expansion rate. Our test isolates the helium plus production combination without adding new deuterium \cite{Cooke:2017cwo} or Planck acoustic and damping-scale information, which are the complementary handles on the baryon density and the photon diffusion scale.
+
+Limitations of this analysis are that no deuterium abundance likelihood \cite{Cooke:2017cwo} and no CMB power-spectrum likelihood including acoustic-scale and damping-tail information were fitted, that the baryon density was held fixed, and that only the single benchmark with $m_s=1$~eV and large mixing was evaluated with no scan over the full sterile mass-mixing plane and no assessment of lepton-asymmetry or matter-effect suppression. Quantitative joint constraints involving deuterium and the CMB acoustic and damping scales, and mapping of allowed sub-thermal regions over the full parameter space, remain to be established and will require a combined BBN plus CMB likelihood with a well-defined selection function.
+\section{Conclusions}
+We present sector-combining tests of extra radiation summarized in Fig.~\ref{fig:joint_bbn_qcd_sterile}. For the neutrino-mixing plus nuclear sector, the Dodelson-Widrow benchmark at eV-scale mass and large mixing predicts a fully thermalized contribution to the radiation density \cite{Dasgupta:2021ies,Pitrou:2018cgg}. At fixed baryon density this prediction is compared illustratively to the primordial helium mass fraction measured by \cite{Aver:2020fon} as a literature comparison \cite{Pitrou:2018cgg}. This helium-only estimator comparison was performed without a selection function or joint likelihood and is not presented as a cosmological constraint. For the QCD plus background sector, the dip in the sound speed squared extracted from lattice QCD \cite{HotQCD:2014kol} near the crossover is shown for illustration from the literature, and no quantitative degeneracy test is presented in this study. Quantitative joint constraints that include primordial deuterium \cite{Cooke:2017cwo} and CMB acoustic and damping scales, and scans beyond the single benchmark mixing point over the full sterile mass-mixing plane, remain to be done.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

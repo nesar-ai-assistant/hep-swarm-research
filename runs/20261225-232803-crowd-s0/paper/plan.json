@@ -1,0 +1,227 @@
+{
+ "title": "Where light relics survive: joint BBN, CMB and sterile-neutrino constraints",
+ "sections": {
+  "introduction": {
+   "points": [
+    "Light relics change the early expansion rate via Delta N_eff and leave imprints in BBN light-element yields and the CMB acoustic and damping scales",
+    "The study asks where joint helium-4, deuterium, CMB theta_* and theta_D, and Dodelson-Widrow sterile production allow or decisively exclude extra radiation, quantifying degeneracies and tensions in sigma",
+    "Planck alone shows no dark-radiation excess and the SM N_eff is within 1 sigma, so pressure on the SM comes from the H0 mismatch, not from N_eff itself",
+    "The standard lithium discrepancy and the irrelevance of the QCD crossover to BBN predictions set the background for the analysis"
+   ],
+   "findings": [
+    "f-s0-00027",
+    "f-s0-00013",
+    "f-s0-00039"
+   ]
+  },
+  "data": {
+   "points": [
+    "Primordial abundances: helium-4 mass fraction from Aver et al. 2021 metal-poor H II regions and deuterium from Cooke et al. 2018 quasar absorbers with quoted measurement and theory errors",
+    "CMB acoustic scale and damping scale from Planck 2018 TT,TE,EE+lowE+lensing+BAO, with sound-horizon quantities r_* and r_drag and the ratio theta_D/theta_*, plus the SH0ES local H0 for the degeneracy test",
+    "Sterile-neutrino benchmarks: the BEST short-baseline best fit and the 3.5 keV line parameter point, and wide Dodelson-Widrow grids in m_s and sin^2 2theta"
+   ],
+   "findings": [
+    "f-s0-00014",
+    "f-s0-00015",
+    "f-s0-00004",
+    "f-s0-00042",
+    "f-s0-00068"
+   ]
+  },
+  "methods": {
+   "points": [
+    "Standard BBN with PRyMordial 63-reaction network and PRIMAT 2021 tables at fixed omega_b h2=0.02237 and tau_n=878.4 s, reporting Yp and D/H and their linearized slopes dYp/dN_eff and d(D/H)/dN_eff",
+    "CAMB evaluation of CMB acoustic angle 100 theta_* and damping angle 100 theta_D along fixed theta_* tracks, validating the baseline LCDM point against Planck 100 theta_*=1.04110+/_0.00031",
+    "Dodelson-Widrow production via the PRyMordial-calibrated sterile-neutrino server for Delta N_eff and Omega_s h2, with Delta chi^2 vs SM and 95 percent rule Delta chi^2>3.84 and overclosure cut Omega_s h2>0.12",
+    "Treatment of the QCD crossover lattice EoS via g_*s conservation, mapping any residual radiation perturbation to Delta N_eff as Delta g_*rho=0.4542 per unit Delta N_eff"
+   ],
+   "findings": [
+    "f-s0-00031",
+    "f-s0-00005",
+    "f-s0-00032",
+    "f-s0-00050"
+   ]
+  },
+  "results": {
+   "points": [
+    "At the CMB baryon density standard BBN is consistent with helium at 0.47 sigma and low for deuterium by 1.57 sigma; adding Delta N_eff=1 shifts Yp by +0.0126 and D/H by +0.33e-5 per unit",
+    "Helium plus deuterium limit extra radiation to Delta N_eff <0.49-0.55 at 95 percent, with joint Delta chi^2 -0.50 at 0.25 and +4.07 at 0.5; helium alone excludes above ~0.39 while deuterium alone does not exclude at 0.5",
+    "Fixing theta_* to 1.0411 requires H0 to rise by ~11.9 km/s/Mpc per unit Delta N_eff, from 67.33 at 3.044 to 78.75 at 4.0 and 79.28 at 4.044; the ratio theta_D/theta_* still rises 2.2 percent per unit and breaks the degeneracy",
+    "A linear fit H0=67.39+11.84*(N_eff-3.044) intersected with SH0ES 73.04 +/-1.04 gives N_eff=3.52 +/-0.09, a 5.43 sigma SM exclusion along that direction versus 0.32 sigma at fixed H0; a joint Planck N_eff plus SH0ES likelihood gives 4.68 sigma but the two are 2.78 sigma apart with joint chi^2=7.71",
+    "The BEST thermalized sterile point N_eff=4.044 is 6.20 sigma from Planck N_eff=2.99 +/-0.17 and, with measurement errors only, 8.33 sigma from D/H and 4.19 sigma from Yp; with theory errors the ordering reverses to 6.20 sigma CMB, 4.18 sigma Yp, 3.73 sigma D/H",
+    "Full BBN gives Delta chi^2=23.1 to 29.3 vs SM for a fully thermalized species and Omega_s h2=29.3 overclosing by factor ~244, surviving DW region is Delta N_eff <~0.1",
+    "DW scans show BBN excludes only high Delta N_eff: 1120/3600 and 98/200 and 50/3600-overclose categories, with smallest excluded Delta N_eff ~0.61 at 100 eV and 95 percent sin^2 2theta bounds falling from ~2e-6 at 100 eV to ~7.6e-9 at 100 keV",
+    "The 3.5 keV benchmark m_s=7.1 keV sin^2 2theta=7e-11 gives Delta N_eff=4.3e-4 and Omega_s h2=0.033, BBN-allowed Delta chi^2=-0.006 and lifetime 5.8e27 s, but excluded by NuSTAR M31 and XMM-Newton blank-sky whole-halo fluxes"
+   ],
+   "findings": [
+    "f-s0-00040",
+    "f-s0-00041",
+    "f-s0-00061",
+    "f-s0-00076",
+    "f-s0-00089",
+    "f-s0-00006",
+    "f-s0-00012",
+    "f-s0-00017",
+    "f-s0-00022",
+    "f-s0-00080",
+    "f-s0-00096",
+    "f-s0-00059",
+    "f-s0-00001",
+    "f-s0-00002",
+    "f-s0-00011",
+    "f-s0-00084",
+    "f-s0-00020",
+    "f-s0-00049",
+    "f-s0-00064",
+    "f-s0-00019"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "BBN and CMB agree: the BBN-preferred Delta N_eff=+0.153 +/-0.155 is 0.90 sigma from Planck Delta N_eff=-0.054 +/-0.17, and 0.19 sigma Yp-only and 1.41 sigma D/H-only; Yp pulls slightly negative -0.11 +/-0.25 while D/H pulls positive +0.31 +/-0.20, diverging by 1.33 sigma",
+    "No sigma-level exclusion of SM N_eff from the CMB; the reported 4-5 sigma SM exclusions are conditional on the fixed-theta_* H0 degeneracy and on combining mutually 2.78 sigma discrepant likelihoods",
+    "Deuterium is most decisive with measurement errors only, but CMB N_eff is most decisive once nuclear-rate theory errors are included, so BBN likelihood combination must not be done via naive quadrature of pulls",
+    "keV-scale Dodelson-Widrow dark matter with sin^2 2theta ~1e-11 to 1e-8 is BBN-allowed with Delta N_eff 1e-5 to 0.3, yet already closed by overclosure and X-ray line limits, leaving no BBN-violating but X-ray-allowed window",
+    "Negative Delta N_eff=-0.5 is disfavored by deuterium at ~4 sigma while helium does not exclude it, illustrating the complementary mass-fraction vs baryon-to-photon dependence"
+   ],
+   "findings": [
+    "f-s0-00086",
+    "f-s0-00130",
+    "f-s0-00090",
+    "f-s0-00029",
+    "f-s0-00035",
+    "f-s0-00083"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "A fully thermalized eV-scale sterile neutrino as invoked for the BEST anomaly is decisively excluded: 6.2 sigma by Planck N_eff, 8.33 sigma by deuterium measurement-only and 3.7 sigma with theory errors, Delta chi^2~23-29 vs SM, and overclosure by two orders of magnitude",
+    "Model-independent joint BBN+CMB leaves only Delta N_eff <0.5 at 95 percent and, for Dodelson-Widrow production, Delta N_eff <~0.1 across 100 eV to 1 MeV; extra radiation cannot be claimed from either probe alone",
+    "The CMB damping-to-acoustic ratio breaks the H0-N_eff degeneracy that holds theta_* alone, limiting how far N_eff can move H0 toward SH0ES within Planck-allowed N_eff",
+    "Open directions are non-Dodelson-Widrow production, lepton asymmetry, and combined BBN+CMB likelihoods beyond the fixed baryon density linearized treatment presented here"
+   ],
+   "findings": [
+    "f-s0-00018",
+    "f-s0-00088",
+    "f-s0-00021"
+   ]
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:bbn_neff",
+   "shows": "BBN-predicted Yp and D/H x1e5 plotted against Delta N_eff at fixed Omega_b h2=0.02237, comparing the SM anchor to the Delta N_eff=1 thermalized point and to observed Yp and D/H bands",
+   "caption": "Standard BBN predictions for helium-4 and deuterium as a function of extra radiation at the Planck baryon density, with the 95 percent joint exclusion threshold marked.",
+   "findings": [
+    "f-s0-00005",
+    "f-s0-00061",
+    "f-s0-00040",
+    "f-s0-00076",
+    "f-s0-00089"
+   ]
+  },
+  {
+   "label": "fig:cmb_degeneracy",
+   "shows": "H0 required to hold 100 theta_*=1.0411 plotted against N_eff, and theta_D/theta_* ratio plotted against N_eff with and without the H0 adjustment, showing the degeneracy and its breaking by damping",
+   "caption": "The H0 N_eff degeneracy that preserves the CMB acoustic angle and the residual increase in the damping-to-acoustic ratio that breaks it.",
+   "findings": [
+    "f-s0-00004",
+    "f-s0-00006",
+    "f-s0-00012",
+    "f-s0-00017",
+    "f-s0-00022",
+    "f-s0-00080",
+    "f-s0-00096",
+    "f-s0-00059"
+   ]
+  },
+  {
+   "label": "fig:sterile_grid",
+   "shows": "Dodelson-Widrow parameter plane m_s versus sin^2 2theta with points colored by BBN Delta chi^2 exclusion and overclosure Omega_s h2>0.12, comparing BBN and dark-matter density cuts and marking the 3.5 keV benchmark",
+   "caption": "BBN and relic-density constraints in the Dodelson-Widrow sterile-neutrino plane, showing that BBN excludes only a high-mixing region that already overcloses.",
+   "findings": [
+    "f-s0-00020",
+    "f-s0-00049",
+    "f-s0-00064",
+    "f-s0-00019"
+   ]
+  },
+  {
+   "label": "fig:best_tensions",
+   "shows": "Gaussian pull in sigma for the BEST thermalized point for Planck N_eff, Yp and D/H with measurement errors only versus with theory errors included, and the joint BBN Delta chi^2",
+   "caption": "Tension of the BEST short-baseline thermalized sterile neutrino with early-universe observables, illustrating how the most decisive probe changes when nuclear theory errors are included.",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002",
+    "f-s0-00011",
+    "f-s0-00084"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "Planck 2018 cosmological parameters, acoustic scale and N_eff=2.99+/-0.17 constraints",
+   "query": "Planck 2018 results cosmological parameters N_eff theta_*"
+  },
+  {
+   "topic": "Primordial helium-4 from metal-poor H II regions Aver et al. 2021",
+   "query": "Aver Olive Skillman helium-4 primordial abundance Yp"
+  },
+  {
+   "topic": "Primordial deuterium from quasar absorbers Cooke et al. 2018",
+   "query": "Cooke Pettini Steidel deuterium D/H quasar absorption"
+  },
+  {
+   "topic": "PRIMAT 2021 BBN network and yields vs Delta N_eff",
+   "query": "Pitrou PRIMAT BBN light element predictions N_eff"
+  },
+  {
+   "topic": "PRyMordial BBN code and nuclear-rate uncertainties",
+   "query": "PRyMordial BBN code nuclear rates"
+  },
+  {
+   "topic": "CAMB CMB anisotropy code acoustic and damping scales",
+   "query": "CAMB Lewis Challinor CMB power spectra theta_* theta_D"
+  },
+  {
+   "topic": "Standard Model N_eff=3.044 theoretical prediction",
+   "query": "Standard Model N_eff 3.044 neutrino decoupling"
+  },
+  {
+   "topic": "Dodelson-Widrow sterile-neutrino production mechanism",
+   "query": "Dodelson Widrow sterile neutrino production Delta N_eff"
+  },
+  {
+   "topic": "BEST short-baseline sterile-neutrino best fit m_s=1.14 eV sin^2 2theta=0.42",
+   "query": "BEST experiment sterile neutrino anomaly short baseline"
+  },
+  {
+   "topic": "SH0ES local H0 measurement Riess et al.",
+   "query": "SH0ES Riess Hubble constant 73 km/s/Mpc"
+  },
+  {
+   "topic": "Lattice QCD equation of state and g_* evolution through QCD crossover",
+   "query": "Borsanyi lattice QCD equation state g_star entropy"
+  },
+  {
+   "topic": "Spite plateau lithium-7 observations and lithium problem",
+   "query": "Spite lithium 7 plateau primordial BBN problem"
+  },
+  {
+   "topic": "Neutron lifetime PDG tau_n=878.4 s input to BBN",
+   "query": "neutron lifetime PDG BBN 878 seconds"
+  },
+  {
+   "topic": "NuSTAR M31 X-ray line limits Roach et al. 2020",
+   "query": "NuSTAR M31 X-ray sterile neutrino decay line Roach"
+  },
+  {
+   "topic": "XMM-Newton blank-sky X-ray limits Dessert et al. 2020",
+   "query": "XMM Newton blank sky sterile neutrino decay Dessert"
+  },
+  {
+   "topic": "3.5 keV X-ray line sterile-neutrino interpretation m_s=7.1 keV",
+   "query": "3.5 keV line sterile neutrino 7.1 keV Bulbul Boyarsky"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "20261225-232803-crowd-s0",
  "date": "2026-12-25 23:28",
  "strategy": "crowd",
- "title": "Light relics and dark radiation: 24-member crowd",
- "note": "Trial 6: first crowd of persistent members.",
+ "title": "Are light relics and sterile neutrinos allowed by BBN and CMB?",
+ "note": "At fixed \u03a9bh2=0.02237 standard BBN with \u0394Neff=0 gives Yp and D/H consistent with Planck Neff=2.99\u00b10.17, 0.32\u03c3 from 3.044, and a fully thermalized \u0394Neff=1 sterile is excluded at 6.2\u03c3 in Neff with \u0394\u03c72_BBN=23.1 and overclosure. Limits assumed fixed baryon density and \u03c4n without full marginalization, and resonant DW production was not tested.",
  "task": "Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Quantify degeneracies and tensions in sigma.",
  "size": "24 members x 4 cycles",
  "models": [
@@ -43,6 +43,8 @@
  ],
  "outcome": "173 findings, 48 verified, 0 refuted",
  "has_report": true,
+ "paper": "paper.pdf",
  "is_crowd": true,
+ "words_by": "swarm",
  "redacted_calls": []
 }

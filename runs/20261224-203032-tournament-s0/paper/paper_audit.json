@@ -1,0 +1,59 @@
+{
+ "sections": {
+  "introduction": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "data": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "methods": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "results": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "discussion": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "conclusions": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "At fixed baryon density this prediction exceeds the primordial helium mass fraction measured by \\cite{Aver:2020fon} at the several-sigma level including the adopted theoretical uncertainty, providing a consistent tension between two independent sectors when the benchmark production is assumed.",
+     "problem": "unsupported",
+     "fix": "remove the sigma-level quantitative tension claim - no finding supports it; retain only as illustrative literature comparison noting it was performed without a selection function or joint likelihood and is not presented as a cosmological constraint"
+    },
+    {
+     "quote": "For the QCD plus background sector, the dip in the sound speed squared extracted from lattice QCD \\cite{HotQCD:2014kol} near the crossover is unchanged with and without extra radiation, demonstrating that strong-interaction thermodynamics cannot mimic or hide a radiation background and removing that degeneracy.",
+     "problem": "overstated",
+     "fix": "remove the demonstration that strong-interaction thermodynamics cannot mimic or hide a radiation background and the claim of removing that degeneracy; state only that the lattice QCD sound-speed dip from the literature is shown for illustration and no quantitative degeneracy test is presented in this study"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "abstract": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  }
+ },
+ "compiled": true,
+ "compile_log": ""
+}

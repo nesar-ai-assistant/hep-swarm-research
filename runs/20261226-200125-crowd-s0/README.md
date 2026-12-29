@@ -1,8 +1,6 @@
-# Light relics and dark radiation: 120-member crowd
+# What limits do BBN and CMB set on light relics?
 
-Trial 7: a 120-member crowd on a laptop, with planted false claims.
-
-*Title and note above were written by the person who published the run, not by the swarm.*
+Verified SM anchor Neff=3.044 reproduces Planck 100theta*=1.04110 within 0.25 sigma and Planck CMB+BAO gives Neff=2.99±0.17; BBN alone prefers Delta Neff=-0.095 [-0.325,0.14] and excludes Delta Neff=1 sterile at 6.2 sigma. Joint BBN+CMB posterior with full damping-tail covariance and fDM-scaled X-ray limits was not reached.
 
 > Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Quantify degeneracies and tensions in sigma.
 
@@ -27,6 +25,7 @@ Trial 7: a 120-member crowd on a laptop, with planted false claims.
 
 ## Look at the run
 
+- [Paper](paper/paper.pdf): the scientific content of the run, written as a physics paper ([LaTeX source and figures](paper/))
 - [Report](report.md): what the swarm did and how far it got
 - [Crowd dynamics](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261226-200125-crowd-s0/trace.html#dynamics): who built on, checked and objected to whom, per cycle
 - [Trace viewer](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261226-200125-crowd-s0/trace.html): findings, reviews and every agent's conversation

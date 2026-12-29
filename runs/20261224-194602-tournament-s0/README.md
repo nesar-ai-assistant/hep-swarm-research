@@ -1,8 +1,6 @@
-# Light relics and dark radiation: two-round tournament (run A)
+# Are MeV sterile neutrinos compatible with BBN, CMB and QCD?
 
-Trial 5, run A: verified nothing; reviewers died on rate limits.
-
-*Title and note above were written by the person who published the run, not by the swarm.*
+No findings were verified so no result was established; the reported ~3.8σ joint BBN+CMB exclusion for 1-10 MeV Dodelson-Widrow sterile neutrinos remains unverified and degeneracies with QCD thermodynamics were not resolved.
 
 > Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Prefer tests that combine at least two independent sectors (nuclear/BBN, CMB background, neutrino mixing, QCD equation of state) and that quantify a degeneracy or a tension in sigma.
 

@@ -1,8 +1,6 @@
-# Light relics and dark radiation: one-round tournament
+# Can sterile-neutrino dark radiation reconcile BBN, CMB and H0 tension?
 
-Trial 5, check after fixes.
-
-*Title and note above were written by the person who published the run, not by the swarm.*
+No verified findings were established. Unverified tool outputs reported a baseline BBN-Planck N_eff tension of 0.19 sigma and a ΔN_eff ≤0.3 limit, but all results were contested or refuted and no viable parameter space was confirmed.
 
 > Light relics and dark radiation: where do BBN (helium-4, deuterium), the CMB acoustic scale and sterile-neutrino production jointly leave room for, or exclude, new physics? Quantify tensions in sigma.
 

@@ -1,8 +1,6 @@
-# Light relics and dark radiation: 24-member crowd
+# Are light relics and sterile neutrinos allowed by BBN and CMB?
 
-Trial 6: first crowd of persistent members.
-
-*Title and note above were written by the person who published the run, not by the swarm.*
+At fixed Ωbh2=0.02237 standard BBN with ΔNeff=0 gives Yp and D/H consistent with Planck Neff=2.99±0.17, 0.32σ from 3.044, and a fully thermalized ΔNeff=1 sterile is excluded at 6.2σ in Neff with Δχ2_BBN=23.1 and overclosure. Limits assumed fixed baryon density and τn without full marginalization, and resonant DW production was not tested.
 
 > Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Quantify degeneracies and tensions in sigma.
 
@@ -27,6 +25,7 @@ Trial 6: first crowd of persistent members.
 
 ## Look at the run
 
+- [Paper](paper/paper.pdf): the scientific content of the run, written as a physics paper ([LaTeX source and figures](paper/))
 - [Report](report.md): what the swarm did and how far it got
 - [Crowd dynamics](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261225-232803-crowd-s0/trace.html#dynamics): who built on, checked and objected to whom, per cycle
 - [Trace viewer](https://nesar-ai-assistant.github.io/hep-swarm-research/runs/20261225-232803-crowd-s0/trace.html): findings, reviews and every agent's conversation

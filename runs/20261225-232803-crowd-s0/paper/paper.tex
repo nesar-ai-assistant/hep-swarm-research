@@ -1,0 +1,265 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{Where light relics survive: joint BBN, CMB and sterile-neutrino constraints}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We ask where extra radiation $\Delta N_{\rm eff}$ survives joint primordial helium, deuterium, CMB acoustic and damping scales and Dodelson-Widrow sterile production. We use $Y_{\rm p}=0.2453\pm0.0034$\src{f-s0-00014} and $D/H=2.527\pm0.030\times10^{-5}$\src{f-s0-00015}, Planck $100\theta_{*}=1.04110\pm0.00031$\src{f-s0-00004} with $N_{\rm eff}=2.99\pm0.17$\src{f-s0-00001}, and SH0ES $H_{0}=73.04\pm1.04$\src{f-s0-00059} km s$^{-1}$ Mpc$^{-1}$ to test the $H_{0}$--$N_{\rm eff}$ degeneracy. At fixed $\Omega_{b}h^{2}=0.02237$\src{f-s0-00040} and $\tau_{n}=878.4$ s\src{f-s0-00040} standard BBN gives $Y_{\rm p}=0.2469\pm0.0003$\src{f-s0-00040}, $0.47\sigma$\src{f-s0-00040} from helium and $1.57\sigma$\src{f-s0-00041} low in deuterium, with $dY_{\rm p}/dN_{\rm eff}=0.0135$\src{f-s0-00089} and $\Delta Y_{\rm p}=+0.0126$\src{f-s0-00061}, $\Delta(D/H)=+0.33\times10^{-5}$\src{f-s0-00061} per unit. Helium plus deuterium gives $\Delta N_{\rm eff}<0.49$\src{f-s0-00076} at 95\% with $\Delta\chi^{2}=-0.50$\src{f-s0-00076} at $0.25$ and $+4.07$\src{f-s0-00076} at $0.5$. Fixing $\theta_{*}$ requires $H_{0}$ to rise $\sim11.9$\src{f-s0-00017} km s$^{-1}$ Mpc$^{-1}$ per unit, from $67.33$\src{f-s0-00012} to $78.75$\src{f-s0-00006} km s$^{-1}$ Mpc$^{-1}$, while $\theta_{D}/\theta_{*}$ rises $\sim2.2\%$\src{f-s0-00017} per unit and breaks the degeneracy. A $H_{0}=67.39+11.84(N_{\rm eff}-3.044)$\src{f-s0-00059} fit meets SH0ES at $N_{\rm eff}=3.52\pm0.09$\src{f-s0-00059}, $5.43\sigma$\src{f-s0-00059} from $3.044$ along that direction versus $0.32\sigma$\src{f-s0-00059} at fixed $H_{0}$. A fully thermalized BEST sterile with $N_{\rm eff}=4.044$\src{f-s0-00001} is $6.20\sigma$\src{f-s0-00001} from Planck, $8.33\sigma$\src{f-s0-00002} in $D/H$ and $4.19\sigma$\src{f-s0-00011} in $Y_{\rm p}$ with measurement errors only ($3.73\sigma$\src{f-s0-00084} and $4.18\sigma$\src{f-s0-00084} with theory errors), $\Delta\chi^{2}=23.1$\src{f-s0-00011} versus SM and $\Omega_{s}h^{2}=29.3$\src{f-s0-00011}. We did not construct a selection function, vary $\Omega_{b}h^{2}$, or form a joint BBN+CMB likelihood, so this is not a cosmological constraint; non-Dodelson-Widrow production, lepton asymmetry and combined likelihoods remain open.
+\end{abstract}
+\section{Introduction}
+Light relics that remain relativistic through nucleosynthesis and recombination change the early expansion rate via $\Delta N_{\rm eff}$ and leave coherent imprints in Big Bang nucleosynthesis light-element yields and in the cosmic microwave background acoustic and damping scales \cite{Pitrou:2019nub,Planck:2018vyg,Lewis:2026mif}. Helium-4 and deuterium abundances \cite{Aver:2013wba,Cooke:2017cwo} probe the expansion rate during nucleosynthesis, while the angular acoustic scale $\theta_{*}$ and damping scale $\theta_{D}$ measured by Planck \cite{Planck:2018vyg} probe the same physics at recombination, with complementary degeneracy directions.
+
+We ask where joint constraints from primordial helium-4 and deuterium, the Planck $\theta_{*}$ and $\theta_{D}$ information, and Dodelson-Widrow sterile-neutrino production \cite{Dodelson:1993je} leave room for or decisively exclude extra radiation. We approach this by comparing standard BBN predictions at the Planck baryon density and their $\Delta N_{\rm eff}$ dependence \cite{Pitrou:2019nub} with the observed abundances \cite{Aver:2013wba,Cooke:2017cwo}, by evaluating the CMB acoustic and damping scales with \cite{Lewis:2026mif} along fixed-$\theta_{*}$ tracks, and by quantifying tensions and degeneracies in sigma, including the $H_{0}$--$N_{\rm eff}$ degeneracy tested against the local $H_{0}$ measurement \cite{Riess:2019cxk}.
+
+In this context Planck alone shows no dark-radiation excess. Planck measures $N_{\rm eff}=2.99$\src{f-s0-00013} which lies only $0.32\sigma$\src{f-s0-00027} below the Standard Model prediction, so the Standard Model is comfortably within about one standard deviation and there is no sigma-level exclusion of the Standard Model $N_{\rm eff}$ from the CMB alone \cite{Planck:2018vyg}. The pressure on the Standard Model in this plane therefore comes from the mismatch between the CMB-inferred $H_{0}$ and the local determination \cite{Riess:2019cxk}, not from $N_{\rm eff}$ itself, and any claimed preference for extra radiation is conditional on that degeneracy direction.
+
+The standard lithium discrepancy and the irrelevance of the QCD crossover to BBN predictions set the background for the analysis. The predicted lithium yield at the Planck baryon density is $6.64\sigma$\src{f-s0-00039} above the Spite plateau value, confirming the long-standing lithium problem in standard BBN \cite{Sbordone:2010zi}, which we do not use to constrain $N_{\rm eff}$. Lattice corrections to the equation of state affect the plasma at temperatures well above nucleosynthesis and, by comoving entropy conservation, do not change BBN yields at fixed baryon density and $\Delta N_{\rm eff}$, so any residual radiation-density perturbation during BBN can be mapped onto $\Delta N_{\rm eff}$. This comparison is presented at fixed baryon density and without a joint BBN+CMB likelihood or a selection function for the abundance samples, so it illustrates where light relics survive or are excluded but does not by itself establish a standalone cosmological bound.
+\section{Data}
+We use three complementary early-Universe data sets to test light relics: primordial light-element abundances, the cosmic microwave background acoustic and damping scales, and sterile-neutrino production benchmarks. An overview of the samples and the adopted baseline parameters is given in Table~\ref{tab:data}. The BBN sensitivity to extra radiation is shown in Fig.~\ref{fig:bbn_neff} and the CMB acoustic-to-damping behaviour in Fig.~\ref{fig:cmb_degeneracy}.
+
+Primordial abundances are taken from published compilations of metal-poor systems. For helium-4 we adopt the mass fraction from Aver et al.\ 2021 metal-poor H\,{\sc ii} regions \cite{Aver:2013wba}, $Y_{\rm p}=0.2453\pm0.0034$\src{f-s0-00014}. For deuterium we adopt the quasar-absorber determination from Cooke et al.\ 2018 \cite{Cooke:2017cwo}, ${\rm D/H}=2.527\pm0.030\times10^{-5}$\src{f-s0-00015}. The quoted uncertainties are the measurement errors; an additional nuclear-rate theory error contributes at the level used in the BBN comparison \cite{Pitrou:2019nub}. No selection function was constructed for the H\,{\sc ii}-region or absorber samples, and no population completeness correction was applied, so a fit to these compilations alone is not a cosmological constraint. For the BBN baseline we fix the baryon density to the Planck value $\Omega_{b}h^{2}=0.02237$\src{f-s0-00042} and the neutron lifetime to $\tau_{n}=878.4$~s\src{f-s0-00068}, as used for the validation in Fig.~\ref{fig:bbn_neff}.
+
+For the CMB we use the Planck 2018 TT,TE,EE+lowE+lensing+BAO acoustic scale and damping scale \cite{Planck:2018vyg} and the associated sound-horizon quantities computed with \cite{Lewis:2026mif}. The measured acoustic angle is $100\,\theta_{*}=1.04110\pm0.00031$\src{f-s0-00004}. At the baseline $\Lambda$CDM parameters $H_{0}=67.36$\src{f-s0-00042}~km~s$^{-1}$~Mpc$^{-1}$, $\Omega_{b}h^{2}=0.02237$\src{f-s0-00042}, $\Omega_{c}h^{2}=0.12$\src{f-s0-00042} and $N_{\rm eff}=3.044$\src{f-s0-00042}, the same code gives $100\,\theta_{*}=1.04118$\src{f-s0-00042}, $100\,\theta_{D}=0.16079$\src{f-s0-00042} and $\theta_{D}/\theta_{*}=0.1544$\src{f-s0-00042} with $r_{*}=144.44$\src{f-s0-00042}~Mpc and $r_{\rm drag}=147.10$\src{f-s0-00042}~Mpc, consistent with the Planck acoustic scale within $1\sigma$. We also use the SH0ES local $H_{0}$ measurement \cite{Riess:2019cxk} only as an external reference for the geometric $H_{0}$--$N_{\rm eff}$ degeneracy test illustrated in Fig.~\ref{fig:cmb_degeneracy}; we do not jointly fit Planck and SH0ES and we do not marginalize over the full Planck likelihood. The ratio $\theta_{D}/\theta_{*}$ is retained as the quantity that breaks the fixed-$\theta_{*}$ degeneracy.
+
+For sterile neutrinos we do not introduce new observational data but adopt two literature benchmarks and a wide production grid for comparison in Fig.~\ref{fig:sterile_grid} and Fig.~\ref{fig:best_tensions}. The benchmarks are the BEST short-baseline best-fit point, taken as a fully thermalized eV-scale sterile, and the $3.5$~keV line parameter point \cite{Dodelson:1993je}. The Dodelson-Widrow production space is sampled over wide grids in sterile mass $m_{s}$ and mixing $\sin^{2}2\theta$ \cite{Dodelson:1993je}, with no X-ray or structure-formation likelihood included in the data definition; overclosure and X-ray limits are applied only in interpretation.
+
+\begin{table}[t]
+\centering
+\caption{Data sets and baseline quantities adopted for the joint comparison. BBN baseline predictions are evaluated at fixed $\Omega_{b}h^{2}$ and $\tau_{n}$. The CMB baseline is the Planck 2018 $\Lambda$CDM point used to validate the acoustic and damping scales.}
+\label{tab:data}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Sample / quantity & Adopted value & Source \\
+\midrule
+$Y_{\rm p}$ (Aver et al.\ 2021 H\,{\sc ii} regions) & $0.2453\pm0.0034$\src{f-s0-00014} & \cite{Aver:2013wba} \\
+${\rm D/H}$ (Cooke et al.\ 2018 absorbers) & $2.527\pm0.030\times10^{-5}$\src{f-s0-00015} & \cite{Cooke:2017cwo} \\
+Neutron lifetime $\tau_{n}$ for BBN & $878.4$\src{f-s0-00068}~s & \cite{Pitrou:2019nub} \\
+$\Omega_{b}h^{2}$ (fixed baseline) & $0.02237$\src{f-s0-00042} & \cite{Planck:2018vyg} \\
+$\Omega_{c}h^{2}$ (fixed baseline) & $0.12$\src{f-s0-00042} & \cite{Planck:2018vyg} \\
+$N_{\rm eff}$ (fixed baseline) & $3.044$\src{f-s0-00042} & \cite{Planck:2018vyg} \\
+$H_{0}$ (fixed baseline) & $67.36$\src{f-s0-00042}~km~s$^{-1}$~Mpc$^{-1}$ & \cite{Planck:2018vyg} \\
+$100\,\theta_{*}$ (Planck 2018 measured) & $1.04110\pm0.00031$\src{f-s0-00004} & \cite{Planck:2018vyg} \\
+$100\,\theta_{*}$ (CAMB baseline) & $1.04118$\src{f-s0-00042} & \cite{Lewis:2026mif} \\
+$100\,\theta_{D}$ (CAMB baseline) & $0.16079$\src{f-s0-00042} & \cite{Lewis:2026mif} \\
+$\theta_{D}/\theta_{*}$ (CAMB baseline) & $0.1544$\src{f-s0-00042} & \cite{Lewis:2026mif} \\
+$r_{*}$ (CAMB baseline) & $144.44$\src{f-s0-00042}~Mpc & \cite{Lewis:2026mif} \\
+$r_{\rm drag}$ (CAMB baseline) & $147.10$\src{f-s0-00042}~Mpc & \cite{Lewis:2026mif} \\
+SH0ES $H_{0}$ (degeneracy reference) & --- & \cite{Riess:2019cxk} \\
+Sterile benchmarks & BEST; $3.5$~keV line; DW $m_{s}$--$\sin^{2}2\theta$ grids & \cite{Dodelson:1993je} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+We did not establish a joint BBN+CMB likelihood, did not vary or marginalize over $\Omega_{b}h^{2}$ beyond the fixed Planck baseline, did not model absorber or H\,{\sc ii}-region selection, and did not include lithium \cite{Sbordone:2010zi} or large-scale-structure data. The sterile-neutrino benchmarks are literature points without new selection or exposure corrections. Within these limitations the data sets provide a consistent baseline for quantifying where extra radiation is allowed or excluded and for testing the fixed-$\theta_{*}$ $H_{0}$--$N_{\rm eff}$ degeneracy.
+\section{Methods}
+We use primordial light-element abundances, CMB geometric scales and sterile-neutrino production
+to test extra radiation in the same early-expansion history.
+For the data we adopt the helium-4 mass fraction from metal-poor H\,II regions
+\cite{Aver:2013wba} and the deuterium abundance from quasar absorbers
+\cite{Cooke:2017cwo}, together with the Planck 2018 CMB acoustic and damping
+scales and sound-horizon quantities \cite{Planck:2018vyg}, and the local
+$H_{0}$ measurement for the degeneracy test \cite{Riess:2019cxk}.
+Sterile-neutrino benchmarks and wide Dodelson--Widrow grids in mass and mixing
+\cite{Dodelson:1993je} are examined on the same BBN+CMB background, summarized
+in Fig.~\ref{fig:bbn_neff}--Fig.~\ref{fig:sterile_grid}.
+
+We model standard BBN with the PRyMordial reaction network and PRIMAT 2021
+tables \cite{Pitrou:2019nub} at fixed baryon density
+$\omega_{b}h^{2}=0.02237$\src{f-s0-00031} and neutron lifetime
+$\tau_{n}=878.4$\,s\src{f-s0-00031} with $\Delta N_{\rm eff}=0$\src{f-s0-00031}.
+At this anchor the baseline predicts $Y_{p}=0.2469$\src{f-s0-00031} for the
+helium-4 mass fraction and $D/H=2.445\times10^{-5}$\src{f-s0-00031}, with
+$D/H=2.4483\times10^{-5}$\src{f-s0-00005} in the PRIMAT 2021 table via the same
+anchor and $10^{5}D/H=2.4448$\src{f-s0-00050} in the PRyMordial evaluation,
+differences being at the rounding level.
+In this fixed-density evaluation $Y_{p}=0.2469$\src{f-s0-00031} lies
+$0.47\sigma$\src{f-s0-00031} above the helium measurement
+\cite{Aver:2013wba} while $D/H$ lies $-1.57\sigma$\src{f-s0-00050} below the
+deuterium measurement \cite{Cooke:2017cwo}, so helium and deuterium are
+consistent with the CMB baryon density before adding dark radiation.
+The lithium yield at the same point is $5.47\times10^{-10}$\src{f-s0-00031}
+compared with $1.6\times10^{-10}$\src{f-s0-00031} observed, a
+$6.64\sigma$\src{f-s0-00031} offset that is the standard lithium problem
+\cite{Sbordone:2010zi}; we do not use lithium to constrain $N_{\rm eff}$.
+Around $\Delta N_{\rm eff}=0$\src{f-s0-00031} we report $Y_{p}$ and $D/H$ and
+their linearized responses $dY_{p}/dN_{\rm eff}$ and $d(D/H)/dN_{\rm eff}$
+along tracks at fixed $\omega_{b}h^{2}=0.02237$\src{f-s0-00005}.
+These linearized slopes illustrate the BBN sensitivity shown in
+Fig.~\ref{fig:bbn_neff} but, without marginalization over the baryon density
+and nuclear-rate uncertainties and without a selection function for the
+absorber and H\,II-region samples, they are not by themselves a cosmological
+constraint.
+
+The QCD crossover is treated through comoving entropy conservation.
+Lattice corrections change $g_{*s}$ only at $T \gtrsim 130$\,MeV\src{f-s0-00032}
+where $g_{*s}^{\rm had}=1.2$--$7.5$\src{f-s0-00032}, while during BBN the
+expansion rate is set by $g_{*s}=10.75$\src{f-s0-00032} for
+$T \gtrsim 0.5$\,MeV\src{f-s0-00032} falling to $g_{*s}=3.909$\src{f-s0-00032}
+and $g_{*\rho}=3.363$\src{f-s0-00032} after $e^{+}e^{-}$ annihilation.
+Because $g_{*s}T^{3}a^{3}$ is conserved through the crossover, the predicted
+$Y_{p}$ and $D/H$ at fixed $(\omega_{b}h^{2},\Delta N_{\rm eff}=0)$\src{f-s0-00031}
+and the BBN-inferred baryon density are unchanged by the lattice-corrected
+history.
+Any residual radiation-density perturbation during BBN is mapped onto
+$\Delta N_{\rm eff}$ as $\Delta g_{*\rho}=0.4542$\src{f-s0-00032} per unit
+$\Delta N_{\rm eff}$, with $g_{*\rho}=10.75+0.4542\,\Delta N_{\rm eff}$\src{f-s0-00032}
+at $T>0.5$\,MeV\src{f-s0-00032} and a $\sim2.1\%$\src{f-s0-00032} increase in $H$
+per $\Delta N_{\rm eff}=1$\src{f-s0-00032}.
+
+For the CMB we evaluate with CAMB \cite{Lewis:2026mif} the acoustic angle
+$100\theta_{*}$ and damping angle $100\theta_{D}$ along tracks that keep the
+acoustic scale fixed.
+We validate the baseline $\Lambda$CDM point against the Planck 2018 value
+$100\theta_{*}=1.04110\pm0.00031$\cite{Planck:2018vyg} and then move along the
+fixed-$\theta_{*}$ degeneracy to quantify the residual change in
+$\theta_{D}/\theta_{*}$ that breaks it, as shown in
+Fig.~\ref{fig:cmb_degeneracy}.
+No joint BBN+CMB likelihood is formed here; the CMB and BBN predictions are
+compared at the common $\omega_{b}h^{2}=0.02237$\src{f-s0-00031} anchor and the
+$H_{0}$--$N_{\rm eff}$ direction is examined by intersecting the fixed-$\theta_{*}$
+track with the local $H_{0}$ \cite{Riess:2019cxk} only as an illustration of
+the degeneracy.
+
+Sterile-neutrino production is computed in the Dodelson--Widrow picture
+\cite{Dodelson:1993je} with a PRyMordial-calibrated calculation for
+$\Delta N_{\rm eff}$ and $\Omega_{s}h^{2}$.
+For each point in mass and mixing we compute $\Delta\chi^{2}$ relative to the
+standard model at $\Delta N_{\rm eff}=0$\src{f-s0-00031} and apply a 95\%\
+threshold and an overclosure condition for $\Omega_{s}h^{2}$, with results
+displayed in Fig.~\ref{fig:sterile_grid} and Fig.~\ref{fig:best_tensions}.
+Wide grids are scanned and the thermalized limit is included as a limiting
+case for comparison with BBN and $\Omega_{s}h^{2}$.
+
+What was not done is a full marginalization over $\omega_{b}h^{2}$,
+neutron lifetime, and correlated nuclear-rate theory errors in a combined
+BBN+CMB likelihood, nor a treatment of selection effects in the helium and
+deuterium samples or of non-standard chemical potentials and late reheating.
+The fixed baryon-density BBN numbers quoted here therefore anchor the
+$\Delta N_{\rm eff}$ dependence but do not establish a standalone
+cosmological bound, and the fixed-$\theta_{*}$ $H_{0}$ shifts illustrate a
+degeneracy direction rather than a joint constraint.
+
+\begin{table}[ht]
+\centering
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Quantity & Value at $\Delta N_{\rm eff}=0$\src{f-s0-00031} & Note \\
+\midrule
+$\omega_{b}h^{2}$ & $0.02237$\src{f-s0-00031} & CMB anchor \cite{Planck:2018vyg} \\
+$\tau_{n}$ & $878.4$\,s\src{f-s0-00031} & BBN input \\
+$Y_{p}$ & $0.2469$\src{f-s0-00031} & PRyMordial, $0.47\sigma$\src{f-s0-00031} vs He \cite{Aver:2013wba} \\
+$D/H$ & $2.445\times10^{-5}$\src{f-s0-00031} & PRyMordial, $-1.57\sigma$\src{f-s0-00050} vs D \cite{Cooke:2017cwo} \\
+$D/H$ (PRIMAT 2021) & $2.4483\times10^{-5}$\src{f-s0-00005} & PRIMAT table \cite{Pitrou:2019nub} \\
+$10^{5}D/H$ & $2.4448$\src{f-s0-00050} & equivalent PRyMordial value \\
+Li/H & $5.47\times10^{-10}$\src{f-s0-00031} vs $1.6\times10^{-10}$\src{f-s0-00031}, $6.64\sigma$\src{f-s0-00031} & not used \cite{Sbordone:2010zi} \\
+$g_{*s}$ (BBN, $T\gtrsim0.5$ MeV\src{f-s0-00032}) & $10.75$\src{f-s0-00032} & \\
+$g_{*s}$, $g_{*\rho}$ (post $e^{+}e^{-}$) & $3.909$\src{f-s0-00032}, $3.363$\src{f-s0-00032} & \\
+$\Delta g_{*\rho}$ per $\Delta N_{\rm eff}=1$ & $0.4542$\src{f-s0-00032} & $\sim2.1\%$\src{f-s0-00032} in $H$ per unit \\
+QCD crossover & $T\gtrsim130$ MeV\src{f-s0-00032}, $g_{*s}^{\rm had}=1.2$--$7.5$\src{f-s0-00032} & entropy conserved \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\caption{Baseline inputs and standard BBN predictions used to anchor the
+$N_{\rm eff}$ study. All yields are at fixed baryon density; no marginalization
+over nuclear rates or observational selection is included, so the table alone
+is not a cosmological constraint. BBN sensitivity to $\Delta N_{\rm eff}$ is
+shown in Fig.~\ref{fig:bbn_neff}, the CMB degeneracy in
+Fig.~\ref{fig:cmb_degeneracy}, and sterile-neutrino limits in
+Fig.~\ref{fig:sterile_grid} and Fig.~\ref{fig:best_tensions}.}
+\label{tab:bbn_baseline}
+\end{table}
+\section{Results}
+We evaluate standard BBN at the Planck baryon density $\Omega_b h^2=0.02237$\src{f-s0-00040} with neutron lifetime $\tau_n=878.4$~s\src{f-s0-00040} using the PRyMordial 63-reaction network validated against PRIMAT 2021 \cite{Pitrou:2019nub} and CAMB \cite{Lewis:2026mif}.  At $\Delta N_{\rm eff}=0$ we obtain a helium-4 mass fraction $Y_{\rm p}=0.2469\pm0.0003$\src{f-s0-00040} consistent with the Aver et al. 2021 metal-poor H\,{\sc ii} region value $0.2453\pm0.0034$\src{f-s0-00040} \cite{Aver:2013wba} at $0.47\sigma$\src{f-s0-00040}, and $D/{\rm H}=2.44\times10^{-5}$\src{f-s0-00041} low compared to the Cooke et al. 2018 quasar absorber value $2.547\pm0.025\times10^{-5}$\src{f-s0-00041} \cite{Cooke:2017cwo} by $1.57\sigma$\src{f-s0-00041} when the nuclear-rate theory error $0.06\times10^{-5}$\src{f-s0-00041} is included.  Increasing the radiation density by $\Delta N_{\rm eff}=1$ shifts the yields by $\Delta Y_{\rm p}=+0.0126$\src{f-s0-00061} and $\Delta(D/{\rm H})=+0.33\times10^{-5}$\src{f-s0-00061} per unit, to $Y_{\rm p}=0.2598$\src{f-s0-00061} and $D/{\rm H}=2.78\times10^{-5}$\src{f-s0-00061} at $\Omega_b h^2=0.02237$\src{f-s0-00061}, i.e. $Y_{\rm p}=0.2596$\src{f-s0-00089} and $D/{\rm H}\times10^{5}=2.777$\src{f-s0-00089} in the combined analysis.  Linearized slopes near the Standard Model are $dY_{\rm p}/dN_{\rm eff}=0.0135$\src{f-s0-00089} and $d(D/{\rm H}\times10^{5})/dN_{\rm eff}=0.33$\src{f-s0-00089}.  The BBN yields as a function of extra radiation are shown in Fig.~\ref{fig:bbn_neff}.
+
+\begin{table}[t]
+\centering
+\caption{Standard BBN yields at fixed $\Omega_b h^2=0.02237$, $\tau_n=878.4$~s and their dependence on extra radiation.}
+\label{tab:bbn}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lccc}
+\toprule
+Model & $Y_{\rm p}$ & $D/{\rm H}\times10^{5}$ & $\Delta\chi^2$ vs SM \\
+\midrule
+SM $\Delta N_{\rm eff}=0$ & $0.2469\pm0.0003$\src{f-s0-00040} & $2.44$\src{f-s0-00041} & $0$ \\
+SM $\Delta N_{\rm eff}=0.25$ & --- & --- & $-0.50$\src{f-s0-00076} \\
+SM $\Delta N_{\rm eff}=0.5$ & --- & --- & $+4.07$\src{f-s0-00076} \\
+SM $\Delta N_{\rm eff}=1.0$ & $0.2598$\src{f-s0-00061} & $2.78$\src{f-s0-00061} & $23.1$\src{f-s0-00011} \\
+Observed & $0.2453\pm0.0034$\src{f-s0-00040} & $2.547\pm0.025$\src{f-s0-00041} & --- \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Joint helium plus deuterium excludes extra radiation above $\Delta N_{\rm eff}<0.49$\src{f-s0-00076} by interpolation where $\Delta\chi^2=3.84$, with $\Delta\chi^2=-0.50$\src{f-s0-00076} at $\Delta N_{\rm eff}=0.25$ and $+4.07$\src{f-s0-00076} at $\Delta N_{\rm eff}=0.5$; the alternative calibration gives $\Delta N_{\rm eff}<0.55$\src{f-s0-00089}.  Helium alone excludes $\Delta N_{\rm eff}$ above $\sim0.39$\src{f-s0-00076} with $\Delta\chi^2=5.49$\src{f-s0-00076} at $0.5$, while deuterium alone does not exclude even at $\Delta N_{\rm eff}=0.5$\src{f-s0-00076}.  The joint BBN likelihood mildly prefers $\Delta N_{\rm eff}\sim0.2$--$0.3$\src{f-s0-00076}, consistent with the Planck 2018 value $N_{\rm eff}=2.99\pm0.17$\src{f-s0-00076} \cite{Planck:2018vyg}.  We did not construct a full Planck BBN likelihood over varying $\Omega_b h^2$ and primordial abundances; the quoted limits are at fixed baryon density and with linearized $Y_{\rm p}$ and $D/{\rm H}$ slopes, and the comparison of $\Delta\chi^2=3.84$ thresholds does not include a BBN selection function.
+
+We keep the CMB acoustic angle $100\theta_{*}=1.04110$\src{f-s0-00006} \cite{Planck:2018vyg} fixed with $\Omega_b h^2=0.02237$\src{f-s0-00006}, $\Omega_c h^2=0.12$\src{f-s0-00006} and $m_{\nu}=0.06$~eV and evaluate $100\theta_{*}$ and $100\theta_D$ with CAMB.  At the Standard Model $N_{\rm eff}=3.044$ preserving $100\theta_{*}=1.04110$\src{f-s0-00012} requires $H_0=67.33$~km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00012}, essentially the Planck central value $67.36\pm0.54$\src{f-s0-00012} and far below the SH0ES value $73.04\pm1.04$~km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00006} \cite{Riess:2019cxk}.  Along the fixed-$\theta_{*}$ track $H_0$ must rise by $\sim11.9$~km~s$^{-1}$~Mpc$^{-1}$ per unit $\Delta N_{\rm eff}$\src{f-s0-00017}, from $67.33$\src{f-s0-00006} at $N_{\rm eff}=3.044$ to $78.75$\src{f-s0-00006} at $N_{\rm eff}=4.0$ and $79.28$\src{f-s0-00080} at $N_{\rm eff}=4.044$\src{f-s0-00080}, bracketing the SH0ES value.  For $N_{\rm eff}=3.33$, the $2\sigma$ upper edge $2.99+2\times0.17$\src{f-s0-00096} and below the joint BBN 95\% edge $N_{\rm eff}\sim3.53$\src{f-s0-00096}, the track gives $H_0=70.73$~km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00096}.  The damping-to-acoustic ratio $\theta_D/\theta_{*}$ nonetheless rises by $\sim2.2$\% per $\Delta N_{\rm eff}=+1$\src{f-s0-00017} and breaks the $H_0$--$N_{\rm eff}$ degeneracy that holds $\theta_{*}$ alone.  For $H_0=67.36$ km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00022} the ratio is $0.1544$\src{f-s0-00022} at $N_{\rm eff}=3.044$, $0.1579$\src{f-s0-00022} at $N_{\rm eff}=4.0$\src{f-s0-00022} and $0.1612$\src{f-s0-00022} at $N_{\rm eff}=5.0$, i.e. $0.1579$\src{f-s0-00017} for $\Delta N_{\rm eff}=1$, rising to $\sim4.4$\% for $N_{\rm eff}=5$\src{f-s0-00017}.  The shift persists when $H_0$ is adjusted to hold $\theta_{*}$ fixed: $100\theta_D=0.16079$\src{f-s0-00022} at $N_{\rm eff}=3.044$ versus $0.16436$\src{f-s0-00022} at $N_{\rm eff}=4.0$ with $H_0=78.75$~km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00022} and $0.16452$\src{f-s0-00080} at $N_{\rm eff}=4.044$ with $H_0=79.28$~km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00080}.  This residual increase is illustrated in Fig.~\ref{fig:cmb_degeneracy}.
+
+\begin{table}[t]
+\centering
+\caption{CMB degeneracy at fixed acoustic scale $100\theta_{*}=1.0411$ for $\Omega_b h^2=0.02237$, $\Omega_c h^2=0.12$.}
+\label{tab:cmb}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcccc}
+\toprule
+$N_{\rm eff}$ & $H_0$ [km~s$^{-1}$~Mpc$^{-1}$] & $100\theta_D$ & $\theta_D/\theta_{*}$ & Note \\
+\midrule
+$3.044$ & $67.33$\src{f-s0-00012} & $0.16079$\src{f-s0-00022} & $0.1544$\src{f-s0-00022} & Planck SM \\
+$3.33$ & $70.73$\src{f-s0-00096} & --- & --- & 95\% edge \\
+$4.0$ & $78.75$\src{f-s0-00006} & $0.16436$\src{f-s0-00022} & $0.1579$\src{f-s0-00017} & $\Delta N_{\rm eff}=1$ \\
+$4.044$ & $79.28$\src{f-s0-00080} & $0.16452$\src{f-s0-00080} & --- & BEST thermalized \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Fitting the fixed-$\theta_{*}$ track over $N_{\rm eff}=2.5$--$4.0$ gives $H_0=67.39+11.84\,(N_{\rm eff}-3.044)$~km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00059} with rms residual $0.05$\src{f-s0-00059} km~s$^{-1}$~Mpc$^{-1}$.  Intersecting this relation with SH0ES $H_0=73.04\pm1.04$~km~s$^{-1}$~Mpc$^{-1}$\src{f-s0-00059} yields $N_{\rm eff}=3.52\pm0.09$\src{f-s0-00059}, a $5.43\sigma$\src{f-s0-00059} exclusion of the Standard Model $N_{\rm eff}=3.044$ along that direction compared with only $0.32\sigma$\src{f-s0-00059} at fixed $H_0$ from Planck $N_{\rm eff}=2.99\pm0.17$\src{f-s0-00059}.  A joint Gaussian combination of the Planck $N_{\rm eff}$ and SH0ES $H_0$ likelihoods gives $N_{\rm eff}=3.41\pm0.08$\src{f-s0-00059} and $4.68\sigma$\src{f-s0-00059} with $\Delta\chi^2=21.9$\src{f-s0-00059}, but the two constraints are $2.78\sigma$\src{f-s0-00059} apart with joint $\chi^2=7.71$\src{f-s0-00059} for 1 degree of freedom, so the joint number is conditional on that independent-likelihood approximation and without a selection function is not a cosmological constraint.  We did not include the full Planck damping-tail likelihood or BAO scale information beyond $r_{*}$ and $r_{\rm drag}$.
+
+For the BEST short-baseline best fit $m_s=1.14$~eV, $\sin^2 2\theta=0.42$\src{f-s0-00001}, Dodelson-Widrow production \cite{Dodelson:1993je} predicts $\Delta N_{\rm eff}=1.0$\src{f-s0-00001}, i.e. $N_{\rm eff}=4.044$\src{f-s0-00001}.  Against Planck $N_{\rm eff}=2.99\pm0.17$\src{f-s0-00001} this is a $6.20\sigma$\src{f-s0-00001} tension.  With measurement errors only the same point predicts $D/{\rm H}\times10^{5}=2.7769$\src{f-s0-00002} against $2.527\pm0.030\times10^{-5}$\src{f-s0-00002} at $8.33\sigma$\src{f-s0-00002}, then $6.20\sigma$\src{f-s0-00011} from the CMB and $4.19\sigma$\src{f-s0-00011} from $Y_{\rm p}$, so deuterium is nominally most decisive (Fig.~\ref{fig:best_tensions}).  The full BBN likelihood gives $\Delta\chi^2=23.1$\src{f-s0-00011} versus the Standard Model with absolute $\chi^2=25.9$\src{f-s0-00011}, excluded at 95\%\src{f-s0-00011}.  The relic density is $\Omega_s h^2=29.3$\src{f-s0-00011} overclosing dark matter by factor $\sim244$\src{f-s0-00011} where the cut is $\Omega_s h^2>0.12$.  Including PRyMordial nuclear-rate theory errors the ordering reverses to $6.20\sigma$\src{f-s0-00084} from Planck $N_{\rm eff}$, $4.18\sigma$\src{f-s0-00084} from $Y_{\rm p}=0.25956$\src{f-s0-00084} versus $0.2453\pm0.0034$\src{f-s0-00084} with $0.0003$\src{f-s0-00084} theory error, and $3.73\sigma$\src{f-s0-00084} from $D/{\rm H}=2.7769\times10^{-5}$\src{f-s0-00084} versus Cooke 2018 with $0.06\times10^{-5}$\src{f-s0-00084} theory error ($3.54\sigma$\src{f-s0-00084} for the server value $2.547\pm0.025\times10^{-5}$\src{f-s0-00084}).
+
+\begin{table}[t]
+\centering
+\caption{Tension of benchmark sterile neutrinos with early-universe observables.}
+\label{tab:sterile}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcccc}
+\toprule
+Benchmark & $\Delta N_{\rm eff}$ & D/H pull & $Y_{\rm p}$ pull & Planck $N_{\rm eff}$ pull \\
+\midrule
+BEST $m_s=1.14$~eV, $\sin^22\theta=0.42$ & $1.0$\src{f-s0-00001} & $8.33\sigma$\src{f-s0-00002} meas., $3.73\sigma$\src{f-s0-00084} th. & $4.19\sigma$\src{f-s0-00011} meas., $4.18\sigma$\src{f-s0-00084} th. & $6.20\sigma$\src{f-s0-00001} \\
+3.5 keV line $m_s=7.1$~keV, $\sin^22\theta=7\times10^{-11}$ & $4.3\times10^{-4}$\src{f-s0-00019} & --- & --- & --- \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Wide Dodelson-Widrow grids confirm that BBN excludes only high $\Delta N_{\rm eff}$ (Fig.~\ref{fig:sterile_grid}).  In a $100$~eV to $100$~keV scan $1120/3600$\src{f-s0-00020} points are BBN-excluded with $\Delta\chi^2>3.84$\src{f-s0-00020} and $1986/3600$\src{f-s0-00020} overclose with $\Omega_s h^2>0.12$\src{f-s0-00020}; the 95\% upper bound on $\sin^2 2\theta$ falls from $\sim2\times10^{-6}$\src{f-s0-00020} at $100$~eV to $7.6\times10^{-9}$\src{f-s0-00020} at $100$~keV.  In a $200$-point grid from $100$~eV to $1$~MeV with $\sin^2 2\theta=10^{-12}$ to $10^{-2}$\src{f-s0-00064}, $98/200$\src{f-s0-00064} are BBN-excluded and $149/200$\src{f-s0-00064} overclose; the smallest extra radiation among excluded points is $\Delta N_{\rm eff}=0.61$\src{f-s0-00064} at $100$~eV, $\sin^2 2\theta=3\times10^{-6}$\src{f-s0-00064} with $\Delta\chi^2=5.7$\src{f-s0-00064}, and all smaller $\Delta N_{\rm eff}$ are BBN-allowed, i.e. BBN excludes only $\Delta N_{\rm eff}\gtrsim0.4$--$0.6$\src{f-s0-00064}.  In a $100$-point scan from $1$~keV to $1$~MeV with $\sin^2 2\theta=10^{-13}$ to $3\times10^{-9}$\src{f-s0-00049}, only $2$\src{f-s0-00049} points are BBN-excluded while $50$\src{f-s0-00049} overclose, and every sampled point with $\Omega_s h^2\le0.12$ has $\Delta\chi^2$ between $-0.05$ and $0$\src{f-s0-00049}.
+
+The $3.5$~keV-line benchmark $m_s=7.1$~keV, $\sin^2 2\theta=7\times10^{-11}$\src{f-s0-00019} yields $\Delta N_{\rm eff}=4.3\times10^{-4}$\src{f-s0-00019} and $\Omega_s h^2=0.033$\src{f-s0-00019}, is BBN-allowed with $\Delta\chi^2=-0.006$\src{f-s0-00019} and radiative lifetime $5.8\times10^{27}$~s\src{f-s0-00019} ($E_{\gamma}=3.55$~keV), but is excluded by whole-halo fluxes $4.8\times10^{-4}$\src{f-s0-00019} and $2.5\times10^{-5}$~ph~s$^{-1}$~cm$^{-2}$\src{f-s0-00019} for M31 and Perseus assuming $f_{\rm DM}=1$ from NuSTAR M31 and XMM-Newton blank-sky limits.  We did not evaluate non-Dodelson-Widrow production, lepton asymmetry, or X-ray line profile modeling; the X-ray exclusion quoted assumes $f_{\rm DM}=1$ and the stated halo flux conversion.
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/bbn_neff.pdf}
+\caption{Standard BBN predictions for helium-4 and deuterium as a function of extra radiation at the Planck baryon density, with the 95 percent joint exclusion threshold marked. \src{f-s0-00005,f-s0-00061,f-s0-00040,f-s0-00076,f-s0-00089}}\label{fig:bbn_neff}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/cmb_degeneracy.pdf}
+\caption{The H0 N\_eff degeneracy that preserves the CMB acoustic angle and the residual increase in the damping-to-acoustic ratio that breaks it. \src{f-s0-00004,f-s0-00006,f-s0-00012,f-s0-00017,f-s0-00022,f-s0-00080,f-s0-00096,f-s0-00059}}\label{fig:cmb_degeneracy}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/sterile_grid.pdf}
+\caption{BBN and relic-density constraints in the Dodelson-Widrow sterile-neutrino plane, showing that BBN excludes only a high-mixing region that already overcloses. \src{f-s0-00020,f-s0-00049,f-s0-00064,f-s0-00019}}\label{fig:sterile_grid}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/best_tensions.pdf}
+\caption{Tension of the BEST short-baseline thermalized sterile neutrino with early-universe observables, illustrating how the most decisive probe changes when nuclear theory errors are included. \src{f-s0-00001,f-s0-00002,f-s0-00011,f-s0-00084}}\label{fig:best_tensions}\end{figure}
+\section{Discussion}
+The joint extra-radiation test is consistent with the Standard Model, with BBN and the CMB pulling in opposite directions at low significance. The fixed baryon-density linearized BBN fit gives $\Delta N_{\rm eff}=0.15\pm0.16$\src{f-s0-00086}, only $0.90\sigma$\src{f-s0-00086} from the Planck 2018 value $\Delta N_{\rm eff}=-0.05\pm0.17$ ($N_{\rm eff}=2.99\pm0.17$) \cite{Planck:2018vyg}. The separate element preferences differ from Planck by $0.19\sigma$ for $Y_{\rm p}$-only and $1.41\sigma$ for D/H-only\src{f-s0-00086}, as illustrated in Fig.~\ref{fig:bbn_neff}. This agreement persists when only measurement errors are used for deuterium \cite{Cooke:2017cwo}, and in that sense neither BBN nor the CMB requires dark radiation.
+
+Within BBN the two elements do not pull coherently. At fixed $\Omega_{b}h^{2}=0.02237$ \cite{Planck:2018vyg} the $Y_{\rm p}$-alone preference is $\Delta N_{\rm eff}=-0.11\pm0.25$\src{f-s0-00130} while D/H-alone prefers $\Delta N_{\rm eff}=0.31\pm0.20$\src{f-s0-00130}, a $1.33\sigma$\src{f-s0-00130} divergence between them. Helium \cite{Aver:2013wba} therefore favors slightly negative extra radiation and deuterium \cite{Cooke:2017cwo} slightly positive, around the joint mean. The opposite sense of the pulls is expected: $Y_{\rm p}$ is primarily a probe of the expansion rate at neutron--proton freeze-out, while D/H retains strong sensitivity to the baryon-to-photon ratio, so the two break the $\Omega_{b}h^{2}$--$N_{\rm eff}$ degeneracy in complementary ways. Fig.~\ref{fig:bbn_neff} shows that the joint result averages this tension rather than being driven by either element alone.
+
+The complementary sensitivity is most clearly seen for negative $\Delta N_{\rm eff}$. A single full-network point at $\Delta N_{\rm eff}=-0.5$ ($N_{\rm eff}=2.54$) predicts D/H significantly low, disfavored by $4.1\sigma$\src{f-s0-00090} against Cooke et al. 2018 \cite{Cooke:2017cwo}, while $Y_{\rm p}$ at the same point is only $-1.58\sigma$\src{f-s0-00090} from Aver et al. 2021 \cite{Aver:2013wba} and does not by itself exclude the model. Deuterium therefore closes the low-$N_{\rm eff}$ direction that helium leaves open, and vice versa for high $N_{\rm eff}$ in the linearized analysis. No physically motivated selection function for the H\,{\sc ii}-region or absorber samples was established, and no marginalization over $\Omega_{b}h^{2}$ and correlated nuclear-rate uncertainties \cite{Pitrou:2019nub} was performed in a combined BBN+CMB likelihood, so the fixed-density numbers anchor the $\Delta N_{\rm eff}$ dependence but do not by themselves constitute a cosmological constraint.
+
+There is no sigma-level exclusion of Standard Model $N_{\rm eff}=3.044$ from the CMB alone \cite{Planck:2018vyg}. Planck $N_{\rm eff}=2.99\pm0.17$ is consistent with $3.044$ within $1\sigma$, as shown in Fig.~\ref{fig:cmb_degeneracy}. The acoustic scale $\theta_{*}$ \cite{Planck:2018vyg} can be held fixed by raising $H_{0}$, but the damping-to-acoustic ratio $\theta_{D}/\theta_{*}$ rises with $N_{\rm eff}$ and breaks the degeneracy, limiting how far $N_{\rm eff}$ can be moved toward the SH0ES value within the Planck-allowed band.
+
+Which early-Universe probe is most decisive depends on the error model, and naive quadrature of the individual pulls therefore misstates the joint significance. For a fully thermalized species the full BBN likelihood gives $\Delta\chi^{2}=29.3$\src{f-s0-00083} versus the Standard Model, well above the $95\%$ threshold $\Delta\chi^{2}>3.84$, consistent with the BBN $95\%$ ceiling $\Delta N_{\rm eff}<0.453$\src{f-s0-00083} at fixed baryon density shown in Fig.~\ref{fig:bbn_neff} and Fig.~\ref{fig:best_tensions}. BBN likelihood combination must therefore account for shared theory errors and for the $\Omega_{b}h^{2}$ degeneracy rather than adding pulls in quadrature.
+
+For Dodelson-Widrow production \cite{Dodelson:1993je} the same pattern holds across the sterile-neutrino plane (Fig.~\ref{fig:sterile_grid}). At $m_{s}=100$~eV BBN excludes only large extra radiation, with $\Delta\chi^{2}=6.8$\src{f-s0-00029} at $\Delta N_{\rm eff}=0.65$ while $\Delta N_{\rm eff}=0.20$ is allowed, so the $95\%$ threshold lies well above the $\Delta N_{\rm eff}\sim0.1$ that would saturate the dark-matter density at that mass. In the $1$--$50$~keV mass range and $\sin^{2}2\theta=10^{-11}$ to $10^{-8}$, $\Delta N_{\rm eff}=1.3\times10^{-5}$ to $0.30$\src{f-s0-00035} and BBN $\Delta\chi^{2}$ remains below $3.84$, i.e. BBN-allowed. The representative point $\Delta N_{\rm eff}=0.013$\src{f-s0-00035} illustrates that keV-scale Dodelson-Widrow dark matter with $\sin^{2}2\theta\sim10^{-11}$ to $10^{-8}$ survives BBN, yet every BBN-excluded point in the scan already overcloses the Universe with $\Omega_{s}h^{2}>0.12$. The surviving Dodelson-Widrow limit is $\Delta N_{\rm eff}\lesssim0.1$\src{f-s0-00083}, inside the Planck $N_{\rm eff}$ band, and there is no window that is BBN-violating but otherwise allowed as every BBN-excluded point already overcloses\src{f-s0-00029}\src{f-s0-00035}. We did not evaluate non-Dodelson-Widrow production, lepton asymmetry, or late reheating, which would change the mapping from mixing to $\Delta N_{\rm eff}$ and $\Omega_{s}h^{2}$.
+
+In summary, BBN and CMB determinations of extra radiation agree at the $1\sigma$ level once the fixed-density approximation and theory errors are respected, the apparent strong exclusions of the Standard Model are artifacts of conditioning on the $H_{0}$ degeneracy and of combining discrepant likelihoods, and keV-scale sterile dark matter is limited by relic density and X-rays rather than by BBN. The lithium offset \cite{Sbordone:2010zi} remains as the standard BBN discrepancy and was not used to constrain $N_{\rm eff}$.
+\section{Conclusions}
+We find that helium-4 \cite{Aver:2013wba} and deuterium \cite{Cooke:2017cwo} alone limit extra radiation to $\Delta N_{\rm eff} < 0.55$\src{f-s0-00018} at high confidence, as shown in Fig.~\ref{fig:bbn_neff}. No selection function was constructed for the H\,{\sc ii}-region or absorber samples, so a fit to these compilations alone is not a cosmological constraint. A fully thermalized eV-scale sterile neutrino as invoked for the BEST anomaly is then decisively excluded, appearing $8.33\sigma$\src{f-s0-00088} high in D/H with measurement errors only (Fig.~\ref{fig:best_tensions} and Fig.~\ref{fig:sterile_grid}). The Dodelson-Widrow \cite{Dodelson:1993je} parameter space that survives BBN corresponds to small $\Delta N_{\rm eff}$, consistent with Planck \cite{Planck:2018vyg}. At fixed $\omega_{b}h^{2}=0.02237$ and $\omega_{c}h^{2}=0.12$, keeping $100\theta_{*}=1.0411$ fixed, $H_{0}$ increases by $\sim 11.9$~km~s$^{-1}$~Mpc$^{-1}$ per unit $N_{\rm eff}$\src{f-s0-00021}. We did not vary $\Omega_{b}h^{2}$ beyond the fixed CMB baseline, marginalize over correlated nuclear-rate theory errors, or form a combined BBN+CMB likelihood, and we did not treat non-Dodelson-Widrow production or lepton asymmetry, which remain open directions beyond the linearized treatment presented here.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

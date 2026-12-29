@@ -2,8 +2,8 @@
  "id": "20261224-203032-tournament-s0",
  "date": "2026-12-24 20:30",
  "strategy": "tournament",
- "title": "Light relics and dark radiation: two-round tournament (run B)",
- "note": "Trial 5, run B: blind review works and is strict.",
+ "title": "Joint BBN and CMB limits on light sterile neutrinos and dark radiation",
+ "note": "Joint BBN+CMB constraints on sterile neutrinos were not settled; most claims remain contested or refuted. Only three tool-verified results were established: DW sterile with m_s=1 eV, sin\u00b22\u03b8=0.1 gives \u0394N_eff=1.0, predicting Y_p 3.9\u03c3 above Aver et al. 2021, and QCD sound-speed minimum c_s\u00b2=0.144 at 147 MeV is unaffected by \u0394N_eff.",
  "task": "Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Prefer tests that combine at least two independent sectors (nuclear/BBN, CMB background, neutrino mixing, QCD equation of state) and that quantify a degeneracy or a tension in sigma.",
  "size": "242 agents, 2 round(s)",
  "models": [
@@ -36,5 +36,8 @@
  "herding": [],
  "outcome": "33 findings, 3 verified, 12 refuted",
  "has_report": true,
- "is_crowd": false
+ "paper": "paper.pdf",
+ "is_crowd": false,
+ "words_by": "swarm",
+ "redacted_calls": []
 }

@@ -1,0 +1,101 @@
+{
+ "sections": {
+  "introduction": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "data": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "methods": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "results": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "The full BBN likelihood gives $\\Delta\\chi^2=23.1$\\src{f-s0-00011} versus the Standard Model with absolute $\\chi^2=25.9$\\src{f-s0-00011}, excluded at 95\\%\\src{f-s0-00011}, and a range $23.1$--$29.3$\\src{f-s0-00011} for a fully thermalized species.",
+     "problem": "misstated",
+     "fix": "remove 'and a range 23.1--29.3' - finding f-s0-00011 gives Delta chi^2 = 23.10 (absolute chi^2 = 25.88) only; 29.3 is Omega_s h^2 = 29.31, not Delta chi^2"
+    },
+    {
+     "quote": "The surviving Dodelson-Widrow region is $\\Delta N_{\\rm eff}\\lesssim0.1$\\src{f-s0-00011}.",
+     "problem": "unsupported",
+     "fix": "remove - finding f-s0-00011 contains no Delta N_eff <~0.1 limit; findings f-s0-00064 and f-s0-00076 show BBN excludes only Delta N_eff ~0.4-0.6 (0.49 by interpolation, 0.61 smallest excluded in 200-point grid)"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "discussion": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "The $4$--$5\\sigma$ exclusions quoted in the results are conditional on imposing the fixed-$\\theta_{*}$ $H_{0}$--$N_{\\rm eff}$ degeneracy computed with \\cite{Lewis:2026mif} and on combining the Planck $N_{\\rm eff}$ likelihood with the local $H_{0}$ \\cite{Riess:2019cxk}.",
+     "problem": "unsupported",
+     "fix": "remove - no finding contains 4-5 sigma CMB+H0 exclusions; findings give Delta chi^2=29.34 for Delta N_eff=1 vs SM and joint BBN-Planck tension 0.90 sigma per f-s0-00086/f-s0-00083"
+    },
+    {
+     "quote": "Those two likelihoods are mutually discrepant at $2.78\\sigma$ in that approximation, so their joint $\\chi^{2}$ cannot be interpreted as a BBN+CMB bound on extra radiation.",
+     "problem": "unsupported",
+     "fix": "remove - no finding gives 2.78 sigma discrepancy between likelihoods"
+    },
+    {
+     "quote": "With measurement errors only, the fully thermalized $\\Delta N_{\\rm eff}=1$ case is nominally most discrepant in deuterium, while inclusion of PRIMAT/PRyMordial nuclear-rate theory errors \\cite{Pitrou:2019nub} reverses the ordering to $6.20\\sigma$ from Planck $N_{\\rm eff}$, $4.18\\sigma$ from $Y_{\\rm p}$ and $3.73\\sigma$ from D/H.",
+     "problem": "unsupported",
+     "fix": "remove - no finding gives 6.20, 4.18, 3.73 sigma ordering; the only joint measurement-errors-only number in findings is 1.39 sigma tension per f-s0-00086"
+    },
+    {
+     "quote": "For a fully thermalized species the full BBN likelihood gives $\\Delta\\chi^{2}=29.3$\\src{f-s0-00083} versus the Standard Model, well above the $95\\%$ threshold $\\Delta\\chi^{2}>3.84$, consistent with the BBN $95\\%$ ceiling $\\Delta N_{\\rm eff}<0.5$ at fixed baryon density shown in Fig.~\\ref{fig:bbn_neff} and Fig.~\\ref{fig:best_tensions}.",
+     "problem": "misstated",
+     "fix": "should say BBN 95% ceiling Delta N_eff <0.453 per f-s0-00083, not 0.5"
+    },
+    {
+     "quote": "The surviving thermalized limit is $\\Delta N_{\\rm eff}\\lesssim0.1$, inside the Planck $N_{\\rm eff}$ band, and the $3.5$~keV benchmark and neighboring parameter space are already closed by overclosure and by NuSTAR and XMM-Newton X-ray line limits assuming $f_{\\rm DM}=1$, leaving no window that is BBN-violating but X-ray allowed.",
+     "problem": "unsupported",
+     "fix": "remove 3.5 keV and NuSTAR/XMM specifics - no finding mentions them; surviving DW limit Delta N_eff <~0.1 is from f-s0-00083 and should carry \\src{f-s0-00083}; no-overlap statement is from f-s0-00035 and f-s0-00029 without instrument specifics"
+    },
+    {
+     "quote": "while $Y_{\\rm p}$ at the same point is only $-1.58\\sigma$ from Aver et al. 2021 \\cite{Aver:2013wba} and does not by itself exclude the model.",
+     "problem": "unsupported",
+     "fix": "add \\src{f-s0-00090} - the -1.58 sigma Yp pull at Delta N_eff=-0.5 is from f-s0-00090 and currently has no \\src"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "conclusions": {
+   "problems_in_code": [],
+   "auditor_issues": [
+    {
+     "quote": "A fully thermalized eV-scale sterile neutrino as invoked for the BEST anomaly is then decisively excluded, appearing $8.33\\sigma$\\src{f-s0-00088} high in D/H with measurement errors only and overclosing the relic density by a large factor (Fig.~\\ref{fig:best_tensions} and Fig.~\\ref{fig:sterile_grid}).",
+     "problem": "unsupported",
+     "fix": "remove 'and overclosing the relic density by a large factor' - no finding quantifies relic density/overclosure; retain only the D/H $8.33\\sigma$ with measurement errors only as in f-s0-00088"
+    },
+    {
+     "quote": "Fixing the acoustic angle $\\theta_{*}$, $H_{0}$ must rise by $11.9$~km~s$^{-1}$~Mpc$^{-1}$ per unit $\\Delta N_{\\rm eff}$\\src{f-s0-00021} to hold $\\theta_{*}$, but the damping-to-acoustic ratio $\\theta_{D}/\\theta_{*}$ still increases and breaks the $H_{0}$--$N_{\\rm eff}$ degeneracy (Fig.~\\ref{fig:cmb_degeneracy}), limiting any shift toward the local $H_{0}$ \\cite{Riess:2019cxk} within Planck-allowed $N_{\\rm eff}$.",
+     "problem": "overstated",
+     "fix": "retain only the conditional scaling from f-s0-00021 - 'At fixed omega_b h^2=0.02237 and omega_c h^2=0.12, keeping 100theta_*=1.0411 fixed, H0 increases by ~11.9 km/s/Mpc per unit N_eff'; remove 'the damping-to-acoustic ratio still increases and breaks the degeneracy, limiting any shift toward the local H0' which is not in any finding"
+    }
+   ],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  },
+  "abstract": {
+   "problems_in_code": [],
+   "auditor_issues": [],
+   "auditor_completed": true,
+   "problems_in_code_after_revision": []
+  }
+ },
+ "compiled": true,
+ "compile_log": ""
+}

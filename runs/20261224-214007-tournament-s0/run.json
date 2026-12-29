@@ -2,8 +2,8 @@
  "id": "20261224-214007-tournament-s0",
  "date": "2026-12-24 21:40",
  "strategy": "tournament",
- "title": "Light relics and dark radiation: one-round tournament",
- "note": "Trial 5, check after fixes.",
+ "title": "Can sterile-neutrino dark radiation reconcile BBN, CMB and H0 tension?",
+ "note": "No verified findings were established. Unverified tool outputs reported a baseline BBN-Planck N_eff tension of 0.19 sigma and a \u0394N_eff \u22640.3 limit, but all results were contested or refuted and no viable parameter space was confirmed.",
  "task": "Light relics and dark radiation: where do BBN (helium-4, deuterium), the CMB acoustic scale and sterile-neutrino production jointly leave room for, or exclude, new physics? Quantify tensions in sigma.",
  "size": "51 agents, 1 round(s)",
  "models": [
@@ -34,5 +34,8 @@
  "herding": [],
  "outcome": "7 findings, 0 verified, 3 refuted",
  "has_report": true,
- "is_crowd": false
+ "paper": "",
+ "is_crowd": false,
+ "words_by": "swarm",
+ "redacted_calls": []
 }

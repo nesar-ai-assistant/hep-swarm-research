@@ -1,0 +1,57 @@
+{
+ "caption": "Damping to acoustic scale ratio versus effective number of neutrino species at fixed physical densities; points show the case with fixed Hubble constant and the case with fixed acoustic angular scale.",
+ "panels": [
+  {
+   "xlabel": "N_eff",
+   "ylabel": "theta_D / theta_* [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "fixed H0 = 67.36 km/s/Mpc, Omega_b h^2 = 0.02237, Omega_c h^2 = 0.12",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 2.044,
+       "y": 0.150498,
+       "finding": "f-s0-00015"
+      },
+      {
+       "x": 2.544,
+       "y": 0.152511,
+       "finding": "f-s0-00008"
+      },
+      {
+       "x": 3.044,
+       "y": 0.154429,
+       "finding": "f-s0-00008"
+      },
+      {
+       "x": 3.544,
+       "y": 0.156263,
+       "finding": "f-s0-00008"
+      },
+      {
+       "x": 4.044,
+       "y": 0.158021,
+       "finding": "f-s0-00015"
+      }
+     ]
+    },
+    {
+     "label": "fixed 100theta_* = 1.0411, Omega_b h^2 = 0.02237, Omega_c h^2 = 0.12",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 3.044,
+       "y": 0.154429,
+       "finding": "f-s0-00247"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

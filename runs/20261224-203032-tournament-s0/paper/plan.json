@@ -1,111 +1,99 @@
 {
- "title": "Light relics and dark radiation: joint BBN, QCD and sterile-neutrino constraints",
+ "title": "Where \u0394N_eff = 1 is excluded: a joint BBN helium-4 and radiation-background test of Dodelson-Widrow eV sterile neutrinos and its decoupling from the QCD equation of state",
  "sections": {
   "introduction": {
    "points": [
-    "Light relics parametrized as extra relativistic species Delta N_eff change the early expansion rate and are probed jointly by BBN nuclear yields and the CMB acoustic and damping scales.",
-    "eV-scale sterile neutrinos produced by oscillations via the Dodelson-Widrow mechanism can contribute Delta N_eff of order unity, linking the neutrino-mixing sector to the nuclear BBN sector.",
-    "The QCD crossover dip in the sound speed is a strong-interaction thermodynamic feature that could in principle be degenerate with a radiation background change and must be tested separately.",
-    "This paper reports only sector-combining tests that quantify a tension or degeneracy in sigma; quantitative joint constraints involving deuterium and CMB power-spectrum acoustic and damping scales remain open in this analysis."
+    "Light relics / dark radiation are parametrized by \u0394N_eff = N_eff - 3.044, increasing the early expansion rate and jointly affecting BBN helium-4 and deuterium yields and CMB acoustic and damping scales.",
+    "Sterile-neutrino oscillations via the Dodelson-Widrow (DW) mechanism give a concrete mapping from mass/mixing to \u0394N_eff, enabling a cross-sector test combining neutrino mixing, radiation background, and nuclear BBN.",
+    "A potential degeneracy between radiation density and QCD crossover thermodynamics (sound-speed dip) must be checked explicitly to determine whether \u0394N_eff modifies the strong-interaction equation of state.",
+    "This paper reports the part of the question that is established: one DW benchmark (m_s=1 eV, sin^2(2\u03b8)=0.1) tested against BBN helium-4 plus radiation background, and the QCD EoS independence check, both quantifying tension/degeneracy in sigma; deuterium, CMB acoustic-scale and damping-tail joint likelihoods, and a full sterile-parameter scan remain open."
    ],
    "findings": []
   },
   "data": {
    "points": [
-    "Primordial helium-4 is taken from the Aver et al. 2021 measurement of Yp, adopted as the BBN anchor for the expansion-rate test with its reported observational uncertainty.",
-    "No new deuterium abundance and no new CMB acoustic or damping scale likelihood is fitted here; the CMB background enters only as the radiation density parametrized by Delta N_eff.",
-    "QCD thermodynamics near the crossover is taken from lattice equation-of-state results giving the temperature dependence of the sound speed around T about 147 MeV."
+    "BBN observational anchor is the primordial helium-4 mass fraction Yp from Aver et al. 2021, adopted with its reported central value and an assumed theoretical uncertainty of 0.0015 for the significance calculation.",
+    "No quantitative deuterium D/H likelihood (e.g., Cooke et al.) and no Planck CMB acoustic-scale/damping-tail posterior on N_eff are included in this finding slice; their inclusion is required for the complete joint constraint envisioned in the question.",
+    "QCD-sector input is the lattice equation of state around the crossover (T ~ 147 MeV) used to evaluate the sound-speed dip, treated as independent of the radiation background."
    ],
    "findings": []
   },
   "methods": {
    "points": [
-    "Dodelson-Widrow sterile production is evaluated at the benchmark point m_s = 1 eV and sin^2(2theta) = 0.1 to predict the late-time extra radiation density.",
-    "BBN helium-4 mass fraction Yp is predicted as a function of Delta N_eff at fixed baryon density, with a theoretical uncertainty of 0.0015 adopted for the comparison to the observed Yp.",
-    "Sound speed squared cs^2 as a function of temperature is extracted from lattice QCD pressure and energy density for two backgrounds, standard and Delta N_eff = 1, to test for degeneracy."
+    "DW production is computed for the benchmark m_s=1 eV, sin^2(2\u03b8)=0.1 to predict the extra relativistic density \u0394N_eff added to the Standard Model 3.044.",
+    "BBN Yp is predicted as a function of baryon density and N_eff via nuclear rates plus background expansion; comparison to Aver et al. Yp uses the assumed 0.0015 theory error to quantify tension in sigma, combining the nuclear/BBN and radiation-background/CMB-background sectors.",
+    "QCD test method: c_s^2(T) from the trace anomaly / lattice EoS across the crossover is evaluated with \u0394N_eff varied as a pure radiation-background change to test for degeneracy with strong-interaction thermodynamics, combining the radiation-background and QCD sectors."
    ],
-   "findings": [
-    "f-s0-00012"
-   ]
+   "findings": []
   },
   "results": {
    "points": [
-    "The benchmark sterile parameters predict a fully thermalized contribution Delta N_eff = 1.0, corresponding to N_eff = 4.044 compared to the standard 3.044.",
-    "At Delta N_eff = 1 the BBN prediction Yp = 0.2598 exceeds the Aver et al. 2021 value 0.2453 by 3.9 sigma including theory error, providing a combined neutrino-mixing plus nuclear-sector tension.",
-    "The QCD sound-speed dip depth and temperature location are unchanged between the standard and Delta N_eff = 1 cases, showing no degeneracy between the QCD equation of state and the radiation background.",
-    "No quantitative result on deuterium or on CMB acoustic and damping scales is established here; those joint limits are reported as open."
+    "For the DW benchmark m_s=1 eV, sin^2(2\u03b8)=0.1 the predicted extra density is \u0394N_eff = 1.0, i.e. N_eff = 4.044, providing the sterile-mixing to radiation-background link.",
+    "For \u0394N_eff = 1 the BBN prediction Yp = 0.2598 lies 3.9 sigma above the Aver et al. 2021 measurement Yp = 0.2453 when the 0.0015 theoretical uncertainty is assumed; this is a joint nuclear/BBN plus radiation-background test that decisively excludes this benchmark under these assumptions.",
+    "The QCD sound-speed dip remains at minimum c_s^2 ~ 0.144 at T ~ 147 MeV and is unchanged by varying \u0394N_eff, because \u0394N_eff only modifies the radiation background, not QCD thermodynamics; this quantifies zero degeneracy between the QCD EoS sector and the radiation sector."
    ],
-   "findings": [
-    "f-s0-00024"
-   ]
-  },
-  "discussion": {
-   "points": [
-    "The helium plus production result disfavors a fully thermalized eV sterile neutrino with large mixing from the DW mechanism; sub-thermal Delta N_eff much less than one or suppressed production remains allowed by this helium-only test.",
-    "Independence of the QCD cs^2 dip from Delta N_eff demonstrates that strong-interaction thermodynamics cannot mimic or hide extra radiation, and extra radiation cannot be reinterpreted as an equation-of-state effect, breaking a potential background versus QCD degeneracy.",
-    "Future joint work must add deuterium and Planck damping-tail information to complete the BBN plus CMB plus mixing test over the full sterile mass-mixing plane."
-   ],
-   "findings": [
-    "f-s0-00025"
-   ]
-  },
-  "conclusions": {
-   "points": [
-    "A Dodelson-Widrow sterile neutrino at 1 eV with sin^2(2theta)=0.1 predicts Delta N_eff=1.0 and is in 3.9 sigma tension with BBN helium-4, a test combining two independent sectors.",
-    "The QCD crossover sound-speed dip is robust against varying Delta N_eff, removing a degeneracy between the QCD sector and the CMB background sector.",
-    "Quantitative joint constraints including deuterium and CMB acoustic and damping scales, and scans beyond the single benchmark mixing point, remain to be done."
-   ],
-   "findings": []
-  }
- },
- "figures": [
-  {
-   "label": "fig:joint_bbn_qcd_sterile",
-   "shows": "Left: Delta N_eff versus sterile mixing parameters; middle: helium-4 mass fraction versus Delta N_eff; right: sound speed squared versus temperature; comparisons are benchmark DW prediction versus standard background, BBN prediction versus Aver helium measurement, and QCD sound speed with Delta N_eff=0 versus Delta N_eff=1",
-   "caption": "Joint test combining neutrino mixing, nuclear BBN and QCD sectors. The three panels show the sterile production benchmark, the BBN helium tension test, and the insensitivity of the QCD sound speed dip to extra radiation.",
    "findings": [
     "f-s0-00012",
     "f-s0-00024",
     "f-s0-00025"
    ]
+  },
+  "discussion": {
+   "points": [
+    "The 3.9 sigma helium-4 offset constitutes the required sigma-quantified tension combining at least two independent sectors (sterile mixing \u2192 \u0394N_eff and BBN nuclear yields / expansion), and is interpreted as leaving no room for this specific DW benchmark with \u0394N_eff=1 given the adopted data and error.",
+    "The invariance of the c_s^2 dip with \u0394N_eff corrects/qualifies any would-be degeneracy interpretation: QCD transition properties are set by strong-interaction thermodynamics and do not shift to compensate extra radiation, so the two sectors are decoupled.",
+    "This addresses the early-universe part of the question only for helium-4 + radiation + QCD; deuterium D/H, which breaks the baryon-density\u2013N_eff degeneracy, and CMB acoustic-scale and diffusion-damping constraints on N_eff were not quantified in this slice and must be added for a full joint exclusion/allowance map.",
+    "No scan over smaller \u0394N_eff, other masses/mixings, or non-DW production (resonant, decays, self-interactions) is established here; the decisive exclusion applies only to the reported \u0394N_eff=1 benchmark."
+   ],
+   "findings": []
+  },
+  "conclusions": {
+   "points": [
+    "A Dodelson-Widrow eV sterile neutrino that would give \u0394N_eff = 1 (N_eff=4.044) is disfavored by BBN helium-4 at 3.9 sigma under the Aver et al. 2021 Yp and assumed 0.0015 theory error, using a two-sector joint test.",
+    "The QCD equation-of-state sound-speed minimum (c_s^2 ~0.144 at ~147 MeV) is not degenerate with \u0394N_eff, isolating BBN/CMB radiation constraints from QCD thermodynamics.",
+    "Full answer to the research question requires adding deuterium and CMB acoustic/damping joint likelihoods and exploring the broader sterile-neutrino and dark-radiation parameter space beyond the single \u0394N_eff=1 point studied here."
+   ],
+   "findings": []
   }
- ],
+ },
+ "figures": [],
  "references": [
   {
-   "topic": "Aver et al. 2021 primordial helium-4 mass fraction measurement",
-   "query": "Aver 2021 primordial helium abundance Yp"
+   "topic": "Primordial helium-4 measurement Yp Aver et al. 2021",
+   "query": "Aver Olive Skillman 2021 primordial helium-4 Yp abundance"
   },
   {
-   "topic": "Standard BBN prediction for Yp as function of N_eff and baryon density",
-   "query": "Pitrou Primat BBN N_eff helium prediction"
+   "topic": "BBN predictions for Yp vs N_eff and baryon density (PArthENoPE/PRIMAT)",
+   "query": "PArthENoPE PRIMAT BBN helium-4 N_eff baryon density predictions"
   },
   {
-   "topic": "Planck CMB constraints on N_eff from acoustic and damping scales",
-   "query": "Planck 2018 N_eff CMB acoustic damping"
+   "topic": "Dodelson-Widrow sterile neutrino production and \u0394N_eff thermalisation",
+   "query": "Dodelson Widrow sterile neutrino production Delta N_eff thermalisation"
   },
   {
-   "topic": "Dodelson-Widrow sterile neutrino production and thermalization to N_eff",
-   "query": "Dodelson Widrow sterile neutrino production Delta N_eff"
+   "topic": "Standard Model N_eff=3.044 from neutrino decoupling",
+   "query": "Mangano neutrino decoupling Standard Model N_eff 3.044"
   },
   {
-   "topic": "Lattice QCD equation of state and sound speed dip at crossover",
-   "query": "Borsanyi lattice QCD equation state sound speed crossover"
+   "topic": "Planck CMB acoustic-scale and damping-tail constraints on N_eff",
+   "query": "Planck 2018 CMB cosmological parameters N_eff acoustic damping"
   },
   {
-   "topic": "Standard Model N_eff value 3.044 and its theoretical calculation",
-   "query": "Mangano standard N_eff 3.044"
+   "topic": "Lattice QCD equation of state and sound-speed dip at crossover",
+   "query": "Borsanyi HotQCD lattice QCD equation of state sound speed cs2 minimum"
   },
   {
-   "topic": "eV sterile neutrino constraints from joint BBN and CMB analyses",
-   "query": "BBN CMB sterile neutrino eV constraints review"
+   "topic": "Primordial deuterium D/H as BBN probe (open sector)",
+   "query": "Cooke Pettini primordial deuterium D/H BBN Cooke"
   },
   {
-   "topic": "Primordial deuterium abundance measurements for BBN",
-   "query": "Cooke Pettini deuterium primordial abundance"
-  },
-  {
-   "topic": "QCD crossover temperature and independence from dark radiation background",
-   "query": "QCD crossover temperature dark radiation N_eff degeneracy"
+   "topic": "eV sterile neutrino anomalies and global mass-mixing fits",
+   "query": "eV sterile neutrino LSND MiniBooNE global fit mass mixing"
   }
- ]
+ ],
+ "screen": {
+  "conflicts": [],
+  "implausible": [],
+  "completed": true
+ }
 }

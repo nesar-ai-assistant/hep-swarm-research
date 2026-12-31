@@ -1,0 +1,126 @@
+{
+ "caption": "Low-redshift counts below fixed redshift thresholds and median redshift for four supernova compilations; color and legend distinguish compilations.",
+ "panels": [
+  {
+   "xlabel": "Redshift threshold",
+   "ylabel": "Number of SNe [SNe]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Pantheon+",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "z<0.025",
+       "y": 268,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "z<0.05",
+       "y": 534,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "z<0.1",
+       "y": 630,
+       "finding": "f-s0-00199"
+      }
+     ]
+    },
+    {
+     "label": "DES-SN5YR",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "z<0.025",
+       "y": 0,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "z<0.05",
+       "y": 140,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "z<0.1",
+       "y": 197,
+       "finding": "f-s0-00199"
+      }
+     ]
+    },
+    {
+     "label": "DES-Dovekie",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "z<0.025",
+       "y": 0,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "z<0.05",
+       "y": 141,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "z<0.1",
+       "y": 201,
+       "finding": "f-s0-00199"
+      }
+     ]
+    },
+    {
+     "label": "Union3",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "z<0.1",
+       "y": 1,
+       "finding": "f-s0-00199"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "Compilation",
+   "ylabel": "Median redshift [z]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Median redshift",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 0.185,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 0.484,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "DES-Dovekie",
+       "y": 0.48,
+       "finding": "f-s0-00199"
+      },
+      {
+       "x": "Union3",
+       "y": 0.6,
+       "finding": "f-s0-00199"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

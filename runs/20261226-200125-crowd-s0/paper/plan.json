@@ -1,244 +1,265 @@
 {
- "title": "Joint BBN and CMB Limits on Light Relics and Sterile Neutrinos",
+ "title": "Where light relics can hide: joint BBN (Yp, D/H), CMB acoustic/damping and sterile-neutrino limits on Delta N_eff, degeneracies and tensions in sigma",
  "sections": {
   "introduction": {
    "points": [
-    "Light relics parametrized by Delta N_eff = N_eff - 3.044 change early expansion and are invoked to raise H0 via the acoustic-scale degeneracy.",
-    "The Hubble tension motivates the test: Planck 2018 LCDM H0 = 67.36 +/-0.54 km/s/Mpc versus SH0ES 73.04 +/-1.04 km/s/Mpc, a 5.68 km/s/Mpc offset.",
-    "This study asks where primordial helium-4 and deuterium, the CMB acoustic and damping scales, and Dodelson-Widrow sterile production jointly allow or decisively exclude extra radiation, quantified in sigma."
+    "Light relics contribute as Delta N_eff to expansion history, degenerate with H0 in the CMB acoustic scale 100theta_* but broken by Silk damping theta_D/theta_* and by BBN yields.",
+    "Question is where combined primordial helium-4 and deuterium, Planck 2018 TT,TE,EE+lowE+lensing+BAO N_eff, and Dodelson-Widrow sterile production leave room for or decisively exclude new physics, quantified in sigma and Delta chi2."
    ],
    "findings": [
-    "f-s0-00066",
-    "f-s0-00072",
-    "f-s0-00078",
-    "f-s0-00102",
-    "f-s0-00104"
+    "f-s0-00002",
+    "f-s0-00004",
+    "f-s0-00102"
    ]
   },
   "data": {
    "points": [
-    "Baseline BBN anchors: Yp = 0.2453 +/-0.0034 from Aver et al. 2021 and D/H = (2.527 +/-0.030)e-5 from Cooke et al. 2018, with BBN-server value 2.547 +/-0.025e-5 noted as systematic choice.",
-    "Baseline cosmology: Planck 2018 Omega_b h^2 = 0.02237 +/-0.00015 and N_eff = 2.99 +/-0.17 TT,TE,EE+lowE+lensing+BAO, i.e. Delta N_eff = -0.054 +/-0.17 consistent with SM 3.044.",
-    "CMB scales at fiducial H0=67.36, ombh2=0.02237, omch2=0.12, N_eff=3.044, mnu=0.06 eV: 100theta_*=1.041178, 100theta_D=0.160788, theta_D/theta_*=0.154429, r_*=144.44 Mpc, r_drag=147.10 Mpc, anchoring the degeneracy calibration.",
-    "Planck PR3 binned TT used for indicative chi^2: 83 bandpowers ell 47.7-2499, diagonal S/N 846, no covariance."
+    "Baseline cosmology anchored at Omega_b h2=0.02237+-0.00015, 100theta_*=1.04110+-0.00031, H0=67.36+-0.54 km/s/Mpc Planck vs 73.04+-1.04 SH0ES, defining 5.68 km/s/Mpc Hubble tension.",
+    "Primordial anchors: Yp=0.2453+-0.0034 Aver+21, D/H=(2.527+-0.030)e-5 Cooke+18, total errors with PRyMordial theory 0.0003 on Yp and 0.06e-5 on D/H.",
+    "CMB maps: 83 Planck PR3 binned TT bandpowers ell 47.7-2499 diagonal S/N 846, no covariance, used diagonal-only; BAO included in Planck N_eff=2.99+-0.17 benchmark."
    ],
    "findings": [
     "f-s0-00003",
+    "f-s0-00057",
+    "f-s0-00069",
+    "f-s0-00072",
+    "f-s0-00078",
     "f-s0-00024",
     "f-s0-00025",
-    "f-s0-00069",
-    "f-s0-00071",
-    "f-s0-00004",
-    "f-s0-00044",
-    "f-s0-00057",
     "f-s0-00092",
-    "f-s0-00165"
+    "f-s0-00224",
+    "f-s0-00066"
    ]
   },
   "methods": {
    "points": [
-    "CAMB background calculations holding 100theta_* = 1.0411 fixed; two branches: fixed omch2=0.12 and fixed z_eq=3403 rescaling omch2, to map N_eff-H0 degeneracy and damping response.",
-    "BBN predictions from PRIMAT 2021 and full 63-reaction PRyMordial network at tau_n=878.4 s, varying Delta N_eff -1 to +2 at fixed ombh2, with nuclear+observational errors combined.",
-    "Dodelson-Widrow sterile grid m_s 0.1 eV to 10 keV, sin^2 2theta 1e-5 to 0.42, computing Delta N_eff, Omega_s h^2, BBN Delta chi^2 and 3.55 keV line fluxes vs NuSTAR M31 and XMM blank-sky limits.",
-    "Lattice QCD EOS HotQCD 2+1f 130-400 MeV vs hadron-resonance gas to test whether g*(T) changes can mimic Delta N_eff at BBN T~0.7 MeV."
+    "CAMB calibration at fixed ombh2=0.02237, omch2=0.12, mnu=0.06 eV, BBN-consistent YHe: fiducial 100theta_*=1.041178 100theta_D=0.160788 theta_D/theta_*=0.154429 r_star=144.44 Mpc r_drag=147.10 Mpc z_eq=3403.",
+    "Fixed-theta_* tracks computed two ways: omch2 fixed (slope dH0/dN_eff~12 km/s/Mpc) and omch2 scaled to keep z_eq=3402.9 fixed (slope ~5.0 km/s/Mpc); damping ratio calibrated locally d(theta_D/theta_*)/dN_eff=0.00376 per unit (2.44%) with quadratic term.",
+    "PRyMordial+PRIMAT BBN at tau_n=878.4 s: SM point Yp=0.2469 D/H=2.4448e-5, pulls +0.47 sigma He, -1.57 sigma D; Delta N_eff=0.5 gives Yp=0.2537 D/H=2.615e-5; Delta N_eff=1.0 gives Yp=0.2598 D/H=2.78e-5; BBN-only spline-profile fit Delta N_eff=-0.095 [-0.325,0.14] sigma 0.2325 without CMB prior."
    ],
    "findings": [
     "f-s0-00050",
+    "f-s0-00015",
+    "f-s0-00046",
     "f-s0-00009",
+    "f-s0-00193",
     "f-s0-00208",
-    "f-s0-00074",
-    "f-s0-00109",
-    "f-s0-00088",
-    "f-s0-00112",
-    "f-s0-00277"
+    "f-s0-00047",
+    "f-s0-00099",
+    "f-s0-00196",
+    "f-s0-00462"
    ]
   },
   "results": {
    "points": [
-    "Fixed-theta_* degeneracy is not a full degeneracy: at fixed omch2 slope is ~12 km/s/Mpc per unit N_eff (67.33 at 3.044 to 79.28 at 4.044, 84.81 at 4.5, 91.46 at 5.044); at fixed z_eq slope is ~5.0 km/s/Mpc per unit (67.33 to 72.37 at 4.044, 74.59 at 4.5).",
-    "Damping scale breaks it: theta_D/theta_* rises ~2.33% per Delta N_eff=1 (0.154429 at 3.044 to 0.158021 at 4.044, local sensitivity 0.00376 per unit, 0.00368 per unit on fixed-theta_*), 100theta_D +2.32% while 100theta_* shifts -3.21% and r_drag shrinks 147.10 to 142.35 Mpc.",
-    "Standard BBN at ombh2=0.02237, Delta N_eff=0 gives Yp=0.2469 (+0.47 sigma vs Aver) and D/H=2.4448e-5 (-1.57 sigma vs Cooke), PRIMAT zero-point Yp=0.247187 D/H=2.448e-5; slopes dYp/dDelta N_eff=0.01307 and d(D/H x1e5)/dDelta N_eff=0.334.",
-    "BBN-only PRyMordial fit best Delta N_eff=-0.095 [-0.325,0.14] sigma 0.2325; Planck Delta N_eff=-0.054 +/-0.17 differ by 0.041, 0.14 sigma tension, inverse-variance combined -0.068 +/-0.137, fully consistent.",
-    "Fully thermalized sterile Delta N_eff=1.0 N_eff=4.044 decisively excluded: BBN Delta chi^2=23.1 vs SM (~4.8 sigma, 95% excluded, Yp=0.25956 D/H=2.7769e-5), Planck N_eff 6.2 sigma high, Omega_s h^2=29.3 overcloses by factor 244; same for BEST m_s~1.14 eV sin^2 2theta=0.42.",
-    "Partial thermalization window remains: sin^2 2theta=1e-4 gives Delta N_eff~0.04 BBN Delta chi^2=-0.46 allowed and 0.55 sigma from Planck, sin^2 2theta=0.001 gives Delta N_eff=0.398 BBN allowed Delta chi^2=0.62 but 2.66 sigma from Planck; all 12 points with sin^2<=0.001 and m_s 0.1-3 eV BBN-allowed."
+    "Acoustic degeneracy alone can hide large Delta N_eff if H0 free: N_eff 3.044->4.044 requires H0 67.33->79.28 km/s/Mpc (+11.9 per unit, omch2 fixed) or 67.36->72.37 (+5.01 per unit, z_eq fixed); N_eff 3.044->4.5 gives 67.33->84.81.",
+    "Degeneracy broken by damping: at fixed H0, 100theta_* drops 1.041178->1.0077 (-3.21%) while 100theta_D drops only 0.160788->0.159245 (-0.96%) so theta_D/theta_* rises +2.33% per unit; at fixed theta_*=1.0411, 100theta_D rises 0.160788->0.164515 (+2.32%) and r_drag 147.10->142.35 Mpc, theta_D/theta_* 0.154429->0.158021; fixed z_eq track retains +1.96% per unit 0.154429->0.157459.",
+    "BBN and CMB fully consistent: BBN-only -0.095+-0.2325 vs Planck Delta N_eff -0.054+-0.17 differ 0.041 i.e. 0.14 sigma tension; inverse-variance combination -0.068+-0.137 (N_eff 2.976+-0.137) 0.50 sigma below SM 3.044; SM BBN 0.47 sigma He concordant.",
+    "Fixed-theta_* BBN disfavours Hubble-tension solution: Delta N_eff=0.476 needed for SH0ES 73.04 central (H0 72.99 100theta_D 0.1626 YHe 0.2521) already 3.12 sigma above Planck N_eff and >2 sigma He; Delta 0.5 point Yp 0.253721 (+2.48 sigma) D/H 2.615e-5 (+2.94 sigma) joint chi2 14.77 p=6.2e-4 3.42 sigma (measurement only) or 13.6 for 2 dof; Delta 1.0 Yp 0.259828 D/H 2.78e-5 drives 4.26 sigma He and 3.61 sigma D, fully thermalized point excluded decisively.",
+    "Sterile neutrinos: BEST best-fit m_s~1.14 eV sin2 2theta=0.42 DW fully thermalizes Delta N_eff=1.0 N_eff=4.044, excluded BBN Delta chi2=23.1 vs SM (~4.8 sigma 1 dof) Yp=0.25956 D/H=2.7769e-5 and 6.2 sigma above Planck N_eff 2.99+-0.17, overcloses Omega_s h2=29.3 vs 0.12 factor 244; all sin2>=0.01 thermalize to 1.0 excluded, sin2=0.001 gives 0.398 allowed BBN Delta chi2=0.62 but 2.66 sigma CMB tension, sin2=1e-4 gives 0.0398 allowed -0.46 and 0.55 sigma; keV 7.1 keV sin2 7e-11 gives negligible 4.3e-4 Delta N_eff allowed BBN but subdominant 27.5% DM and X-ray line flagged excluded as all-DM flux, full-relic 2.5e-10 point also excluded by NuSTAR/XMM."
    ],
    "findings": [
-    "f-s0-00001",
-    "f-s0-00006",
+    "f-s0-00022",
     "f-s0-00011",
     "f-s0-00013",
-    "f-s0-00016",
-    "f-s0-00037",
-    "f-s0-00015",
-    "f-s0-00286",
-    "f-s0-00135",
-    "f-s0-00196",
-    "f-s0-00211",
+    "f-s0-00048",
+    "f-s0-00012",
+    "f-s0-00049",
+    "f-s0-00108",
+    "f-s0-00207",
+    "f-s0-00431",
     "f-s0-00238",
+    "f-s0-00211",
+    "f-s0-00320",
+    "f-s0-00067",
+    "f-s0-00246",
+    "f-s0-00265",
+    "f-s0-00558",
+    "f-s0-00584",
     "f-s0-00020",
     "f-s0-00042",
-    "f-s0-00139",
     "f-s0-00142",
+    "f-s0-00139",
     "f-s0-00255",
-    "f-s0-00285"
+    "f-s0-00027",
+    "f-s0-00259",
+    "f-s0-00434",
+    "f-s0-00275"
    ]
   },
   "discussion": {
    "points": [
-    "An H0 solution via dark radiation exists only along the z_eq-preserving track where N_eff~4.19 reaches SH0ES central 73.04, but at Delta N_eff~1.15 BBN predicts Yp=0.2615 +4.8 sigma and D/H=2.83e-5 +4.4 sigma; at Delta N_eff=0.5 Yp=0.2537 +2.48 sigma already disfavoured.",
-    "A BBN-allowed Delta N_eff=0.40 (m_s=1 eV sin^2 1e-3) requires H0=72.09 km/s/Mpc with 100theta_D=0.16231 between Planck and SH0ES, showing maximal allowed H0 shift consistent with helium.",
-    "QCD crossover T_c=156.5 +/-1.5 MeV and EOS softening c_s^2=0.1445 at 146.4 MeV occur ~200 times above weak freeze-out 0.7 MeV; lattice vs HRG changes in 130-400 MeV cannot shift Yp at fixed ombh2 and cannot mimic percent-level damping tail signature.",
-    "7.1 keV DW point sin^2 7e-11 gives Delta N_eff=4.3e-4 BBN allowed Omega_s h^2=0.033 27.5% DM; f_DM=1 whole-halo flux 4.8e-4 ph/s/cm2 in M31 flagged excluded by NuSTAR/XMM, and full-DM Omega_s=0.12 point Delta N_eff=0.0016 also excluded, so X-ray decides keV case not BBN."
+    "BBN helium drives fixed-theta_* exclusion; deuterium alone at Delta 0 is low -1.57 sigma and rises with Delta N_eff partially canceling deficit, so joint limit tighter than either alone; choice of Cooke D/H 2.527+-0.030 vs 2.547+-0.025 moves combination 1.69 sigma but not >=2 sigma.",
+    "Small-mixing eV sterile window exists at sin2~1e-4-1e-3 producing 0.04-0.40 Delta N_eff BBN-allowed and supplying <46% DM, but joint BBN+CMB 2sigma requires sin2<5.2e-4 Delta N_eff<0.20 for 1 eV DW; BBN-allowed 0.398 point excluded joint at 3.40 sigma.",
+    "QCD crossover Tc=156.5+-1.5 MeV >100 MeV well above BBN freeze-out T~0.7 MeV, lattice/HRG EOS variations confined to 130-400 MeV produce no Yp shift at fixed ombh2, confirming BBN probe is expansion rate at MeV with photons+electrons+neutrinos only.",
+    "X-ray decay line limits cannot be quoted in sigma without limit normalization; keV benchmarks are BBN/CMB-allowed in Delta N_eff but flagged excluded only under f_DM=1 all-DM flux, physical flux for 27.5% relic is 0.275 lower yet even scaled full-relic point remains above NuSTAR M31 boundary between 1.38e-5 (not excluded) and 3.45e-5 ph/s/cm2 (excluded)."
    ],
    "findings": [
-    "f-s0-00212",
-    "f-s0-00275",
-    "f-s0-00276",
-    "f-s0-00267",
+    "f-s0-00476",
+    "f-s0-00492",
+    "f-s0-00641",
+    "f-s0-00509",
     "f-s0-00063",
     "f-s0-00140",
-    "f-s0-00027",
-    "f-s0-00030",
-    "f-s0-00259",
-    "f-s0-00279"
+    "f-s0-00210",
+    "f-s0-00498"
    ]
   },
   "conclusions": {
    "points": [
-    "BBN and CMB damping+acoustic+BAO are consistent on dark radiation: no evidence for Delta N_eff, joint room |Delta N_eff|<~0.3 at 2 sigma, combined -0.068 +/-0.137.",
-    "Damping-to-acoustic ratio is an H0-insensitive dark-radiation probe with ~1.98% per unit sensitivity, breaking the acoustic-scale degeneracy that alone would allow large N_eff.",
-    "Fully thermalized eV sterile explaining BEST is decisively excluded by BBN, CMB and overclosure; only low-mixing partial thermalization Delta N_eff <=0.4 survives BBN and is then limited by Planck to ~2.7 sigma.",
-    "Light relics that would noticeably raise H0 are limited by helium-4 to Delta N_eff <=0.5 at ~3.4 sigma fixed-point; modest extra radiation can ease but not fully resolve tension without BBN penalty."
+    "No evidence for dark radiation: Planck+BAO N_eff 2.99+-0.17 (-0.054+-0.17) 0.32 sigma from SM, BBN-only -0.095 [-0.325,0.14] 0.14 sigma from CMB, combined -0.068+-0.137 consistent with zero at <1 sigma, |Delta N_eff|<0.28 at 95% CMB alone.",
+    "Fully thermalized eV sterile (Delta N_eff=1) decisively excluded: >95% BBN (Delta chi2 23.1, 4.2 sigma He, 9.2 sigma D in full recomputation 27.3) and 6.2 sigma CMB, overcloses DM; SH0ES H0 via acoustic scale requires 0.47-1.15 units already 3.1 sigma CMB and 2-4 sigma BBN disfavoured, so dark radiation alone cannot solve Hubble tension.",
+    "Room remains for sub-thermal relics Delta N_eff~0.04-0.20 at small mixing, keV warm DM contributes negligible Delta N_eff and must be tested by decay lines not N_eff; future CMB-S4 sigma~0.03 would see thermalized point at ~33 sigma and damping ratio fractional sensitivity 1.98% per unit (sigma Delta N_eff 0.05 for 0.1% ratio) will break remaining degeneracy."
    ],
    "findings": [
-    "f-s0-00194",
-    "f-s0-00249",
-    "f-s0-00257",
-    "f-s0-00246",
     "f-s0-00251",
-    "f-s0-00067",
-    "f-s0-00145"
+    "f-s0-00396",
+    "f-s0-00555",
+    "f-s0-00040",
+    "f-s0-00257",
+    "f-s0-00182",
+    "f-s0-00618"
    ]
   }
  },
  "figures": [
   {
    "label": "fig:h0_neff_degeneracy",
-   "shows": "H0 required to hold 100theta_*=1.0411 fixed plotted against N_eff for fixed-omch2 and fixed-z_eq branches, compared with Planck and SH0ES H0 bands",
-   "caption": "H0-N_eff degeneracy holding the CMB acoustic angle fixed. The fixed matter density branch rises steeply while the equality-preserving branch rises slowly, and the SH0ES value is reached at different Delta N_eff.",
+   "shows": "H0 required to keep 100theta_*=1.0411 fixed vs N_eff for fixed omch2 and fixed z_eq branches, showing slopes ~12 and ~5 km/s/Mpc per unit",
    "findings": [
-    "f-s0-00006",
-    "f-s0-00016",
     "f-s0-00022",
-    "f-s0-00037",
-    "f-s0-00048"
+    "f-s0-00013",
+    "f-s0-00048",
+    "f-s0-00100"
    ]
   },
   {
    "label": "fig:damping_ratio",
-   "shows": "CMB damping-to-acoustic ratio theta_D/theta_* and 100theta_D plotted against Delta N_eff at fixed H0 and along fixed-theta_* tracks",
-   "caption": "The damping scale breaks the acoustic degeneracy. While the acoustic angle is pinned, the damping angle and the damping-to-acoustic ratio increase by a few percent per unit Delta N_eff.",
+   "shows": "theta_D/theta_* vs N_eff at fixed H0=67.36 and at fixed 100theta_*, fractional rise ~2.3% per unit Delta N_eff",
    "findings": [
-    "f-s0-00008",
     "f-s0-00015",
+    "f-s0-00008",
     "f-s0-00247",
-    "f-s0-00286",
-    "f-s0-00017"
+    "f-s0-00046"
    ]
   },
   {
-   "label": "fig:bbn_abundances",
-   "shows": "Primordial Yp and D/H predictions versus Delta N_eff from PRIMAT/PRyMordial compared with Aver and Cooke measurements and their error bands",
-   "caption": "BBN helium and deuterium versus extra radiation at fixed baryon density. Helium rises faster and provides the strongest limit, with the Standard Model point consistent with both abundances.",
+   "label": "fig:bbn_yields",
+   "shows": "Primordial Yp and D/H vs Delta N_eff from PRIMAT 2021 at ombh2=0.02237 compared to Aver+21 and Cooke+18 bands",
    "findings": [
     "f-s0-00009",
     "f-s0-00215",
     "f-s0-00277",
-    "f-s0-00220",
-    "f-s0-00193"
+    "f-s0-00428",
+    "f-s0-00409"
    ]
   },
   {
    "label": "fig:sterile_tension",
-   "shows": "Gaussian tension versus Planck N_eff and BBN Delta chi^2 versus sterile mixing, showing fully thermalized exclusion and allowed low-mixing window",
-   "caption": "Sterile neutrino dark radiation status. Fully thermalized Delta N_eff equals one is excluded by both BBN and CMB, while partially thermalized low-mixing points remain allowed by BBN but increasingly tense with the CMB.",
+   "shows": "Gaussian tension vs Planck N_eff=2.99+-0.17 and BBN Delta chi2 vs SM for DW sterile grid as function of Delta N_eff / sin2 2theta",
    "findings": [
-    "f-s0-00020",
-    "f-s0-00040",
     "f-s0-00255",
     "f-s0-00139",
-    "f-s0-00142"
+    "f-s0-00042",
+    "f-s0-00142",
+    "f-s0-00020"
    ]
   }
  ],
  "references": [
   {
-   "topic": "Planck 2018 cosmological parameters and H0",
-   "query": "Planck 2018 VI cosmological parameters H0 67.36"
+   "topic": "Planck 2018 TT,TE,EE+lowE+lensing+BAO N_eff and H0 LCDM",
+   "query": "Planck 2018 results VI cosmological parameters N_eff H0 theta*"
   },
   {
-   "topic": "Planck 2018 N_eff TT TE EE lowE lensing BAO",
-   "query": "Planck 2018 N_eff 2.99 0.17 TT TE EE lensing BAO"
+   "topic": "Binned Planck PR3 TT bandpowers likelihood",
+   "query": "Planck PR3 binned TT power spectrum bandpowers likelihood"
   },
   {
-   "topic": "Primordial helium Aver et al 2021",
-   "query": "Aver Olive Skillman Yp 0.2453 2021 helium-4"
+   "topic": "Primordial helium-4 Aver et al. 2021",
+   "query": "Aver Olive Skillman helium-4 Yp 2021 primordial abundance"
   },
   {
    "topic": "Primordial deuterium Cooke Pettini Steidel 2018",
-   "query": "Cooke Pettini Steidel 2018 deuterium D/H 2.527"
+   "query": "Cooke Pettini Steidel deuterium D/H primordial BBN 2018"
   },
   {
-   "topic": "SH0ES distance ladder H0 Riess 2022",
-   "query": "Riess SH0ES 2022 H0 73.04 Hubble tension"
+   "topic": "PRyMordial and PRIMAT BBN codes neutron lifetime",
+   "query": "PRyMordial PRIMAT BBN light element abundances neutron lifetime"
   },
   {
-   "topic": "CAMB code CMB anisotropies",
-   "query": "Lewis Challinor CAMB CMB angular power spectra"
+   "topic": "CAMB CMB acoustic and damping scales theta* theta_D",
+   "query": "CAMB CMB acoustic scale sound horizon damping tail theta* theta_D"
   },
   {
-   "topic": "PRIMAT BBN predictions",
-   "query": "Pitrou Coc PRIMAT BBN helium deuterium 2021"
+   "topic": "SH0ES distance ladder H0 Riess et al. 2022",
+   "query": "SH0ES Riess H0 Hubble tension Cepheids supernovae 2022"
   },
   {
-   "topic": "PRyMordial BBN code",
-   "query": "PRyMordial BBN network neutron lifetime"
+   "topic": "BEST short-baseline sterile neutrino anomaly best fit",
+   "query": "BEST short baseline anomaly sterile neutrino Delta m2 sin2 theta Gallium"
   },
   {
-   "topic": "HotQCD lattice EOS crossover T_c",
-   "query": "HotQCD lattice QCD equation of state crossover 156.5 MeV"
+   "topic": "Dodelson-Widrow sterile neutrino production thermalization",
+   "query": "Dodelson Widrow sterile neutrino production Delta N_eff thermalization"
   },
   {
-   "topic": "Hadron resonance gas QMHRG2020",
-   "query": "hadron resonance gas QMHRG2020 equation of state"
+   "topic": "HotQCD lattice EOS QCD crossover Tc",
+   "query": "HotQCD lattice QCD equation of state crossover temperature Tc 156 MeV"
   },
   {
-   "topic": "Dodelson-Widrow sterile neutrino production",
-   "query": "Dodelson Widrow sterile neutrino production thermalisation"
+   "topic": "X-ray decay line limits NuSTAR M31 XMM blank sky",
+   "query": "NuSTAR M31 XMM blank sky sterile neutrino decay line 3.5 keV limit"
   },
   {
-   "topic": "BEST sterile anomaly short baseline",
-   "query": "BEST gallium anomaly sterile neutrino 1 eV"
-  },
-  {
-   "topic": "NuSTAR M31 X-ray line limit Roach 2020",
-   "query": "NuSTAR M31 Roach 2020 sterile neutrino X-ray limit"
-  },
-  {
-   "topic": "XMM blank sky Dessert 2020 limit",
-   "query": "Dessert XMM-Newton blank sky 3.5 keV line limit"
-  },
-  {
-   "topic": "Lithium problem Spite plateau",
-   "query": "Spite plateau lithium-7 BBN problem 5e-10"
-  },
-  {
-   "topic": "Sound horizon and damping scale theory",
-   "query": "CMB acoustic scale damping tail theta_D theta_* Hu Sugiyama"
-  },
-  {
-   "topic": "Sterile neutrino overclosure Omega_s h2",
-   "query": "sterile neutrino relic density overclosure Omega h2"
+   "topic": "BAO drag horizon rdrag and matter-radiation equality zeq",
+   "query": "BAO drag scale rdrag matter radiation equality zeq CMB"
   }
- ]
+ ],
+ "screen": {
+  "conflicts": [
+   {
+    "findings": [
+     "f-s0-00009",
+     "f-s0-00208"
+    ],
+    "what": "Same Standard BBN point (Omega_b h2=0.02237, Delta N_eff=0) gives Yp=0.247187, D/H=2.44826e-5 versus Yp=0.2469, D/H=2.4448e-5 because different BBN implementations (PRIMAT 2021 bbn_abundances table versus 63-reaction PRyMordial bbn__compute_bbn_abundances)."
+   },
+   {
+    "findings": [
+     "f-s0-00024",
+     "f-s0-00492"
+    ],
+    "what": "Same Cooke+18 D/H measurement quoted as (2.527 +/-0.030)e-5 versus 2.547e-5 +/-0.025 (and 2.547e-5 +/-0.025 meas +/-0.06 theory) with different central value and error."
+   },
+   {
+    "findings": [
+     "f-s0-00022",
+     "f-s0-00013"
+    ],
+    "what": "Same fixed 100theta_*=1.0411 acoustic degeneracy gives H0 slope ~12.0 km/s/Mpc per Delta N_eff versus ~4.98 km/s/Mpc per Delta N_eff because Omega_c h2=0.12 held fixed (z_eq free) versus Omega_c h2 rescaled to keep z_eq=3402.9 fixed (scale_omch2_with_neff=true vs false)."
+   },
+   {
+    "findings": [
+     "f-s0-00042",
+     "f-s0-00618"
+    ],
+    "what": "Same BEST fully-thermalized sterile point BBN exclusion gives Delta chi2=23.1 (4.81 sigma) versus Delta chi2=27.3 (pulls 4.18 and 3.54 sigma) because different measurement/theory error budgets (server internal versus quadrature of Aver 0.0034+0.0003 and Cooke 0.025+0.06)."
+   },
+   {
+    "findings": [
+     "f-s0-00015",
+     "f-s0-00046"
+    ],
+    "what": "Same fixed-H0 damping ratio d(theta_D/theta_*)/dN_eff gives 0.0037615 per unit versus 0.003668 per unit because averaged over Delta N_eff in [-1,+1] versus local interval [0,0.5]."
+   }
+  ],
+  "implausible": [
+   {
+    "finding": "f-s0-00092",
+    "why": "not physics: describes data-file/software properties (83 Planck PR3 binned TT bandpowers, ell 47.7-2499, 5 CSV columns, no bin edges) and instruction to compare theory at bandpower centers, not a measurement of nature or data."
+   }
+  ],
+  "completed": true
+ }
 }

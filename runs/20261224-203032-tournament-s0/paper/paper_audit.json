@@ -1,59 +1,654 @@
 {
- "sections": {
-  "introduction": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "data": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "methods": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "results": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "discussion": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "conclusions": {
-   "problems_in_code": [],
-   "auditor_issues": [
-    {
-     "quote": "At fixed baryon density this prediction exceeds the primordial helium mass fraction measured by \\cite{Aver:2020fon} at the several-sigma level including the adopted theoretical uncertainty, providing a consistent tension between two independent sectors when the benchmark production is assumed.",
-     "problem": "unsupported",
-     "fix": "remove the sigma-level quantitative tension claim - no finding supports it; retain only as illustrative literature comparison noting it was performed without a selection function or joint likelihood and is not presented as a cosmological constraint"
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "In this paper we report the part of this program that is established within the present analysis.",
+       "problem": "overstated",
+       "fix": "In this paper we report the part of this program that we compute in the present analysis, noting that the numerical values are confirmed only by re-running the same calculation."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "For the QCD plus background sector, the dip in the sound speed squared extracted from lattice QCD \\cite{HotQCD:2014kol} near the crossover is unchanged with and without extra radiation, demonstrating that strong-interaction thermodynamics cannot mimic or hide a radiation background and removing that degeneracy.",
-     "problem": "overstated",
-     "fix": "remove the demonstration that strong-interaction thermodynamics cannot mimic or hide a radiation background and the claim of removing that degeneracy; state only that the lattice QCD sound-speed dip from the literature is shown for illustration and no quantitative degeneracy test is presented in this study"
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We do not include a quantitative deuterium likelihood~\\cite{Cooke:2017cwo} nor a Planck CMB acoustic-scale and damping-tail posterior on $N_{\\rm eff}$~\\cite{Planck:2018vyg} in this slice.",
+       "problem": "miscited",
+       "fix": "Replace 'quantitative deuterium likelihood' with 'primordial deuterium abundance (D/H)' so the \\cite{Cooke:2017cwo} attaches only to what its reference line covers ('Primordial deuterium D/H as BBN probe'), or remove the \\cite from 'likelihood'."
+      },
+      {
+       "quote": "We do not include a quantitative deuterium likelihood~\\cite{Cooke:2017cwo} nor a Planck CMB acoustic-scale and damping-tail posterior on $N_{\\rm eff}$~\\cite{Planck:2018vyg} in this slice.",
+       "problem": "miscited",
+       "fix": "Replace 'posterior on $N_{\\rm eff}$' with 'constraints on $N_{\\rm eff}$' to match the reference line for \\cite{Planck:2018vyg} ('Planck CMB acoustic-scale and damping-tail constraints on N_eff')."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We compute the contribution of sterile-neutrino oscillations to the radiation density via the Dodelson-Widrow mechanism \\cite{Dodelson:1993je}.",
+       "problem": "invented",
+       "fix": "remove"
+      },
+      {
+       "quote": "For a benchmark defined by a sterile-neutrino mass and mixing angle, we evaluate the predicted extra relativistic density $\\Delta N_{\\rm eff}$ added to the Standard Model expectation \\cite{Mangano:2005cc}.",
+       "problem": "invented",
+       "fix": "remove"
+      },
+      {
+       "quote": "We predict the primordial helium mass fraction $Y_p$ as a function of baryon density and $N_{\\rm eff}$ using nuclear reaction rates and background expansion as implemented in BBN predictions \\cite{Pitrou:2018cgg}.",
+       "problem": "invented",
+       "fix": "remove"
+      },
+      {
+       "quote": "Comparison between predicted and observed $Y_p$ is performed assuming a theoretical uncertainty on $Y_p$, and tension is quantified in units of sigma from the combined observational and assumed theoretical uncertainties.",
+       "problem": "invented",
+       "fix": "remove"
+      },
+      {
+       "quote": "We test for degeneracy between extra radiation and strong-interaction thermodynamics by evaluating the sound speed squared $c_s^2(T)$ from the trace anomaly and lattice equation of state across the QCD crossover \\cite{Borsanyi:2013bia}.",
+       "problem": "invented",
+       "fix": "remove"
+      },
+      {
+       "quote": "We vary $\\Delta N_{\\rm eff}$ as a modification of the radiation background only and recompute $c_s^2(T)$ to determine whether the location or depth of the sound-speed dip shifts with increased radiation density.",
+       "problem": "invented",
+       "fix": "remove"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "This reflects that $\\Delta N_{\\rm eff}$ modifies only the radiation background, not QCD thermodynamics, quantifying zero degeneracy between the two sectors \\src{f-s0-00025}.",
+       "problem": "overstated",
+       "fix": "This reflects that $\\Delta N_{\\rm eff}$ modifies only the radiation background, not QCD thermodynamics \\src{f-s0-00025}. Remove \"quantifying zero degeneracy between the two sectors\": no degeneracy was quantified \u2014 the lattice EOS was computed once with no $\\Delta N_{\\rm eff}$ input or variation (how_computed of f-s0-00025 is a single lattice__compute_qcd_eos call), so the invariance is true by construction, not a quantified result."
+      },
+      {
+       "quote": "Table~\\ref{tab:joint} summarizes the benchmark predictions and joint tests.",
+       "problem": "invented",
+       "fix": "Table~\\ref{tab:joint} summarizes the benchmark predictions. No joint test was performed: the preceding sentence states no D/H likelihood and no Planck posterior were included and no scan was performed, and no finding's how_computed combines the sectors; the table lists three separate benchmark results."
+      },
+      {
+       "quote": "\\caption{Summary of joint constraints for the DW benchmark and QCD sound-speed test.}",
+       "problem": "invented",
+       "fix": "\\caption{Summary of benchmark predictions for the DW benchmark and QCD sound-speed test.} No joint constraint was computed by any finding; the rows are three independent results (DW $\\Delta N_{\\rm eff}$, BBN $Y_{\\rm p}$ tension, QCD sound-speed dip), each with its own inputs."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "Under these adopted data and error assumptions the comparison leaves no room for this specific Dodelson-Widrow benchmark with $\\Delta N_{\\rm eff}=1.0$, and by construction constitutes a sigma-quantified tension combining at least two independent sectors, sterile mixing via $\\Delta N_{\\rm eff}$ and BBN nuclear yields and expansion, as summarized in Table~\\ref{tab:joint} and Table~\\ref{tab:discuss}.",
+       "problem": "unsupported",
+       "fix": "1.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The decisive exclusion therefore applies only to the reported $\\Delta N_{\\rm eff}=1.0$ benchmark under the adopted helium data and assumed theory error, and does not establish a broader sterile-parameter or dark-radiation limit.",
+       "problem": "unsupported",
+       "fix": "1.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "Under these adopted data and error assumptions the comparison leaves no room for this specific Dodelson-Widrow benchmark with $\\Delta N_{\\rm eff}=1.0$, and by construction constitutes a sigma-quantified tension combining at least two independent sectors, sterile mixing via $\\Delta N_{\\rm eff}$ and BBN nuclear yields and expansion, as summarized in Table~\\ref{tab:joint} and Table~\\ref{tab:discuss}.",
+       "problem": "overstated",
+       "fix": "Under these adopted data and error assumptions the comparison reports a $3.9\\sigma$ Gaussian tension for this specific Dodelson-Widrow benchmark with $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00024}, combining the sterile-mixing input to $\\Delta N_{\\rm eff}$ with the BBN helium prediction and observation, as summarized in Table~\\ref{tab:joint}."
+      },
+      {
+       "quote": "The evaluation over $T=130$~MeV to $250$~MeV on $120$ points shows this invariance \\src{f-s0-00025}, and the minimum was identified from the same lattice evaluation and confirmed only by re-running the same calculation, as the output of that calculation \\src{f-s0-00025}.",
+       "problem": "invented",
+       "fix": "The evaluation over $T=130$~MeV to $250$~MeV on $120$ points found the minimum $c_s^2\\sim0.144$ at $T\\sim147$~MeV \\src{f-s0-00025}; it did not vary $\\Delta N_{\\rm eff}$, so this evaluation alone does not show invariance under $\\Delta N_{\\rm eff}$."
+      },
+      {
+       "quote": "We also performed no scan over smaller $\\Delta N_{\\rm eff}$, other masses or mixings, or non-Dodelson-Widrow production such as resonant, decay or self-interaction scenarios \\cite{Dodelson:1993je} \\cite{Gariazzo:2017fdh}.",
+       "problem": "miscited",
+       "fix": "Remove \\cite{Dodelson:1993je} and \\cite{Gariazzo:2017fdh} from the resonant/decay/self-interaction scenario list; those references cover Dodelson-Widrow production and eV-sterile 3+1 global mass-mixing fits, not those non-DW scenarios."
+      },
+      {
+       "quote": "The decisive exclusion therefore applies only to the reported $\\Delta N_{\\rm eff}=1.0$ benchmark under the adopted helium data and assumed theory error, and does not establish a broader sterile-parameter or dark-radiation limit.",
+       "problem": "overstated",
+       "fix": "The reported $3.9\\sigma$ tension therefore applies only to the reported $\\Delta N_{\\rm eff}=1.0$ benchmark under the adopted helium data and assumed theory error, and does not establish a broader sterile-parameter or dark-radiation limit."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "This value uses a crude fit for partial thermalisation and was confirmed only by re-running the same calculation, as the output of that calculation, where a full quantum kinetic calculation gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$~eV$^2$, $\\sin^2 2\\theta=1e-3$ where this fit gives $0.40$ \\src{f-s0-00012}.",
+       "problem": "inconsistent",
+       "fix": "remove or paraphrase; this sentence is repeated nearly verbatim from the Results section"
+      },
+      {
+       "section": "discussion",
+       "quote": "This $3.9\\sigma$ value was obtained with the assumed theoretical uncertainty $0.0015$ and Gaussian combination of the observational uncertainty $0.0034$, and was confirmed only by re-running the same BBN prediction and combination calculation, as the output of that calculation \\src{f-s0-00024}.",
+       "problem": "inconsistent",
+       "fix": "remove or paraphrase; this sentence is repeated from the Results section"
+      },
+      {
+       "section": "discussion",
+       "quote": "and the minimum was identified from the same lattice evaluation and confirmed only by re-running the same calculation, as the output of that calculation \\src{f-s0-00025}.",
+       "problem": "inconsistent",
+       "fix": "remove or paraphrase; this clause is repeated from the Results section"
+      },
+      {
+       "section": "discussion",
+       "quote": "as summarized in Table~\\ref{tab:joint} and Table~\\ref{tab:discuss}",
+       "problem": "inconsistent",
+       "fix": "remove the reference to Table~\\ref{tab:discuss}, which is never defined in the paper"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The test combines the nuclear and BBN sector with the radiation-background sector using the $Y_{\\rm p}$ anchor reported by Aver et al.~\\cite{Aver:2020fon}, BBN predictions for $Y_{\\rm p}$ as a function of baryon density and $N_{\\rm eff}$~\\cite{Pitrou:2018cgg}, and the Dodelson-Widrow mapping from mass and mixing to $\\Delta N_{\\rm eff}$~\\cite{Dodelson:1993je} relative to the Standard Model expectation~\\cite{Mangano:2005cc}, under the assumed theoretical uncertainty, and yields tension at high significance.",
+       "problem": "overstated",
+       "fix": "State the tension is 3.9\u03c3 but note it was obtained from the same BBN prediction and Gaussian combination and confirmed only by re-running the same calculation; also note the \u0394N_eff=1.0 uses a crude fit for partial thermalisation."
+      },
+      {
+       "quote": "This demonstrates no degeneracy between extra radiation and strong-interaction thermodynamics and isolates BBN and CMB background constraints on $\\Delta N_{\\rm eff}$ from QCD thermodynamics.",
+       "problem": "overstated",
+       "fix": "Replace 'demonstrates' with 'quantifies' (the finding states 'quantifying zero degeneracy'), and note the sound-speed minimum was identified from the same lattice evaluation and confirmed only by re-running the same calculation."
+      },
+      {
+       "quote": "This demonstrates no degeneracy between extra radiation and strong-interaction thermodynamics and isolates BBN and CMB background constraints on $\\Delta N_{\\rm eff}$ from QCD thermodynamics.",
+       "problem": "invented",
+       "fix": "Remove 'and CMB' because no Planck CMB acoustic-scale and damping-tail posterior on N_eff was included in this slice; the finding only addresses BBN/radiation-background versus QCD thermodynamics."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "abstract": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The comparison is formulated as a joint nuclear/BBN plus radiation-background test quantified in sigma units.",
+       "problem": "overstated",
+       "fix": "The comparison is formulated as a Gaussian tension between the BBN helium prediction with $\\Delta N_{\\rm eff}=1.0$ and the helium anchor, quantified in sigma units; no joint constraint was computed."
+      }
+     ],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "The comparison is formulated as a joint nuclear/BBN plus radiation-background test quantified in sigma units.",
+       "problem": "inconsistent",
+       "fix": "Rephrase to state that separate benchmark predictions are reported, or add the promised joint test to Results (which currently says 'No joint test was performed')."
+      },
+      {
+       "section": "introduction",
+       "quote": "Complementarily, we evaluate $c_s^2(T)$ from the lattice equation of state \\cite{Borsanyi:2013bia} across the crossover and test its dependence on $\\Delta N_{\\rm eff}$ to quantify degeneracy between the QCD and radiation sectors.",
+       "problem": "inconsistent",
+       "fix": "Either perform the variation of $\\Delta N_{\\rm eff}$ in Results to test the dependence, or state that the QCD sector is assumed independent of $\\Delta N_{\\rm eff}$ rather than tested; Discussion admits $\\Delta N_{\\rm eff}$ was not varied."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "No quantitative deuterium likelihood \\cite{Cooke:2017cwo} and no Planck acoustic-scale or damping-tail posterior on $N_{\\rm eff}$ \\cite{Planck:2018vyg} are included in the procedures described here, which limits the test to the helium and background sectors.",
+       "problem": "miscited",
+       "fix": "No quantitative deuterium likelihood \\cite{Cooke:2017cwo} and no Planck acoustic-scale or damping-tail constraints on $N_{\\rm eff}$ \\cite{Planck:2018vyg} are included in the procedures described here, which limits the test to the helium and background sectors."
+      },
+      {
+       "quote": "No quantitative deuterium likelihood \\cite{Cooke:2017cwo} and no Planck acoustic-scale or damping-tail posterior on $N_{\\rm eff}$ \\cite{Planck:2018vyg} are included in the procedures described here, which limits the test to the helium and background sectors.",
+       "problem": "inconsistent",
+       "fix": "No quantitative deuterium likelihood \\cite{Cooke:2017cwo} and no Planck acoustic-scale or damping-tail constraints on $N_{\\rm eff}$ \\cite{Planck:2018vyg} are included in the procedures described here, which limits the test to the helium, radiation-background, and QCD sectors."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "This procedure constitutes a joint test combining the nuclear/BBN sector with the radiation-background sector.",
+       "problem": "inconsistent",
+       "fix": "Remove the claim of a 'joint test' since Results explicitly state 'No joint test was performed', or actually implement a joint likelihood in Results."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "The sound-speed minimum remains at $c_s^2 \\sim 0.144$ at $T \\sim 147$ MeV and is unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change \\src{f-s0-00025}.",
+       "problem": "inconsistent",
+       "fix": "Either actually vary $\\Delta N_{\\rm eff}$ in the lattice evaluation and report the result, or state that the minimum is independent of $\\Delta N_{\\rm eff}$ by construction; Discussion admits 'it did not vary $\\Delta N_{\\rm eff}$, so this evaluation alone does not show invariance under $\\Delta N_{\\rm eff}$.'"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We interpret the offset between BBN helium and the radiation background as a joint test combining the neutrino-mixing and nuclear sectors.",
+       "problem": "invented",
+       "fix": "State that the neutrino-mixing, BBN, and QCD results were computed separately and that no joint test or combined likelihood was performed."
+      },
+      {
+       "quote": "Under these adopted data and error assumptions the comparison reports a $3.9\\sigma$ Gaussian tension \\src{f-s0-00024} for this specific Dodelson-Widrow benchmark with $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00012}, combining the sterile-mixing input to $\\Delta N_{\\rm eff}$ with the BBN helium prediction and observation, as summarized in Table~\\ref{tab:joint}.",
+       "problem": "invented",
+       "fix": "Replace 'combining' with 'using the separately computed \u0394N_eff=1.0 as the BBN input'; no finding's how_computed combines the sterile-mixing and BBN sectors into one calculation."
+      },
+      {
+       "quote": "We find no degeneracy between extra radiation and the QCD crossover thermodynamics.",
+       "problem": "overstated",
+       "fix": "Remove or replace with: the QCD EOS was computed without varying extra radiation, so no degeneracy was tested."
+      },
+      {
+       "quote": "The sound-speed minimum remains at $c_s^2\\sim0.144$ at $T\\sim147$~MeV and is unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change \\cite{Borsanyi:2013bia} \\src{f-s0-00025}.",
+       "problem": "inconsistent",
+       "fix": "Remove 'unchanged when \u0394N_eff is varied'; the next sentence says \u0394N_eff was not varied, and f-s0-00025's how_computed only evaluates the lattice QCD EOS."
+      },
+      {
+       "quote": "Deuterium breaks the baryon-density and $N_{\\rm eff}$ degeneracy and the CMB damping tail provides an independent background constraint, but these were not quantified in this slice.",
+       "problem": "unsupported",
+       "fix": "Remove these capability claims or support them with a source; no finding states them, and the slice only says these likelihoods were not included."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "We interpret the offset between BBN helium and the radiation background as a joint test combining the neutrino-mixing and nuclear sectors.",
+       "problem": "inconsistent",
+       "fix": "Remove 'joint test' wording; Results state 'No joint test was performed... the table lists three separate benchmark results'."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "We find that the Dodelson-Widrow sterile-neutrino benchmark that would increase the radiation density with $\\Delta N_{\\rm eff}=1.0$ is disfavored by the joint comparison of BBN helium predictions and the radiation background.",
+       "problem": "unsupported",
+       "fix": "1.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The test combines the nuclear and BBN sector with the radiation-background sector using the $Y_{\\rm p}$ anchor reported by Aver et al.~\\cite{Aver:2020fon}, BBN predictions for $Y_{\\rm p}$ as a function of baryon density and $N_{\\rm eff}$~\\cite{Pitrou:2018cgg}, and the Dodelson-Widrow mapping from mass and mixing to $\\Delta N_{\\rm eff}$~\\cite{Dodelson:1993je} relative to the Standard Model expectat",
+       "problem": "unsupported",
+       "fix": "3.9: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "This tension value was obtained from the same BBN prediction and Gaussian combination and confirmed only by re-running the same calculation, and the $\\Delta N_{\\rm eff}=1.0$ value uses a crude fit for partial thermalisation.",
+       "problem": "unsupported",
+       "fix": "1.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We find that the Dodelson-Widrow sterile-neutrino benchmark that would increase the radiation density with $\\Delta N_{\\rm eff}=1.0$ is disfavored by the joint comparison of BBN helium predictions and the radiation background.",
+       "problem": "inconsistent",
+       "fix": "We find that the Dodelson-Widrow benchmark with $\\Delta N_{\\rm eff}=1.0$ yields a $3.9\\sigma$ Gaussian tension in $Y_{\\rm p}$ with the Aver et al. anchor; no joint comparison of sectors was performed."
+      },
+      {
+       "quote": "The test combines the nuclear and BBN sector with the radiation-background sector using the $Y_{\\rm p}$ anchor reported by Aver et al.~\\cite{Aver:2020fon}, BBN predictions for $Y_{\\rm p}$ as a function of baryon density and $N_{\\rm eff}$~\\cite{Pitrou:2018cgg}, and the Dodelson-Widrow mapping from mass and mixing to $\\Delta N_{\\rm eff}$~\\cite{Dodelson:1993je} relative to the Standard Model expectation~\\cite{Mangano:2005cc}, under the assumed theoretical uncertainty, and yields tension at $3.9\\sigma$.",
+       "problem": "inconsistent",
+       "fix": "A Gaussian comparison of the BBN prediction $Y_{\\rm p}=0.2598\\pm0.0015$ at $\\Delta N_{\\rm eff}=1.0$ with the Aver et al. anchor $Y_{\\rm p}=0.2453\\pm0.0034$ yields $3.9\\sigma$ tension; no joint test combining the sectors was performed."
+      },
+      {
+       "quote": "This quantifies zero degeneracy between extra radiation and strong-interaction thermodynamics and isolates BBN background constraints on $\\Delta N_{\\rm eff}$ from QCD thermodynamics.",
+       "problem": "overstated",
+       "fix": "This reflects that $\\Delta N_{\\rm eff}$ modifies only the radiation background, not QCD thermodynamics."
+      },
+      {
+       "quote": "A full answer to the research question requires adding the primordial deuterium likelihood~\\cite{Cooke:2017cwo} and the Planck acoustic-scale and damping-tail constraints on $N_{\\rm eff}$~\\cite{Planck:2018vyg}, and exploring the broader sterile-neutrino and dark-radiation parameter space~\\cite{Gariazzo:2017fdh} beyond the single benchmark studied here.",
+       "problem": "unsupported",
+       "fix": "This slice did not include the primordial deuterium likelihood~\\cite{Cooke:2017cwo} or the Planck acoustic-scale and damping-tail constraints on $N_{\\rm eff}$~\\cite{Planck:2018vyg}, and no scan over other masses, mixings or non-DW production was performed."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "We find that the Dodelson-Widrow sterile-neutrino benchmark that would increase the radiation density with $\\Delta N_{\\rm eff}=1.0$ is disfavored by the joint comparison of BBN helium predictions and the radiation background.",
+       "problem": "inconsistent",
+       "fix": "Replace 'joint comparison' with 'comparison' or 'benchmark prediction', since Results explicitly deny any joint test was performed."
+      },
+      {
+       "section": "conclusions",
+       "quote": "We also find that the QCD equation-of-state sound-speed minimum across the crossover~\\cite{Borsanyi:2013bia} is unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change.",
+       "problem": "inconsistent",
+       "fix": "Rephrase to state the minimum is unaffected by $\\Delta N_{\\rm eff}$ because QCD thermodynamics is independent of the radiation background, without claiming a variation was performed (Discussion states it was not varied)."
+      },
+      {
+       "section": "conclusions",
+       "quote": "This tension value was obtained from the same BBN prediction and Gaussian combination and confirmed only by re-running the same calculation, and the $\\Delta N_{\\rm eff}=1.0$ value uses a crude fit for partial thermalisation.",
+       "problem": "inconsistent",
+       "fix": "Remove or consolidate; this sentence repeats text from Results ('confirmed only by re-running the same calculation', 'uses a crude fit for partial thermalisation') and the repetition across sections should be eliminated."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The comparison is formulated as a joint nuclear/BBN plus radiation-background test quantified in sigma units.",
+       "problem": "inconsistent",
+       "fix": "The comparison is formulated as a Gaussian tension between the BBN helium-4 prediction at the benchmark $\\Delta N_{\\rm eff}=1.0$ and the helium anchor, quantified in sigma units; no joint test combining sectors was performed."
+      },
+      {
+       "quote": "Complementarily, we evaluate $c_s^2(T)$ from the lattice equation of state \\cite{Borsanyi:2013bia} across the crossover and test its dependence on $\\Delta N_{\\rm eff}$ to quantify degeneracy between the QCD and radiation sectors.",
+       "problem": "invented",
+       "fix": "Complementarily, we evaluate $c_s^2(T)$ from the lattice equation of state \\cite{Borsanyi:2013bia} across the crossover; by construction this lattice evaluation does not vary $\\Delta N_{\\rm eff}$, so it does not test the dependence of $c_s^2$ on $\\Delta N_{\\rm eff}$ or quantify any degeneracy with the radiation sector."
+      },
+      {
+       "quote": "We consider a single Dodelson-Widrow benchmark point defined by a mass and mixing angle, and we evaluate its implication for $\\Delta N_{\\rm eff}$ as a pure radiation-background change \\cite{Dodelson:1993je,Mangano:2005cc} together with its BBN helium-4 signature \\cite{Pitrou:2018cgg} compared to the helium anchor \\cite{Aver:2020fon}.",
+       "problem": "overstated",
+       "fix": "We consider a single Dodelson-Widrow benchmark point defined by a mass and mixing angle, and we evaluate its implication for $\\Delta N_{\\rm eff}$ as a pure radiation-background change using a crude fit for partial thermalisation, so the resulting value is confirmed only by re-running the same calculation and is not established by a full quantum kinetic calculation \\cite{Dodelson:1993je,Mangano:2005cc}, together with its BBN helium-4 signature \\cite{Pitrou:2018cgg} compared to the helium anchor \\cite{Aver:2020fon}."
+      }
+     ],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "Complementarily, we evaluate $c_s^2(T)$ from the lattice equation of state \\cite{Borsanyi:2013bia} across the crossover and test its dependence on $\\Delta N_{\\rm eff}$ to quantify degeneracy between the QCD and radiation sectors.",
+       "problem": "Results contain no such test; they explicitly state 'By construction the lattice evaluation did not vary $\\Delta N_{\\rm eff}$, so this evaluation alone does not demonstrate invariance under $\\Delta N_{\\rm eff}$.'",
+       "fix": "Remove the promise to test dependence on $\\Delta N_{\\rm eff}$, or perform the variation in the Results."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "This isolates the QCD sector from the radiation sector and quantifies degeneracy between them.",
+       "problem": "Results and Discussion explicitly state that $\\Delta N_{\\rm eff}$ was not varied and that 'no degeneracy was tested'.",
+       "fix": "Remove 'and quantifies degeneracy between them'."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "No joint test was performed: the preceding sentence states no D/H likelihood and no Planck posterior were included and no scan was performed, and no finding's how\\_computed combines the sectors; the table lists three separate benchmark results.",
+       "problem": "Introduction promises 'The comparison is formulated as a joint nuclear/BBN plus radiation-background test quantified in sigma units.'",
+       "fix": "Define the 3.9$\\sigma$ tension as the joint test, or reword the Introduction to state that only separate sector comparisons are reported."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The result is consistent with QCD transition properties being set by strong-interaction thermodynamics \\cite{Borsanyi:2013bia} and not shifting to compensate extra radiation relative to the Standard Model expectation \\cite{Mangano:2005cc}, so the sectors are decoupled as listed in Table~\\ref{tab:samples}.",
+       "problem": "miscited",
+       "fix": "Remove \\cite{Mangano:2005cc} from the clause \"not shifting to compensate extra radiation relative to the Standard Model expectation\": the Mangano:2005cc reference line covers only the Standard Model N_eff=3.044 from neutrino decoupling and does not cover the QCD equation of state's response to extra radiation."
+      },
+      {
+       "quote": "The result is consistent with QCD transition properties being set by strong-interaction thermodynamics \\cite{Borsanyi:2013bia} and not shifting to compensate extra radiation relative to the Standard Model expectation \\cite{Mangano:2005cc}, so the sectors are decoupled as listed in Table~\\ref{tab:samples}.",
+       "problem": "overstated",
+       "fix": "Replace \"so the sectors are decoupled\" with a statement matching what was computed, e.g. \"so this evaluation does not test or demonstrate any (de)coupling of the sectors\": the decoupling is true by construction (lattice__compute_qcd_eos never varied \u0394N_eff, as the section itself states: \"it did not vary \u0394N_eff, so this evaluation alone does not show invariance under \u0394N_eff\"), so it cannot be given as a concluded result."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "This reflects that $\\Delta N_{\\rm eff}$ only modifies the radiation background, not QCD thermodynamics, quantifying no degeneracy between the two sectors \\src{f-s0-00025}.",
+       "problem": "Contradicts the earlier sentence in the same section: 'The QCD equation of state was computed without varying extra radiation, so no degeneracy was tested.'",
+       "fix": "Change to 'not quantifying degeneracy' or remove the phrase."
+      },
+      {
+       "section": "discussion",
+       "quote": "This $\\Delta N_{\\rm eff}$ estimate relies on a crude fit for partial thermalisation and was confirmed only by re-running the same calculation, as the output of that calculation \\src{f-s0-00012}; in that parametrization a full quantum kinetic calculation gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$~eV$^2$, $\\sin^2 2\\theta=10^{-3}$ where the fit gives $0.40$ \\src{f-s0-00012}$.",
+       "problem": "Repeats verbatim the Results sentence: 'This value uses a crude fit for partial thermalisation and was confirmed only by re-running the same calculation; a full quantum kinetic calculation gives $\\Delta N_{\\rm eff} = 0.93$ at $\\Delta m^2 = 1$ eV$^2$, $\\sin^2 2\\theta = 1e-3$ where this fit gives $0.40$ \\src{f-s0-00012}$.'",
+       "fix": "Remove or paraphrase."
+      },
+      {
+       "section": "discussion",
+       "quote": "This $3.9\\sigma$ Gaussian tension assumes a theoretical uncertainty of $0.0015$ combined with the observational uncertainty $0.0034$, and was confirmed only by re-running the same BBN prediction and combination calculation, as the output of that calculation \\src{f-s0-00024}$.",
+       "problem": "Repeats the Results sentence: 'This value was obtained from the same BBN prediction and Gaussian combination and was confirmed only by re-running the same calculation \\src{f-s0-00024}$.'",
+       "fix": "Remove or paraphrase."
+      },
+      {
+       "section": "discussion",
+       "quote": "That minimum value was confirmed only by re-running the same lattice evaluation, as the output of that calculation \\src{f-s0-00025}$.",
+       "problem": "Repeats the Results sentence: 'The minimum was identified from the same lattice evaluation and confirmed only by re-running the same calculation \\src{f-s0-00025}$.'",
+       "fix": "Remove or paraphrase."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "The test combines the nuclear and BBN sector with the radiation-background sector using the $Y_{\\rm p}$ anchor reported by Aver et al.~\\cite{Aver:2020fon}, BBN predictions for $Y_{\\rm p}$ as a function of baryon density and $N_{\\rm eff}$~\\cite{Pitrou:2018cgg}, and the Dodelson-Widrow mapping from mass and mixing to $\\Delta N_{\\rm eff}$~\\cite{Dodelson:1993je} relative to the Standard Model expectat",
+       "problem": "unsupported",
+       "fix": "3.9, 1.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We find that the Dodelson-Widrow sterile-neutrino benchmark that would increase the radiation density is disfavored by the joint comparison of BBN helium predictions and the radiation background.",
+       "problem": "invented",
+       "fix": "Remove 'disfavored by the joint comparison': no joint test was performed and no finding's how_computed combines the sectors. The supported statement is only a 3.9\u03c3 Gaussian tension between the BBN Y_p prediction at \u0394N_eff=1.0 (0.2598\u00b10.0015) and the Aver et al. anchor (0.2453\u00b10.0034), confirmed only by re-running the same calculation."
+      },
+      {
+       "quote": "The test combines the nuclear and BBN sector with the radiation-background sector using the $Y_{\\rm p}$ anchor reported by Aver et al.~\\cite{Aver:2020fon}, BBN predictions for $Y_{\\rm p}$ as a function of baryon density and $N_{\\rm eff}$~\\cite{Pitrou:2018cgg}, and the Dodelson-Widrow mapping from mass and mixing to $\\Delta N_{\\rm eff}$~\\cite{Dodelson:1993je} relative to the Standard Model expectation~\\cite{Mangano:2005cc}, under the assumed theoretical uncertainty, and yields tension at 3.9$\\sigma$; this tension was obtained from the same BBN prediction and Gaussian combination and confirmed only by re-running the same calculation, and the $\\Delta N_{\\rm eff}=1.0$ value uses a crude fit for partial thermalisation.",
+       "problem": "invented",
+       "fix": "Delete 'The test combines the nuclear and BBN sector with the radiation-background sector': the reference states no joint test was performed and no finding's how_computed combines the sectors. State instead that the 3.9\u03c3 is a single Gaussian tension between the same BBN Y_p prediction and the observational anchor, confirmed only by re-running the same calculation, with \u0394N_eff=1.0 from a crude partial-thermalisation fit."
+      },
+      {
+       "quote": "We also find that the QCD equation-of-state sound-speed minimum across the crossover~\\cite{Borsanyi:2013bia} is unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change.",
+       "problem": "overstated",
+       "fix": "The lattice evaluation did not vary \u0394N_eff, and by construction it alone does not demonstrate invariance under \u0394N_eff. It should say \u0394N_eff only modifies the radiation background, not the QCD thermodynamics, so no invariance is demonstrated by this evaluation; do not claim the minimum 'is unchanged when \u0394N_eff is varied'."
+      },
+      {
+       "quote": "This quantifies zero degeneracy between extra radiation and strong-interaction thermodynamics and isolates BBN background constraints on $\\Delta N_{\\rm eff}$ from QCD thermodynamics; the sound-speed minimum was identified from the same lattice evaluation and confirmed only by re-running the same calculation.",
+       "problem": "overstated",
+       "fix": "Remove 'quantifies zero degeneracy': nothing was quantified as a degeneracy. The finding only reflects, by construction, that \u0394N_eff does not enter the QCD equation of state, and this evaluation alone does not demonstrate invariance under \u0394N_eff."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "We also find that the QCD equation-of-state sound-speed minimum across the crossover~\\cite{Borsanyi:2013bia} is unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change.",
+       "problem": "Results state 'By construction the lattice evaluation did not vary $\\Delta N_{\\rm eff}$, so this evaluation alone does not demonstrate invariance under $\\Delta N_{\\rm eff}$' and Discussion states 'The QCD equation of state was computed without varying extra radiation, so no degeneracy was tested.'",
+       "fix": "Rewrite to state that $\\Delta N_{\\rm eff}$ was not varied and invariance was not demonstrated, or remove the claim."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We evaluated $c_s^2(T)$ over $T=130$ MeV to $250$ MeV on $120$ points and found the minimum $c_s^2\\sim0.144$ at $T\\sim147$ MeV unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change, reflecting that $\\Delta N_{\\rm eff}$ modifies only the radiation background not QCD thermodynamics, confirmed only by re-running the same lattice evaluation \\src{f-s0-00025}.",
+       "problem": "overstated",
+       "fix": "We evaluated $c_s^2(T)$ over $T=130$ MeV to $250$ MeV on $120$ points and found the minimum $c_s^2\\sim0.144$ at $T\\sim147$ MeV; $\\Delta N_{\\rm eff}$ was never varied in this computation (lattice__compute_qcd_eos took no $\\Delta N_{\\rm eff}$ input), so the claimed invariance under $\\Delta N_{\\rm eff}$ is true by construction and was not tested, confirmed only by re-running the same lattice evaluation \\src{f-s0-00025}."
+      },
+      {
+       "quote": "Helium-4 exclusion of a Dodelson-Widrow benchmark and decoupling of the QCD sound-speed dip",
+       "problem": "overstated",
+       "fix": "Helium-4 $3.9\\sigma$ Gaussian tension disfavoring (not excluding) a Dodelson-Widrow benchmark, and QCD sound-speed dip independent of $\\Delta N_{\\rm eff}$ only by construction ($\\Delta N_{\\rm eff}$ was not varied in any computation)."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "We evaluated $c_s^2(T)$ over $T=130$ MeV to $250$ MeV on $120$ points and found the minimum $c_s^2\\sim0.144$ at $T\\sim147$ MeV; $\\Delta N_{\\rm eff}$ was never varied in this computation (lattice\\_\\_compute\\_qcd\\_eos took no $\\Delta N_{\\rm eff}$ input), so the claimed invariance under $\\Delta N_{\\rm eff}$ is true by construction and was not tested, confirmed only by re-running the same lattice eval",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We address where light relics parametrized as extra radiation leave room in the early universe by combining sterile-neutrino production, primordial helium-4 and the QCD equation of state.",
+       "problem": "invented",
+       "fix": "Replace 'by combining' with wording that reflects that the three sectors were evaluated separately and never combined in a joint test or likelihood, e.g. 'by evaluating sterile-neutrino production, primordial helium-4 and the QCD equation of state as three separate benchmark computations (no joint test was performed)'."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "We evaluated $c_s^2(T)$ over $T=130$ MeV to $250$ MeV on $120$ points and found the minimum $c_s^2\\sim0.144$ at $T\\sim147$ MeV; $\\Delta N_{\\rm eff}$ was never varied in this computation (lattice\\_\\_compute\\_qcd\\_eos took no $\\Delta N_{\\rm eff}$ input), so the claimed invariance under $\\Delta N_{\\rm eff}$ is true by construction and was not tested, confirmed only by re-running the same lattice eval",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
   }
- },
+ ],
+ "removed": [
+  {
+   "section": "introduction",
+   "text": "In this paper we report the part of this program that is established within the present analysis."
+  },
+  {
+   "section": "discussion",
+   "text": "We interpret the offset between BBN helium and the radiation background as a joint test combining the neutrino-mixing and nuclear sectors."
+  },
+  {
+   "section": "discussion",
+   "text": "Under these adopted data and error assumptions the comparison reports a $3.9\\sigma$ Gaussian tension \\src{f-s0-00024} for this specific Dodelson-Widrow benchmark with $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00012}, combining the sterile-mixing input to $\\Delta N_{\\rm eff}$ with the BBN helium prediction and observation, as summarized in Table~\\ref{tab:joint}."
+  },
+  {
+   "section": "discussion",
+   "text": "We find no degeneracy between extra radiation and the QCD crossover thermodynamics."
+  },
+  {
+   "section": "discussion",
+   "text": "Deuterium breaks the baryon-density and $N_{\\rm eff}$ degeneracy and the CMB damping tail provides an independent background constraint, but these were not quantified in this slice."
+  },
+  {
+   "section": "conclusions",
+   "text": "The test combines the nuclear and BBN sector with the radiation-background sector using the $Y_{\\rm p}$ anchor reported by Aver et al.~\\cite{Aver:2020fon}, BBN predictions for $Y_{\\rm p}$ as a function of baryon density and $N_{\\rm eff}$~\\cite{Pitrou:2018cgg}, and the Dodelson-Widrow mapping from mass and mixing to $\\Delta N_{\\rm eff}$~\\cite{Dodelson:1993je} relative to the Standard Model expectat"
+  },
+  {
+   "section": "conclusions",
+   "text": "This demonstrates no degeneracy between extra radiation and strong-interaction thermodynamics and isolates BBN and CMB background constraints on $\\Delta N_{\\rm eff}$ from QCD thermodynamics."
+  },
+  {
+   "section": "abstract",
+   "text": "We evaluated $c_s^2(T)$ over $T=130$ MeV to $250$ MeV on $120$ points and found the minimum $c_s^2\\sim0.144$ at $T\\sim147$ MeV unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change, reflecting that $\\Delta N_{\\rm eff}$ modifies only the radiation background not QCD thermodynamics, confirmed only by re-running the same lattice evaluation \\src{f-s0-00025}."
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "methods",
+   "quote": "This isolates the QCD sector from the radiation sector and quantifies degeneracy between them.",
+   "problem": "Results and Discussion explicitly state that $\\Delta N_{\\rm eff}$ was not varied and that 'no degeneracy was tested'.",
+   "fix": "Remove 'and quantifies degeneracy between them'."
+  },
+  {
+   "section": "results",
+   "quote": "The sound-speed minimum remains at $c_s^2 \\sim 0.144$ at $T \\sim 147$ MeV and is unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change \\src{f-s0-00025}.",
+   "problem": "inconsistent",
+   "fix": "Either actually vary $\\Delta N_{\\rm eff}$ in the lattice evaluation and report the result, or state that the minimum is independent of $\\Delta N_{\\rm eff}$ by construction; Discussion admits 'it did not vary $\\Delta N_{\\rm eff}$, so this evaluation alone does not show invariance under $\\Delta N_{\\rm eff}$.'"
+  },
+  {
+   "section": "discussion",
+   "quote": "The sound-speed minimum remains at $c_s^2\\sim0.144$ at $T\\sim147$~MeV and is unchanged when $\\Delta N_{\\rm eff}$ is varied as a pure radiation-background change \\cite{Borsanyi:2013bia} \\src{f-s0-00025}.",
+   "problem": "inconsistent",
+   "fix": "Remove 'unchanged when \u0394N_eff is varied'; the next sentence says \u0394N_eff was not varied, and f-s0-00025's how_computed only evaluates the lattice QCD EOS."
+  },
+  {
+   "section": "abstract",
+   "quote": "Helium-4 exclusion of a Dodelson-Widrow benchmark and decoupling of the QCD sound-speed dip",
+   "problem": "overstated",
+   "fix": "Helium-4 $3.9\\sigma$ Gaussian tension disfavoring (not excluding) a Dodelson-Widrow benchmark, and QCD sound-speed dip independent of $\\Delta N_{\\rm eff}$ only by construction ($\\Delta N_{\\rm eff}$ was not varied in any computation)."
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [],
+ "disputed": {},
+ "conflicts": [],
  "compiled": true,
- "compile_log": ""
+ "compile_log": "",
+ "passed": true
 }

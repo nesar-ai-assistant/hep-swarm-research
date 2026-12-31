@@ -1,0 +1,67 @@
+{
+ "caption": "Redshift coverage for each SN compilation showing the Hubble diagram redshift range. Filled markers indicate the low redshift anchor and open markers indicate the high redshift lever arm.",
+ "panels": [
+  {
+   "xlabel": "SN compilation",
+   "ylabel": "Hubble diagram redshift $z_{\\mathrm{HD}}$ [dimensionless]",
+   "xscale": "linear",
+   "yscale": "log",
+   "series": [
+    {
+     "label": "Minimum $z_{\\mathrm{HD}}$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 0.01016,
+       "finding": "f-s0-00051"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 0.02509,
+       "finding": "f-s0-00051"
+      },
+      {
+       "x": "DES-Dovekie",
+       "y": 0.02509,
+       "finding": "f-s0-00051"
+      },
+      {
+       "x": "Union3",
+       "y": 0.05,
+       "finding": "f-s0-00051"
+      }
+     ]
+    },
+    {
+     "label": "Maximum $z_{\\mathrm{HD}}$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 2.26137,
+       "finding": "f-s0-00051"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 1.12132,
+       "finding": "f-s0-00051"
+      },
+      {
+       "x": "DES-Dovekie",
+       "y": 1.14418,
+       "finding": "f-s0-00051"
+      },
+      {
+       "x": "Union3",
+       "y": 2.26226,
+       "finding": "f-s0-00051"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

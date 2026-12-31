@@ -1,0 +1,65 @@
+{
+ "caption": "Naive Poisson best-fit sigma8 with statistical error versus catalogue at fixed Planck background and mass threshold on native mass scales. Points show individual catalogue estimates with Poisson statistical error only.",
+ "panels": [
+  {
+   "xlabel": "Catalogue",
+   "ylabel": "sigma8 [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "M500c>=5e14, Planck Om0=0.315 Ob0=0.0493 h=0.674 ns=0.965",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "eRASS1-cosmo",
+       "y": 0.763,
+       "yerr": 0.003,
+       "finding": "f-s0-00224"
+      }
+     ]
+    },
+    {
+     "label": "M500c>=5e14, Planck Om0=0.3153 Ob0=0.0493 h=0.6736 ns=0.9649",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "SPT-SZ",
+       "y": 0.7635,
+       "yerr": 0.0057,
+       "finding": "f-s0-00297"
+      }
+     ]
+    },
+    {
+     "label": "M500c>=5e14, Planck Om0=0.315 Ob0=0.049 h=0.673 ns=0.965",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "ACT DR6",
+       "y": 0.7684921921347746,
+       "yerr": 0.00211,
+       "finding": "f-s0-00459"
+      }
+     ]
+    },
+    {
+     "label": "M500c>=5e14, Planck Om0=0.315 Ob0=0.0493 h=0.673 ns=0.9649",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "SPT-ECS",
+       "y": 0.7593043481156051,
+       "yerr": 0.00552,
+       "finding": "f-s0-00475"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "caption": "SALT population mean shifts for low redshift versus high redshift and for high versus low host mass in Pantheon+ and DES-SN5YR. Bars show mean differences for each compilation.",
+ "panels": [
+  {
+   "xlabel": "Compilation",
+   "ylabel": "Delta c low-z minus high-z [mag]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "z < 0.1 minus z >= 0.1",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 0.02516,
+       "finding": "f-s0-00179"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": -0.01816,
+       "finding": "f-s0-00179"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "Compilation",
+   "ylabel": "Delta x1 low-z minus high-z [SALT x1]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "z < 0.1 minus z >= 0.1",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": -0.43425,
+       "finding": "f-s0-00179"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 0.17812,
+       "finding": "f-s0-00179"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "Compilation",
+   "ylabel": "Delta c high-mass minus low-mass [mag]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "HOST_LOGMASS >=10 minus <10",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 0.01645,
+       "finding": "f-s0-00180"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 0.00102,
+       "finding": "f-s0-00180"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "caption": "Hubble constant required to keep the CMB acoustic scale fixed versus effective number of neutrino species and the damping to acoustic scale ratio versus effective number of neutrino species. Points joined by lines show the fixed acoustic scale sequence and shaded bands show Planck and SH0ES measurements.",
+ "panels": [
+  {
+   "xlabel": "N_eff",
+   "ylabel": "H0 [km/s/Mpc]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "fixed $\\theta_*$ ($\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$)",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 3.044,
+       "y": 67.3339,
+       "finding": "f-s0-00012"
+      },
+      {
+       "x": 3.33,
+       "y": 70.7279,
+       "finding": "f-s0-00096"
+      },
+      {
+       "x": 4.0,
+       "y": 78.7515,
+       "finding": "f-s0-00006"
+      },
+      {
+       "x": 4.044,
+       "y": 79.2821,
+       "finding": "f-s0-00080"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Planck $H_0$",
+     "value": 67.36,
+     "err": 0.54,
+     "finding": "f-s0-00012"
+    },
+    {
+     "label": "SH0ES $H_0$",
+     "value": 73.04,
+     "err": 1.04,
+     "finding": "f-s0-00012"
+    },
+    {
+     "label": "Planck $N_\\mathrm{eff}$",
+     "value": 2.99,
+     "err": 0.17,
+     "finding": "f-s0-00006"
+    }
+   ]
+  },
+  {
+   "xlabel": "N_eff",
+   "ylabel": "theta_D/theta_* [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "fixed $\\theta_*$ ($\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$)",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 3.044,
+       "y": 0.1544,
+       "finding": "f-s0-00022"
+      },
+      {
+       "x": 4.0,
+       "y": 0.1579,
+       "finding": "f-s0-00022"
+      },
+      {
+       "x": 5.0,
+       "y": 0.1612,
+       "finding": "f-s0-00022"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Planck $N_\\mathrm{eff}$",
+     "value": 2.99,
+     "err": 0.17,
+     "finding": "f-s0-00006"
+    }
+   ]
+  }
+ ]
+}

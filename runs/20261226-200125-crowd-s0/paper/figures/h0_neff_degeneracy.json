@@ -1,0 +1,77 @@
+{
+ "caption": "Hubble constant required to keep the CMB acoustic angular scale fixed as the effective number of relativistic species is varied. Separate point sets show the branch with fixed physical cold dark matter density and free equality redshift versus the branch that rescales the cold dark matter density to keep equality redshift fixed.",
+ "panels": [
+  {
+   "xlabel": "N_eff",
+   "ylabel": "H0 [km/s/Mpc]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "fixed Omega_c h2 = 0.12, z_eq free (approx 12 per unit)",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 3.044,
+       "y": 67.33,
+       "finding": "f-s0-00022"
+      },
+      {
+       "x": 3.5,
+       "y": 72.75,
+       "finding": "f-s0-00022"
+      },
+      {
+       "x": 3.544,
+       "y": 73.28,
+       "finding": "f-s0-00048"
+      },
+      {
+       "x": 4.0,
+       "y": 78.75,
+       "finding": "f-s0-00022"
+      },
+      {
+       "x": 4.044,
+       "y": 79.2821,
+       "finding": "f-s0-00048"
+      },
+      {
+       "x": 4.5,
+       "y": 84.8058,
+       "finding": "f-s0-00022"
+      }
+     ]
+    },
+    {
+     "label": "Omega_c h2 scaled to keep z_eq = 3402.9 fixed (approx 4.98 per unit)",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 3.044,
+       "y": 67.33,
+       "finding": "f-s0-00013"
+      },
+      {
+       "x": 4.044,
+       "y": 72.368,
+       "finding": "f-s0-00100"
+      },
+      {
+       "x": 4.5,
+       "y": 74.59,
+       "finding": "f-s0-00013"
+      },
+      {
+       "x": 5.044,
+       "y": 77.18,
+       "finding": "f-s0-00048"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

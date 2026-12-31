@@ -1,0 +1,77 @@
+{
+ "caption": "Median M500 ratio for matched clusters between catalogue pairs. Points show the median ratio for each pair with bootstrap error where reported.",
+ "panels": [
+  {
+   "xlabel": "Catalogue pair",
+   "ylabel": "median M500 ratio [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PSZ2 / eRASS1 cosmo (erass1_cosmo x psz2, 3 arcmin)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "PSZ2 / eRASS1 cosmo",
+       "y": 0.764,
+       "yerr": 0.014,
+       "finding": "f-s0-00285"
+      }
+     ]
+    },
+    {
+     "label": "PSZ2 / SPT-SZ (spt_sz x psz2, 3 arcmin)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "PSZ2 / SPT-SZ",
+       "y": 0.827,
+       "finding": "f-s0-00257"
+      }
+     ]
+    },
+    {
+     "label": "ACT DR6 / eRASS1 cosmo (erass1_cosmo x act_dr6, 2 arcmin)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "ACT DR6 / eRASS1 cosmo",
+       "y": 0.9568144171548341,
+       "yerr": 0.008,
+       "finding": "f-s0-00425"
+      }
+     ]
+    },
+    {
+     "label": "ACT DR6 / SPT-SZ (spt_sz x act_dr6, 2 arcmin)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "ACT DR6 / SPT-SZ",
+       "y": 0.9788176283783482,
+       "yerr": 0.012,
+       "finding": "f-s0-00238"
+      }
+     ]
+    },
+    {
+     "label": "eRASS1 cosmo / SPT-SZ (spt_sz x erass1_cosmo, 3 arcmin)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "eRASS1 cosmo / SPT-SZ",
+       "y": 0.974304166028668,
+       "yerr": 0.0186,
+       "finding": "f-s0-00280"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

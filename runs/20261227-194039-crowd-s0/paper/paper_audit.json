@@ -1,147 +1,504 @@
 {
- "sections": {
-  "introduction": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [
+      {
+       "quote": "We staged the supernova compilations with their full statistical and systematic covariances together with a common baryon acoustic oscillation block and a common cosmic microwave background prior to enable a uniform comparison.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "In the present stage we verify the staged inputs and define the uniform likelihood, but we do not complete the joint fits that are required for that comparison.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The paper therefore documents what could be staged and verified and the baseline now available for the identical-prior analysis, while the table of fit-quality differences and the offset remain open.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "In the present stage we verify the staged inputs and define the uniform likelihood, but we do not complete the joint fits that are required for that comparison.",
+       "problem": "invented",
+       "fix": "In the present stage we report the staged baseline inputs and perform SN-only fits, but we do not complete the joint fits that are required for that comparison."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [
+      {
+       "quote": "We staged four SN Ia compilations with full statistical and systematic covariances for identical-prior comparison \\src{f-s0-00065}, as summarized in Fig.~\\ref{fig:compilation_inventory} and Table~\\ref{tab:samples}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "\\caption{SN and BAO samples staged for identical BAO and CMB prior comparison.}",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The same $13$ measurements are staged to serve as the identical BAO block in the joint BAO+CMB+SN comparison for every compilation \\src{f-s0-00017} \\cite{DESI:2025zgx}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We staged four SN Ia compilations with full statistical and systematic covariances for identical-prior comparison \\src{f-s0-00065}, as summarized in Fig.~\\ref{fig:compilation_inventory} and Table~\\ref{tab:samples}.",
+       "problem": "misstated",
+       "fix": "Say 'identical-cut w0wa analysis' for f-s0-00065, or cite f-s0-00014/f-s0-00080 for the identical BAO/CMB priors."
+      },
+      {
+       "quote": "The low-$z$ anchor in every compilation lies below $0.05$ \\src{f-s0-00051} and only Pantheon+ and Union3 reach $z>2$ \\src{f-s0-00051}, while the DES compilations are limited to lower maximum redshift as shown in Fig.~\\ref{fig:redshift_coverage}.",
+       "problem": "misstated",
+       "fix": "Use the finding's approximate range: 'sits below z~0.05' (at or below about 0.05), since Union3 starts at z=0.05."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [
+      {
+       "quote": "We staged $4$ SN Ia compilations for the comparison \\src{f-s0-00127}, comprising Pantheon+ \\cite{Scolnic:2021amr,Brout:2022vxf}, DES-SN5YR \\cite{DES:2024jxu,DES:2024hip,DES:2025tir}, Union3 \\cite{Rubin:2023jdq} and DES-Dovekie \\cite{DES:2025sig,Popovic:2025glk}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "\\caption{Staged SN data products.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The staged inputs were verified for sample size and redshift coverage as illustrated in Fig.~\\ref{fig:redshift_coverage}, and the joint $w_0$--$w_a$ likelihood was defined with analytic marginalisation over the absolute-magnitude and $H_0$ offset as the intended estimator, but no joint DESI DR2 BAO+CMB+SN $\\Delta\\chi^2$ versus $\\Lambda$CDM table under the cuts and no fitted low-redshift versus hig",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The inventory is summarized in Table~\\ref{tab:inventory} and illustrated in Fig.~\\ref{fig:compilation_inventory}, which plots Hubble diagram entries per compilation, and in Fig.~\\ref{fig:redshift_coverage}, which plots the minimum and maximum $z_{\\rm HD}$ per compilation.",
+       "problem": "mixed",
+       "fix": "State that the table's Entries are staged product counts (Pantheon+ 1701 SALT2 light curves; Union3 22 spline nodes; DES-Dovekie 1820 Hubble-diagram SNe) whereas Fig. compilation_inventory plots Hubble-diagram entry counts, whose Pantheon+ HD selection (z>0.01, 10 calibrators; 1590 entries) differs from the 1701 light-curve count; or use one entry definition for table and figure."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "The research question is therefore not answered; we report the staged baseline inputs for that table.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The staged Hubble diagram entry counts and redshift coverage are illustrated in Fig.~\\ref{fig:compilation_inventory} and Fig.~\\ref{fig:redshift_coverage}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The differing inputs $n_{\\rm grid}=41$ versus $n_{\\rm grid}=21$ and calibrators included versus default are stated beside each result in Table~\\ref{tab:snonly}, and the comparison therefore accounts for the differing grid and calibrator selection.",
+       "problem": "unsupported",
+       "fix": "41, 21: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "A verification with the same $n_{\\rm grid}=41$ and calibrators included gives $\\chi^{2}_{\\rm min}=1402.39677784494$ at $\\Omega_{\\rm m}=0.1762$, $w_{0}=-0.7980$, $w_{a}=0.5720$, and the fit hits the prior edge, as output of that calculation without independent cross-check \\src{f-s0-00176}.",
+       "problem": "misstated",
+       "fix": "Should say the value was confirmed by two recomputations, one of them by a different route (f-s0-00176 confirmation: 'value recomputed 2 times, 1 by a different route'), not 'without independent cross-check' as for the findings whose confirmation states 'the calculation itself was not cross-checked'; or drop the 'without independent cross-check' clause for this result."
+      }
+     ],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "We performed SN-only $w_{0}w_{a}$CDM fits for the Chevallier-Polarski-Linder parametrization \\cite{Linder:2002et} using the full statistical plus systematic covariance with analytic marginalisation over the absolute magnitude and $H_{0}$ offset and with no BAO or CMB likelihood term, as output of that calculation without independent cross-check.",
+       "problem": "inconsistent",
+       "fix": "Add a Methods subsection describing this SN-only baseline fit (full covariance, analytic M/H0 marginalisation, no BAO/CMB term, grid and calibrator settings, prior-edge behaviour), since Methods currently describes only the intended joint BAO+CMB+SN analysis that was not executed."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "The staged identical-prior baseline comprises $1590$ Pantheon+ entries spanning $0.01016$ to $2.26137$ with $10$ calibrators and a $1590 \\times 1590$ covariance and $1829$ DES-SN5YR entries spanning $0.02509$ to $1.12132$ with an $1829 \\times 1829$ covariance together with $13$ DESI DR2 BAO distance measurements \\src{f-s0-00147} \\cite{Scolnic:2021amr,Brout:2022vxf,DES:2024jxu,DESI:2025zgx}, as out",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "What remains open is the uniformly evaluated $\\Delta\\chi^2$ versus $\\Lambda$CDM for each cut per compilation, the survey-removed $\\Delta\\chi^2$ for the compilations with per-object labels, the host-mass-split $\\Delta\\chi^2$, and the fitted magnitude offset that nulls the preference with its uncertainty, all requiring joint likelihood evaluation with identical BAO and CMB priors; the staged covaria",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "the staged covariances are intact and positive definite and provide the inputs for that evaluation",
+       "problem": "overstated",
+       "fix": "limit the positive-definiteness claim to what was checked: the Pantheon+ 1590x1590 stat+sys covariance is positive definite \\src{f-s0-00042}; the DES-SN5YR 1829x1829 and DESI DR2 BAO covariances are present as staged inputs \\src{f-s0-00147}, but their positive definiteness was not verified by any finding"
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "The Pantheon+ $1590 \\times 1590$ statistical plus systematic correlation matrix is positive definite with condition number $2977.22$, mean off-diagonal correlation $0.000297$ and maximum off-diagonal correlation $0.931802$ \\src{f-s0-00042}, as output of that covariance calculation without independent cross-check, indicating highly non-uniform off-diagonal calibration structure that cannot be represented by a single average correlation.",
+       "problem": "inconsistent",
+       "fix": "Remove this sentence; it repeats verbatim the covariance-matrix description already given in the Data section (condition number 2977.22, mean 0.000297, max 0.931802)."
+      },
+      {
+       "section": "discussion",
+       "quote": "As illustrated in Fig.~\\ref{fig:redshift_coverage}, which plots minimum $z_{\\rm HD}$ and maximum $z_{\\rm HD}$, the DES compilation reaches only to $1.12132$ while Pantheon+ reaches to $2.26137$ \\src{f-s0-00147}, so a minimum-redshift cut or a high-$z$ offset probes a different volume and redshift lever arm in each compilation and is compilation-dependent by construction.",
+       "problem": "inconsistent",
+       "fix": "Specify 'DES-SN5YR reaches only to $1.12132$ (DES-Dovekie reaches $1.14418$) while Pantheon+ reaches to $2.26137$', matching the redshift ranges in Table~\ref{tab:samples}."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "We have staged the inputs for a strictly identical BAO and CMB prior comparison: $1590$ Pantheon+ entries, $1829$ DES-SN5YR entries, $1820$ DES-Dovekie entries and $22$ Union3 nodes \\src{f-s0-00065} with full covariances, to be combined with the same DESI DR2 BAO vector \\cite{DESI:2025zgx} and the same Planck compressed prior $100\\theta_* = 1.0411 \\pm 0.00031$ \\src{f-s0-00080} \\cite{Planck:2018vyg",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "Uniform subset tests are only partially feasible with the available products: redshift cuts and low-$z$ versus high-$z$ offset fits are possible for all compilations, while survey-level and host-mass leave-one-out tests are possible only for Pantheon+ and DES-SN5YR/Dovekie which provide per-object catalogs.",
+       "problem": "invented",
+       "fix": "Remove the feasibility/catalog claim, or state only that these subset tests were planned but not executed; the staged findings do not establish which tests are feasible or that per-object catalogs are available."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "Uniform subset tests are only partially feasible with the available products: redshift cuts and low-$z$ versus high-$z$ offset fits are possible for all compilations, while survey-level and host-mass leave-one-out tests are possible only for Pantheon+ and DES-SN5YR/Dovekie which provide per-object catalogs.",
+       "problem": "inconsistent",
+       "fix": "Change 'Pantheon+ and DES-SN5YR/Dovekie' to 'Pantheon+ and DES-SN5YR' only, because Table~\ref{tab:inventory} and the Methods text state DES-Dovekie is available only in Hubble-diagram form with no per-object catalog and no host mass."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
   },
-  "data": {
-   "problems_in_code": [
-    {
-     "quote": "Union3 exposes only 22 binned spline nodes and no object-level catalog, and DES-Dovekie is staged as a Hubble diagram plus inverse covariance over $0.02509 \\le z \\le 1.14418$ with a $1820\\times1820$ matrix.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [
+      {
+       "quote": "In the present stage we report the staged baseline inputs and perform SN-only fits, but we do not complete the joint fits that are required for that comparison.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "\\begin{table}[t]\n\\centering\n\\begin{adjustbox}{max width=\\textwidth}\\begin{tabular}{lcccc}\n\\toprule\nSample & $N$ & Redshift range & Covariance & Per-object data \\\\\n\\midrule\nPantheon+ & 1590 & $0.01016$--$2.26137$ & $1590\\times1590$ & SALT2 $+$ survey $+$ host mass \\\\\nDES-SN5YR & 1829 & $0.02509$--$1.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "The Pantheon+ $1590 \\times 1590$ statistical plus systematic correlation matrix is positive definite with condition number $2977.22$ and mean off-diagonal correlation $0.000297$ but maximum off-diagonal correlation $0.931802$, so it is highly non-uniform and cannot be represented by a single average correlation \\src{f-s0-00042}.",
+       "problem": "inconsistent",
+       "fix": "The Pantheon+ $1590 \\times 1590$ statistical plus systematic covariance matrix is positive definite; its derived correlation matrix has condition number $2977.22$ and mean off-diagonal correlation $0.000297$ but maximum off-diagonal correlation $0.931802$, so it is highly non-uniform and cannot be represented by a single average correlation \\src{f-s0-00042}."
+      },
+      {
+       "section": "data",
+       "quote": "The data comprise four SN Ia compilations with full statistical and systematic covariances for identical-cut $w_0w_a$ analysis \\src{f-s0-00065}, as summarized in Fig.~\\ref{fig:compilation_inventory} and Table~\\ref{tab:samples}.",
+       "problem": "inconsistent",
+       "fix": "The staged inputs comprise four SN Ia compilations with full statistical and systematic covariances for the joint identical-cut $w_0w_a$ analysis \\src{f-s0-00065}, as summarized in Fig.~\\ref{fig:compilation_inventory} and Table~\\ref{tab:samples}; the SN-only baseline fits reported in the Results use only Pantheon+ and DES-SN5YR."
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
     },
-    {
-     "quote": "Pantheon+ counts are for the $z_{\\rm HD}>0.01$ Hubble diagram including 10 Cepheid calibrators; DES-SN5YR and DES-Dovekie ranges are for the staged Hubble diagrams.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Union3 is available only as $22$ compressed binned spline-node distance moduli with a $22 \\times 22$ inverse covariance and no per-object catalog \\src{f-s0-00127}, and DES-Dovekie is available as $1820$ SNe in Hubble-diagram form \\src{f-s0-00127}.",
+       "problem": "misstated",
+       "fix": "DES-Dovekie is available as $1820$ SNe \\src{f-s0-00127}; the 'Hubble-diagram form' label is not stated by f-s0-00127 (it is stated by f-s0-00037: DES-Dovekie served only as a Hubble diagram plus inverse covariance), so either drop 'in Hubble-diagram form' or source it to f-s0-00037."
+      },
+      {
+       "quote": "The inventory is summarized in Table~\\ref{tab:inventory}, where Entries are product counts with Pantheon+ $1701$ SALT2 light curves \\src{f-s0-00127}, Union3 $22$ spline nodes \\src{f-s0-00127} and DES-Dovekie $1820$ Hubble-diagram SNe \\src{f-s0-00127}, whereas Fig.~\\ref{fig:compilation_inventory} plots Hubble-diagram entry counts, whose Pantheon+ Hubble-diagram selection differs from the $1701$ light-curve count \\src{f-s0-00127}, and Fig.~\\ref{fig:redshift_coverage} plots the minimum and maximum $z_{\\rm HD}$ per compilation.",
+       "problem": "misstated",
+       "fix": "Change 'DES-Dovekie $1820$ Hubble-diagram SNe \\src{f-s0-00127}' to 'DES-Dovekie $1820$ SNe \\src{f-s0-00127}' (the Hubble-diagram product form for DES-Dovekie is supported by f-s0-00037, not f-s0-00127)."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "As illustrated in Fig.~\\ref{fig:redshift_coverage}, which plots minimum $z_{\\rm HD}$ and maximum $z_{\\rm HD}$, DES-SN5YR reaches only to $1.12132$ (DES-Dovekie reaches $1.14418$ per Table~\\ref{tab:samples}) while Pantheon+ reaches to $2.26137$ \\src{f-s0-00147}, so a minimum-redshift cut or a high-$z$ offset probes a different volume and redshift lever arm in each compilation and is compilation-dep",
+       "problem": "unsupported",
+       "fix": "1.14418: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "(DES-Dovekie reaches $1.14418$ per Table~\\ref{tab:samples})",
+       "problem": "unsupported",
+       "fix": "remove the $1.14418$ value, or attach a \\src{finding} that actually computed/checked the DES-Dovekie maximum redshift; no finding supports 1.14418 and it carries no \\src"
+      },
+      {
+       "quote": "the Pantheon+ $1590 \\times 1590$ statistical plus systematic covariance is positive definite \\src{f-s0-00042}",
+       "problem": "overstated",
+       "fix": "state it as the full stat+sys correlation matrix (from the 1590x1590 covariance, zmin=null) being positive definite per f-s0-00042, and carry the finding's caveat that this was confirmed only by re-running the same calculation, without independent cross-check (cf. the 'without independent cross-check' wording used for f-s0-00147 earlier in the same section)"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The comparison with identical BAO and CMB priors uses four SN Ia compilations with full covariances: $1590$ Pantheon+ entries, $1829$ DES-SN5YR entries, $1820$ DES-Dovekie entries and $22$ Union3 nodes \\src{f-s0-00065} with the DESI DR2 BAO vector \\cite{DESI:2025zgx} and the Planck compressed prior $100\\theta_* = 1.0411 \\pm 0.00031$ \\src{f-s0-00080} \\cite{Planck:2018vyg}.",
+       "problem": "invented",
+       "fix": "The staged inputs for a planned comparison with identical BAO and CMB priors are four SN Ia compilations with full covariances ($1590$ Pantheon+, $1829$ DES-SN5YR, $1820$ DES-Dovekie, $22$ Union3 nodes \\src{f-s0-00065}), together with the DESI DR2 BAO vector \\cite{DESI:2025zgx} and the Planck compressed prior $100\\theta_* = 1.0411 \\pm 0.00031$ \\src{f-s0-00080} \\cite{Planck:2018vyg}; the joint SN+BAO+CMB fits themselves were not executed."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "The comparison with identical BAO and CMB priors uses four SN Ia compilations with full covariances: $1590$ Pantheon+ entries, $1829$ DES-SN5YR entries, $1820$ DES-Dovekie entries and $22$ Union3 nodes \\src{f-s0-00065} with the DESI DR2 BAO vector \\cite{DESI:2025zgx} and the Planck compressed prior $100\\theta_* = 1.0411 \\pm 0.00031$ \\src{f-s0-00080} \\cite{Planck:2018vyg}.",
+       "problem": "inconsistent",
+       "fix": "The comparison with identical BAO and CMB priors uses four SN Ia compilations with full covariance information (Pantheon+ and DES-SN5YR covariance matrices; DES-Dovekie and Union3 inverse covariances): $1590$ Pantheon+ entries, $1829$ DES-SN5YR entries, $1820$ DES-Dovekie entries and $22$ Union3 nodes \\src{f-s0-00065} with the DESI DR2 BAO vector \\cite{DESI:2025zgx} and the Planck compressed prior $100\\theta_* = 1.0411 \\pm 0.00031$ \\src{f-s0-00080} \\cite{Planck:2018vyg}."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     }
-   ],
-   "auditor_issues": [
-    {
-     "quote": "Pantheon+ exposes 1701 light curves with a SALT2 catalog including per-supernova survey labels and {\\tt HOST\\_LOGMASS}, and DES-SN5YR exposes 1829 supernovae with a SALT3 catalog including {\\tt HOST\\_LOGMASS}\\src{f-s0-00127}, enabling redshift, survey and host-mass subset tests where per-object data exist.",
-     "problem": "misstated",
-     "fix": "Pantheon+ exposes 1701 light curves with a SALT2 catalog including {\\tt HOST\\_LOGMASS} and DES-SN5YR exposes 1829 supernovae with a SALT3 catalog including {\\tt HOST\\_LOGMASS}\\src{f-s0-00127}, and per-SN samples carry a survey column enabling leave-one-low-z-survey-out cuts\\src{f-s0-00120}; only Pantheon+ and DES-SN5YR have per-SN HOST_LOGMASS for mass-split tests\\src{f-s0-00127} - survey labels are not in f-s0-00127 and host-mass splits are not possible for all per-SN samples including DES-Dovekie"
-    },
-    {
-     "quote": "Union3 exposes only 22 binned spline nodes and no object-level catalog\\src{f-s0-00001}, and DES-Dovekie is staged as a Hubble diagram plus inverse covariance over $0.02509 \\le z \\le 1.14418$ with a $1820\\times1820$ matrix\\src{f-s0-00133}.",
-     "problem": "misstated",
-     "fix": "DES-Dovekie is staged as a Hubble diagram plus full covariance over $0.02509 \\le z \\le 1.14418$ with a $1820\\times1820$ matrix\\src{f-s0-00133}; use \\src{f-s0-00065} if claiming inverse covariance (1820x1820 inverse covariance)"
-    },
-    {
-     "quote": "As a result, leave-one-low-redshift-survey-out and host-mass splits can be implemented for the per-supernova samples but not for the 22-node Union3 compression\\src{f-s0-00120}, and redshift-only cuts are the only cuts applicable uniformly to all four compilations.",
-     "problem": "overstated",
-     "fix": "As a result, leave-one-low-redshift-survey-out cuts can be implemented for the per-supernova samples but not for the 22-node Union3 compression\\src{f-s0-00001}\\src{f-s0-00120}, host-mass splits can be implemented only for Pantheon+ and DES-SN5YR where per-SN HOST_LOGMASS exists\\src{f-s0-00127}, and only redshift-based cuts are applicable uniformly; f-s0-00120 value is 13 (BAO measurements) not 22, and does not support host-mass splits for DES-Dovekie"
-    }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "methods": {
-   "problems_in_code": [
-    {
-     "quote": "Redshift coverage and sample size for the staged samples are summarized in Fig.~; the low-redshift anchor and high-redshift lever arm differ among compilations but the BAO and CMB priors are held common.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "The intended analysis is a joint baryon acoustic oscillation plus cosmic microwave background plus supernova likelihood with the same priors for each compilation, refitted under identical cuts that increase the minimum redshift, omit low-redshift surveys, split by host mass, and allow a free offset between low-redshift and high-redshift distance moduli, with the aim of producing a table of the change in $\\chi^{2}$ relative to $\\Lambda$CDM under each cut and the magnitude offset that would remove any preference for evolution together with its uncertainty.",
+       "problem": "inconsistent",
+       "fix": "State explicitly that this joint analysis was not performed in the present work and that no such table is presented in the Results."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [
+      {
+       "quote": "The staged inputs comprise four SN Ia compilations with full statistical and systematic covariances for the joint identical-cut $w_0w_a$ analysis \\src{f-s0-00065}, as summarized in Fig.~\\ref{fig:compilation_inventory} and Table~\\ref{tab:samples}; the SN-only baseline fits reported in the Results use only Pantheon+ and DES-SN5YR.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "the SN-only baseline fits reported in the Results use only Pantheon+ and DES-SN5YR",
+       "problem": "unsupported",
+       "fix": "remove, or attach a \\src to a finding whose how_computed actually stages an SN-only baseline fit restricted to Pantheon+ and DES-SN5YR; no finding among those provided describes any SN-only fit or which compilations it uses"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "We intended a uniform joint analysis in which the same DESI DR2 BAO distance vector \\cite{DESI:2025zgx} and the same compressed Planck acoustic-angle prior \\cite{Planck:2018vyg} would be combined with each SN compilation in a $w_0$--$w_a$ \\cite{Linder:2002et} likelihood, followed by identical refits under increasing minimum redshift, leave-one-low-redshift-survey-out, host-mass split \\cite{Tripp:1999tc}, and a free low-redshift versus high-redshift magnitude offset nuisance.",
+       "problem": "inconsistent",
+       "fix": "Remove this method description or clarify that the Results do not use it, since they report only SN-only baselines and state the joint fits were not executed."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "No joint $\\Delta\\chi^{2}$ versus $\\Lambda$CDM table under those cuts and no magnitude offset that removes the $w_{0}$-$w_{a}$ preference were obtained, so the dependence of the $w_{0}$-$w_{a}$ preference on SN subset remains undetermined.",
+       "problem": "inconsistent",
+       "fix": "remove; this sentence repeats the statement already made in the Introduction, Methods, Discussion, and Conclusions."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Per-object SALT2/SALT3 \\cite{Kenworthy:2021azy} parameters with survey label and host stellar mass \\cite{Tripp:1999tc} are available for Pantheon+ \\cite{Scolnic:2021amr,Brout:2022vxf} and DES-SN5YR \\cite{DES:2024jxu,DES:2024hip}, while Union3 \\cite{Rubin:2023jdq} is available only as compressed nodes without per-object catalog, so survey-removed and host-mass-split leaves-one-out tests are not uniformly applicable and only redshift-node cuts and a free low-$z$ versus high-$z$ magnitude offset test are common to all compilations.",
+       "problem": "invented",
+       "fix": "remove, or support with a data-product finding, the claims that per-object SALT2/SALT3/survey/host-mass labels are available for Pantheon+ and DES-SN5YR and that Union3 is available only as compressed nodes; state only that the listed cuts/offset tests were planned but not executed in this phase."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "The staged inputs for a planned comparison with identical BAO and CMB priors are four SN Ia compilations with full covariance information (Pantheon+ and DES-SN5YR covariance matrices; DES-Dovekie and Union3 inverse covariances): $1590$ Pantheon+ entries, $1829$ DES-SN5YR entries, $1820$ DES-Dovekie entries and $22$ Union3 nodes \\src{f-s0-00065}, together with the DESI DR2 BAO vector \\cite{DESI:202",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
     }
-   ],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "results": {
-   "problems_in_code": [
-    {
-     "quote": "We verified the staged inputs for a uniform four-compilation comparison with an identical baryon acoustic oscillation block.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
-    },
-    {
-     "quote": "Union3  and DES-Dovekie  are staged to the same baseline.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "TITLE: Staged BAO-CMB-SN inputs and SN-only w0-wa baselines without joint preference measurement",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     }
-   ],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "discussion": {
-   "problems_in_code": [
-    {
-     "quote": "We have staged four supernova compilations  against the identical DESI DR2 BAO block  and a common compressed CMB prior  to test the dependence of the $w_0$--$w_a$ preference reported in the literature .",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     }
-   ],
-   "auditor_issues": [
-    {
-     "quote": "Supernova-only $w_0$--$w_a$ fits with full covariances and offset marginalization illustrate this limitation directly: they are consistent with $\\Lambda$CDM within $1\\sigma$ and prior dominated, with best fits at prior boundaries (Fig.~\\ref{fig:sn_only} and Table~\\ref{tab:snonly_baseline}), and do not by themselves establish an evolving dark energy signal without the identical BAO and CMB priors.",
-     "problem": "unsupported",
-     "fix": "remove; the findings provide no SN-only w0--wa fits, no 1-sigma consistency test, and no prior-boundary information, so no such conclusion can be stated on this basis"
-    },
-    {
-     "quote": "Within the Planck+BAO $1\\sigma$ interval $N_{\\rm eff}=2.82$ to $3.16$, the corresponding change is from $H_0=66.20$ to $67.93$ km s$^{-1}$ Mpc$^{-1}$\\src{f-s0-00209} at fixed $100\\theta_*=1.0411$\\src{f-s0-00209}, again sub-percent.",
-     "problem": "misstated",
-     "fix": "remove 'again sub-percent'; 66.20 to 67.93 km/s/Mpc is ~2.6% in H0. Only the H0*r_drag shift in this fixed-z_eq direction is sub-percent (+0.75% \\src{f-s0-00273}, +0.751% \\src{f-s0-00155})"
-    },
-    {
-     "quote": "In this fixed-equality direction the compressed CMB prior is stable and cannot mimic a large $w_0$--$w_a$ shift, and its $\\Delta\\chi^2$ impact has not yet been computed.",
-     "problem": "overstated",
-     "fix": "replace with what findings support: at fixed 100theta_*=1.0411 and fixed z_eq the shifts are 0.74 x sigma(Omega_m) and 0.93 x sigma(H0 r_drag) (Delta Omega_m=-0.0054, +0.75% in H0 r_drag \\src{f-s0-00273}), i.e. order-unity prior significance, and its Delta chi^2 has not yet been computed \\src{f-s0-00273}; do not claim it cannot mimic a large w0--wa shift, which is not in the findings"
-    }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "conclusions": {
-   "problems_in_code": [
-    {
-     "quote": "We have staged and verified the uniform inputs required to test compilation dependence of the $w_0$--$w_a$ preference  with an identical BAO and CMB block.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
-    },
-    {
-     "quote": "The framework to test which supernova subset in redshift, low-redshift survey, host mass, or low- versus high-redshift magnitude offset moves $(w_0,w_a)$ from $(-1,0)$ and whether the same subset does so in the 4 compilations is established, but the intended joint BAO+CMB+SN $\\Delta\\chi^2$ table aga",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
-    }
-   ],
-   "auditor_issues": [
-    {
-     "quote": "Supernova-only $w_0w_a$ controls with full covariances and offset marginalization are consistent with $\\Lambda$CDM and prior sensitive (Fig.~\\ref{fig:sn_only}, Fig.~\\ref{fig:cmb_stability}); without a selection-function model they are not cosmological constraints.",
-     "problem": "unsupported",
-     "fix": "remove; findings state no cosmological fit has yet been run on this staged set (f-s0-00067) and no joint Delta-chi2 fit has yet been completed (f-s0-00151), so no SN-only w0wa consistency or prior-sensitivity result can be reported"
-    },
-    {
-     "quote": "Completing the uniform cut analysis is required before attributing any compilation dependence to a specific subset.",
-     "problem": "unsupported",
-     "fix": "remove or rephrase to staged-input status only; findings only establish staged inputs with full covariances and that no fits have been completed, not a completed cut analysis"
-    }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": [
-    {
-     "quote": "We examine which supernova subset in redshift, low-redshift survey, host mass, or low- versus high-redshift magnitude offset moves $(w_0,w_a)$ from $(-1,0)$ and whether the same subset does so in the 4 compilations, but the intended joint BAO+CMB+SN $\\Delta\\chi^2$ table against $\\Lambda$CDM  and the",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
-    }
-   ]
-  },
-  "abstract": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   }
+ ],
+ "removed": [
+  {
+   "section": "data",
+   "text": "The staged inputs comprise four SN Ia compilations with full statistical and systematic covariances for the joint identical-cut $w_0w_a$ analysis \\src{f-s0-00065}, as summarized in Fig.~\\ref{fig:compilation_inventory} and Table~\\ref{tab:samples}; the SN-only baseline fits reported in the Results use only Pantheon+ and DES-SN5YR."
+  },
+  {
+   "section": "discussion",
+   "text": "Per-object SALT2/SALT3 \\cite{Kenworthy:2021azy} parameters with survey label and host stellar mass \\cite{Tripp:1999tc} are available for Pantheon+ \\cite{Scolnic:2021amr,Brout:2022vxf} and DES-SN5YR \\cite{DES:2024jxu,DES:2024hip}, while Union3 \\cite{Rubin:2023jdq} is available only as compressed nodes without per-object catalog, so survey-removed and host-mass-split leaves-one-out tests are not uni"
+  },
+  {
+   "section": "conclusions",
+   "text": "The comparison with identical BAO and CMB priors uses four SN Ia compilations with full covariances: $1590$ Pantheon+ entries, $1829$ DES-SN5YR entries, $1820$ DES-Dovekie entries and $22$ Union3 nodes \\src{f-s0-00065} with the DESI DR2 BAO vector \\cite{DESI:2025zgx} and the Planck compressed prior $100\\theta_* = 1.0411 \\pm 0.00031$ \\src{f-s0-00080} \\cite{Planck:2018vyg}."
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "introduction",
+   "quote": "The intended analysis is a joint baryon acoustic oscillation plus cosmic microwave background plus supernova likelihood with the same priors for each compilation, refitted under identical cuts that increase the minimum redshift, omit low-redshift surveys, split by host mass, and allow a free offset between low-redshift and high-redshift distance moduli, with the aim of producing a table of the change in $\\chi^{2}$ relative to $\\Lambda$CDM under each cut and the magnitude offset that would remove any preference for evolution together with its uncertainty.",
+   "problem": "inconsistent",
+   "fix": "State explicitly that this joint analysis was not performed in the present work and that no such table is presented in the Results."
+  },
+  {
+   "section": "methods",
+   "quote": "We intended a uniform joint analysis in which the same DESI DR2 BAO distance vector \\cite{DESI:2025zgx} and the same compressed Planck acoustic-angle prior \\cite{Planck:2018vyg} would be combined with each SN compilation in a $w_0$--$w_a$ \\cite{Linder:2002et} likelihood, followed by identical refits under increasing minimum redshift, leave-one-low-redshift-survey-out, host-mass split \\cite{Tripp:1999tc}, and a free low-redshift versus high-redshift magnitude offset nuisance.",
+   "problem": "inconsistent",
+   "fix": "Remove this method description or clarify that the Results do not use it, since they report only SN-only baselines and state the joint fits were not executed."
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:compilation_inventory",
+   "findings": [
+    "f-s0-00065",
+    "f-s0-00014"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:redshift_coverage",
+   "findings": [
+    "f-s0-00051"
+   ],
+   "attempts": 1
+  }
+ ],
+ "disputed": {
+  "f-s0-00163": "judged implausible before writing: not physics - finding reports python_sandbox PermissionError on <tmp> covariance files and inability to run stat-only vs full-covariance Delta-chi2, which is a software/file-system/usage issue not a measurement of nature or data"
  },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00065",
+    "f-s0-00037"
+   ],
+   "what": "Pantheon+ size is given as 1590 Hubble-diagram entries (z>0.01, 10 calibrators, 1590x1590 cov) versus 1701 SALT2 light-curves in the raw catalog, different selection/threshold for the same compilation"
+  },
+  {
+   "findings": [
+    "f-s0-00080",
+    "f-s0-00029"
+   ],
+   "what": "the compressed CMB prior for the identical joint SN+BAO+CMB fits is described as 100*theta_*=1.0411\u00b10.00031 Gaussian only versus 100*theta_* Gaussian plus Omega_b h2=0.02237\u00b10.00015 fixed at central value, different background parameters"
+  },
+  {
+   "findings": [
+    "f-s0-00262",
+    "f-s0-00167"
+   ],
+   "what": "same Pantheon+ SN-only w0waCDM fit (full STAT+SYS, offset-marginalised, chi2~1402.4 for 1590 SNe) run with n_grid=41 and calibrators=include gives Om=0.176 w0=-0.798 wa=0.57 versus n_grid=21 with default calibrators gives prior-edge Om=0.05 w0=-0.69 wa=0.74"
+  }
+ ],
  "compiled": true,
- "compile_log": ""
+ "compile_log": "",
+ "passed": true
 }

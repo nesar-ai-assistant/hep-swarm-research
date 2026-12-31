@@ -1,111 +1,765 @@
 {
- "sections": {
-  "introduction": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "data": {
-   "problems_in_code": [],
-   "auditor_issues": [
-    {
-     "quote": "$\\sum m_{\\nu}=0.06$~eV and BBN-consistent $Y_{\\rm He}=0.24586$",
-     "problem": "unsupported",
-     "fix": "add \\src{f-s0-00044} after $\\sum m_{\\nu}=0.06$~eV (finding gives sum m_nu = 0.06 eV) and add \\src{f-s0-00057} or \\src{f-s0-00004} after $Y_{\\rm He}=0.24586$ (finding gives Y_He=0.24586)"
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The open question is where the combined constraints from primordial helium and deuterium \\cite{Aver:2020fon}\\cite{Cooke:2017cwo}, Planck temperature, polarization, low-multipole polarization, lensing and baryon acoustic oscillation measurements of $N_{\\rm eff}$ \\cite{Planck:2018vyg}\\cite{Planck:2019nip}, and Dodelson-Widrow sterile-neutrino production \\cite{Dodelson:1993je} leave room for or decisively exclude such new physics.",
+       "problem": "overstated",
+       "fix": "Say the constraints 'leave room for or constrain such new physics'; reserve 'exclude' for specific fixed-point cases with their caveats, since Planck gives N_eff = 2.99 +/- 0.17 consistent with Delta N_eff = 0 with only a two-sided 95% bound Delta N_eff < ~0.28, and the CMB alone does not exclude Delta N_eff = 0."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "This model reproduces the Planck 2018 measured $100\\theta_{*}$ to $0.25\\sigma$",
-     "problem": "unsupported",
-     "fix": "add \\src{f-s0-00004} after $0.25\\sigma$ - finding states the model 100theta_* agrees with Planck 2018 measured 1.04110 +/- 0.00031 to 0.25 sigma"
+    "data": {
+     "in_code": [
+      {
+       "quote": "For the CMB acoustic and damping scales we use the direct CAMB evaluation at $H_0 = 67.36$ km s$^{-1}$ Mpc$^{-1}$, $\\Omega_b h^2 = 0.02237$, $\\Omega_c h^2 = 0.12$, $N_{\\rm eff}=3.044$, $m_\\nu = 0.06$ eV and BBN-consistent helium, which gives $100\\theta_* = 1.041178$ and $100\\theta_D = 0.16079$ with $r_* = 144.44$ Mpc and $r_{\\rm drag} = 147.10$ Mpc and $Y_{\\rm He}=0.24586$ from the same calculatio",
+       "problem": "unsupported",
+       "fix": "0.06: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "These quoted values are outputs of re-running the same get\\_measurement and cmb\\_bao\\_scales calculations without independent cross-check, as noted in the finding confirmations.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We use Planck 2018 PR3 temperature, polarization and lensing maps as employed in that likelihood, analyzed with a diagonal-only bandpower treatment without covariance propagation.",
+       "problem": "invented",
+       "fix": "remove \u2014 no finding's how_computed shows that PR3 maps were used or that a diagonal-only bandpower treatment without covariance propagation was performed; the only supported statement is that the light-relic benchmark is the reported Planck 2018 TT,TE,EE+lowE+lensing+BAO value N_eff = 2.99 +/- 0.17 (f-s0-00003)"
+      },
+      {
+       "quote": "BBN abundance evaluations take of order $10$ s per point and full scans take up to about a minute \\src{f-s0-00069} \\src{f-s0-00224}.",
+       "problem": "misstated",
+       "fix": "The caveats printed by both calculations say: compute_bbn_abundances takes seconds; scans take up to ~1 minute (delta_neff scans ~10 s per point) \u2014 do not retry while one is running. So the ~10 s per point belongs to delta_neff scan points, not to abundance evaluations: 'BBN abundance evaluations take seconds; delta_Neff scans take ~10 s per point and full scans take up to ~1 minute.'"
+      },
+      {
+       "quote": "The samples used are summarized in Table~\\ref{tab:data}; each entry corresponds to a single reported determination and we use the total errors defined above where theory and measurement contributions are combined.",
+       "problem": "inconsistent",
+       "fix": "The table's own rows contradict 'each entry corresponds to a single reported determination': the Planck\u2013SH0ES central difference (f-s0-00066) is a derived difference, the Cooke+PRyMordial D/H total (f-s0-00224) is a theory+measurement combination, and the CAMB fiducial rows (f-s0-00057) are direct evaluation outputs, as the caption itself states. Reword, e.g.: 'Reported determinations are listed with their central values and 1-sigma uncertainties; derived entries (the Planck\u2013SH0ES central difference, the theory-combined D/H total error, and the CAMB fiducial evaluation outputs) are labeled as such in Table~\\ref{tab:data}.'"
+      }
+     ],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "which gives $100\\theta_* = 1.041178$ and $100\\theta_D = 0.16079$ with $r_* = 144.44$ Mpc",
+       "problem": "inconsistent",
+       "fix": "should say $100\\theta_D = 0.160788$ as in Methods and Results"
+      },
+      {
+       "section": "data",
+       "quote": "$Y_{\\rm He}=0.24586$ from the same calculation",
+       "problem": "inconsistent",
+       "fix": "should match the BBN full-network output $Y_p=0.2469$ quoted in Methods, or state it is a CAMB input not a BBN prediction"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [
+      {
+       "quote": "For nucleosynthesis, abundances were evaluated at $\\Omega_b h^2=0.02237$ and neutron lifetime $\\tau_n=878.4$ s with the precision network described by \\cite{Burns:2023sgx,Pitrou:2018cgg}.",
+       "problem": "unsupported",
+       "fix": "0.02237, 878.4: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "At the fiducial CMB background with $H_0=67.36$ km s$^{-1}$ Mpc$^{-1}$, $\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$, $N_{\\rm eff}=3.044$, $\\sum m_\\nu=0.06$ eV and a BBN-consistent helium abundance, the acoustic and damping scales used throughout are $100\\theta_*=1.041178$, $100\\theta_D=0.160788$, $\\theta_D/\\theta_*=0.154429$, $r_*=144.44$ Mpc, $r_{\\rm drag}=147.10$ Mpc and $z_{\\rm eq}=3403$, evaluated with the Boltzmann solver described by \\cite{Lewis:1999bs} \\src{f-s0-00099}; the same baseline calculation also returns $r_{\\rm drag}=147.1013$ Mpc and $z_{\\rm drag}=1059.95$ \\src{f-s0-00050}.",
+       "problem": "mixed",
+       "fix": "Do not call f-s0-00050 the same baseline as f-s0-00099 unless its cmb_bao_scales call is rerun with helium=bbn, mnu=0.06, ombh2=0.02237, omch2=0.12; as printed, f-s0-00050 lists only H0=67.36 and N_eff=3.044, so state that input difference or remove 'the same baseline calculation'."
+      },
+      {
+       "quote": "The comparison measurements are $Y_p=0.2453\\pm0.0034$ \\cite{Aver:2020fon} and $D/H=(2.527\\pm0.030)\\times10^{-5}$ \\cite{Cooke:2017cwo} \\src{f-s0-00193}; against those, the full-network zero point corresponds to pulls of $+0.47\\sigma$ in helium and $-1.57\\sigma$ in deuterium \\src{f-s0-00208,f-s0-00047}.",
+       "problem": "overstated",
+       "fix": "Against those measurements, with theory errors added in quadrature, the full-network zero point corresponds to pulls of +0.47 sigma in helium and -1.57 sigma in deuterium (f-s0-00208, f-s0-00047); the omitted quadrature caveat should be restored."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "$z_{\\rm eq}=3403$, evaluated with the Boltzmann solver described by \\cite{Lewis:1999bs}",
+       "problem": "inconsistent",
+       "fix": "should say $z_{\\rm eq}=3402.9$ as used in Results"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "The SH0ES-Planck offset therefore corresponds to $\\Delta N_{\\rm eff}=0.473$ along $H_0(N_{\\rm eff})=67.33+12.06\\,(N_{\\rm eff}-3.044)$ km/s/Mpc at $100\\theta_*=1.0411$ \\src{f-s0-00584}.",
+       "problem": "unsupported",
+       "fix": "1.0411: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "\\caption{Hubble constant required to keep $100\\theta_*=1.0411$ fixed with $\\Omega_b h^2=0.02237$, $m_\\nu=0.06$ eV.",
+       "problem": "unsupported",
+       "fix": "1.0411, 0.02237, 0.06: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\begin{tabular}{ccc}\n\\toprule\n$N_{\\rm eff}$ & $H_0$ [km/s/Mpc] with $\\Omega_c h^2=0.12$ fixed ($z_{\\rm eq}$ free) & $H_0$ [km/s/Mpc] with $\\Omega_c h^2$ scaled to keep $z_{\\rm eq}$ fixed \\\\",
+       "problem": "unsupported",
+       "fix": "0.12: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\midrule\n$3.044$ & $67.3339$ \\src{f-s0-00022} & $67.3339$ \\src{f-s0-00013} \\\\",
+       "problem": "unsupported",
+       "fix": "67.3339, 67.3339: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "$4.5$ & $84.8058$ \\src{f-s0-00022} & $74.5879$ from $4.98$ per unit slope \\src{f-s0-00013} \\\\",
+       "problem": "unsupported",
+       "fix": "74.5879: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "At fixed $100\\theta_*=1.0411$ with $\\Omega_c h^2=0.12$ fixed, $100\\theta_D$ grows from $0.16078$ at $N_{\\rm eff}=3.044$ to $0.164515$ at $N_{\\rm eff}=4.044$ \\src{f-s0-00049}.",
+       "problem": "unsupported",
+       "fix": "1.0411: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "Fixed $100\\theta_*=1.0411$, $\\Omega_c h^2=0.12$, $N_{\\rm eff}=4.044$ & $1.0411$ \\src{f-s0-00049} & $0.164515$ \\src{f-s0-00049} & $0.158021$ \\src{f-s0-00108} \\\\",
+       "problem": "unsupported",
+       "fix": "1.0411, 1.0411: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "Fixed $100\\theta_*=1.0411$, $\\Omega_c h^2$ scaled, $N_{\\rm eff}=4.044$ & $1.0411$ \\src{f-s0-00431} & $0.163957$ \\src{f-s0-00431} & $0.157459$ retained $\\sim2\\%$ per unit \\src{f-s0-00431} \\\\",
+       "problem": "unsupported",
+       "fix": "0.157459: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "BBN yields at $\\Omega_b h^2=0.02237$ are shown in Fig.~\\ref{fig:bbn_yields} (Table~\\ref{tab:bbn}).",
+       "problem": "unsupported",
+       "fix": "0.02237: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "With the observed primordial helium $Y_p=0.2453\\pm0.0034$ \\cite{Aver:2020fon} \\src{f-s0-00067} and deuterium $D/H=(2.527\\pm0.030)\\times10^{-5}$ \\cite{Cooke:2017cwo} \\src{f-s0-00246}, the BBN-only dark radiation constraint gives a tension of $0.1424\\sigma$ with Planck \\src{f-s0-00238}, $0.142\\sigma$ using $N_{\\rm eff}=2.99\\pm0.17$ \\cite{Planck:2018vyg} \\src{f-s0-00211}, and $0.14\\sigma$ for the inv",
+       "problem": "unsupported",
+       "fix": "2.527: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "At fixed $100\\theta_*=1.0411$ the point $N_{\\rm eff}=4.044$ predicts $Y_p=0.25845$, which is $3.86\\sigma$ above $Y_p=0.2453\\pm0.0034$ \\src{f-s0-00067}; compute\\_bbn\\_abundances takes seconds and scans up to $\\sim1$ minute per point and do not retry while running.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "\\caption{PRIMAT BBN predictions at $\\Omega_b h^2=0.02237$ versus $\\Delta N_{\\rm eff}$.",
+       "problem": "unsupported",
+       "fix": "0.02237: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\midrule\n$0.5$ ($3.544$) & $0.253721$ \\src{f-s0-00246} & $2.61517$ \\src{f-s0-00246} & $+2.48\\sigma$ He, $+2.94\\sigma$ D, joint $3.42275112911459\\sigma$, $\\chi^2=14.77$, $p=6.20\\times10^{-4}$ \\src{f-s0-00246} \\\\",
+       "problem": "unsupported",
+       "fix": "3.544: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "$0.6$ ($3.644$) & $0.254975$ \\src{f-s0-00434} & $2.64847$ \\src{f-s0-00434} & $2.85\\sigma$ He \\src{f-s0-00434} \\\\",
+       "problem": "unsupported",
+       "fix": "3.644: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "$1.0$ ($4.044$) & $0.259828$ \\src{f-s0-00265} & $2.78143$ \\src{f-s0-00265} & $\\Delta\\chi^2=106.19$ (2 dof) \\src{f-s0-00265} \\\\",
+       "problem": "unsupported",
+       "fix": "4.044: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The required $\\Delta N_{\\rm eff}=0.473$ to raise $H_0$ from Planck to SH0ES via $12.06$ km/s/Mpc per unit \\src{f-s0-00584} is already in $>2\\sigma$ tension with helium and deuterium and corresponds to $H_0=72.9929$ km/s/Mpc at $N_{\\rm eff}=3.52$, $100\\theta_D=0.162596$, $Y_{\\rm He}=0.25206$ \\src{f-s0-00558}.",
+       "problem": "unsupported",
+       "fix": "0.162596: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "All $\\sin^22\\theta\\ge0.01$ thermalize to $\\Delta N_{\\rm eff}=1.0$ and are excluded, while keV scales contribute negligibly to $N_{\\rm eff}$.",
+       "problem": "unsupported",
+       "fix": "0.01, 1.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "Its decay line flux assuming all dark matter is $4.825\\times10^{-4}$ ph/s/cm$^2$ for M31 and is flagged excluded by NuSTAR M31 \\cite{Ng:2019gch} and XMM-Newton blank sky \\cite{Dessert:2018qih} under $f_{\\rm DM}=1$, while its actual $\\Omega_s h^2=0.033$ is $27.5\\%$ of dark matter so the physical flux is lower and a Gaussian sigma cannot be quoted without limit normalization.",
+       "problem": "unsupported",
+       "fix": "4.825, 0.033, 27.5: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "$\\Delta N_{\\rm eff}$ from DW production; BBN $\\Delta\\chi^2$ versus Standard Model; CMB tension versus Planck 2018 $N_{\\rm eff}=2.99\\pm0.17$ \\cite{Planck:2018vyg}.",
+       "problem": "unsupported",
+       "fix": "2.99, 0.17: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "$0.1$ eV, $10^{-4}$ & $0.03981$ \\src{f-s0-00142} & $\\Delta\\chi^2=-0.46$ not excluded \\src{f-s0-00142} & $0.55\\sigma$ \\src{f-s0-00142} & --- \\\\",
+       "problem": "unsupported",
+       "fix": "0.55: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "$\\Delta\\chi^2=23.1$ versus Standard Model BBN, about $4.81\\sigma$ for one degree of freedom",
+       "problem": "inconsistent",
+       "fix": "should say $\\Delta\\chi^2=27.3$ as in Conclusions (or Conclusions should say 23.1)"
+      },
+      {
+       "section": "results",
+       "quote": "$\\Delta\\chi^2_{\\rm BBN}=-0.0056$",
+       "problem": "inconsistent",
+       "fix": "should say $\\Delta\\chi^2=-0.01$ as in Discussion for the 7.1 keV point, or Discussion should say -0.0056"
+      },
+      {
+       "section": "results",
+       "quote": "the BBN-only dark radiation constraint gives a tension of $0.1424\\sigma$ with Planck",
+       "problem": "inconsistent",
+       "fix": "should say $1.29\\sigma$ (the inverse-variance BBN-only combination in Discussion) or specify it refers to the profile-likelihood best-fit $\\Delta N_{\\rm eff}=-0.095$"
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "This shows the joint BBN+damping information breaks the acoustic-scale degeneracy that would otherwise hide $\\Delta N_{\\rm eff}\\sim0.4$ at fixed $100\\theta_{*}$.",
+       "problem": "unsupported",
+       "fix": "0.4: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "and with helium driving the fixed-$\\theta_{*}$ exclusion deuterium alone is low at $\\Delta N_{\\rm eff}=0$ and rises with $\\Delta N_{\\rm eff}$ partially canceling the deficit, making the joint limit tighter than either alone.",
+       "problem": "unsupported",
+       "fix": "remove the clause; no finding states that deuterium 'partially cancels the deficit' or that the joint limit is 'tighter than either alone' (f-s0-00476 prints only Yp alone -0.137+/-0.245, D/H alone +0.235+/-0.090, 1.43 sigma apart, combination +0.191+/-0.084; the combined error being smaller than each input is true by construction of inverse-variance weighting, not a result)"
+      },
+      {
+       "quote": "This $T_c$ corresponds to the Stefan-Boltzmann limit of a free quark-gluon gas \\src{f-s0-00063}.",
+       "problem": "misstated",
+       "fix": "remove, or restate as a caveat only: f-s0-00063 prints 'Stefan-Boltzmann limit of a free quark-gluon gas (Nc=3, Nf=3)' as a caveat of the lattice EOS calculation; it does not state that the crossover T_c=156.5 MeV corresponds to that limit"
+      },
+      {
+       "quote": "The HRG ratio is 1 by construction \\src{f-s0-00140}, confirming the BBN probe is the expansion rate at MeV temperatures with photons, electrons and neutrinos only.",
+       "problem": "unsupported",
+       "fix": "remove the 'confirming...' clause; f-s0-00140 only prints the caveat 'HRG ratio is 1 by construction (Boltzmann baryons); lattice/experiment depart from it above T_pc' and states no conclusion about the species content of the BBN expansion rate"
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "with BBN $\\Delta\\chi^{2}=-0.01$ versus the Standard Model",
+       "problem": "inconsistent",
+       "fix": "should say $\\Delta\\chi^2_{\\rm BBN}=-0.0056$ as in Results"
+      },
+      {
+       "section": "discussion",
+       "quote": "only $1.29\\sigma$ from the Planck CMB+BAO value $-0.054\\pm0.17$",
+       "problem": "inconsistent",
+       "fix": "should match the $0.1424\\sigma$ quoted in Results, or Results should state the $1.29\\sigma$ value"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The BBN-only $\\Delta N_{\\rm eff}$ constraint and the Planck 2018 CMB+BAO measurement \\cite{Planck:2018vyg} are consistent at $0.1424\\sigma$ \\src{f-s0-00555}, as seen in Fig.~\\ref{fig:bbn_yields} and Fig.~\\ref{fig:sterile_tension}.",
+       "problem": "invented",
+       "fix": "Remove \u201cas seen in Fig.~\\ref{fig:bbn_yields} and Fig.~\\ref{fig:sterile_tension}\u201d; neither figure plots the BBN-only-vs-Planck $0.1424\\sigma$ consistency (fig:bbn_yields plots BBN yields against observed bands; fig:sterile_tension plots sterile-grid Planck tensions and BBN $\\Delta\\chi^2$)."
+      },
+      {
+       "quote": "Holding $100\\theta_*=1.0411$ fixed, $N_{\\rm eff}=4.044$ with $\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$ requires $H_0=79.2821$ km s$^{-1}$ Mpc$^{-1}$ \\src{f-s0-00251} \\cite{Lewis:1999bs}, but the damping to acoustic ratio rises by $1.98175876288703\\%$ per unit $\\Delta N_{\\rm eff}$ \\src{f-s0-00257} (Fig.~\\ref{fig:damping_ratio} and Fig.~\\ref{fig:h0_neff_degeneracy}), breaking the acoustic degeneracy.",
+       "problem": "mixed",
+       "fix": "Label the branches separately: $H_0=79.2821$ km s$^{-1}$ Mpc$^{-1}$ is the fixed-$\\Omega_c h^2=0.12$ branch at $N_{\\rm eff}=4.044$, whereas $1.98175876288703\\%$ per unit $\\Delta N_{\\rm eff}$ comes from the fixed-$z_{\\rm eq}$ branch with scale_omch2_with_neff=true ($N_{\\rm eff}$ 3.044 to 4.0); do not combine them as one fixed-$\\Omega_c h^2=0.12$, $N_{\\rm eff}=4.044$ calculation, and cite Fig.~\\ref{fig:h0_neff_degeneracy} only for $H_0$ and Fig.~\\ref{fig:damping_ratio} only for the ratio actually plotted."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "gives $\\Delta\\chi^2=27.3$ in BBN helium and deuterium",
+       "problem": "inconsistent",
+       "fix": "should say $\\Delta\\chi^2=23.1$ as in Results for the fully thermalized point"
+      },
+      {
+       "section": "conclusions",
+       "quote": "the damping to acoustic ratio rises by $1.98175876288703\\%$ per unit $\\Delta N_{\\rm eff}$",
+       "problem": "inconsistent",
+       "fix": "should say $\\sim2.3\\%$ per unit for the fixed $\\Omega_c h^2$ branch (as $\\sim2\\%$ in Results), or specify it is the $z_{\\rm eq}$-fixed branch value $\\sim1.96\\%$"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "methods": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "results": {
-   "problems_in_code": [],
-   "auditor_issues": [
-    {
-     "quote": "rising to $84.8$~km~s$^{-1}$~Mpc$^{-1}$ at $4.5$ and $91.5$~km~s$^{-1}$~Mpc$^{-1}$ at $5.044$",
-     "problem": "unsupported",
-     "fix": "add \\src{f-s0-00001} for 84.81 at 4.5 and \\src{f-s0-00016} for 91.46 at 5.044 - study H0 endpoints have no src"
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "reaching $74.6$~km~s$^{-1}$~Mpc$^{-1}$ at $N_{\\rm eff}=4.5$ and $77.0$\\src{f-s0-00006}~km~s$^{-1}$~Mpc$^{-1}$ at $N_{\\rm eff}=5.0$, with $r_{\\rm drag}$ shrinking from $147.1$ to $130.6$~Mpc on that track.",
-     "problem": "unsupported",
-     "fix": "add \\src{f-s0-00013} for 74.59 at 4.5 and \\src{f-s0-00006} for r_drag 147.1 to 130.6 Mpc"
+    "data": {
+     "in_code": [
+      {
+       "quote": "For the CMB acoustic and damping scales we use the direct CAMB evaluation at $H_0 = 67.36$ km s$^{-1}$ Mpc$^{-1}$, $\\Omega_b h^2 = 0.02237$, $\\Omega_c h^2 = 0.12$, $N_{\\rm eff}=3.044$ and BBN-consistent helium, which gives $100\\theta_* = 1.041178$ and $100\\theta_D = 0.160788$ with $r_* = 144.44$ Mpc and $r_{\\rm drag} = 147.10$ Mpc and $Y_{\\rm He}=0.24586$ adopted as the BBN-consistent input for th",
+       "problem": "unsupported",
+       "fix": "0.160788: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "CAMB fiducial as above & $100\\theta_D$ & $0.160788$ \\src{f-s0-00057} & --- \\\\",
+       "problem": "unsupported",
+       "fix": "0.160788: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "BBN abundance evaluations take seconds; delta\\_neff scans take $\\sim10$ s per point and full scans take up to $\\sim1$ minute \\src{f-s0-00069} \\src{f-s0-00224}.",
+       "problem": "overstated",
+       "fix": "BBN abundance evaluations take seconds; scans take up to ~1 minute (delta\\_neff scans ~10 s per point) \u2014 do not retry while one is running \\src{f-s0-00069} \\src{f-s0-00224}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "while $H_0$ moves from $67.36$ to $79.28$~km~s$^{-1}$~Mpc$^{-1}$ and $r_{\\rm drag}$ shrinks from $147.10$ to $142.35$~Mpc and $z_{\\rm eq}$ drops from $3403$ to $3000$",
-     "problem": "unsupported",
-     "fix": "add \\src{f-s0-00135} for H0 79.28, r_drag 147.10->142.35 and z_eq 3403->3000 - only 2.32% has src"
+    "methods": {
+     "in_code": [
+      {
+       "quote": "At the fiducial CMB background with $H_0=67.36$ km s$^{-1}$ Mpc$^{-1}$, $\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$, $N_{\\rm eff}=3.044$, $\\sum m_\\nu=0.06$ eV and a BBN-consistent helium abundance, the acoustic and damping scales used throughout are $100\\theta_*=1.041178$, $100\\theta_D=0.160788$, $\\theta_D/\\theta_*=0.154429$, $r_*=144.44$ Mpc, $r_{\\rm drag}=147.10$ Mpc and $z_{\\rm eq}=3402.9$, eva",
+       "problem": "unsupported",
+       "fix": "3402.9: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The comparison measurements are $Y_p=0.2453\\pm0.0034$ \\cite{Aver:2020fon} and $D/H=(2.527\\pm0.030)\\times10^{-5}$ \\cite{Cooke:2017cwo} \\src{f-s0-00193}; against those, with theory errors added in quadrature, the full-network zero point corresponds to pulls of $+0.47\\sigma$ in helium and $-1.57\\sigma$ in deuterium \\src{f-s0-00208,f-s0-00047}.",
+       "problem": "mixed",
+       "fix": "State that the $-1.57\\sigma$ deuterium pull is computed against Cooke+18 $10^5D/H=2.547\\pm0.025$ with theory errors added in quadrature, which differs from the quoted $D/H=(2.527\\pm0.030)\\times10^{-5}$ measurement; or recompute the pull against $(2.527\\pm0.030)\\times10^{-5}$ before saying 'against those'."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "the $83$ Planck PR3 binned $TT$ bandpowers at $47.7\\le\\ell\\le2499$ were used only for an indicative diagonal $\\chi^2$ with $S/N=846$ without covariance",
-     "problem": "unsupported",
-     "fix": "remove - S/N=846 and 83 bandpowers not in any finding and have no \\src"
+    "results": {
+     "in_code": [
+      {
+       "quote": "At fixed $100\\theta_*=1.0411$ with $\\Omega_c h^2=0.12$ fixed, $100\\theta_D$ grows from $0.16078$ at $N_{\\rm eff}=3.044$ to $0.164515$ at $N_{\\rm eff}=4.044$ \\src{f-s0-00049}.",
+       "problem": "unsupported",
+       "fix": "1.0411: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We computed CMB acoustic and damping scales with CAMB at fixed $\\Omega_b h^2=0.02237$ \\src{f-s0-00207}, $\\Omega_c h^2=0.12$ \\src{f-s0-00022}, $m_\\nu=0.06$ eV \\src{f-s0-00022}, and BBN-consistent $Y_{\\rm He}$ \\cite{Lewis:1999bs} \\src{f-s0-00207}, and BBN yields with PRIMAT/PRyMordial at the same baryon density \\cite{Pitrou:2018cgg}\\cite{Burns:2023sgx} \\src{f-s0-00246}.",
+       "problem": "miscited",
+       "fix": "Attach \\cite{Lewis:1999bs} to the CAMB CMB acoustic/damping-scale clause, not to BBN-consistent $Y_{\\rm He}$; cite the BBN helium treatment with \\cite{Pitrou:2018cgg}/\\cite{Burns:2023sgx} or the f-s0-00207 calculation, or remove \\cite{Lewis:1999bs} from the $Y_{\\rm He}$ clause."
+      }
+     ],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "Using the fixed acoustic angle $100\\theta_*=1.0411$ \\src{f-s0-00022}, the track $H_0(N_{\\rm eff})=67.33+12.06\\,(N_{\\rm eff}-3.044)$ km/s/Mpc \\src{f-s0-00584} gives $\\Delta N_{\\rm eff}=0.473$ for the offset between $H_0=67.36\\pm0.54$ km/s/Mpc \\cite{Planck:2018vyg} and $H_0=73.04\\pm1.04$ km/s/Mpc \\cite{Riess:2021jrx} \\src{f-s0-00584}.",
+       "problem": "inconsistent",
+       "fix": "The slope is quoted as $12.0$ km/s/Mpc per unit $N_{\\rm eff}$ earlier in Results but as $12.06$ here; $5.68/12.06\\approx0.471$, not $0.473$. Use one slope value consistently and recompute $\\Delta N_{\\rm eff}$."
+      },
+      {
+       "section": "results",
+       "quote": "The fiducial Planck acoustic angle $100\\theta_*=1.0411$ \\cite{Planck:2018vyg} \\src{f-s0-00022} was held fixed while solving for $H_0$ as a function of $N_{\\rm eff}$, in two branches: $\\Omega_c h^2=0.12$ fixed with $z_{\\rm eq}$ free \\src{f-s0-00022}, and $\\Omega_c h^2$ rescaled to keep $z_{\\rm eq}=3402.9$ fixed \\src{f-s0-00013}.",
+       "problem": "inconsistent",
+       "fix": "Data and Methods state the fiducial $100\\theta_*=1.041178$ 'used throughout', whereas Results fixes $100\\theta_*=1.0411$. State explicitly whether the fixed target is the Planck-reported 1.0411 or the CAMB 1.041178 and use one value consistently."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "($Y_p=0.25956$, $D/H\\times10^5=2.7769$), Planck $N_{\\rm eff}$ is $6.2$\\src{f-s0-00020}~$\\sigma$ high, and $\\Omega_s h^2=29.3$ overcloses by a factor $244$ relative to $0.12$",
-     "problem": "unsupported",
-     "fix": "add \\src{f-s0-00042} for Y_p, D/H, Omega_s h^2=29.3 and overclosure factor 244, or remove unsourced numbers"
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "The result is sensitive to the adopted deuterium input, which must be stated beside each number when such values are compared (Table~\\ref{tab:bbn-fixed}).",
+       "problem": "inconsistent",
+       "fix": "Table tab:bbn-fixed is referenced but never defined in the paper; define the table or remove the reference."
+      },
+      {
+       "section": "discussion",
+       "quote": "For a $1$ eV Dodelson-Widrow sterile \\cite{Dodelson:1993je} the calibrations $\\Delta N_{\\rm eff}=398.1\\,\\sin^{2}2\\theta$ and $\\Omega_{s}h^{2}=55.1\\,\\sin^{2}2\\theta$ map the joint BBN+CMB $2\\sigma$ bound to $\\sin^{2}2\\theta<0.0005179$ \\src{f-s0-00641} and $\\Omega_{s}h^{2}<0.0285$ \\src{f-s0-00641}, corresponding to $f_{\\rm DM}<0.238$ of $\\Omega_{\\rm DM}h^{2}=0.12$ \\src{f-s0-00641} (Table~\\ref{tab:sterile-xray}).",
+       "problem": "inconsistent",
+       "fix": "Table tab:sterile-xray is referenced but never defined in the paper; define the table or remove the reference."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "$\\Delta N_{\\rm eff}=0.32$ is $2.22$~$\\sigma$ high and $\\Delta N_{\\rm eff}=1.0$ is $6.20$~$\\sigma$ high",
-     "problem": "unsupported",
-     "fix": "add \\src{f-s0-00255} for 2.22 sigma and 6.20 sigma - study Planck tensions have no src"
-    },
-    {
-     "quote": "The acoustic-scale degeneracy would allow large $N_{\\rm eff}$ only at higher $H_0$, but the measured damping-to-acoustic ratio \\cite{Hu:1996mn} and helium abundance together require $|\\Delta N_{\\rm eff}|\\lesssim0.3$ at $2$~$\\sigma$, with no evidence for extra radiation.",
-     "problem": "overstated",
-     "fix": "remove - no finding states |Delta N_eff|\u22720.3 at 2 sigma from damping+helium; findings give BBN-only Delta N_eff=-0.095 [-0.325,0.14] and inverse-variance combined -0.068 +/-0.137"
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "Holding $100\\theta_*=1.0411$ fixed on the fixed-$\\Omega_c h^2=0.12$ branch, $N_{\\rm eff}=4.044$ with $\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$ requires $H_0=79.2821$ km s$^{-1}$ Mpc$^{-1}$ \\src{f-s0-00251} \\cite{Lewis:1999bs} (Fig.~\\ref{fig:h0_neff_degeneracy}), but on the fixed-$z_{\\rm eq}$ branch with scale\\_omch2\\_with\\_neff=true ($N_{\\rm eff}$ 3.044 to 4.0) the damping to acoustic ratio rise",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "Holding $100\\theta_*=1.0411$ fixed on the fixed-$\\Omega_c h^2=0.12$ branch, $N_{\\rm eff}=4.044$ with $\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$ requires $H_0=79.2821$ km s$^{-1}$ Mpc$^{-1}$ \\src{f-s0-00251} \\cite{Lewis:1999bs} (Fig.~\\ref{fig:h0_neff_degeneracy}), but on the fixed-$z_{\\rm eq}$ branch with scale\\_omch2\\_with\\_neff=true ($N_{\\rm eff}$ 3.044 to 4.0) the damping to acoustic ratio rises by $1.98175876288703\\%$ per unit $\\Delta N_{\\rm eff}$ \\src{f-s0-00257} (Fig.~\\ref{fig:damping_ratio}), breaking the acoustic degeneracy.",
+       "problem": "invented",
+       "fix": "Keep the \\src{f-s0-00257} value, but remove '(Fig.~\\ref{fig:damping_ratio})' from the fixed-$z_{\\rm eq}$ scale\\_omch2\\_with\\_neff=true clause, or state that Fig.~\\ref{fig:damping_ratio} plots fixed-$H_0$ and fixed-$100\\theta_*$ with fixed $\\Omega_c h^2=0.12$, not the scaled fixed-$z_{\\rm eq}$ track."
+      },
+      {
+       "quote": "Room remains for sub-thermal relics, e.g. $m_s=1$ eV, $\\sin^2 2\\theta=0.0001$ gives $\\Delta N_{\\rm eff}=0.03981$ \\src{f-s0-00182}, to be tested by damping and decay-line searches.",
+       "problem": "unsupported",
+       "fix": "Room remains for sub-thermal relics, e.g. $m_s=1$ eV, $\\sin^2 2\\theta=0.0001$ gives $\\Delta N_{\\rm eff}=0.03981$ \\src{f-s0-00182}, to be tested by damping-scale measurements. (Decay-line searches are shown only for the 7.1 keV X-ray cases, not for this 1 eV point.)"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
     }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "discussion": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": false,
-   "problems_in_code_after_revision": []
-  },
-  "conclusions": {
-   "problems_in_code": [],
-   "auditor_issues": [
-    {
-     "quote": "and by overclosure (Fig.~\\ref{fig:sterile_tension} and Fig.~\\ref{fig:bbn_abundances})",
-     "problem": "unsupported",
-     "fix": "remove"
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The open question is where the combined constraints from primordial helium and deuterium \\cite{Aver:2020fon}\\cite{Cooke:2017cwo}, Planck temperature, polarization, low-multipole polarization, lensing and baryon acoustic oscillation measurements of $N_{\\rm eff}$ \\cite{Planck:2018vyg}\\cite{Planck:2019nip}, and Dodelson-Widrow sterile-neutrino production \\cite{Dodelson:1993je} leave room for or constrain such new physics.",
+       "problem": "miscited",
+       "fix": "Remove \\cite{Planck:2019nip} from the full temperature/polarization/lowE/lensing/BAO description, or restrict it to the binned Planck PR3 TT bandpower likelihood; cite the full Planck dataset with \\cite{Planck:2018vyg} alone."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
     },
-    {
-     "quote": "Only low-mixing partial thermalization can remain allowed by BBN and is then limited by Planck.",
-     "problem": "unsupported",
-     "fix": "remove or replace with what was tested: \u0394N_eff=1 is excluded at 3.9\u03c3 (BBN) and 6.2\u03c3 (CMB) and \u0394N_eff=0.5 is disfavored at 3.4\u03c3 at fixed \u03a9_b h^2, with Planck limiting |\u0394N_eff|\u22720.3 at 2\u03c3"
+    "data": {
+     "in_code": [
+      {
+       "quote": "BBN abundance evaluations take seconds; scans take up to $\\sim1$ minute (delta\\_neff scans $\\sim10$ s per point) --- do not retry while one is running \\src{f-s0-00069} \\src{f-s0-00224}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "which gives $100\\theta_* = 1.041178$ with $r_* = 144.44$ Mpc and $r_{\\rm drag} = 147.10$ Mpc and $Y_{\\rm He}=0.24586$ adopted as the BBN-consistent input for that evaluation \\src{f-s0-00057}.",
+       "problem": "inconsistent",
+       "fix": "Use one helium value at $\\Omega_b h^2=0.02237$, $\\Delta N_{\\rm eff}=0$ (full network $Y_p=0.2469$; PRIMAT $0.247187$) for the CAMB input, or explicitly state that $Y_{\\rm He}=0.24586$ is an external input rather than the BBN output."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "Modest extra radiation can ease but not fully resolve the $H_0$ tension without BBN penalty.",
-     "problem": "overstated",
-     "fix": "remove or limit to findings: at fixed 100\u03b8_* \u0394N_eff=1 requires H0=79.3 km/s/Mpc and \u0394N_eff=0.5 is disfavored at 3.4\u03c3 at fixed \u03a9_b h^2; no joint H0-tension analysis was performed"
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "with theory errors added in quadrature the full-network zero point corresponds to pulls of $+0.47\\sigma$ in helium against $Y_p=0.2453\\pm0.0034$ and $-1.57\\sigma$ in deuterium against $10^5 D/H=2.547\\pm0.025$ \\src{f-s0-00208,f-s0-00047}, the latter differing from the $(2.527\\pm0.030)\\times10^{-5}$ measurement quoted for the scan \\src{f-s0-00193}.",
+       "problem": "inconsistent",
+       "fix": "Recompute the deuterium pull with the scan input $10^5 D/H=2.527\\pm0.030$ (plus $\\pm0.060$ theory only if intended), or explicitly label $2.547\\pm0.025$ as a different dataset not used for the scan."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "the BBN-only profile best fit $\\Delta N_{\\rm eff}=-0.095$ with symmetric error $0.2325$ \\src{f-s0-00238} differs from the Planck 2018 value $N_{\\rm eff}=2.99\\pm0.17$",
+       "problem": "inconsistent",
+       "fix": "Report the asymmetric 68% profile interval from Methods, $\\Delta N_{\\rm eff}=[-0.325,0.14]$, or state that $0.2325$ is only a symmetrized approximation to that interval."
+      },
+      {
+       "section": "results",
+       "quote": "At $N_{\\rm eff}=3.52$ the same fixed-$\\Omega_c h^2$ track gives $H_0=72.9929$ km/s/Mpc \\src{f-s0-00558}.",
+       "problem": "inconsistent",
+       "fix": "With the stated track $H_0=67.33+12.06(N_{\\rm eff}-3.044)$, $N_{\\rm eff}=3.52$ gives $H_0=73.0706$ km/s/Mpc; correct the quoted $H_0$ or the track slope/intercept."
+      },
+      {
+       "section": "results",
+       "quote": "The partial-thermalization numbers use a crude fit; a full QKE gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$ eV$^2$, $\\sin^22\\theta=10^{-3}$, where this fit gives $0.40$ \\src{f-s0-00020}\\src{f-s0-00042}. The same point gives BBN $Y_p=0.25956$, $D/H\\times10^5=2.7769$, $\\Delta\\chi^2=23.1$ versus Standard Model BBN, about $4.81\\sigma$ for one degree of freedom, with $\\Omega_s h^2=29.3$ versus $0.120$ \\src{f-s0-00042}.",
+       "problem": "inconsistent",
+       "fix": "Attribute $Y_p=0.25956$, $D/H\\times10^5=2.7769$, $\\Delta\\chi^2=23.1$ and $\\Omega_s h^2=29.3$ to the fully thermalized/BEST point with $\\Delta N_{\\rm eff}=1.0$, not to the $\\Delta m^2=1$ eV$^2$, $\\sin^22\\theta=10^{-3}$ partial point; recompute BBN and $\\Omega_s h^2$ for that partial point."
+      }
+     ],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "The result is sensitive to the adopted deuterium input, which must be stated beside each number when such values are compared (Table~\\ref{tab:bbn-fixed}).",
+       "problem": "inconsistent",
+       "fix": "Refer to an existing table (e.g. Table~\\ref{tab:bbn}) or add the missing table labeled tab:bbn-fixed."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "On the fixed-$z_{\\rm eq}$ branch with scale\\_omch2\\_with\\_neff=true from $N_{\\rm eff}=3.044$ to $4.0$, the damping to acoustic ratio rises by $1.98175876288703\\%$ per unit $\\Delta N_{\\rm eff}$ \\src{f-s0-00257} as shown in Fig.~\\ref{fig:damping_ratio}, breaking the acoustic degeneracy.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
     }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "abstract": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "The BEST $m_s\\sim1.14$ eV $\\sin^22\\theta=0.42$ fully thermalizes to $N_{\\rm eff}=4.044$, $6.2\\sigma$ from Planck \\src{f-s0-00020} and $\\Delta\\chi^2=23.1$, $\\sim4.81\\sigma$ with $\\Omega_s h^2=29.3$ \\src{f-s0-00042} ($\\Delta\\chi^2=27.3$ in full network \\src{f-s0-00618}), where $\\Delta N_{\\rm eff}=0.398$ at $\\sin^22\\theta=10^{-3}$ is a crude fit versus $0.93$ in a full quantum kinetic calculation \\sr",
+       "problem": "unsupported",
+       "fix": "0.398: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "",
+       "problem": "too long",
+       "fix": "the abstract has 284 words; at most 200: the question, the data, the three or four main numbers with their caveats, what remains open"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "At $\\Omega_b h^2=0.02237$ \\src{f-s0-00246} holding $100\\theta_*=1.0411$ \\src{f-s0-00022} fixed, $H_0$ must rise $12.0$ km s$^{-1}$ Mpc$^{-1}$ per unit $N_{\\rm eff}$ at $\\Omega_c h^2=0.12$ fixed \\src{f-s0-00011} ($79.2821$ km s$^{-1}$ Mpc$^{-1}$ at $N_{\\rm eff}=4.044$ \\src{f-s0-00048}) and $4.98$ km s$^{-1}$ Mpc$^{-1}$ per unit at $z_{\\rm eq}=3402.9$ fixed \\src{f-s0-00013} ($72.368$ km s$^{-1}$ Mpc$^{-1}$ \\src{f-s0-00207}), while $\\theta_D/\\theta_*$ rises $0.003592$ \\src{f-s0-00108} and $100\\theta_D$ rises $0.0332$ fractionally at fixed $100\\theta_*$ \\src{f-s0-00012}.",
+       "problem": "mixed",
+       "fix": "Keep the settings separate: the $12.0$ and $4.98$ km s$^{-1}$ Mpc$^{-1}$ slopes are fixed-$100\\theta_*$ tracks; the $\\theta_D/\\theta_*$ rise $0.003592$ is at fixed $H_0=67.36$ km s$^{-1}$ Mpc$^{-1}$ from $N_{\\rm eff}=3.044$ to $4.044$, and the fractional $100\\theta_D$ rise $0.0332$ is at fixed $100\\theta_*=1.0411$ from $N_{\\rm eff}=3.044$ to $4.5$."
+      },
+      {
+       "quote": "The BEST $m_s\\sim1.14$ eV $\\sin^22\\theta=0.42$ fully thermalizes to $N_{\\rm eff}=4.044$, $6.2\\sigma$ from Planck \\src{f-s0-00020} and $\\Delta\\chi^2=23.1$, $\\sim4.81\\sigma$ with $\\Omega_s h^2=29.3$ \\src{f-s0-00042} ($\\Delta\\chi^2=27.3$ in full network \\src{f-s0-00618}), where $\\Delta N_{\\rm eff}=0.398$ at $\\sin^22\\theta=10^{-3}$ is a crude fit versus $0.93$ in a full quantum kinetic calculation \\src{f-s0-00042}.",
+       "problem": "mixed",
+       "fix": "State the two $\\Delta\\chi^2$ values as different error conventions for the same BEST point: $23.1$ ($4.81\\sigma$) with the server-internal measurement/theory error set, and $27.3$ when Aver $0.0034\\oplus0.0003$ and Cooke $0.025\\oplus0.06$ errors are added in quadrature; do not label the latter simply 'full network' and present them as one combined result."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "At fixed $100\\theta_*=1.0411$, $H_0$ rises $12.0$ km s$^{-1}$ Mpc$^{-1}$ per unit $N_{\\rm eff}$ with $\\Omega_c h^2=0.12$ fixed ($79.2821$ km s$^{-1}$ Mpc$^{-1}$ at $N_{\\rm eff}=4.044$) \\src{f-s0-00011}\\src{f-s0-00048}, or $4.98$ per unit with $z_{\\rm eq}=3402.9$ fixed ($72.368$ at $N_{\\rm eff}=4.044$) \\src{f-s0-00013}\\src{f-s0-00207}; at fixed $H_0=67.36$ km s$^{-1}$ Mpc$^{-1}$ from $N_{\\rm eff}=3.044$ to $4.044$, $\\theta_D/\\theta_*$ rises $0.003592$ \\src{f-s0-00108}, while at fixed $100\\theta_*=1.0411$ from $N_{\\rm eff}=3.044$ to $4.5$, $100\\theta_D$ rises $0.0332$ \\src{f-s0-00012}.",
+       "problem": "misstated",
+       "fix": "while at fixed $100\\theta_*=1.0411$ from $N_{\\rm eff}=3.044$ to $4.5$, $100\\theta_D$ increases from $0.16078$ to $0.16612$, a fractional change of $0.0332$ (about +3.3%) \\src{f-s0-00012}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "",
+       "problem": "too long",
+       "fix": "the abstract has 270 words; at most 200: the question, the data, the three or four main numbers with their caveats, what remains open"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "Matching $67.36\\pm0.54$ to $73.04\\pm1.04$ km s$^{-1}$ Mpc$^{-1}$ needs $\\Delta N_{\\rm eff}=0.473$ \\src{f-s0-00584}; at $\\Omega_b h^2=0.02237$, $\\Delta N_{\\rm eff}=0.5$ gives $Y_p=0.253721$, $+2.48\\sigma$ He, $+2.94\\sigma$ D, a $3.42\\sigma$ fixed-point disfavoring \\src{f-s0-00246}, and $\\Delta N_{\\rm eff}=1.0$ gives $\\Delta\\chi^2=106.19$ \\src{f-s0-00265}.",
+       "problem": "misstated",
+       "fix": "Matching the fixed-$100\\theta_*$ baseline $H_0=67.33$ km s$^{-1}$ Mpc$^{-1}$ to SH0ES $73.04$ km s$^{-1}$ Mpc$^{-1}$ needs $\\Delta N_{\\rm eff}=0.473$ \\src{f-s0-00584}; f-s0-00584 computes $(73.04-67.33)/12.06=0.473$, not $(73.04-67.36)/12.06$."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
   }
+ ],
+ "removed": [
+  {
+   "section": "data",
+   "text": "BBN abundance evaluations take seconds; scans take up to $\\sim1$ minute (delta\\_neff scans $\\sim10$ s per point) --- do not retry while one is running \\src{f-s0-00069} \\src{f-s0-00224}."
+  },
+  {
+   "section": "results",
+   "text": "At fixed $100\\theta_*=1.0411$ with $\\Omega_c h^2=0.12$ fixed, $100\\theta_D$ grows from $0.16078$ at $N_{\\rm eff}=3.044$ to $0.164515$ at $N_{\\rm eff}=4.044$ \\src{f-s0-00049}."
+  },
+  {
+   "section": "results",
+   "text": "We computed CMB acoustic and damping scales with CAMB at fixed $\\Omega_b h^2=0.02237$ \\src{f-s0-00207}, $\\Omega_c h^2=0.12$ \\src{f-s0-00022}, $m_\\nu=0.06$ eV \\src{f-s0-00022}, and BBN-consistent $Y_{\\rm He}$ \\cite{Lewis:1999bs} \\src{f-s0-00207}, and BBN yields with PRIMAT/PRyMordial at the same baryon density \\cite{Pitrou:2018cgg}\\cite{Burns:2023sgx} \\src{f-s0-00246}.",
+   "only_the_citation": true
+  },
+  {
+   "section": "conclusions",
+   "text": "The BBN-only $\\Delta N_{\\rm eff}$ constraint and the Planck 2018 CMB+BAO measurement \\cite{Planck:2018vyg} are consistent at $0.1424\\sigma$ \\src{f-s0-00555}, as seen in Fig.~\\ref{fig:bbn_yields} and Fig.~\\ref{fig:sterile_tension}."
+  },
+  {
+   "section": "conclusions",
+   "text": "Holding $100\\theta_*=1.0411$ fixed, $N_{\\rm eff}=4.044$ with $\\Omega_b h^2=0.02237$, $\\Omega_c h^2=0.12$ requires $H_0=79.2821$ km s$^{-1}$ Mpc$^{-1}$ \\src{f-s0-00251} \\cite{Lewis:1999bs}, but the damping to acoustic ratio rises by $1.98175876288703\\%$ per unit $\\Delta N_{\\rm eff}$ \\src{f-s0-00257} (Fig.~\\ref{fig:damping_ratio} and Fig.~\\ref{fig:h0_neff_degeneracy}), breaking the acoustic degenera"
+  },
+  {
+   "section": "abstract",
+   "text": "At fixed $100\\theta_*=1.0411$, $H_0$ rises $12.0$ km s$^{-1}$ Mpc$^{-1}$ per unit $N_{\\rm eff}$ with $\\Omega_c h^2=0.12$ fixed ($79.2821$ km s$^{-1}$ Mpc$^{-1}$ at $N_{\\rm eff}=4.044$) \\src{f-s0-00011}\\src{f-s0-00048}, or $4.98$ per unit with $z_{\\rm eq}=3402.9$ fixed ($72.368$ at $N_{\\rm eff}=4.044$) \\src{f-s0-00013}\\src{f-s0-00207}; at fixed $H_0=67.36$ km s$^{-1}$ Mpc$^{-1}$ from $N_{\\rm eff}=3"
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "data",
+   "quote": "which gives $100\\theta_* = 1.041178$ with $r_* = 144.44$ Mpc and $r_{\\rm drag} = 147.10$ Mpc and $Y_{\\rm He}=0.24586$ adopted as the BBN-consistent input for that evaluation \\src{f-s0-00057}.",
+   "problem": "inconsistent",
+   "fix": "Use one helium value at $\\Omega_b h^2=0.02237$, $\\Delta N_{\\rm eff}=0$ (full network $Y_p=0.2469$; PRIMAT $0.247187$) for the CAMB input, or explicitly state that $Y_{\\rm He}=0.24586$ is an external input rather than the BBN output."
+  },
+  {
+   "section": "methods",
+   "quote": "with theory errors added in quadrature the full-network zero point corresponds to pulls of $+0.47\\sigma$ in helium against $Y_p=0.2453\\pm0.0034$ and $-1.57\\sigma$ in deuterium against $10^5 D/H=2.547\\pm0.025$ \\src{f-s0-00208,f-s0-00047}, the latter differing from the $(2.527\\pm0.030)\\times10^{-5}$ measurement quoted for the scan \\src{f-s0-00193}.",
+   "problem": "inconsistent",
+   "fix": "Recompute the deuterium pull with the scan input $10^5 D/H=2.527\\pm0.030$ (plus $\\pm0.060$ theory only if intended), or explicitly label $2.547\\pm0.025$ as a different dataset not used for the scan."
+  },
+  {
+   "section": "results",
+   "quote": "Using the fixed acoustic angle $100\\theta_*=1.0411$ \\src{f-s0-00022}, the track $H_0(N_{\\rm eff})=67.33+12.06\\,(N_{\\rm eff}-3.044)$ km/s/Mpc \\src{f-s0-00584} gives $\\Delta N_{\\rm eff}=0.473$ for the offset between $H_0=67.36\\pm0.54$ km/s/Mpc \\cite{Planck:2018vyg} and $H_0=73.04\\pm1.04$ km/s/Mpc \\cite{Riess:2021jrx} \\src{f-s0-00584}.",
+   "problem": "inconsistent",
+   "fix": "The slope is quoted as $12.0$ km/s/Mpc per unit $N_{\\rm eff}$ earlier in Results but as $12.06$ here; $5.68/12.06\\approx0.471$, not $0.473$. Use one slope value consistently and recompute $\\Delta N_{\\rm eff}$."
+  },
+  {
+   "section": "results",
+   "quote": "The fiducial Planck acoustic angle $100\\theta_*=1.0411$ \\cite{Planck:2018vyg} \\src{f-s0-00022} was held fixed while solving for $H_0$ as a function of $N_{\\rm eff}$, in two branches: $\\Omega_c h^2=0.12$ fixed with $z_{\\rm eq}$ free \\src{f-s0-00022}, and $\\Omega_c h^2$ rescaled to keep $z_{\\rm eq}=3402.9$ fixed \\src{f-s0-00013}.",
+   "problem": "inconsistent",
+   "fix": "Data and Methods state the fiducial $100\\theta_*=1.041178$ 'used throughout', whereas Results fixes $100\\theta_*=1.0411$. State explicitly whether the fixed target is the Planck-reported 1.0411 or the CAMB 1.041178 and use one value consistently."
+  },
+  {
+   "section": "discussion",
+   "quote": "The result is sensitive to the adopted deuterium input, which must be stated beside each number when such values are compared (Table~\\ref{tab:bbn-fixed}).",
+   "problem": "inconsistent",
+   "fix": "Refer to an existing table (e.g. Table~\\ref{tab:bbn}) or add the missing table labeled tab:bbn-fixed."
+  },
+  {
+   "section": "conclusions",
+   "quote": "gives $\\Delta\\chi^2=27.3$ in BBN helium and deuterium",
+   "problem": "inconsistent",
+   "fix": "should say $\\Delta\\chi^2=23.1$ as in Results for the fully thermalized point"
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:h0_neff_degeneracy",
+   "findings": [
+    "f-s0-00022",
+    "f-s0-00048",
+    "f-s0-00013",
+    "f-s0-00100"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:damping_ratio",
+   "findings": [
+    "f-s0-00015",
+    "f-s0-00008",
+    "f-s0-00247"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:bbn_yields",
+   "findings": [
+    "f-s0-00215",
+    "f-s0-00009",
+    "f-s0-00428"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:sterile_tension",
+   "findings": [
+    "f-s0-00255",
+    "f-s0-00142",
+    "f-s0-00139",
+    "f-s0-00020"
+   ],
+   "attempts": 2
+  }
+ ],
+ "disputed": {
+  "f-s0-00043": "the same result is contested as f-s0-00458",
+  "f-s0-00092": "judged implausible before writing: not physics: describes data-file/software properties (83 Planck PR3 binned TT bandpowers, ell 47.7-2499, 5 CSV columns, no bin edges) and instruction to compare theory at bandpower centers, not a measurement of nature or data.",
+  "f-s0-00134": "the same result is contested as f-s0-00458",
+  "f-s0-00168": "the same result is contested as f-s0-00054",
+  "f-s0-00233": "the same result is contested as f-s0-00574"
  },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00009",
+    "f-s0-00208"
+   ],
+   "what": "Same Standard BBN point (Omega_b h2=0.02237, Delta N_eff=0) gives Yp=0.247187, D/H=2.44826e-5 versus Yp=0.2469, D/H=2.4448e-5 because different BBN implementations (PRIMAT 2021 bbn_abundances table versus 63-reaction PRyMordial bbn__compute_bbn_abundances)."
+  },
+  {
+   "findings": [
+    "f-s0-00024",
+    "f-s0-00492"
+   ],
+   "what": "Same Cooke+18 D/H measurement quoted as (2.527 +/-0.030)e-5 versus 2.547e-5 +/-0.025 (and 2.547e-5 +/-0.025 meas +/-0.06 theory) with different central value and error."
+  },
+  {
+   "findings": [
+    "f-s0-00022",
+    "f-s0-00013"
+   ],
+   "what": "Same fixed 100theta_*=1.0411 acoustic degeneracy gives H0 slope ~12.0 km/s/Mpc per Delta N_eff versus ~4.98 km/s/Mpc per Delta N_eff because Omega_c h2=0.12 held fixed (z_eq free) versus Omega_c h2 rescaled to keep z_eq=3402.9 fixed (scale_omch2_with_neff=true vs false)."
+  },
+  {
+   "findings": [
+    "f-s0-00042",
+    "f-s0-00618"
+   ],
+   "what": "Same BEST fully-thermalized sterile point BBN exclusion gives Delta chi2=23.1 (4.81 sigma) versus Delta chi2=27.3 (pulls 4.18 and 3.54 sigma) because different measurement/theory error budgets (server internal versus quadrature of Aver 0.0034+0.0003 and Cooke 0.025+0.06)."
+  },
+  {
+   "findings": [
+    "f-s0-00015",
+    "f-s0-00046"
+   ],
+   "what": "Same fixed-H0 damping ratio d(theta_D/theta_*)/dN_eff gives 0.0037615 per unit versus 0.003668 per unit because averaged over Delta N_eff in [-1,+1] versus local interval [0,0.5]."
+  }
+ ],
  "compiled": true,
- "compile_log": ""
+ "compile_log": "",
+ "passed": true
 }

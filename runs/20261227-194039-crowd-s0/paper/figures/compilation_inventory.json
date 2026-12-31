@@ -1,0 +1,47 @@
+{
+ "caption": "Hubble diagram entry count per supernova compilation shown as bars with baryon acoustic oscillation measurement count indicated as horizontal reference line.",
+ "panels": [
+  {
+   "xlabel": "SN compilation",
+   "ylabel": "Number of entries [count]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Hubble diagram entries",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 1590,
+       "finding": "f-s0-00065"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 1829,
+       "finding": "f-s0-00065"
+      },
+      {
+       "x": "Union3",
+       "y": 22,
+       "finding": "f-s0-00065"
+      },
+      {
+       "x": "DES-Dovekie",
+       "y": 1820,
+       "finding": "f-s0-00065"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "DESI BAO",
+     "value": 13,
+     "finding": "f-s0-00014"
+    }
+   ]
+  }
+ ]
+}

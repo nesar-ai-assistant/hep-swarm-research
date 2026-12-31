@@ -1,0 +1,79 @@
+{
+ "caption": "Gaussian tension relative to Planck and BBN chi-squared difference relative to the Standard Model for Dodelson-Widrow sterile neutrinos are shown as a function of extra effective neutrino number. Different point sets denote different mass and mixing grids and the short-baseline best fit.",
+ "panels": [
+  {
+   "xlabel": "Delta N_eff",
+   "ylabel": "Gaussian tension vs Planck [sigma]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "DW product grid masses 0.1 to 10000 eV sin2 2theta 1e-5 to 0.42",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.398,
+       "y": 2.6588,
+       "finding": "f-s0-00255"
+      },
+      {
+       "x": 0.324,
+       "y": 2.22,
+       "finding": "f-s0-00255"
+      },
+      {
+       "x": 1.0,
+       "y": 6.2,
+       "finding": "f-s0-00255"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "Delta N_eff",
+   "ylabel": "BBN Delta chi2 vs SM",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "DW product grid masses 0.1 to 7000 eV sin2 2theta 0.0001 to 0.42 low mixing",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.03981,
+       "y": -0.46,
+       "finding": "f-s0-00142"
+      }
+     ]
+    },
+    {
+     "label": "DW product grid masses 0.1 to 3000 eV sin2 2theta 1e-5 to 0.42",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.398,
+       "y": 0.62,
+       "finding": "f-s0-00139"
+      }
+     ]
+    },
+    {
+     "label": "DW SBL best fit m_s 1.14 eV sin2 2theta 0.42",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1.0,
+       "y": 23.1,
+       "finding": "f-s0-00020"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,182 +1,846 @@
 {
- "sections": {
-  "introduction": {
-   "problems_in_code": [
-    {
-     "quote": "In this paper we report the staged infrastructure with full statistical plus systematic supernova covariances and the established supernova-only consistency checks, and we identify the joint results as open and to be obtained on a shared cosmological grid with the common baryon acoustic oscillation ",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [
+      {
+       "quote": "In this paper we describe the staged supernova and baryon acoustic oscillation inputs, the identical baryon acoustic oscillation plus microwave background prescription used for every compilation, and the supernova-only subset tests that are established under a consistent methodology.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "We address whether the shift of the inferred $w_0$ and $w_a$ away from the cosmological constant is driven by a particular supernova subset defined by redshift interval, survey provenance, or host-galaxy properties, and whether the same subset produces a comparable shift in every compilation.",
+       "problem": "inconsistent",
+       "fix": "Add Results for survey-provenance and host-galaxy subset fits, or narrow the stated scope to redshift-interval and magnitude-offset cuts only."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [
+      {
+       "quote": "We use four SN compilations staged with full stat+sys covariance together with a common DESI DR2 BAO baseline held fixed for all comparisons \\src{f-s0-00123} \\cite{DESI:2025zgx}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The same dataset staged at $z>0.01$ corresponds to 1590 SNe, with 1624 SNe for $z>0$ when calibrators are counted separately \\src{f-s0-00123}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "In detail, DES-Dovekie (dataset=des_dovekie) totals 1820 SNe with 1623 DES SNe with survey code 10 and 197 low-$z$ externals decomposed as 117 with code 150, 16 with code 63, 31 with code 64, 22 with code 65, 8 with code 5 and 3 with code 66 \\src{f-s0-00235}.",
+       "problem": "unsupported",
+       "fix": "197: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The Pantheon+ (dataset=pantheonplus) SALT2 catalog provides HOST\\_LOGMASS for all 1701 light curves \\src{f-s0-00033}, and the staged SALT2 catalogs provide 1701 rows for Pantheon+ (dataset=pantheonplus) and 1829 rows for DES-SN5YR (dataset=des5yr) \\src{f-s0-00123}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "\\caption{Staged SN and BAO samples sharing a common DESI DR2 BAO baseline.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "Redshift intervals, sample sizes and covariance dimensions are as counted in the staged Hubble-diagram files.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "DES-Dovekie (dataset=des\\_dovekie) & 1820 \\src{f-s0-00086} & $0.02509$--$1.14418$ \\src{f-s0-00086} & $1820\\times1820$ \\src{f-s0-00086} & 197 low-$z$ SNe in codes 63/64/5/65/66/150 \\src{f-s0-00089}; 1623 code 10 \\src{f-s0-00235}",
+       "problem": "misstated",
+       "fix": "The dataset label should read dataset=des\\_dovekie -> des\\_dovekie corrected to des\\_dovekie, i.e. dataset=des_dovekie, matching how_computed sn__fetch_sn_sample(dataset=\"des_dovekie\") in f-s0-00086/f-s0-00235."
+      },
+      {
+       "quote": "Per-SN SALT2 parameters with host-mass information exist for the per-SN samples \\cite{SNLS:2007cqk}.",
+       "problem": "miscited",
+       "fix": "SNLS:2007cqk covers SALT2/SALT3 light-curve standardization only; it does not cover the existence of HOST_LOGMASS in the staged per-SN catalogs. Attach \\src{f-s0-00123} (SALT2 catalogs with HOST_LOGMASS for pantheonplus and des5yr) and \\src{f-s0-00033} (HOST_LOGMASS for all Pantheon+ light curves) to the host-mass-availability claim, and keep \\cite{SNLS:2007cqk} only for the SALT2 parameterization itself."
+      },
+      {
+       "quote": "The Pantheon+ (dataset=pantheonplus) SALT2 catalog provides HOST\\_LOGMASS for all 1701 light curves \\src{f-s0-00033},",
+       "problem": "overstated",
+       "fix": "Add the finding's caveat: f-s0-00033 was 'recomputed 2 times, each time by re-running the same calculation: the calculation itself was not cross-checked', so state that the 1701 rows with HOST_LOGMASS were confirmed only by re-running the same fetch, not independently cross-checked."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [
+      {
+       "quote": "We staged the SN compilations with their full statistical plus systematic covariance matrices and analytically marginalized global magnitude offsets \\cite{Scolnic:2021amr,Brout:2022vxf,DES:2024jxu,DES:2024hip,Rubin:2023jdq,DES:2025sig,Popovic:2025glk,SNLS:2007cqk}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "\\caption{Verification of SN covariance as true covariance via flat $\\Lambda$CDM $\\chi^2/N$ at $\\Omega_m=0.3$, $H_0=70$ km s$^{-1}$ Mpc$^{-1}$ with offset marginalized.}",
+       "problem": "unsupported",
+       "fix": "0.3, 70: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The BAO block comprises $13$ distance measurements \\src{f-s0-00105} covering $z=0.295$ to $z=2.33$ \\src{f-s0-00130} with full $13\\times13$ covariance for $D_M/r_d$, $D_H/r_d$ and $D_V/r_d$ \\src{f-s0-00105}, where $D_V/r_d$ anchors the low-redshift bin and $D_M/r_d+D_H/r_d$ span the remaining bins \\src{f-s0-00174} as illustrated in Fig.~\\ref{fig:inventory}.",
+       "problem": "invented",
+       "fix": "Drop 'as illustrated in Fig.~\\ref{fig:inventory}' for the $D_V/r_d$ vs $D_M/r_d+D_H/r_d$ bin assignment: fig:inventory plots only the SN compilation point counts and a horizontal reference line marking the DESI DR2 BAO sample size, not which BAO observable occupies which redshift bin. Say the figure illustrates only the BAO sample size, or remove the figure reference from this clause."
+      },
+      {
+       "quote": "The method was verified at $\\Omega_m=0.3$ and $H_0=70$ km s$^{-1}$ Mpc$^{-1}$ \\src{f-s0-00130} with an analytically marginalized offset, as summarized in Table~\\ref{tab:verify} and Fig.~\\ref{fig:lowz_anchor}.",
+       "problem": "invented",
+       "fix": "Change to 'as summarized in Table~\\ref{tab:verify}': fig:lowz_anchor plots low-redshift counts below fixed redshift thresholds and median redshift for the four compilations, not the flat-LCDM chi2/N verification at Om=0.3, H0=70, which appears only in Table~\\ref{tab:verify}."
+      },
+      {
+       "quote": "Subset tests are defined identically for all compilations as a minimum-redshift cut $z_{\\rm min}$ scan through $z<0.1$ \\src{f-s0-00174}, removal of each low-$z$ survey block where numeric survey codes differ between compilations, a free low-$z$/high-$z$ magnitude offset at $z=0.1$ \\src{f-s0-00174} illustrated in Fig.~\\ref{fig:mag_offset}, and a host-mass split at the canonical threshold using SALT2/SALT3 HOSTLOGMASS catalogs illustrated in Fig.~\\ref{fig:population_shift}.",
+       "problem": "invented",
+       "fix": "Remove the \\src{f-s0-00174} attachments and the unsupported claims: f-s0-00174's how_computed only counts SNe with z<0.1 (630) and z<0.03 (357) and tabulates survey codes in the Pantheon+ HD file; no finding's how_computed shows a z_min scan, a removal of low-z survey blocks, or a z=0.1 magnitude-offset test being defined. Keep only what is actually plotted (the magnitude offset in Fig.~\\ref{fig:mag_offset} and the host-mass split in Fig.~\\ref{fig:population_shift}) without the f-s0-00174 citation, or source these tests to findings that actually computed them."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "Subset tests are defined identically for all compilations as a minimum-redshift cut $z_{\\rm min}$ scan through $z<0.1$ \\src{f-s0-00174}, removal of each low-$z$ survey block where numeric survey codes differ between compilations, a free low-$z$/high-$z$ magnitude offset at $z=0.1$ \\src{f-s0-00174} illustrated in Fig.~\\ref{fig:mag_offset}, and a host-mass split at the canonical threshold using SALT2/SALT3 HOSTLOGMASS catalogs illustrated in Fig.~\\ref{fig:population_shift}.",
+       "problem": "inconsistent",
+       "fix": "Report the survey-removal and host-mass split fit results in Results, or state explicitly that these remain open pending the joint BAO+CMB grid."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "The staged SN samples differ in low-redshift leverage (Fig.~\\ref{fig:lowz_anchor}) while sharing the same $13$-point BAO baseline (Fig.~\\ref{fig:inventory}) \\cite{Scolnic:2021amr,Brout:2022vxf,DES:2024jxu,DES:2024hip,Rubin:2023jdq,DES:2025sig}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The staged SN samples differ in low-redshift leverage (Fig.~\\ref{fig:lowz_anchor}) while sharing the same $13$-point BAO baseline (Fig.~\\ref{fig:inventory}) \\cite{Scolnic:2021amr,Brout:2022vxf,DES:2024jxu,DES:2024hip,Rubin:2023jdq,DES:2025sig}.",
+       "problem": "unsupported",
+       "fix": "13: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "SN-only flat $w$CDM fits with full statistical plus systematic covariance and offset marginalisation at $z>0.01$ are consistent with $w=-1$.",
+       "problem": "unsupported",
+       "fix": "0.01: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{SN-only offset-marginalised fits at $z>0.01$ with full covariance.",
+       "problem": "unsupported",
+       "fix": "0.01: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The marginalised $w_{a}=-2.89\\pm1.88$ hits the prior edge and the calculation reports \\texttt{hits\\_prior\\_edge}, so this is not a joint BAO+CMB result \\src{f-s0-00158}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "Removing the two lowest-redshift spline nodes with the common $z>0.1$ cut reduces Union3 from $22$ to $20$ nodes with $16$ degrees of freedom.",
+       "problem": "unsupported",
+       "fix": "0.1, 22, 20, 16: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The calculation reports \\texttt{hits\\_prior\\_edge}, so $w_{a}$ becomes more negative rather than moving toward $\\Lambda$CDM under the same SN-only, offset-marginalised method with the differing $z_{\\min}$ and $n_{\\rm grid}$ inputs stated here \\src{f-s0-00181}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "All fits report \\texttt{hits\\_prior\\_edge} where noted and are SN-only, not joint BAO+CMB.}",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "With the same $z>0.1$ cut Pantheon+ retains $960$ SNe from $1590$ with $630$ SNe at $z<0.1$ \\src{f-s0-00311}.",
+       "problem": "unsupported",
+       "fix": "1590, 630: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The same-cut $\\Lambda$CDM fit with \\texttt{dataset=pantheonplus}, \\texttt{model=lcdm}, \\texttt{zmin}=0.1 has $\\chi^{2}_{\\min}=834.69$ versus $834.40$ for $w_{0}w_{a}$CDM, giving $\\Delta\\chi^{2}(\\Lambda{\\rm CDM}-w_{0}w_{a}{\\rm CDM})=0.28$ for two additional parameters, with \\texttt{hits\\_prior\\_edge} set, and is SN-only \\src{f-s0-00311}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The Pantheon+ and Union3 $z>0.1$ results differ in \\texttt{dataset}, \\texttt{model} and \\texttt{n\\_grid} as stated in Table~\\ref{tab:w0wa} and are not the same measurement \\cite{Scolnic:2021amr,Brout:2022vxf,Rubin:2023jdq}.",
+       "problem": "unsupported",
+       "fix": "0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "We fit a free magnitude step between $z<0.1$ and $z\\ge0.1$ at fixed flat Planck $\\Lambda$CDM with $\\Omega_{m}=0.3153$, $H_{0}=70\\,{\\rm km\\,s^{-1}\\,Mpc^{-1}}$, overall offset marginalised and full covariance, as shown in Fig.~\\ref{fig:mag_offset} (Fig.~\\ref{fig:population_shift} shows the corresponding SALT population shifts).",
+       "problem": "unsupported",
+       "fix": "0.1, 0.1, 0.3153, 70: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{Free $z<0.1$ versus $z\\ge0.1$ magnitude step at fixed flat $\\Lambda$CDM, overall offset marginalised with full covariance.",
+       "problem": "unsupported",
+       "fix": "0.1, 0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "This recomputed $w_{0}w_{a}$CDM best fit replaces the undocumented grid minimum at $w_{0}=-0.28$ and is SN-only \\src{f-s0-00329}.",
+       "problem": "unsupported",
+       "fix": "0.28: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "File-level comparison of the reusable \\texttt{m0054} SN-only grids gives profile $\\Delta\\chi^{2}=\\chi^{2}_{\\Lambda{\\rm CDM,min}}-\\chi^{2}_{w_{0}w_{a}{\\rm CDM,min}}=0.667$ for Pantheon+ at $(\\Omega_{m},w_{0},w_{a})=(0.33,-0.25,-3.3)$, $16.84$ for DES-SN5YR at $(\\Omega_{m},w_{0},w_{a})=(0.39,-2.0,0.3)$, and $21.57$ for DES-Dovekie at $(\\Omega_{m},w_{0},w_{a})=(0.41,-2.0,-0.15)$ on the coarse $21\\tim",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "File-level comparison of the reusable \\texttt{m0054} SN-only grids gives profile $\\Delta\\chi^{2}=\\chi^{2}_{\\Lambda{\\rm CDM,min}}-\\chi^{2}_{w_{0}w_{a}{\\rm CDM,min}}=0.667$ for Pantheon+ at $(\\Omega_{m},w_{0},w_{a})=(0.33,-0.25,-3.3)$, $16.84$ for DES-SN5YR at $(\\Omega_{m},w_{0},w_{a})=(0.39,-2.0,0.3)$, and $21.57$ for DES-Dovekie at $(\\Omega_{m},w_{0},w_{a})=(0.41,-2.0,-0.15)$ on the coarse $21\\tim",
+       "problem": "unsupported",
+       "fix": "21, 21, 21: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "\\caption{File-level profile $\\Delta\\chi^{2}=\\chi^{2}_{\\Lambda{\\rm CDM,min}}-\\chi^{2}_{w_{0}w_{a},{\\rm min}}$ from the reusable \\texttt{m0054} SN-only grids on a coarse $21\\times21\\times21$ $(\\Omega_{m},w_{0},w_{a})$ grid.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "\\caption{File-level profile $\\Delta\\chi^{2}=\\chi^{2}_{\\Lambda{\\rm CDM,min}}-\\chi^{2}_{w_{0}w_{a},{\\rm min}}$ from the reusable \\texttt{m0054} SN-only grids on a coarse $21\\times21\\times21$ $(\\Omega_{m},w_{0},w_{a})$ grid.",
+       "problem": "unsupported",
+       "fix": "21, 21, 21: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "while sharing the same $13$-point BAO baseline (Fig.~\\ref{fig:inventory}) \\cite{Scolnic:2021amr,Brout:2022vxf,DES:2024jxu,DES:2024hip,Rubin:2023jdq,DES:2025sig}.",
+       "problem": "miscited",
+       "fix": "Attach the BAO-baseline claim to \\cite{DESI:2025zgx} (and add a \\src for the \"13-point\" count or remove \"13-point\"); keep the SN-compilation citations for the SN samples only."
+      },
+      {
+       "quote": "This recomputed $w_{0}w_{a}$CDM best fit replaces the undocumented grid minimum at $w_{0}=-0.28$ and is SN-only \\src{f-s0-00329}.",
+       "problem": "unsupported",
+       "fix": "Say it replaces the previously claimed $w_0=-0.28095$ from f-s0-00041 (a value f-s0-00329 notes was not printed by its calculation), or remove; do not call it the undocumented m0054 grid minimum, whose DES-SN5YR coarse-grid $w_0$ is $-2.0$ per f-s0-00317."
+      },
+      {
+       "quote": "The DES-SN5YR coarse-grid minimum is superseded by the direct recomputation in Table~\\ref{tab:w0wa}.",
+       "problem": "inconsistent",
+       "fix": "Change to \"superseded by the direct recomputation stated in the text above\", or add the DES-SN5YR recomputed row to Table~\\ref{tab:w0wa}."
+      }
+     ],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "Removing the two lowest-redshift spline nodes with the common $z>0.1$ cut reduces Union3 from $22$ to $20$ nodes with $16$ degrees of freedom.",
+       "problem": "inconsistent",
+       "fix": "Reconcile with Data, which states Union3 contains 1 node at $z<0.1$; a $z>0.1$ cut should remove one node (22\u219221), not two."
+      },
+      {
+       "section": "results",
+       "quote": "\\caption{Free $z<0.1$ versus $z\\ge0.1$ magnitude step at fixed flat $\\Lambda$CDM, overall offset marginalised with full covariance. Inputs that differ from the GLS check are stated.}",
+       "problem": "inconsistent",
+       "fix": "Add a textual reference to Table~\\ref{tab:step} (e.g., 'listed in Table~\\ref{tab:step}') or remove the table."
+      },
+      {
+       "section": "results",
+       "quote": "The DES-SN5YR coarse-grid minimum is superseded by the direct recomputation in Table~\\ref{tab:w0wa}.",
+       "problem": "inconsistent",
+       "fix": "Refer to the text paragraph containing the recomputation instead, or add the DES-SN5YR recomputed row to Table~\\ref{tab:w0wa}."
+      },
+      {
+       "section": "results",
+       "quote": "For DES-Dovekie with the same $\\Omega_{m}=0.3153$ method the step is $+0.0248\\pm0.0120$ mag at $2.1\\sigma$ with $\\Delta\\chi^{2}=4.29$ \\src{f-s0-00315}.",
+       "problem": "inconsistent",
+       "fix": "Change $2.1\\sigma$ to $2.07\\sigma$ to match Table~\\ref{tab:step}, or update the table entry to $2.1\\sigma$."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "For the $z=0.1$ split the mean SALT colour and stretch offsets change sign between compilations.",
+       "problem": "unsupported",
+       "fix": "0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The inputs that define this Tripp term differ from the $z=0.1$ means in Table~\\ref{tab:popshift} in threshold and sample size, so the two diagnostics cannot be combined as the same measurement.",
+       "problem": "unsupported",
+       "fix": "0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The same $z=0.1$ comparison performed with offset-marginalized full covariance and a fixed Planck $\\Lambda$CDM reference gives positive steps for all compilations (Fig.~\\ref{fig:mag_offset}), showing that the reference cosmology and the covariance matter and that an unweighted population sign reversal need not appear as an opposite residual step.",
+       "problem": "unsupported",
+       "fix": "0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "A $z_{\\min}=0.1$ cut thus removes about 40\\% of Pantheon+ but only about 11\\% of DES-SN5YR/Dovekie, and a per-code removal removes different colour-stretch populations as shown in Table~\\ref{tab:surveytripp}.",
+       "problem": "unsupported",
+       "fix": "0.1, 40: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "For a $z=0.05$ split the fiducial population term $0.15\\times\\Delta(x_1)-3\\times\\Delta(c)$ is $-0.151$ mag \\src{f-s0-00069} for Pantheon+ (524 low-$z$ versus 1056 high-$z$ SNe, $\\Delta(x_1)=-0.4765\\pm0.0567$ \\src{f-s0-00069} and $\\Delta(c)=+0.02652\\pm0.00478$ \\src{f-s0-00069})",
+       "problem": "inconsistent",
+       "fix": "Change 524 to 534 to match the Data section count of Pantheon+ SNe at $z<0.05$, or explain the 10-SNe difference (e.g., calibrators excluded)."
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The free low versus high redshift magnitude step preferred in the DES samples is consistent with zero in Pantheon+, while the compressed Union nodes move further from $\\Lambda$CDM when low-redshift nodes are removed, as illustrated by the leverage in Fig.~\\ref{fig:lowz_anchor} and the offsets in Fig.~\\ref{fig:mag_offset}.",
+       "problem": "mixed",
+       "fix": "State that the two Union3 fits compared differ in more than the node removal: the 20-node fit uses zmin=0.1 and n_grid=41 while the 22-node fit has zmin and n_grid not given, e.g. '...when low-redshift nodes are removed (with zmin=0.1 and n_grid=41 in the 20-node fit versus zmin and n_grid not given in the 22-node fit, so the differing inputs are as stated)'."
+      },
+      {
+       "quote": "The free low versus high redshift magnitude step preferred in the DES samples is consistent with zero in Pantheon+, while the compressed Union nodes move further from $\\Lambda$CDM when low-redshift nodes are removed, as illustrated by the leverage in Fig.~\\ref{fig:lowz_anchor} and the offsets in Fig.~\\ref{fig:mag_offset}.",
+       "problem": "overstated",
+       "fix": "Add the dropped caveat: both Union3 w0wa fits report hits_prior_edge (marginalised w_a=-2.89\u00b11.88 at the prior edge, best-fit w_a=-3.6181 and -5.0890), so '...move further from $\\Lambda$CDM when low-redshift nodes are removed, with both fits reporting \\texttt{hits\\_prior\\_edge}, i.e. the more negative w_a is a prior-edge movement rather than a constraint'."
+      },
+      {
+       "quote": "We attribute this to compilation-dependent selection: differences in light-curve stretch and colour populations and in host-mass distributions mean the same redshift or survey cut does not correspond to the same physical selection, as shown in Fig.~\\ref{fig:population_shift}.",
+       "problem": "invented",
+       "fix": "Fig.~\\ref{fig:population_shift} plots SALT population mean shifts (z<0.1 minus z>=0.1 and HOST_LOGMASS>=10 minus <10) for Pantheon+ and DES-SN5YR; it does not plot host-mass distributions or any survey cut. It should say: 'differences in SALT stretch and colour population means between low and high redshift and between high- and low-host-mass bins mean the same redshift cut does not correspond to the same physical selection, as shown in Fig.~\\ref{fig:population_shift}'."
+      },
+      {
+       "quote": "Next steps are to compute the joint profile $\\Delta\\chi^2$ and $w_0$, $w_a$ offsets per cut, perform host-mass split fits on the shared grid, and quantify calibration systematics versus low-redshift anchor volume \\cite{DESI:2025zgx} \\cite{Planck:2018vyg} \\cite{Linder:2002et}.",
+       "problem": "miscited",
+       "fix": "The trailing cites attach to 'quantify calibration systematics versus low-redshift anchor volume', but DESI:2025zgx covers BAO distance measurements, Planck:2018vyg cosmological parameters, and Linder:2002et the w0wa parametrization \u2014 none covers SN calibration systematics or low-redshift anchor volume. Attach \\cite{DESI:2025zgx} \\cite{Planck:2018vyg} \\cite{Linder:2002et} to the shared BAO+CMB w0wa grid / joint-profile clauses and add \\cite{Popovic:2025glk} (with the SN calibration references) for the calibration-systematics clause."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     }
-   ],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "data": {
-   "problems_in_code": [
-    {
-     "quote": "$N$ is number of SNe or nodes; $z$ span is observed heliocentric/CMB redshift range; $N(z<0.1)$ and median $z$ quantify the low-$z$ anchor.}\n\n\\begin{adjustbox}{max width=\\textwidth}\\begin{tabular}{lccccc}\n\\toprule\nSample & $N$ & $z$ span & Covariance & $N(z<0.1)$ & median $z$ \\\\\n\\midrule\nPantheon+ &",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We present the baryon acoustic oscillation and supernova distance measurements under identical background priors and the supernova-only subset constraints that test redshift and magnitude-offset dependence, so that differences among results can be attributed to the supernova data and their treatment.",
+       "problem": "inconsistent",
+       "fix": "We present the supernova distance measurements with the DESI DR2 BAO baseline held identical for every compilation, and the supernova-only subset constraints that test redshift and magnitude-offset dependence, so that differences among the supernova-only results can be attributed to the supernova data and their treatment; the joint BAO+CMB+SN constraints under identical Planck priors remain open because the common w0wa BAO+CMB grid has not yet been generated."
+      }
+     ],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "We present the baryon acoustic oscillation and supernova distance measurements under identical background priors and the supernova-only subset constraints that test redshift and magnitude-offset dependence, so that differences among results can be attributed to the supernova data and their treatment.",
+       "problem": "inconsistent",
+       "fix": "We present supernova-only subset constraints that test redshift and magnitude-offset dependence; the joint analysis under identical BAO and CMB background priors remains open pending generation of the common $w_0w_a$ BAO+CMB grid."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "No validated joint BAO+CMB+SN $\\Delta\\chi^{2}$ against $\\Lambda$CDM under minimum-redshift, survey-removal, or free low-$z$/high-$z$ magnitude-offset cuts has been established from these staged files alone; such tables require the common $H_{0}r_{d}$-profiled BAO+CMB term to be added to the offset-m",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "At $z>0.01$ the Pantheon+ sample comprises 1590 SNe, with 1624 SNe for $z>0$ when calibrators are counted separately \\src{f-s0-00123}.",
+       "problem": "misstated",
+       "fix": "At $z>0.01$ the Pantheon+ sample comprises 1590 SNe, with 1624 SNe for $z>0$ with calibrators excluded \\src{f-s0-00123}."
+      },
+      {
+       "quote": "1624 at $z>0$ \\src{f-s0-00123}",
+       "problem": "overstated",
+       "fix": "1624 at $z>0$ with calibrators excluded \\src{f-s0-00123}"
+      },
+      {
+       "quote": "We use four SN compilations with full stat+sys covariance together with a common DESI DR2 BAO baseline held fixed for all comparisons \\src{f-s0-00123} \\cite{DESI:2025zgx}.",
+       "problem": "invented",
+       "fix": "We use four SN compilations with full covariance (covariance-verified dimensions; stat+sys stated only for DES-SN5YR) together with a common DESI DR2 BAO baseline \\src{f-s0-00123} \\cite{DESI:2025zgx}."
+      },
+      {
+       "quote": "Per-SN SALT2 light-curve standardization \\cite{SNLS:2007cqk} parameters with host-mass information exist for the per-SN samples \\src{f-s0-00123} \\src{f-s0-00033}.",
+       "problem": "unsupported",
+       "fix": "Per-SN SALT2 light-curve standardization \\cite{SNLS:2007cqk} parameters with host-mass information exist for Pantheon+ and DES-SN5YR (the per-SN samples for which the HOST_LOGMASS column is confirmed) \\src{f-s0-00123} \\src{f-s0-00033}."
+      }
+     ],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "At $z>0.01$ the Pantheon+ sample comprises 1590 SNe, with 1624 SNe for $z>0$ when calibrators are counted separately \\src{f-s0-00123}.",
+       "problem": "inconsistent",
+       "fix": "Reconcile the counts: 1590 SNe at z>0.01 plus 10 Cepheid calibrators gives 1600, not 1624; also explain the separate 1701 SALT2 rows, or correct the numbers."
+      },
+      {
+       "section": "data",
+       "quote": "DES-Dovekie loses 9 SNe relative to DES-SN5YR, comprising 12 DES SNe and 1 low-$z$ SN in the net \\src{f-s0-00235}.",
+       "problem": "inconsistent",
+       "fix": "Correct the breakdown so the net change is 9 (e.g., 12 DES SNe lost and 3 low-z SNe gained), since 12+1 does not equal 9."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "Each SN compilation enters only through its own $w_0w_a$CDM constraint \\cite{Linder:2002et}, with its full-covariance offset-marginalized $\\chi^2$ added separately on the shared $(\\Omega_m,H_0 r_d,w_0,w_a)$ grid because the BAO cosmology fitter accepts only a Gaussian $(w_0,w_a)$ SN prior \\src{f-s0-00105}.",
+       "problem": "inconsistent",
+       "fix": "State that this joint procedure is planned but not yet executed: the shared $(\\Omega_m,H_0 r_d,w_0,w_a)$ BAO+CMB grid has not been generated, so Results are SN-only and the joint table remains open."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We reanalyse the supernova Hubble diagram with the DESI DR2 BAO baseline held identical for every compilation and with an analytic marginalisation over the overall magnitude offset.",
+       "problem": "invented",
+       "fix": "No finding's how_computed includes any BAO data \u2014 every cited calculation is SN-only, and the section's own closing sentence states the common w0wa BAO+CMB grid 'has not yet been generated'. Rephrase as: 'We reanalyse the supernova Hubble diagram SN-only with an analytic marginalisation over the overall magnitude offset; the DESI DR2 BAO baseline is held identical across compilations only in the planned joint fit, which has not yet been run.'"
+      },
+      {
+       "quote": "The marginalised $w_{a}$ reaches the prior edge, so $w_{a}$ becomes more negative rather than moving toward $\\Lambda$CDM when the differing minimum redshift (uncut versus $z>0.1$) and grid resolution (unspecified versus $41$ points per parameter) are stated \\src{f-s0-00158}\\src{f-s0-00181}.",
+       "problem": "misstated",
+       "fix": "f-s0-00158's how_computed is sn__fit_sn_cosmology(dataset=\"union3\", model=\"w0wacdm\") with zmin not given (tool default, which elsewhere is z>0.01), not 'uncut'. Replace '(uncut versus $z>0.1$)' with '(not specified/default versus $z>0.1$)'."
+      },
+      {
+       "quote": "Union3 & $22$ nodes, uncut, edge & $(\\Omega_{m},w_{0},w_{a})=(0.4250,-0.5845,-3.6181)$ \\src{f-s0-00158} & $20.5216$ \\src{f-s0-00158} & $18$ \\src{f-s0-00158} \\\\",
+       "problem": "misstated",
+       "fix": "Change the Cut label '22 nodes, uncut, edge' to '22 nodes, zmin not specified (default), edge' \u2014 f-s0-00158 gives no zmin in how_computed, so 'uncut' is a setting the calculation does not state."
+      },
+      {
+       "quote": "The Pantheon+ and Union3 $z>0.1$ rows in Table~\\ref{tab:w0wa} use different SN compilations and different fit models and are not the same measurement \\src{f-s0-00181}\\src{f-s0-00311} \\cite{Scolnic:2021amr,Brout:2022vxf,Rubin:2023jdq}.",
+       "problem": "misstated",
+       "fix": "Both rows are flat w0waCDM fits (model=\"w0wacdm\" in both f-s0-00181 and f-s0-00311); the fit model is the same. What differs is the compilation (Union3 vs Pantheon+) and the grid resolution (41-point vs unspecified). Replace 'different fit models' with 'different compilations and grid settings'."
+      },
+      {
+       "quote": "Tables~\\ref{tab:wcdm}--\\ref{tab:grids} summarise the measurements that are established from the SN-only, offset-marginalised, full-covariance calculations.",
+       "problem": "overstated",
+       "fix": "'Established' drops f-s0-00317's printed caveat that the m0054 grid provenance is not documented and the values are 'file-level comparisons rather than validated joint-fit results'. Rephrase: 'Tables~\\ref{tab:wcdm}--\\ref{tab:grids} summarise the SN-only, offset-marginalised, full-covariance calculations; the Table~\\ref{tab:grids} entries are coarse-grid file-level comparisons whose grid provenance is not documented, not established results.'"
+      }
+     ],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "We reanalyse the supernova Hubble diagram with the DESI DR2 BAO baseline held identical for every compilation and with an analytic marginalisation over the overall magnitude offset.",
+       "problem": "inconsistent",
+       "fix": "We reanalyse the supernova Hubble diagram with an analytic marginalisation over the overall magnitude offset; the DESI DR2 BAO baseline is held fixed for planned joint comparisons but is not yet included in these SN-only fits, as stated later in the same section."
+      },
+      {
+       "section": "results",
+       "quote": "With the common $z>0.1$ cut, the Union3 fit uses $20$ nodes and $16$ degrees of freedom on a $41$-point-per-parameter grid; the SN-only best fit moves to $w_{0}=-0.4621$, $w_{a}=-5.0890$ and $\\chi^{2}_{\\min}=17.818$ \\src{f-s0-00181}.",
+       "problem": "inconsistent",
+       "fix": "Correct to 21 nodes (22 total minus the 1 node at z<0.1 stated in Data) or explain which additional node is removed by the z>0.1 cut."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We interpret the SN-only subset diagnostics with the BAO+CMB block held identical for all compilations, so differences between compilations are attributable to the SN samples themselves.",
+       "problem": "invented",
+       "fix": "Remove 'with the BAO+CMB block held identical'; no finding shows that block, and the joint BAO+CMB grid has not been generated. Say the SN-only diagnostics are interpreted without a joint BAO+CMB block."
+      },
+      {
+       "quote": "The same sign reversal is seen with the alternative $z>0.01$ non-calibrator definition that gives $\\Delta c = +0.02445$ mag \\src{f-s0-00203} for Pantheon+ versus $-0.01816$ mag \\src{f-s0-00203} for DES-SN5YR, and $\\Delta x_1 = -0.440$ \\src{f-s0-00203} versus $+0.178$ \\src{f-s0-00203}.",
+       "problem": "mixed",
+       "fix": "State the differing inputs: f-s0-00179 uses 1590 Pantheon+ SNe with 630 at z<0.1, while f-s0-00203 uses 1580 non-calibrator SNe with 620 at z<0.1, so +0.02516 and +0.02445 are not the same measurement and must not be combined without that difference."
+      },
+      {
+       "quote": "Below $z=0.05$ the mean host mass is lower by $0.15359$ dex \\src{f-s0-00206} in Pantheon+ ($9.71588\\pm0.05477$ \\src{f-s0-00206} versus $9.86947\\pm0.03620$ \\src{f-s0-00206}, $p=0.012$ \\src{f-s0-00206}) but only $-0.01047$ dex \\src{f-s0-00206} in DES-SN5YR ($10.24329$ \\src{f-s0-00206} versus $10.25376$ \\src{f-s0-00206}, $p=0.30$ \\src{f-s0-00206}), so host-mass and redshift selection couple differently per compilation.",
+       "problem": "misstated",
+       "fix": "Use the range in how_computed: 'For $0.01<z<0.05$ versus $z\\ge0.05$, the low-minus-high mean host-mass difference is $+0.15359$ dex in Pantheon+ ... and $-0.01047$ dex in DES-SN5YR ...'; do not say 'below $z=0.05$' or 'lower by' a negative value."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "We interpret the SN-only subset diagnostics with the BAO+CMB block held identical for all compilations, so differences between compilations are attributable to the SN samples themselves.",
+       "problem": "inconsistent",
+       "fix": "We interpret the SN-only subset diagnostics; the BAO+CMB block is planned to be held identical for all compilations in future joint fits, but the common grid has not yet been generated."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "The free low versus high redshift magnitude step preferred in the DES samples is consistent with zero in Pantheon+, while the compressed Union3 nodes move further from $\\Lambda$CDM when low-redshift nodes are removed (with zmin=0.1 and n\\_grid=41 in the 20-node fit versus zmin and n\\_grid not given in the 22-node fit, so the differing inputs are as stated), with both fits reporting \\texttt{hits\\_p",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The free low versus high redshift magnitude step preferred in the DES samples is consistent with zero in Pantheon+, while the compressed Union3 nodes move further from $\\Lambda$CDM when low-redshift nodes are removed (with zmin=0.1 and n\\_grid=41 in the 20-node fit versus zmin and n\\_grid not given in the 22-node fit, so the differing inputs are as stated), with both fits reporting \\texttt{hits\\_p",
+       "problem": "unsupported",
+       "fix": "0.1, 41, 20, 22: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We find no supernova subset that moves the $w_0w_a$CDM constraints away from $\\Lambda$CDM in the same way in every compilation when examined with supernova-only offset-marginalized fits sharing the DESI DR2 BAO baseline.",
+       "problem": "inconsistent",
+       "fix": "We find no supernova subset that moves the $w_0w_a$CDM best-fit points or profile $\\Delta\\chi^2$ away from $\\Lambda$CDM in the same way in every compilation in supernova-only offset-marginalized fits; the DESI DR2 BAO baseline is held for the planned joint BAO+CMB analysis, not included in these SN-only fits."
+      },
+      {
+       "quote": "We attribute this to compilation-dependent selection: differences in SALT stretch and colour population means between low and high redshift and between high- and low-host-mass bins mean the same redshift cut does not correspond to the same physical selection, as shown in Fig.~\\ref{fig:population_shift}.",
+       "problem": "unsupported",
+       "fix": "Fig.~\\ref{fig:population_shift} shows differing SALT population mean shifts between low/high redshift and high/low host-mass bins in Pantheon+ and DES-SN5YR; this motivates, but does not by itself demonstrate, that the same redshift cut corresponds to different physical selection across compilations."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "We find no supernova subset that moves the $w_0w_a$CDM constraints away from $\\Lambda$CDM in the same way in every compilation when examined with supernova-only offset-marginalized fits sharing the DESI DR2 BAO baseline.",
+       "problem": "inconsistent",
+       "fix": "We find no supernova subset that moves the $w_0w_a$CDM constraints away from $\\Lambda$CDM in the same way in every compilation in supernova-only offset-marginalized fits; the joint analysis sharing the DESI DR2 BAO baseline remains open."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
     }
-   ],
-   "auditor_issues": [
-    {
-     "quote": "DESI DR2 BAO provides 13\\src{f-s0-00099} distance measurements $D_{V}/r_{d}$ at $z=0.295$ and $D_{M}/r_{d}$ plus $D_{H}/r_{d}$ at $z=0.51,0.706,0.934,1.321,1.484$ and at $z=2.33$",
-     "problem": "unsupported",
-     "fix": "Generalize to findings: DESI DR2 BAO provides 13\\src{f-s0-00099} distance measurements ($D_{M}/r_{d}$, $D_{H}/r_{d}$, $D_{V}/r_{d}$ across redshifts)\\src{f-s0-00027} spanning $0.295$\\src{f-s0-00099} to $2.33$\\src{f-s0-00099}; remove per-redshift observable-to-z assignment or move breakdown to \\cite{DESI:2025zgx}"
-    },
-    {
-     "quote": "with a symmetric $13 \\times 13$\\src{f-s0-00027} covariance",
-     "problem": "misstated",
-     "fix": "with a symmetric $13 \\times 13$\\src{f-s0-00099} covariance (max |C - C^T| = 0 per f-s0-00099); f-s0-00027 only supports 13 measurements with full covariance, not symmetric"
-    },
-    {
-     "quote": "with a $1829 \\times 1829$ covariance, DES-Dovekie contains 1820\\src{f-s0-00045} SNe spanning $0.02509$\\src{f-s0-00045} to $1.14418$\\src{f-s0-00045} with a $1820 \\times 1820$ covariance, and Union3 is provided as 22\\src{f-s0-00045} compressed spline nodes spanning $0.05$\\src{f-s0-00045} to $2.26226$\\src{f-s0-00045} with a $22 \\times 22$ covariance",
-     "problem": "unsupported",
-     "fix": "Add \\src for covariance sizes or note inference: with a $1829 \\times 1829$\\src{f-s0-00045} covariance (inferred from 1829 SNe) ... with a $1820 \\times 1820$\\src{f-s0-00045} covariance ... with a $22 \\times 22$\\src{f-s0-00045} covariance; as written the three N x N covariance numbers have no \\src"
-    },
-    {
-     "quote": "We use four SN compilations together with DESI DR2 BAO\\cite{DESI:2025zgx}",
-     "problem": "unsupported",
-     "fix": "We use 4\\src{f-s0-00031} SN compilations together with DESI DR2 BAO\\cite{DESI:2025zgx}"
-    }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "methods": {
-   "problems_in_code": [
-    {
-     "quote": "Four supernova Hubble diagrams with full statistical plus systematic covariances are staged with identical BAO and used for every cut.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [
+      {
+       "quote": "This paper reports the staged inputs, the identical BAO+CMB recipe, and the supernova-only subset results that are established; the joint BAO+CMB+SN Delta-chi2 table under each cut remains open because the common $w_0w_a$ BAO+CMB grid is not yet generated.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "We present the supernova distance measurements with the DESI DR2 BAO baseline held identical for every compilation, and the supernova-only subset constraints that test redshift and magnitude-offset dependence, so that differences among the supernova-only results can be attributed to the supernova data and their treatment",
+       "problem": "inconsistent",
+       "fix": "We present the supernova-only subset constraints; the DESI DR2 BAO baseline is held identical for every compilation only in the planned joint fit, which is not included in the supernova-only results"
+      },
+      {
+       "section": "introduction",
+       "quote": "We examine whether the shift of the inferred $w_0$ and $w_a$ away from the cosmological constant is driven by a particular supernova subset defined by redshift interval or by a low-redshift versus high-redshift magnitude offset, and whether the same selection produces a comparable shift in every compilation when the baryon acoustic oscillation and microwave background constraints are held identical for all comparisons.",
+       "problem": "inconsistent",
+       "fix": "We examine whether the shift ... is driven by a particular supernova subset ... using supernova-only fits; whether the same selection produces a comparable shift when BAO and CMB constraints are held identical remains open pending the joint grid"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
     },
-    {
-     "quote": "\\begin{table}[t]\n\\centering\n\\caption{Staged supernova and BAO samples used with the identical BAO plus CMB prior.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The Pantheon+ SALT2 catalog contains 1701 light curves \\src{f-s0-00033}, which is the larger light-curve catalog from which the Hubble-diagram selections are drawn.",
+       "problem": "invented",
+       "fix": "The Pantheon+ SALT2 catalog contains 1701 light curves \\src{f-s0-00033} (the finding states only that it provides HOST_LOGMASS for all 1701 light curves enabling host-mass splits; no finding states that the Hubble-diagram selections are drawn from this catalog \u2014 remove the relative clause)."
+      }
+     ],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "At $z>0.01$ the Pantheon+ sample comprises 1590 SNe with 1624 SNe at $z>0$ with calibrators excluded",
+       "problem": "inconsistent",
+       "fix": "At $z>0.01$ the Pantheon+ sample comprises 1590 SNe including 10 calibrators, i.e. 1580 SNe with calibrators excluded (or correct the 1624 figure to match the 1580 used in the Discussion)"
+      },
+      {
+       "section": "data",
+       "quote": "Union3 (dataset=union3) contains 1 node at $z<0.1$ with median node $z=0.60$",
+       "problem": "inconsistent",
+       "fix": "Union3 (dataset=union3) contains 2 nodes at $z<0.1$ (since the Results state that the $z>0.1$ cut removes the two lowest-redshift nodes from 22, leaving 20)"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "Coarse supernova-only grids staged for reuse are $21\\times21\\times21$ in $\\Omega_m=0.15$--$0.55$, $w_0=-2$ to $0.5$, $w_a=-6$ to $3$ with $201$-point $\\Lambda$CDM $\\Omega_m$ profiles and offset-marginalised $\\chi^2$.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "The planned joint procedure is for each SN compilation to enter only through its own $w_0w_a$CDM constraint \\cite{Linder:2002et}, with its full-covariance offset-marginalized $\\chi^2$ to be added separately on a shared $(\\Omega_m,H_0 r_d,w_0,w_a)$ grid because the BAO cosmology fitter accepts only a Gaussian $(w_0,w_a)$ SN prior \\src{f-s0-00105}; this shared BAO+CMB grid has not yet been generated, so results to date are SN-only and the joint $\\Delta\\chi^2$ table remains open.",
+       "problem": "inconsistent",
+       "fix": "Remove this description of a joint procedure from Methods, or state explicitly that no result in the paper uses it; the Results contain only SN-only fits with no shared BAO+CMB grid"
+      },
+      {
+       "section": "methods",
+       "quote": "the reusable intermediates are SN-only $\\chi^2$ grids on an identical coarse sampling of $21$ points per $w_0w_a$CDM parameter \\src{f-s0-00285} plus $201$-point $\\Lambda$CDM $\\Omega_m$ profiles \\src{f-s0-00285}",
+       "problem": "inconsistent",
+       "fix": "State that the Union3 fits in the Results use a different $41$-point-per-parameter grid, so the $21$-point grids described here are not the ones used for all Results"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
     },
-    {
-     "quote": "No validated joint DESI DR2 BAO plus CMB plus supernova $w_0 w_a$ grid yet exists in the staged area; only $\\Lambda$CDM $\\Omega_m$--$H_0 r_{\\rm d}$ BAO grids with $\\chi^2_{\\rm min}=10.35$ are established.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "Using a full-covariance generalised least-squares fit of $r=\\mu-\\mu_{\\Lambda{\\rm CDM}}(\\Omega_{m}=0.3)$ with separate terms for $z<0.1$ and $z\\ge0.1$, the DES-Dovekie low-minus-high residual offset is $+0.0332\\pm0.0120$ mag from $201$ SNe at $z<0.1$ versus $1619$ at $z\\ge0.1$",
+       "problem": "inconsistent",
+       "fix": "Clarify that this $+0.0332$ mag GLS value at $\\Omega_m=0.3$ is a different measurement from the $+0.02478\\pm0.01196$ mag profiled step at $\\Omega_m=0.3153$ reported earlier in the same section, or remove one of the two values"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
     },
-    {
-     "quote": "Without a selection function and survey-specific calibration model the offset-marginalised fits are not cosmological constraints on evolving dark energy, and provenance of earlier coarse supernova-only $\\Delta\\chi^2$ minima must be regarded as unverified until recomputed on the common $H_0 r_{\\rm d}",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "The Pantheon+ value $\\Delta c = +0.02516$ mag \\src{f-s0-00179} is from 1590 SNe with 630 at $z<0.1$ \\src{f-s0-00179}, whereas the alternative $z>0.01$ non-calibrator definition gives $\\Delta c = +0.02445$ mag \\src{f-s0-00203} from 1580 SNe with 620 at $z<0.1$ \\src{f-s0-00203}; the two are not the same measurement and must not be combined without stating the differing inputs, and the latter also gi",
+       "problem": "unsupported",
+       "fix": "630, 1580, 620: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "For $0.01<z<0.05$ versus $z\\ge0.05$, the low-minus-high mean host-mass difference is $+0.15359$ dex \\src{f-s0-00206} in Pantheon+ ($9.71588\\pm0.05477$ \\src{f-s0-00206} versus $9.86947\\pm0.03620$ \\src{f-s0-00206}, $p=0.012$ \\src{f-s0-00206}) and $-0.01047$ dex \\src{f-s0-00206} in DES-SN5YR ($10.24329$ \\src{f-s0-00206} versus $10.25376$ \\src{f-s0-00206}, $p=0.30$ \\src{f-s0-00206}), so host-mass and redshift selection couple differently per compilation.",
+       "problem": "misstated",
+       "fix": "Change the Pantheon+ low-minus-high value to $-0.15359$ dex (9.71588 minus 9.86947), or phrase it as 'lower by 0.15359 dex' rather than '+0.15359 dex low-minus-high'."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "the alternative $z>0.01$ non-calibrator definition gives $\\Delta c = +0.02445$ mag \\src{f-s0-00203} from 1580 SNe with 620 at $z<0.1$",
+       "problem": "inconsistent",
+       "fix": "Reconcile with the Data section, which states 1624 SNe at $z>0$ with calibrators excluded; use 1580 consistently or correct the Data section"
+      },
+      {
+       "section": "discussion",
+       "quote": "Relative to a flat $\\Omega_m=0.3$ fiducial with a global offset removed, the residual step $z<0.1$ minus $z\\ge0.1$ is $+0.02036\\pm0.00812$ mag in Pantheon+",
+       "problem": "inconsistent",
+       "fix": "State that this unweighted $\\Omega_m=0.3$ value differs from the full-covariance profiled step $+0.01030\\pm0.01048$ mag at $\\Omega_m=0.3153$ reported in the Results, or remove it"
+      },
+      {
+       "section": "discussion",
+       "quote": "The planned joint table of $\\Delta\\chi^2$ between $\\Lambda$CDM and $w_0w_a$CDM under minimum-redshift cuts, per low-redshift survey removals, and a free magnitude offset with identical BAO and CMB priors remains open.",
+       "problem": "inconsistent",
+       "fix": "remove (this sentence is repeated verbatim in the Conclusions)"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "The free low versus high redshift magnitude step preferred in the DES samples is consistent with zero in Pantheon+, while the compressed Union nodes move further from $\\Lambda$CDM when low-redshift nodes are removed (with $z_{\\rm min}=0.1$ and $n_{\\rm grid}=41$ in the 20-node fit versus $z_{\\rm min}$ and $n_{\\rm grid}$ not given in the 22-node fit, so the differing inputs are as stated), with both",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The free low versus high redshift magnitude step preferred in the DES samples is consistent with zero in Pantheon+, while the compressed Union nodes move further from $\\Lambda$CDM when low-redshift nodes are removed (with $z_{\\rm min}=0.1$ and $n_{\\rm grid}=41$ in the 20-node fit versus $z_{\\rm min}$ and $n_{\\rm grid}$ not given in the 22-node fit, so the differing inputs are as stated), with both",
+       "problem": "unsupported",
+       "fix": "0.1, 41, 20, 22, 2.89, 1.88, 3.6181, 5.0890: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We find no supernova subset that moves the $w_0w_a$CDM constraints away from $\\Lambda$CDM in the same way in every compilation when examined with supernova-only offset-marginalized fits sharing the DESI DR2 BAO baseline.",
+       "problem": "inconsistent",
+       "fix": "We find no supernova subset that moves the $w_0w_a$CDM constraints away from $\\Lambda$CDM in the same way in every compilation when examined with supernova-only offset-marginalized fits (the DESI DR2 BAO baseline is held identical across compilations only in the planned joint fit, which has not yet been run and is not included in these SN-only fits)."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "We find no supernova subset that moves the $w_0w_a$CDM constraints away from $\\Lambda$CDM in the same way in every compilation when examined with supernova-only offset-marginalized fits sharing the DESI DR2 BAO baseline.",
+       "problem": "inconsistent",
+       "fix": "We find no supernova subset that moves the $w_0w_a$CDM constraints away from $\\Lambda$CDM in the same way in every compilation when examined with supernova-only offset-marginalized fits (the DESI DR2 BAO baseline is not included in these SN-only fits; it is held identical only in the planned joint fit, which has not been run)"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
     }
-   ],
-   "auditor_issues": [
-    {
-     "quote": "Pantheon+ in the standard cut contains 1590 SNe spanning $0.01016$ to $2.26137$ and including $10$ calibrators\\src{f-s0-00108}",
-     "problem": "misstated",
-     "fix": "the '10 calibrators' detail is not in f-s0-00108; change to \\src{f-s0-00150} which states 'Pantheon+ 1590 rows incl. 10 calibrators' or remove the calibrator count"
-    },
-    {
-     "quote": "Four supernova Hubble diagrams with full statistical plus systematic covariances are staged with identical BAO and used for every cut.",
-     "problem": "unsupported",
-     "fix": "remove or add \\src - findings state four compilations (Pantheon+ 1590 \\src{f-s0-00108}/\\src{f-s0-00150}, DES-SN5YR 1829 \\src{f-s0-00108}, DES-Dovekie 1820 \\src{f-s0-00076}, Union3 22 \\src{f-s0-00108}) with full covariance; number 'Four' currently has no \\src"
-    },
-    {
-     "quote": "DES-SN5YR and DES-Dovekie share low-$z$ external codes totaling of order 200 SNe each, while Union3 has no per-supernova survey information.",
-     "problem": "unsupported",
-     "fix": "replace vague 'of order 200' with exact finding: DES-SN5YR and DES-Dovekie share low-z codes {5,63,64,65,66,150} holding 194 and 197 SNe respectively and Union3 is 22 nodes all coded survey 0 so survey cuts are impossible \\src{f-s0-00131}"
-    },
-    {
-     "quote": "Without a selection function and survey-specific calibration model the offset-marginalised fits are not cosmological constraints on evolving dark energy, and provenance of earlier coarse supernova-only $\\Delta\\chi^2$ minima must be regarded as unverified until recomputed on the common $H_0 r_{\\rm d}$-profiled grid reusing the staged vectors and covariances.",
-     "problem": "overstated",
-     "fix": "remove - findings only establish that no validated joint DESI DR2 BAO+CMB+SNe w0wa grid exists yet and only LCDM Om-H0rd BAO grids with chi2_min=10.35 are established \\src{f-s0-00078}, and that SN-only 21x21x21 grids exist \\src{f-s0-00251}; they do not support claims about selection functions, calibration models, or unverified earlier minima as cosmological constraints"
-    }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   },
-  "results": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "discussion": {
-   "problems_in_code": [
-    {
-     "quote": "The staged BAO vector and the four supernova Hubble diagrams with full statistical plus systematic covariances are summarized in Fig.~ and Fig.~.",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
-    },
-    {
-     "quote": "Its size for each $z_{\\rm min}$, leave-one-low-$z$-survey-out, and free low-$z$/high-$z$ offset cut, and the per-compilation offset magnitude that would remove any preference with its uncertainty, remain to be measured on the common $H_{0}r_{d}$-profiled grid reusing the staged vectors and covarianc",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
     }
-   ],
-   "auditor_issues": [
-    {
-     "quote": "Nevertheless the supernova-only Hubble-residual low minus high redshift offsets have the same positive sign in all three per-supernova compilations in the full-covariance offset-marginalised test (Fig.~\\ref{fig:lowz_offset}).",
-     "problem": "unsupported",
-     "fix": "remove - no finding provides Hubble-residual low-minus-high offsets; findings f-s0-00179/f-s0-00069/f-s0-00247 give opposite fiducial Tripp population terms (-0.139 to -0.151 mag for Pantheon+ vs +0.049 mag for DES-SN5YR)"
-    },
-    {
-     "quote": "Opposite mean colour and stretch shifts therefore do not map into opposite distance offsets, indicating that the bias corrections and covariance weighting do not preserve a simple $0.15\\Delta x_{1}-3\\Delta c$ translation into distance.",
-     "problem": "unsupported",
-     "fix": "remove - findings do not evaluate bias corrections, covariance weighting, or Hubble-residual distances; they only show opposite \u0394c/\u0394x1 and Tripp terms and that a common selection cannot be assumed"
-    },
-    {
-     "quote": "The Dovekie recalibration reduces the supernova-only low-$z$ offset but does not remove it, indicating recalibration alone does not explain the compilation dependence seen in Fig.~\\ref{fig:lowz_offset}.",
-     "problem": "unsupported",
-     "fix": "remove - no finding quantifies a Dovekie supernova-only low-z offset or its change; f-s0-00247 and f-s0-00089 only give counts 1820 vs 1829 SNe and 197 vs 194 low-z SNe"
-    },
-    {
-     "quote": "DES-SN5YR $z<0.1$\\src{f-s0-00179} & $-0.018$\\src{f-s0-00179} & $+0.18$\\src{f-s0-00179} & $+0.02$ to $+0.12$\\src{f-s0-00280} \\\\",
-     "problem": "misstated",
-     "fix": "remove Tripp entry or replace with 'no overall population Tripp term established for z<0.1' - f-s0-00280 gives survey-specific Tripp terms for codes 63,64,65,150 (+0.020,+0.067,+0.059,+0.118) and code 5 -0.050 relative to z>=0.1, not an overall DES-SN5YR z<0.1 term; the only overall DES Tripp term in findings is +0.049 mag for z<0.05 f-s0-00069/f-s0-00247"
-    },
-    {
-     "quote": "Pantheon+ in the $z>0.01$ cut contains $1590$\\src{f-s0-00247} SNe spanning the full $z>0.01$ range, compared to $1829$\\src{f-s0-00247} SNe in DES-SN5YR and $1820$\\src{f-s0-00247} SNe in DES-Dovekie \\cite{Popovic:2025glk}, as shown in Fig.~\\ref{fig:redshift_inventory}.",
-     "problem": "misstated",
-     "fix": "specify per finding f-s0-00247: Pantheon+ 1590 SNe z=0.01016-2.26137 (1590x1590 covariance, 10 calibrators) vs DES-SN5YR 1829 SNe z=0.02509-1.12132 and DES-Dovekie 1820 SNe z=0.02509-1.14418; DES samples do not span z>0.01"
-    }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "conclusions": {
-   "problems_in_code": [
-    {
-     "quote": "We have staged a standardized DESI DR2 BAO  sample with Planck 2018  prior $\\Omega_m = 0.315 \\pm 0.007$ and $H_0 r_{\\rm d} = 99.2 \\pm 0.8$ km s$^{-1}$ held identical for $4$ SN compilations with full statistical plus systematic covariances, including Pantheon+ with $1590$ SNe, for identical-prior jo",
-     "problem": "process",
-     "fix": "describe the physics, not who did the work or how it was organised"
-    }
-   ],
-   "auditor_issues": [
-    {
-     "quote": "and the significance of a low-$z$ magnitude step and the $w_0,w_a$ response to removing low-$z$ nodes differ between compilations.",
-     "problem": "unsupported",
-     "fix": "remove - findings in f-s0-00206 only document the host-mass selection difference (Pantheon+ -0.15359 dex, KS p=0.012 vs DES-SN5YR -0.01047 dex, KS p=0.30); no finding validates a low-z magnitude step significance or w0,wa response to removing low-z nodes."
-    }
-   ],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
-  },
-  "abstract": {
-   "problems_in_code": [],
-   "auditor_issues": [],
-   "auditor_completed": true,
-   "problems_in_code_after_revision": []
+   }
   }
+ ],
+ "removed": [
+  {
+   "section": "data",
+   "text": "The Pantheon+ SALT2 catalog contains 1701 light curves \\src{f-s0-00033}, which is the larger light-curve catalog from which the Hubble-diagram selections are drawn."
+  },
+  {
+   "section": "discussion",
+   "text": "We interpret the SN-only subset diagnostics with the BAO+CMB block held identical for all compilations, so differences between compilations are attributable to the SN samples themselves."
+  },
+  {
+   "section": "discussion",
+   "text": "The same sign reversal is seen with the alternative $z>0.01$ non-calibrator definition that gives $\\Delta c = +0.02445$ mag \\src{f-s0-00203} for Pantheon+ versus $-0.01816$ mag \\src{f-s0-00203} for DES-SN5YR, and $\\Delta x_1 = -0.440$ \\src{f-s0-00203} versus $+0.178$ \\src{f-s0-00203}."
+  },
+  {
+   "section": "discussion",
+   "text": "Below $z=0.05$ the mean host mass is lower by $0.15359$ dex \\src{f-s0-00206} in Pantheon+ ($9.71588\\pm0.05477$ \\src{f-s0-00206} versus $9.86947\\pm0.03620$ \\src{f-s0-00206}, $p=0.012$ \\src{f-s0-00206}) but only $-0.01047$ dex \\src{f-s0-00206} in DES-SN5YR ($10.24329$ \\src{f-s0-00206} versus $10.25376$ \\src{f-s0-00206}, $p=0.30$ \\src{f-s0-00206}), so host-mass and redshift selection couple different"
+  },
+  {
+   "section": "conclusions",
+   "text": "The free low versus high redshift magnitude step preferred in the DES samples is consistent with zero in Pantheon+, while the compressed Union nodes move further from $\\Lambda$CDM when low-redshift nodes are removed, as illustrated by the leverage in Fig.~\\ref{fig:lowz_anchor} and the offsets in Fig.~\\ref{fig:mag_offset}."
+  },
+  {
+   "section": "conclusions",
+   "text": "We attribute this to compilation-dependent selection: differences in light-curve stretch and colour populations and in host-mass distributions mean the same redshift or survey cut does not correspond to the same physical selection, as shown in Fig.~\\ref{fig:population_shift}."
+  },
+  {
+   "section": "conclusions",
+   "text": "Next steps are to compute the joint profile $\\Delta\\chi^2$ and $w_0$, $w_a$ offsets per cut, perform host-mass split fits on the shared grid, and quantify calibration systematics versus low-redshift anchor volume \\cite{DESI:2025zgx} \\cite{Planck:2018vyg} \\cite{Linder:2002et}.",
+   "only_the_citation": true
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "introduction",
+   "quote": "We present the baryon acoustic oscillation and supernova distance measurements under identical background priors and the supernova-only subset constraints that test redshift and magnitude-offset dependence, so that differences among results can be attributed to the supernova data and their treatment.",
+   "problem": "inconsistent",
+   "fix": "We present the supernova distance measurements with the DESI DR2 BAO baseline held identical for every compilation, and the supernova-only subset constraints that test redshift and magnitude-offset dependence, so that differences among the supernova-only results can be attributed to the supernova data and their treatment; the joint BAO+CMB+SN constraints under identical Planck priors remain open because the common w0wa BAO+CMB grid has not yet been generated."
+  },
+  {
+   "section": "introduction",
+   "quote": "We present the baryon acoustic oscillation and supernova distance measurements under identical background priors and the supernova-only subset constraints that test redshift and magnitude-offset dependence, so that differences among results can be attributed to the supernova data and their treatment.",
+   "problem": "inconsistent",
+   "fix": "We present supernova-only subset constraints that test redshift and magnitude-offset dependence; the joint analysis under identical BAO and CMB background priors remains open pending generation of the common $w_0w_a$ BAO+CMB grid."
+  },
+  {
+   "section": "data",
+   "quote": "At $z>0.01$ the Pantheon+ sample comprises 1590 SNe with 1624 SNe at $z>0$ with calibrators excluded",
+   "problem": "inconsistent",
+   "fix": "At $z>0.01$ the Pantheon+ sample comprises 1590 SNe including 10 calibrators, i.e. 1580 SNe with calibrators excluded (or correct the 1624 figure to match the 1580 used in the Discussion)"
+  },
+  {
+   "section": "data",
+   "quote": "Union3 (dataset=union3) contains 1 node at $z<0.1$ with median node $z=0.60$",
+   "problem": "inconsistent",
+   "fix": "Union3 (dataset=union3) contains 2 nodes at $z<0.1$ (since the Results state that the $z>0.1$ cut removes the two lowest-redshift nodes from 22, leaving 20)"
+  },
+  {
+   "section": "methods",
+   "quote": "Each SN compilation enters only through its own $w_0w_a$CDM constraint \\cite{Linder:2002et}, with its full-covariance offset-marginalized $\\chi^2$ added separately on the shared $(\\Omega_m,H_0 r_d,w_0,w_a)$ grid because the BAO cosmology fitter accepts only a Gaussian $(w_0,w_a)$ SN prior \\src{f-s0-00105}.",
+   "problem": "inconsistent",
+   "fix": "State that this joint procedure is planned but not yet executed: the shared $(\\Omega_m,H_0 r_d,w_0,w_a)$ BAO+CMB grid has not been generated, so Results are SN-only and the joint table remains open."
+  },
+  {
+   "section": "results",
+   "quote": "Using a full-covariance generalised least-squares fit of $r=\\mu-\\mu_{\\Lambda{\\rm CDM}}(\\Omega_{m}=0.3)$ with separate terms for $z<0.1$ and $z\\ge0.1$, the DES-Dovekie low-minus-high residual offset is $+0.0332\\pm0.0120$ mag from $201$ SNe at $z<0.1$ versus $1619$ at $z\\ge0.1$",
+   "problem": "inconsistent",
+   "fix": "Clarify that this $+0.0332$ mag GLS value at $\\Omega_m=0.3$ is a different measurement from the $+0.02478\\pm0.01196$ mag profiled step at $\\Omega_m=0.3153$ reported earlier in the same section, or remove one of the two values"
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:inventory",
+   "findings": [
+    "f-s0-00045",
+    "f-s0-00085",
+    "f-s0-00086"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:lowz_anchor",
+   "findings": [
+    "f-s0-00199"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:mag_offset",
+   "findings": [
+    "f-s0-00315",
+    "f-s0-00323"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:population_shift",
+   "findings": [
+    "f-s0-00179",
+    "f-s0-00180"
+   ],
+   "attempts": 1
+  }
+ ],
+ "disputed": {
+  "f-s0-00002": "judged implausible before writing: not physics: defines software recipe/configuration for galaxy__fit_bao_cosmology with CMB prior Om=0.3153 H0rd=99.17 to use, not a measurement of nature",
+  "f-s0-00006": "the same result is refuted as f-s0-00007",
+  "f-s0-00025": "judged implausible before writing: not physics: describes file staging/counting of hd.csv/cov.npy files under output/m0039 rather than an astrophysical quantity",
+  "f-s0-00054": "the same result is contested as f-s0-00075",
+  "f-s0-00078": "judged implausible before writing: not physics: reports existence/absence of LCDM grid files on server output tree and instructs to run fit_bao_cosmology(fit_w0wa=True) next",
+  "f-s0-00118": "the same result is contested as f-s0-00075",
+  "f-s0-00131": "the same result is contested as f-s0-00075",
+  "f-s0-00246": "judged implausible before writing: H0*rd=99.17 km/s is ~100x too low: H0~70 km/s/Mpc * rd~147 Mpc predicts H0*rd~1.0-1.1e4 km/s, observed value off by factor ~104 (h*rd vs H0*rd unit error)",
+  "f-s0-00251": "judged implausible before writing: not physics: reports cached file properties (21x21x21 chi2 cubes in output/m0054 for re-use) rather than a cosmological result",
+  "f-s0-00327": "the same result is contested as f-s0-00075"
  },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00158",
+    "f-s0-00181"
+   ],
+   "what": "same Union3 SN-only w0waCDM fit via sn__fit_sn_cosmology but different zmin (not given vs 0.1) and n_grid (not given vs 41) giving wa=-3.6181 vs wa=-5.0890, cannot be compared as same measurement"
+  },
+  {
+   "findings": [
+    "f-s0-00315",
+    "f-s0-00202"
+   ],
+   "what": "same DES-SN5YR z<0.1 magnitude step but different fiducial cosmology (Om=0.3153 vs Om=0.3) and error budget (full 1829x1829 covariance with offset marginalisation vs unweighted scatter) giving +0.03499 mag vs -0.000017 mag"
+  },
+  {
+   "findings": [
+    "f-s0-00315",
+    "f-s0-00323"
+   ],
+   "what": "same DES-Dovekie z=0.1 low-minus-high offset but different fiducial Om (0.3153 vs 0.3) and method (profiled DeltaM vs GLS on Om=0.3 fiducial) giving +0.02478 mag vs +0.0332 mag"
+  },
+  {
+   "findings": [
+    "f-s0-00174",
+    "f-s0-00217"
+   ],
+   "what": "same Pantheon+ low-z survey multiplicity but different number of distinct numeric survey codes (15 vs 13) for the 630 SNe at z<0.1"
+  },
+  {
+   "findings": [
+    "f-s0-00179",
+    "f-s0-00203"
+   ],
+   "what": "same Pantheon+ Delta_c low-high at z=0.1 split but different sample definition (1590 SNe incl. calibrators Nlow=630 vs 1580 non-calibrators Nlow=620) giving 0.02516 vs 0.02445 mag"
+  }
+ ],
  "compiled": true,
- "compile_log": ""
+ "compile_log": "",
+ "passed": true
 }

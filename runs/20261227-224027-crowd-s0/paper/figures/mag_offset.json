@@ -1,0 +1,51 @@
+{
+ "caption": "Free low minus high magnitude step at low redshift at fixed Planck LCDM with overall offset marginalised and full covariance. Filled points show the main fit for each supernova compilation and the separate point shows the additional GLS check for DES Dovekie.",
+ "panels": [
+  {
+   "xlabel": "SN compilation",
+   "ylabel": "low-minus-high magnitude step [mag]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Fixed Planck LCDM Om=0.3153, full covariance",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 0.0103,
+       "yerr": 0.01048,
+       "finding": "f-s0-00315"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 0.03499,
+       "yerr": 0.01168,
+       "finding": "f-s0-00315"
+      },
+      {
+       "x": "DES-Dovekie",
+       "y": 0.02478,
+       "yerr": 0.01196,
+       "finding": "f-s0-00315"
+      }
+     ]
+    },
+    {
+     "label": "DES-Dovekie GLS check Om=0.3 fiducial",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "DES-Dovekie",
+       "y": 0.03318,
+       "yerr": 0.012,
+       "finding": "f-s0-00323"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

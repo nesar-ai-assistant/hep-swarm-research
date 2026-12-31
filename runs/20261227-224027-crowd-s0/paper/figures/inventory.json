@@ -1,0 +1,124 @@
+{
+ "caption": "Number of distance measurements and redshift coverage for SN compilations sharing a common DESI DR2 BAO baseline. Points distinguish the SN samples and the horizontal line marks the BAO sample size.",
+ "panels": [
+  {
+   "xlabel": "SN compilation",
+   "ylabel": "Number of SNe / nodes [count]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Pantheon+ (dataset=pantheonplus)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 1590.0,
+       "finding": "f-s0-00045"
+      }
+     ]
+    },
+    {
+     "label": "DES-SN5YR (dataset=des5yr)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "DES-SN5YR",
+       "y": 1829.0,
+       "finding": "f-s0-00085"
+      }
+     ]
+    },
+    {
+     "label": "DES-Dovekie (dataset=des_dovekie)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "DES-Dovekie",
+       "y": 1820.0,
+       "finding": "f-s0-00086"
+      }
+     ]
+    },
+    {
+     "label": "Union3 (dataset=union3)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Union3",
+       "y": 22.0,
+       "finding": "f-s0-00086"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "DESI DR2 BAO",
+     "value": 13.0,
+     "finding": "f-s0-00045"
+    }
+   ]
+  },
+  {
+   "xlabel": "SN compilation",
+   "ylabel": "Maximum redshift []",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Pantheon+ (dataset=pantheonplus)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+",
+       "y": 2.26137,
+       "finding": "f-s0-00045"
+      }
+     ]
+    },
+    {
+     "label": "DES-SN5YR (dataset=des5yr)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "DES-SN5YR",
+       "y": 1.12132,
+       "finding": "f-s0-00085"
+      }
+     ]
+    },
+    {
+     "label": "DES-Dovekie (dataset=des_dovekie)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "DES-Dovekie",
+       "y": 1.14418,
+       "finding": "f-s0-00086"
+      }
+     ]
+    },
+    {
+     "label": "Union3 (dataset=union3)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Union3",
+       "y": 2.26226,
+       "finding": "f-s0-00086"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

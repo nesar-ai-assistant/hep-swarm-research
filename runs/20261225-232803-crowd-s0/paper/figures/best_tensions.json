@@ -1,0 +1,89 @@
+{
+ "caption": "Gaussian tensions of the fully thermalized BEST sterile neutrino point against early Universe probes and joint BBN likelihood; bars compare measurement-only and measurement plus PRyMordial theory uncertainties",
+ "panels": [
+  {
+   "xlabel": "Early Universe observable",
+   "ylabel": "Gaussian tension [sigma]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "measurement only",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck $N_{\\rm eff}$",
+       "y": 6.2,
+       "finding": "f-s0-00001"
+      },
+      {
+       "x": "Aver $Y_{\\rm P}$",
+       "y": 4.18,
+       "finding": "f-s0-00084"
+      },
+      {
+       "x": "Cooke D/H",
+       "y": 8.33,
+       "finding": "f-s0-00002"
+      }
+     ]
+    },
+    {
+     "label": "measurement + PRyMordial theory",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck $N_{\\rm eff}$",
+       "y": 6.2,
+       "finding": "f-s0-00084"
+      },
+      {
+       "x": "Aver $Y_{\\rm P}$",
+       "y": 4.18,
+       "finding": "f-s0-00084"
+      },
+      {
+       "x": "Cooke D/H",
+       "y": 3.7253,
+       "finding": "f-s0-00084"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "Joint BBN comparison for Delta $N_{\\rm eff}$=1",
+   "ylabel": "Delta chi^2 [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PRyMordial full network vs SM",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Joint $Y_{\\rm P}$+D/H",
+       "y": 23.1,
+       "finding": "f-s0-00011"
+      }
+     ]
+    },
+    {
+     "label": "PRIMAT 3-point interp vs best fit",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Joint $Y_{\\rm P}$+D/H",
+       "y": 29.34,
+       "finding": "f-s0-00083"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

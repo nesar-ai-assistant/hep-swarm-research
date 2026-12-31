@@ -1,0 +1,91 @@
+{
+ "caption": "PRIMAT BBN predictions for primordial helium mass fraction and deuterium abundance as a function of extra relativistic species at fixed baryon density compared with observational constraints. Connected points show the BBN predictions and horizontal bands show the observed primordial abundances.",
+ "panels": [
+  {
+   "xlabel": "$\\Delta N_{\\mathrm{eff}}$",
+   "ylabel": "$Y_p$",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PRIMAT, $\\Omega_b h^2=0.02237$",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": -1,
+       "y": 0.232573,
+       "finding": "f-s0-00215"
+      },
+      {
+       "x": 0,
+       "y": 0.247187,
+       "finding": "f-s0-00009"
+      },
+      {
+       "x": 0.5,
+       "y": 0.253721,
+       "finding": "f-s0-00428"
+      },
+      {
+       "x": 1,
+       "y": 0.259828,
+       "finding": "f-s0-00215"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Observed $Y_p$ band",
+     "value": 0.2453,
+     "err": 0.0034,
+     "finding": "f-s0-00215"
+    }
+   ]
+  },
+  {
+   "xlabel": "$\\Delta N_{\\mathrm{eff}}$",
+   "ylabel": "$D/H$",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PRIMAT, $\\Omega_b h^2=0.02237$",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": -1,
+       "y": 2.11184e-05,
+       "finding": "f-s0-00215"
+      },
+      {
+       "x": 0,
+       "y": 2.44826e-05,
+       "finding": "f-s0-00009"
+      },
+      {
+       "x": 0.5,
+       "y": 2.6151689504737035e-05,
+       "finding": "f-s0-00428"
+      },
+      {
+       "x": 1,
+       "y": 2.78143e-05,
+       "finding": "f-s0-00215"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Observed $D/H$ band",
+     "value": 2.527e-05,
+     "err": 3e-07,
+     "finding": "f-s0-00215"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "caption": "Dodelson-Widrow sterile neutrino impact on BBN effective neutrinos and BBN chi-square versus active-sterile mixing for representative sterile masses. Points show sampled predictions and horizontal marks show the BBN ninety-five percent limits with overclosure and X-ray excluded keV region indicated.",
+ "panels": [
+  {
+   "xlabel": "$\\sin^2 2\\theta$",
+   "ylabel": "$\\Delta N_{\\rm eff}$ [dimensionless]",
+   "xscale": "log",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "$m_s=100$ eV, DW 100-100000 eV grid",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1e-06,
+       "y": 0.204,
+       "finding": "f-s0-00029"
+      },
+      {
+       "x": 3.16e-06,
+       "y": 0.646,
+       "finding": "f-s0-00029"
+      }
+     ]
+    },
+    {
+     "label": "$m_s=100$ eV, DW 100 eV-1 MeV grid",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 3e-06,
+       "y": 0.613,
+       "finding": "f-s0-00064"
+      }
+     ]
+    },
+    {
+     "label": "$m_s=1$ keV, DW 1-50 keV grid",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1e-08,
+       "y": 0.01289,
+       "finding": "f-s0-00035"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "BBN 95% limit Neff scan 2-5",
+     "value": 0.548,
+     "finding": "f-s0-00018"
+    },
+    {
+     "label": "BBN 95% threshold interpolation 0.25-0.5",
+     "value": 0.49,
+     "finding": "f-s0-00076"
+    }
+   ]
+  },
+  {
+   "xlabel": "$\\sin^2 2\\theta$",
+   "ylabel": "$\\Delta \\chi^2_{\\rm BBN}$ [dimensionless]",
+   "xscale": "log",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "$m_s=100$ eV, DW 100 eV-100 keV grid",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1e-06,
+       "y": -1.13,
+       "finding": "f-s0-00029"
+      },
+      {
+       "x": 3.16e-06,
+       "y": 6.78,
+       "finding": "f-s0-00029"
+      }
+     ]
+    },
+    {
+     "label": "$m_s=100$ eV, DW 100 eV-1 MeV grid",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 3e-06,
+       "y": 5.7,
+       "finding": "f-s0-00064"
+      }
+     ]
+    }
+   ],
+   "references": []
+  }
+ ]
+}

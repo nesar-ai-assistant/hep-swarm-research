@@ -1,0 +1,37 @@
+{
+ "caption": "Observed cumulative surface density per square degree above a common mass threshold versus survey catalogue. Points denote measurements at fixed mass and redshift definition with different symbol sets for different threshold masses as given in the legend.",
+ "panels": [
+  {
+   "xlabel": "Catalogue",
+   "ylabel": "Cumulative surface density [clusters per deg2]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "M500c >= 5e14 Msun, 0<z<1.6",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "eRASS1-cosmo",
+       "y": 0.0531,
+       "finding": "f-s0-00227"
+      }
+     ]
+    },
+    {
+     "label": "M500c >= 3e14 Msun, 0<z<1.6",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "PSZ2",
+       "y": 0.0256,
+       "finding": "f-s0-00464"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

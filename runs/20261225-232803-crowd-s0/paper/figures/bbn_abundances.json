@@ -1,0 +1,125 @@
+{
+ "caption": "Left panel shows the PRyMordial helium-4 mass fraction Y_p and right panel the deuterium abundance D/H scaled by a power of ten, both versus the extra radiation parameter \u0394N_eff at fixed baryon density. Symbols mark BBN predictions at several values of \u0394N_eff, horizontal bands indicate observed helium and deuterium intervals, and a vertical line marks the joint upper limit.",
+ "panels": [
+  {
+   "xlabel": "\u0394N_eff",
+   "ylabel": "Y_p (mass fraction)",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PRyMordial network (tau_n not specified)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": -0.5,
+       "y": 0.2399,
+       "finding": "f-s0-00090"
+      }
+     ]
+    },
+    {
+     "label": "PRyMordial network (tau_n=878.4 s)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0,
+       "y": 0.2469,
+       "yerr": 0.0003,
+       "finding": "f-s0-00040"
+      }
+     ]
+    },
+    {
+     "label": "PRyMordial-calibrated scan",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1,
+       "y": 0.2596,
+       "finding": "f-s0-00089"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Aver 2021 Y_p (1\u03c3)",
+     "value": 0.2453,
+     "err": 0.0034,
+     "finding": "f-s0-00040"
+    },
+    {
+     "label": "95% joint upper limit (full scan)",
+     "value": 0.548,
+     "finding": "f-s0-00089"
+    }
+   ]
+  },
+  {
+   "xlabel": "\u0394N_eff",
+   "ylabel": "D/H \u00d7 10^5",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PRyMordial network (tau_n not specified)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": -0.5,
+       "y": 2.2802,
+       "finding": "f-s0-00090"
+      }
+     ]
+    },
+    {
+     "label": "PRIMAT 2021 table (bbn_abundances)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0,
+       "y": 2.4483,
+       "finding": "f-s0-00005"
+      },
+      {
+       "x": 1,
+       "y": 2.78143,
+       "finding": "f-s0-00061"
+      }
+     ]
+    },
+    {
+     "label": "PRyMordial-calibrated scan",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1,
+       "y": 2.777,
+       "finding": "f-s0-00089"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Cooke 2018 D/H (1\u03c3)",
+     "value": 2.547,
+     "err": 0.025,
+     "finding": "f-s0-00090"
+    },
+    {
+     "label": "95% joint upper limit (full scan)",
+     "value": 0.548,
+     "finding": "f-s0-00089"
+    }
+   ]
+  }
+ ]
+}

@@ -10,7 +10,7 @@ The requested identical-prior Δχ² against ΛCDM versus redshift, survey-remov
 | Strategy | crowd, 100 members x 4 cycles |
 | Models | ergo, mistral-large-4-nvfp4, muse-spark-bf16 |
 | MCP servers | sn, galaxy |
-| Cost | 62.6 min, 54.2 M tokens, 1972 tool calls (402 failed) |
+| Cost | 62.6 min, 54.2 M tokens, 1553 calls to MCP tools (289 failed), 306 to built-in helpers, 235 runs of code the agents wrote (113 failed) |
 | Outcome | 429 findings, 99 verified, 2 refuted |
 | Planted false claims | 9 of 12 caught, 0 accepted |
 | Findings building on another agent | 52% |

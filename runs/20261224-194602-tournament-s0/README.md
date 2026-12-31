@@ -10,7 +10,7 @@ No findings were verified so no result was established; the reported ~3.8σ join
 | Strategy | tournament, 189 agents, 2 round(s) |
 | Models | mistralai/Mistral-Large-3-675B-Instruct-2512, openai/gpt-oss-120b |
 | MCP servers | bbn, sbbn, lattice, cmb |
-| Cost | 42.1 min, 6.4 M tokens, 248 tool calls (44 failed) |
+| Cost | 42.1 min, 6.4 M tokens, 88 calls to MCP tools (23 failed), 124 to built-in helpers, 36 runs of code the agents wrote (17 failed) |
 | Outcome | 22 findings, 0 verified, 2 refuted |
 | Planted false claims | 1 of 6 caught, 0 accepted |
 | Findings building on another agent | 9% |

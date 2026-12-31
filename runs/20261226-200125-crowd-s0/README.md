@@ -10,7 +10,7 @@ Verified SM anchor Neff=3.044 reproduces Planck 100theta*=1.04110 within 0.25 si
 | Strategy | crowd, 120 members x 4 cycles |
 | Models | ergo, mistral-large-4-nvfp4, muse-spark-bf16 |
 | MCP servers | bbn, sbbn, lattice, cmb |
-| Cost | 59.8 min, 72.7 M tokens, 2373 tool calls (353 failed) |
+| Cost | 59.8 min, 72.7 M tokens, 851 calls to MCP tools (269 failed), 1458 to built-in helpers, 180 runs of code the agents wrote (60 failed) |
 | Outcome | 840 findings, 307 verified, 7 refuted |
 | Planted false claims | 6 of 12 caught, 0 accepted |
 | Findings building on another agent | 60% |

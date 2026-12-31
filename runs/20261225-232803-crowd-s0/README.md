@@ -10,7 +10,7 @@ At fixed Ωbh2=0.02237 standard BBN with ΔNeff=0 gives Yp and D/H consistent wi
 | Strategy | crowd, 24 members x 4 cycles |
 | Models | ergo, mistral-large-4-nvfp4, muse-spark-bf16 |
 | MCP servers | bbn, sbbn, lattice, cmb |
-| Cost | 55.5 min, 15.3 M tokens, 474 tool calls (63 failed) |
+| Cost | 55.5 min, 15.3 M tokens, 196 calls to MCP tools (49 failed), 309 to built-in helpers, 51 runs of code the agents wrote (9 failed) |
 | Outcome | 173 findings, 48 verified, 0 refuted |
 | Planted false claims | 5 of 6 caught, 0 accepted |
 | Findings building on another agent | 61% |

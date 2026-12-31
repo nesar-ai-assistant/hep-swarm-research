@@ -10,7 +10,7 @@ No verified findings were established. Unverified tool outputs reported a baseli
 | Strategy | tournament, 51 agents, 1 round(s) |
 | Models | mistralai/Mistral-Large-3-675B-Instruct-2512, openai/gpt-oss-120b |
 | MCP servers | bbn, sbbn, lattice, cmb |
-| Cost | 20.7 min, 2.4 M tokens, 104 tool calls (9 failed) |
+| Cost | 20.7 min, 2.4 M tokens, 23 calls to MCP tools (4 failed), 71 to built-in helpers, 10 runs of code the agents wrote (3 failed) |
 | Outcome | 7 findings, 0 verified, 3 refuted |
 | Planted false claims | 2 of 2 caught, 0 accepted |
 | Findings building on another agent | 14% |

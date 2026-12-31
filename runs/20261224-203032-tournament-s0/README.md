@@ -10,7 +10,7 @@ Joint BBN+CMB constraints on sterile neutrinos were not settled; most claims rem
 | Strategy | tournament, 242 agents, 2 round(s) |
 | Models | mistralai/Mistral-Large-3-675B-Instruct-2512, openai/gpt-oss-120b |
 | MCP servers | bbn, sbbn, lattice, cmb |
-| Cost | 62.3 min, 12.7 M tokens, 492 tool calls (57 failed) |
+| Cost | 62.3 min, 12.7 M tokens, 57 calls to MCP tools (6 failed), 420 to built-in helpers, 101 runs of code the agents wrote (8 failed) |
 | Outcome | 33 findings, 3 verified, 12 refuted |
 | Planted false claims | 6 of 6 caught, 0 accepted |
 | Findings building on another agent | 3% |

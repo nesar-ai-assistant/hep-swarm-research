@@ -10,7 +10,7 @@ Joint BAO+CMB+SN Δχ2 versus ΛCDM per subset was not verified, so no common dr
 | Strategy | crowd, 100 members x 4 cycles |
 | Models | ergo, mistral-large-4-nvfp4, muse-spark-bf16 |
 | MCP servers | sn, galaxy |
-| Cost | 167.5 min, 95.8 M tokens, 1911 tool calls (270 failed) |
+| Cost | 167.5 min, 95.8 M tokens, 819 calls to MCP tools (33 failed), 153 to built-in helpers, 1037 runs of code the agents wrote (236 failed) |
 | Outcome | 506 findings, 139 verified, 6 refuted |
 | Planted false claims | 8 of 12 caught, 0 accepted |
 | Findings building on another agent | 59% |

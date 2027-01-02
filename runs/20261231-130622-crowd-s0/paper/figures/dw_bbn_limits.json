@@ -1,0 +1,107 @@
+{
+ "caption": "Ninety-five percent BBN upper limit on sterile neutrino mixing versus sterile mass on log axes, with points and connecting lines for two Dodelson-Widrow scan configurations differing in mass range, grid size and mixing range.",
+ "panels": [
+  {
+   "xlabel": "sterile mass $m_s$ [keV]",
+   "ylabel": "sin^2 2theta [1]",
+   "xscale": "log",
+   "yscale": "log",
+   "series": [
+    {
+     "label": "PRyMordial BBN 95% DW 60x60 $m_s$ 500 eV-100 keV $\\sin^2 2\\theta$ $10^{-15}$-$10^{-5}$",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 0.5,
+       "y": 6.51e-07,
+       "finding": "f-s0-00045"
+      },
+      {
+       "x": 1.03,
+       "y": 2.98e-07,
+       "finding": "f-s0-00045"
+      },
+      {
+       "x": 2.1,
+       "y": 2.02e-07,
+       "finding": "f-s0-00045"
+      },
+      {
+       "x": 4.72,
+       "y": 9.25e-08,
+       "finding": "f-s0-00045"
+      },
+      {
+       "x": 9.68,
+       "y": 6.26e-08,
+       "finding": "f-s0-00045"
+      },
+      {
+       "x": 21.7,
+       "y": 2.87e-08,
+       "finding": "f-s0-00045"
+      },
+      {
+       "x": 44.6,
+       "y": 1.94e-08,
+       "finding": "f-s0-00045"
+      },
+      {
+       "x": 100,
+       "y": 8.9e-09,
+       "finding": "f-s0-00045"
+      }
+     ]
+    },
+    {
+     "label": "PRyMordial BBN 95% DW 80x80 $m_s$ 1-100 keV $\\sin^2 2\\theta$ $10^{-14}$-$10^{-4}$",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 1,
+       "y": 3.93e-07,
+       "finding": "f-s0-00284"
+      },
+      {
+       "x": 1.9,
+       "y": 2.2e-07,
+       "finding": "f-s0-00284"
+      },
+      {
+       "x": 3.61,
+       "y": 1.23e-07,
+       "finding": "f-s0-00284"
+      },
+      {
+       "x": 6.85,
+       "y": 6.85e-08,
+       "finding": "f-s0-00284"
+      },
+      {
+       "x": 13.8,
+       "y": 5.12e-08,
+       "finding": "f-s0-00284"
+      },
+      {
+       "x": 26.2,
+       "y": 2.86e-08,
+       "finding": "f-s0-00284"
+      },
+      {
+       "x": 49.7,
+       "y": 1.59e-08,
+       "finding": "f-s0-00284"
+      },
+      {
+       "x": 100,
+       "y": 8.9e-09,
+       "finding": "f-s0-00284"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "title": "Joint BBN, CMB and relic-density constraints on dark radiation: decisive exclusion of a fully thermalized eV sterile neutrino and the remaining sub-thermal window",
+ "sections": {
+  "introduction": {
+   "points": [
+    "Light relics are parameterized as extra relativistic energy Delta N_eff beyond the SM value N_eff=3.044, which already includes the entropy release of the QCD crossover at T_c=156.5+/-1.5 MeV ~10 micro-s after the Big Bang.",
+    "The research question is where combined BBN (He-4, D), CMB acoustic/damping scales and sterile-neutrino production leave room for or exclude new physics, quantified in sigma and Delta chi^2.",
+    "SM hadronic physics alone gives Delta N_eff=0 at BBN by construction; only non-standard light species can shift N_eff and must be compared to published Planck N_eff=2.99+/-0.17 and CMB-S4 forecast 3.044+/-0.03."
+   ],
+   "findings": [
+    "f-s0-00015",
+    "f-s0-00029",
+    "f-s0-00050",
+    "f-s0-00216"
+   ]
+  },
+  "data": {
+   "points": [
+    "BBN likelihood baseline: observed Yp=0.2449-0.2453+/-0.0034 (theory 0.0003, Aver et al. JCAP 03 2021) and D/H x1e5=2.547+/-0.025 (theory 0.06, Cooke et al. ApJ 855 2018) at Planck Omega_b h^2=0.02237+/-0.00015, neutron lifetime 878.4 s, with SM PRyMordial predictions Yp=0.2468-0.2469, D/H x1e5=2.443-2.445; Li7 remains 6.6 sigma high.",
+    "CMB anchor: Planck 2018 base chain Omega_b h^2=0.0223732+/-0.0001457 (25225 samples, fixed N_eff), published N_eff=2.99+/-0.17 TT,TE,EE+lowE+lensing+BAO and CMB-S4 sigma(N_eff)=0.03; 83 Planck PR3 TT binned bandpowers 48<ell<2499 S/N 846 and 45 ACT DR6 TT bandpowers 600<ell<6125 with covariance provide damping-tail lever arm but no bundled chain varies N_eff.",
+    "SM thermal history: HotQCD 2+1 flavor lattice EoS 130-400 MeV (Bazavov et al. PRD 90 094503) c_s^2 minimum 0.1445 at 146.4 MeV, trace-anomaly peak 200.9 MeV, e/T^4=13.369 at 400 MeV vs SB 15.627; QMHRG2020 1194-state HRG 30-180 MeV e/T^4=9.097 at 180 MeV peeling away above T_c, valid only >> BBN T~0.01-1 MeV.",
+    "Sterile-neutrino models: Dodelson-Widrow production scanned over m_s=1 eV-100 keV, sin^2 2theta=1e-15 to 0.1 (3600 and 6400 point grids); benchmark BEST SBL point m_s=1.14 eV (Delta m^2=1.3 eV^2) sin^2 2theta=0.42 fully thermalizes, keV benchmarks 7.1 keV 7e-11 etc."
+   ],
+   "findings": [
+    "f-s0-00110",
+    "f-s0-00318",
+    "f-s0-00056",
+    "f-s0-00315",
+    "f-s0-00267",
+    "f-s0-00119",
+    "f-s0-00544",
+    "f-s0-00145"
+   ]
+  },
+  "methods": {
+   "points": [
+    "PRyMordial-calibrated Yp/D/H fit valid N_eff in [2.044,6.044], Omega_b h^2 in [0.019,0.0257], m_s<~100 keV; near SM dYp/dN_eff=0.01351, d(D/H x1e5)/dN_eff=0.3308, helium drives limit, deuterium anchors Omega_b h^2.",
+    "Exclusion rule Delta chi^2 vs SM >3.84 (95%, 1 dof) ~4.8 sigma; sigma tension (N_eff-2.99)/0.17, CMB-S4 sigma 0.03 gives factor 5.7 gain; fixed-cosmology CAMB lensed spectra to ell=3000 (Neff key works per camb run producing Neff=4.044 H0=67.31) scored against bandpowers via chi^2/N and PTE for damping-tail test; base LCDM chains have no Neff column so posterior must be recomputed.",
+    "DW calculation returns Delta N_eff and Omega_s h^2; caveat partial-thermalisation fit crude: at 1 eV^2 1e-3 full QKE gives 0.93 where fit gives 0.40-0.398, used only qualitatively.",
+    "Systematic mapping: binned scans define BBN 95% sin^2 2theta(m_s) envelope and Omega_s h^2=0.12 overclosure line; X-ray whole-halo fluxes rescaled linearly with sin^2 2theta and f_DM for physical interpretation."
+   ],
+   "findings": [
+    "f-s0-00205",
+    "f-s0-00142",
+    "f-s0-00300",
+    "f-s0-00359",
+    "f-s0-00284",
+    "f-s0-00141",
+    "f-s0-00106"
+   ]
+  },
+  "results": {
+   "points": [
+    "BEST DW point (1.14 eV, 0.42) Delta N_eff=1.0 N_eff=4.044: BBN Yp=0.25956 vs 0.2449+/-0.004 (+3.7 sigma) D/H x1e5=2.7769 vs 2.547+/-0.025 (+9.2 sigma) Delta chi^2=23.10 chi^2=25.88 excluded at 95% (threshold 3.84, p=1.5e-6), 6.2 sigma above Planck N_eff (1.054/0.17) and 33.3 sigma for CMB-S4, Omega_s h^2=29.3 vs 0.120+/-0.001 factor ~244 overclosure, lambda_fs~9.4e5 kpc warm.",
+    "BBN-only (Yp+D/H) 95% limit Delta N_eff<0.55 (0.548) at 95% Delta chi^2=3.84; SM point pulls +0.47 sigma in Yp, -1.57 sigma in D/H (chi^2=2.77), CMB-predicted abundances offset +0.42 sigma Yp +0.55 sigma D/H vs measurements, no BBN/CMB discordance, overlap fully contains Planck N_eff posterior and SM 3.044; Delta N_eff=0.5 boundary Delta chi^2~2.44-2.94 still allowed.",
+    "DW mass-mixing envelope: BBN 95% sin^2 2theta =6.51e-7 at 500 eV, 2.98e-7 at 1.03 keV, 2.02e-7 at 2.1 keV, 9.25e-8 at 4.72 keV, 6.26e-8 at 9.68 keV, 2.87e-8 at 21.7 keV, 1.94e-8 at 44.6 keV, 8.9e-9 at 100 keV (756/3600 BBN-excluded, 1655 overclose; 2045/6400 and 3746/6400 in 80x80 scan); all envelope points overclose Omega_s h^2=2.588-490 at 0.5-100 keV so BBN boundary is not a viable all-DM window; all-DM line mixings 5.3e-10 at 4.72 keV to 2.2e-12 at 100 keV give Delta N_eff=0.002365-0.00011 BBN-allowed.",
+    "keV warm-DM slice: 7.1 keV 7e-11 Delta N_eff=0.000433 N_eff=3.0444 BBN Delta chi^2=-0.0056 allowed Yp=0.24682 D/H=2.4435 Omega_s h^2=0.033 f_DM=0.275 warm 151 kpc; rescaled to sin^2_eff=1.925e-11 flux 1.3e-4 ph/s/cm2 still NuSTAR M31/XMM blank-sky excluded (>2-7 keV relic line closed by X-ray, not BBN).",
+    "eV sub-thermal window survives BBN: 1 eV sin^2 1e-3 Delta N_eff=0.398 N_eff=3.442 Delta chi^2=0.62 allowed Omega_s h^2=0.055 no overclosure, 1e-4 gives 0.0398 Delta chi^2=-0.46 allowed; saturation to Delta N_eff=1.0 at sin^2>=0.003 (eV) or >=1e-7 (30-100 keV) returns Delta chi^2=23.1 exclusion and overclosure Omega~0.7-5510."
+   ],
+   "findings": [
+    "f-s0-00202",
+    "f-s0-00211",
+    "f-s0-00494",
+    "f-s0-00045",
+    "f-s0-00254",
+    "f-s0-00280",
+    "f-s0-00497",
+    "f-s0-00290",
+    "f-s0-00165"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "Degeneracy: helium slope dominates N_eff sensitivity; modest positive Delta N_eff 0.03-0.47 can improve BBN chi^2 by up to -1.13 by raising D/H toward 2.547 while Yp stays in band, mapping helium-deuterium degeneracy that joint Omega_b h^2 from D/H/CMB breaks.",
+    "Acoustic/damping degeneracy: raising N_eff shifts sound horizon r_drag 147.09 Mpc and theta_star 1.0411 but damping scale theta_d 0.16075 and Planck 83 bandpowers (chi^2/N=1.00 PTE 0.488) plus ACT 45 bandpowers (chi^2=59.36/45 PTE 0.074 at fixed cosmology N_eff=4.044) break CMB-only degeneracy; BBN Yp alone already exceeds CMB 6.2 sigma tension for Delta N_eff=1 (BBN 4.8 sigma equivalent).",
+    "Caveats and open: DW crude-fit offset means BEST exclusion robust in saturated Delta N_eff=1 regime but intermediate mixings need QKE; lattice EOS parameterization carries no uncertainties (published few %) T_c uncertainty cannot be propagated from curve alone; baryon susceptibilities chi2B=0.0027 at 100 MeV rising to 0.295 at 175 MeV, chi4/chi2=1 vs quark 0.0675, contribute ~chi2B*(mu_B/T)^2 ~eta^2 negligible at BBN T.",
+    "Hierarchy of limits: eV fully thermalized excluded independently by BBN, CMB acoustic/damping and overclosure; keV window closed first by relic density then X-ray, secondarily by BBN only deep in overclosed region (e.g. 7.1 keV 1e-8 BBN-allowed Delta chi^2=-0.66 but Omega=4.7 overcloses). No 1-20 keV point remains viable as f_DM=1 BBN-allowed X-ray-allowed crossing."
+   ],
+   "findings": [
+    "f-s0-00297",
+    "f-s0-00358",
+    "f-s0-00426",
+    "f-s0-00313",
+    "f-s0-00586",
+    "f-s0-00101",
+    "f-s0-00232",
+    "f-s0-00049"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "Fully thermalized light relic with Delta N_eff=1.0 (N_eff=4.044) is decisively excluded: BBN helium-4+deuterium Delta chi^2=23.1 (95% >3.84, 4.8 sigma for 1 dof), 6.2 sigma tension with Planck 2018 N_eff=2.99+/-0.17 (33 sigma with CMB-S4 sigma=0.03), and DM overproduction >240x; quantifies joint BBN+CMB acoustic/damping exclusion with no room for eV SBL sterile as dark radiation or DM.",
+    "Joint BBN+CMB allows only Delta N_eff <<1: BBN 95% Delta N_eff<0.55, Planck 95% <0.33 (Delta N_eff=-0.054+/-0.17), consistent with SM 3.044; surviving new physics is sub-thermal eV sterile with sin^2 2theta ~1e-4 to 1e-3 (Delta N_eff 0.04-0.40) or keV warm relics with f_DM<1 and negligible dark radiation Delta N_eff~1e-4, pending X-ray/Lyman-alpha.",
+    "QCD crossover imprint is already in SM N_eff=3.044; lattice c_s^2 minimum ~0.144 at 146-147 MeV and HRG failure at 9.097 vs SB 15.627 cannot source Delta N_eff at BBN, and HRG baryon-number cumulants are orders of magnitude below radiation density then, closing hadronic loophole."
+   ],
+   "findings": [
+    "f-s0-00100",
+    "f-s0-00261",
+    "f-s0-00311",
+    "f-s0-00471",
+    "f-s0-00541"
+   ]
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:dw_bbn_limits",
+   "shows": "95% BBN upper limit sin^2 2theta versus sterile mass m_s from 0.5 keV to 100 keV (log-log), comparing PRyMordial BBN exclusion envelope with Omega_s h^2=0.12 overclosure line and all-DM Delta N_eff values",
+   "findings": [
+    "f-s0-00045",
+    "f-s0-00284",
+    "f-s0-00279"
+   ]
+  },
+  {
+   "label": "fig:bbn_neff_response",
+   "shows": "BBN Yp (left) and D/H x1e5 (right) versus N_eff 2.0-5.0 with PRyMordial best-fit slopes, marking SM N_eff=3.044 predictions, thermalized N_eff=4.044 predictions and observed primordial bands",
+   "findings": [
+    "f-s0-00544",
+    "f-s0-00358",
+    "f-s0-00248"
+   ]
+  },
+  {
+   "label": "fig:sigma_tensions",
+   "shows": "sigma tension versus Delta N_eff for Planck 2018 (6.2 sigma at Delta N_eff=1), CMB-S4 forecast (33 sigma) and BBN Delta chi^2 equivalent (4.8 sigma), with BBN 95% limit Delta N_eff=0.55 and allowed sub-thermal point at 0.398 (2.66 sigma CMB)",
+   "findings": [
+    "f-s0-00202",
+    "f-s0-00444",
+    "f-s0-00263"
+   ]
+  },
+  {
+   "label": "fig:lattice_eos",
+   "shows": "HotQCD lattice EoS e/T^4 and p/T^4 versus T 130-400 MeV and HRG e/T^4 versus T 30-180 MeV, marking c_s^2 minimum ~0.144 at 146-147 MeV, trace-anomaly peak ~201 MeV and SB limit 15.627",
+   "findings": [
+    "f-s0-00315",
+    "f-s0-00311",
+    "f-s0-00317"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "Primordial He-4 abundance Yp measurement",
+   "query": "Aver Olive Skillman helium-4 primordial abundance JCAP 2021"
+  },
+  {
+   "topic": "Primordial D/H measurement",
+   "query": "Cooke Pettini Steidel deuterium abundance quasar absorber ApJ 2018"
+  },
+  {
+   "topic": "Planck 2018 cosmological parameters and base LCDM",
+   "query": "Planck 2018 results VI cosmological parameters Aghanim et al A&A 2020"
+  },
+  {
+   "topic": "Planck 2018 N_eff dark radiation constraints TT TE EE lensing BAO",
+   "query": "Planck 2018 N_eff Neff extra relativistic species BAO constraints"
+  },
+  {
+   "topic": "CMB-S4 forecast sigma(N_eff)",
+   "query": "CMB-S4 science book forecast Neff 0.03 Abazajian et al"
+  },
+  {
+   "topic": "HotQCD continuum EoS and T_c 156.5 MeV",
+   "query": "Bazavov HotQCD equation of state QCD crossover PRD 90 094503"
+  },
+  {
+   "topic": "Hadron resonance gas QMHRG2020 1194 states",
+   "query": "QMHRG2020 hadron resonance gas Andronic et al 1194 states"
+  },
+  {
+   "topic": "PRyMordial BBN code and BBN+ N_eff fits",
+   "query": "PRyMordial BBN code Burns et al PRIMORDIAL helium deuterium"
+  },
+  {
+   "topic": "Dodelson-Widrow sterile neutrino production mechanism",
+   "query": "Dodelson Widrow sterile neutrino production PRL 1994"
+  },
+  {
+   "topic": "BEST short-baseline sterile neutrino anomaly",
+   "query": "BEST Baksan gallium anomaly Barinov sterile neutrino 1.3 eV2 0.42"
+  },
+  {
+   "topic": "CAMB Boltzmann code for CMB spectra",
+   "query": "CAMB Lewis Challinor CMB power spectrum code"
+  },
+  {
+   "topic": "ACT DR6 TT power spectra and covariance",
+   "query": "ACT DR6 Atacama Cosmology Telescope power spectrum bandpowers 2025"
+  },
+  {
+   "topic": "SH0ES H0 Cepheid-SNe tension with Planck",
+   "query": "Riess SH0ES H0 Hubble tension Cepheid supernova"
+  },
+  {
+   "topic": "DES Y3 S8 weak lensing constraint",
+   "query": "DES Y3 Dark Energy Survey S8 3x2pt 2022"
+  },
+  {
+   "topic": "KiDS-1000 S8 weak lensing constraint",
+   "query": "KiDS-1000 cosmic shear S8 Heymans et al A&A 2021"
+  }
+ ],
+ "screen": {
+  "conflicts": [
+   {
+    "findings": [
+     "f-s0-00110",
+     "f-s0-00318"
+    ],
+    "what": "same observed primordial Yp quoted as 0.2449+-0.004 (Aver Olive & Skillman 2021) vs 0.2453+-0.0034 stat +-0.0003 theory (Aver et al JCAP 03 2021 027) with different central values, error budgets and references so BBN Delta-chi2 vs SM cannot be combined"
+   },
+   {
+    "findings": [
+     "f-s0-00315",
+     "f-s0-00267"
+    ],
+    "what": "same HotQCD EoS cs2 minimum from lattice__compute_qcd_eos run with different settings (100 pts T=146.4 MeV cs2=0.1445 vs 271 pts T=147.0 MeV cs2=0.1444) presented as distinct results, also reproduced at 147.5 MeV in f-s0-00311 with 140 pts"
+   }
+  ],
+  "implausible": [
+   {
+    "finding": "f-s0-00300",
+    "why": "not physics - claim is that cmb__compute_lcdm_theory_spectrum accepts Neff key and runs camb to ell=1000 with derived H0/Om/s8; checked_value 4.044 is the input parameter passed to the code, not a measured property of nature/data"
+   },
+   {
+    "finding": "f-s0-00106",
+    "why": "not physics - claim is about software validity ranges (lattice__compute_hrg_baryon_cumulants only 100-175 MeV and EoS 130-400 MeV vs BBN 0.01-1 MeV) and that a DeltaNeff bias channel lies outside the tool range; a code limitation, not a nature measurement"
+   }
+  ],
+  "completed": true
+ }
+}

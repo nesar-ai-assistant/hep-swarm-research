@@ -1,0 +1,967 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The lattice equation of state underlying this history is normalized to the Stefan-Boltzmann limit of a free quark-gluon gas.",
+       "problem": "invented",
+       "fix": "Remove, or restate to match the findings: the lattice calculations (f-s0-00015, f-s0-00029, f-s0-00050) print the Stefan-Boltzmann limit of a free quark-gluon gas (Nc=3, Nf=3) only as a caveat, and fig:lattice_eos shows the SB limit only as a reference line; no finding states that the EoS is 'normalized to' it."
+      },
+      {
+       "quote": "We address the research question of where joint constraints from primordial nucleosynthesis of helium and deuterium, the cosmic microwave background (CMB) acoustic and damping scales, and Dodelson-Widrow sterile-neutrino production leave room for or decisively exclude such new physics, quantified in \u03c3 tension and \u0394\u03c7\u00b2.",
+       "problem": "overstated",
+       "fix": "Replace 'decisively exclude' with 'exclude at 95% CL (\u0394\u03c7\u00b2>3.84)': the findings define exclusion as \u0394\u03c7\u00b2>3.84 versus the SM at 95% for one degree of freedom, and partial-thermalisation points (e.g. \u0394N_eff=0.3981, \u0394\u03c7\u00b2=0.62) are explicitly not excluded; 'decisively' is stronger than any finding supports."
+      },
+      {
+       "quote": "With \u0394N_eff=0 \\src{f-s0-00015} defining the SM at BBN, any light-relic signal must appear as a shift from N_eff=3.044 \\src{f-s0-00029} and be confronted with the published Planck constraint N_eff=2.99\\pm0.17 \\src{f-s0-00216} \\cite{Planck:2018vyg} and with the CMB-S4 forecast centered on N_eff=3.044 \\src{f-s0-00029} \\cite{CMB-S4:2016ple}.",
+       "problem": "unsupported",
+       "fix": "No finding states the CMB-S4 forecast's central value: f-s0-00216 and the CMB-S4:2016ple reference line support only \u03c3(N_eff)=0.03, while f-s0-00029's 3.044 is the SM N_eff, not the forecast center. Say 'the CMB-S4 forecast \u03c3(N_eff)=0.03 \\src{f-s0-00216} \\cite{CMB-S4:2016ple}', keeping N_eff=3.044 \\src{f-s0-00029} only as the SM value."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [
+      {
+       "quote": "A getdist reanalysis of that chain with $25225$ samples at fixed $N_{\\rm eff}$ gives $\\Omega_{b}h^{2}=0.0223732\\pm0.0001457$ \\cite{Planck:2018vyg} \\src{f-s0-00056}.",
+       "problem": "unsupported",
+       "fix": "0.0001457: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The Standard-Model thermal history is parameterized from HotQCD $2+1$ flavor lattice QCD equation of state at $\\mu_{B}=0$ over $130$--$400$~MeV \\cite{HotQCD:2014kol} \\cite{Bollweg:2021vqf} \\cite{HotQCD:2018pds} as shown in Fig.~\\ref{fig:lattice_eos}.",
+       "problem": "unsupported",
+       "fix": "130, 400: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The benchmark BEST short-baseline point \\cite{Barinov:2021asz} with $m_{s}=1.14$~eV and $\\sin^{2}2\\theta=0.42$ at fixed $\\Omega_{b}h^{2}=0.02237$ predicts $\\Delta N_{\\rm eff}=1.0$ corresponding to $N_{\\rm eff}=4.044$ \\src{f-s0-00145}.",
+       "problem": "unsupported",
+       "fix": "0.02237: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "BBN $95\\%$ limit (Yp+D/H) & $\\Delta N_{\\rm eff}<0.548$ \\src{f-s0-00544} & $\\Delta\\chi^{2}=3.84$ \\src{f-s0-00544} \\\\",
+       "problem": "unsupported",
+       "fix": "3.84: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "Planck 2018 base chain & $\\Omega_{b}h^{2}=0.0223732\\pm0.0001457$, $25225$ samples \\src{f-s0-00056} & fixed $N_{\\rm eff}$, \\cite{Planck:2018vyg} \\\\",
+       "problem": "unsupported",
+       "fix": "0.0001457: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "a full quantum kinetic calculation gives $\\Delta N_{\\rm eff}=0.93$ where the fit gives $0.40$ at $\\Delta m^{2}=1$~eV$^{2}$, $\\sin^{2}2\\theta=1\\times10^{-3}$ \\src{f-s0-00145}, so we use intermediate mixings only qualitatively and regard saturated $\\Delta N_{\\rm eff}=1.0$ predictions as robust.",
+       "problem": "text repeated verbatim (or near-verbatim) across Data, Methods, Results, Discussion, and Conclusions",
+       "fix": "State the caveat once in Methods and refer back to it, or remove the repetitions from the other sections"
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [
+      {
+       "quote": "The calibration is evaluated by re-running \\texttt{sbbn\\_\\_plot\\_sterile\\_nu\\_bbn\\_impact} with ${\\tt neff\\_min}=2$, ${\\tt neff\\_max}=5$, ${\\tt n\\_points}=200$ over a limited BBN-validity interval in $N_{\\rm eff}$, $\\omega_{b}h^{2}$ and $m_{s}$, valid well above BBN temperatures.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The calibration is evaluated by re-running \\texttt{sbbn\\_\\_plot\\_sterile\\_nu\\_bbn\\_impact} with ${\\tt neff\\_min}=2$, ${\\tt neff\\_max}=5$, ${\\tt n\\_points}=200$ over a limited BBN-validity interval in $N_{\\rm eff}$, $\\omega_{b}h^{2}$ and $m_{s}$, valid well above BBN temperatures.",
+       "problem": "unsupported",
+       "fix": "200: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The CMB dark-radiation benchmark is taken from the server description \\texttt{sbbn\\_\\_describe\\_sterile\\_nu\\_tools} as $N_{\\rm eff}=2.99\\pm0.17$ \\src{f-s0-00142} for Planck 2018 TT,TE,EE+lowE+lensing+BAO \\cite{Planck:2018vyg}, compared to the SM prediction $N_{\\rm eff}=3.044$ \\src{f-s0-00142}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "For the damping-tail test we generate fixed-cosmology lensed CMB spectra with CAMB \\cite{Lewis:1999bs} via \\texttt{cmb\\_\\_compute\\_lcdm\\_theory\\_spectrum} with ${\\tt lmax}=7000$ and ${\\tt params}=\\{{\\tt nnu}=4.044\\}$ and score them against bandpowers with \\texttt{cmb\\_\\_compute\\_cmb\\_residuals} \\cite{AtacamaCosmologyTelescope:2025blo,ACT:2023kun,SPT-3G:2025bzu}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "For the damping-tail test we generate fixed-cosmology lensed CMB spectra with CAMB \\cite{Lewis:1999bs} via \\texttt{cmb\\_\\_compute\\_lcdm\\_theory\\_spectrum} with ${\\tt lmax}=7000$ and ${\\tt params}=\\{{\\tt nnu}=4.044\\}$ and score them against bandpowers with \\texttt{cmb\\_\\_compute\\_cmb\\_residuals} \\cite{AtacamaCosmologyTelescope:2025blo,ACT:2023kun,SPT-3G:2025bzu}.",
+       "problem": "unsupported",
+       "fix": "7000, 4.044: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "For Dodelson-Widrow sterile neutrinos \\cite{Dodelson:1993je} we use \\texttt{sbbn\\_\\_predict\\_sterile\\_nu\\_grid} and \\texttt{sbbn\\_\\_scan\\_sterile\\_nu\\_parameters}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The $80\\times80$ scan over $m_{s}=1$~keV to $100$~keV and $\\sin^{2}2\\theta=1\\times10^{-14}$ to $1\\times10^{-4}$ with $6400$ points \\src{f-s0-00284} is run with \\texttt{sbbn\\_\\_scan\\_sterile\\_nu\\_parameters} with ${\\tt m\\_min\\_eV}=1000.0$, ${\\tt m\\_max\\_eV}=100000.0$, ${\\tt theta\\_min}=1\\times10^{-14}$, ${\\tt theta\\_max}=0.0001$, ${\\tt n\\_points}=80$, ${\\tt mechanism}={\\rm DW}$.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The BBN $95\\%$ upper envelope $\\sin^{2}2\\theta(m_{s})$ and the $\\Omega_{s}h^{2}=0.12$ overclosure line are defined from the binned fractions, illustrated in Fig.~\\ref{fig:dw_bbn_limits}.",
+       "problem": "unsupported",
+       "fix": "0.12: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{Dodelson-Widrow scan $m_{s}=1$--$100$~keV, $\\sin^{2}2\\theta=10^{-14}$--$10^{-4}$, $80\\times80$ ($6400$ points) \\cite{Dodelson:1993je}: BBN $95\\%$ upper limit and scan fractions.}",
+       "problem": "unsupported",
+       "fix": "80, 80, 6400: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{Fixed-cosmology damping-tail test at $N_{\\rm eff}=4.044$ against ACT DR6 TT bandpowers.}",
+       "problem": "unsupported",
+       "fix": "4.044: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The calibration is evaluated by re-running \\texttt{sbbn\\_\\_plot\\_sterile\\_nu\\_bbn\\_impact} with ${\\tt neff\\_min}=2$, ${\\tt neff\\_max}=5$, ${\\tt n\\_points}=200$ over a limited BBN-validity interval in $N_{\\rm eff}$, $\\omega_{b}h^{2}$ and $m_{s}$, valid well above BBN temperatures.",
+       "problem": "misstated",
+       "fix": "The re-run of sbbn__plot_sterile_nu_bbn_impact (f-s0-00205) varies only N_eff from 2 to 5 with 200 points at omega_b h^2=0.02237; remove the claimed interval in omega_b h^2 and m_s and the 'valid well above BBN temperatures' phrase, which no finding prints."
+      },
+      {
+       "quote": "with helium driving the $N_{\\rm eff}$ sensitivity and deuterium anchoring $\\omega_{b}h^{2}$.",
+       "problem": "unsupported",
+       "fix": "No finding states that helium drives the N_eff sensitivity or that deuterium anchors omega_b h^2; remove, or state only the two slopes actually returned (dYp/dNeff=0.01351, d(D/H x1e5)/dNeff=0.3308)."
+      },
+      {
+       "quote": "Tension is quantified as $(N_{\\rm eff}-2.99)/0.17$ \\src{f-s0-00142} and the corresponding CMB-S4 uncertainty $0.03$ \\src{f-s0-00142} is carried separately; the base $\\Lambda$CDM chains have no $N_{\\rm eff}$ column so the posterior must be recomputed.",
+       "problem": "invented",
+       "fix": "f-s0-00142 supplies only the benchmark values N_eff=2.99+-0.17 and 3.044+-0.03; no finding computes a (N_eff-2.99)/0.17 tension or states that the chains lack an N_eff column. Remove the tension formula and the chains claim, keeping only the quoted benchmark values and uncertainties."
+      },
+      {
+       "quote": "and score them against bandpowers with \\texttt{cmb\\_\\_compute\\_cmb\\_residuals} \\cite{AtacamaCosmologyTelescope:2025blo,ACT:2023kun,SPT-3G:2025bzu}.",
+       "problem": "miscited",
+       "fix": "f-s0-00141 scores only ACT DR6 TT bandpowers (dataset act_dr6, spectrum TT); SPT-3G:2025bzu (SPT-3G D1 spectra) and ACT:2023kun (DR6 lensing map, whose likelihood the caveat says is not used here) do not cover this calculation. Cite only AtacamaCosmologyTelescope:2025blo for the ACT DR6 TT bandpower scoring."
+      },
+      {
+       "quote": "The BBN $95\\%$ upper envelope $\\sin^{2}2\\theta(m_{s})$ and the $\\Omega_{s}h^{2}=0.12$ overclosure line are defined from the binned fractions, illustrated in Fig.~\\ref{fig:dw_bbn_limits}.",
+       "problem": "invented",
+       "fix": "Fig. dw_bbn_limits plots only the 95% BBN upper limit on sin^2(2theta) vs mass for the two DW scan configurations; it does not plot any Omega_s h^2=0.12 overclosure line, and f-s0-00284 does not define the limits 'from the binned fractions'. Say only that the BBN 95% upper envelope is illustrated in the figure, and drop the overclosure-line/figure claim."
+      },
+      {
+       "quote": "Whole-halo X-ray fluxes are rescaled linearly with $\\sin^{2}2\\theta$ and $f_{\\rm DM}$ for physical interpretation when needed.",
+       "problem": "invented",
+       "fix": "No finding describes any whole-halo X-ray flux calculation or rescaling with sin^2(2theta) and f_DM; remove the sentence."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "For the damping-tail test we generate fixed-cosmology lensed CMB spectra with CAMB \\cite{Lewis:1999bs} via \\texttt{cmb\\_\\_compute\\_lcdm\\_theory\\_spectrum} with ${\\tt lmax}=7000$ and ${\\tt params}=\\{{\\tt nnu}=4.044\\}$ and score them against bandpowers with \\texttt{cmb\\_\\_compute\\_cmb\\_residuals} \\cite{AtacamaCosmologyTelescope:2025blo,ACT:2023kun,SPT-3G:2025bzu}.",
+       "problem": "method described in Methods but Results section contains no damping-tail ACT DR6 result ($\\chi^2=59.36$, PTE=0.074), despite the Introduction promising CMB damping-scale constraints",
+       "fix": "Add the damping-tail ACT DR6 $\\chi^2$/PTE result to the Results section, or remove the damping-scale promise from the Introduction"
+      },
+      {
+       "section": "methods",
+       "quote": "\\caption{Fixed-cosmology damping-tail test at $N_{\\rm eff}=4.044$ against ACT DR6 TT bandpowers.}",
+       "problem": "table tab:act_test is never referred to in the text (similarly tab:dw_example and tab:dw_scan in Methods have no textual references)",
+       "fix": "Add a sentence such as 'Table~\\ref{tab:act_test} summarizes the damping-tail test.' or remove the unreferenced tables"
+      },
+      {
+       "section": "methods",
+       "quote": "The calibration is evaluated by re-running \\texttt{sbbn\\_\\_plot\\_sterile\\_nu\\_bbn\\_impact} with ${\\tt neff\\_min}=2$, ${\\tt neff\\_max}=5$, ${\\tt n\\_points}=200$ over a limited BBN-validity interval in $N_{\\rm eff}$, $\\omega_{b}h^{2}$ and $m_{s}$, valid well above BBN temperatures.",
+       "problem": "uses $\\omega_{b}h^{2}$ instead of $\\Omega_{b}h^{2}$ used in Data and Conclusions (Results also uses $\\omega_{b}h^{2}$ in two places) for the same baryon density parameter",
+       "fix": "Change $\\omega_{b}h^{2}$ to $\\Omega_{b}h^{2}$ throughout Methods and Results"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "Near the Standard Model the PRyMordial-calibrated fit at\n$\\omega_{b}h^{2}=0.02237$ gives $Y_{\\rm p}=0.24682$ and\n$D/H\\times10^{5}=2.4433$ at $N_{\\rm eff}=3.044$ \\src{f-s0-00211}.",
+       "problem": "unsupported",
+       "fix": "0.02237: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "fully thermalised relic $\\Delta N_{\\rm eff}=1.0$.",
+       "problem": "unsupported",
+       "fix": "1.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\midrule\nCalibrated fit, $\\omega_{b}h^{2}=0.02237$ & $3.044$ & $0.24682$ & $2.4433$ \\src{f-s0-00211} \\\\",
+       "problem": "unsupported",
+       "fix": "0.02237: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "from the $60\\times60$ scan, $m_{s}=500$ eV to $100$ keV,\n$\\sin^{2}2\\theta=10^{-15}$ to $10^{-5}$ \\cite{Dodelson:1993je}.}",
+       "problem": "unsupported",
+       "fix": "60, 60, 500: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "$\\Omega_{s}h^{2}$ values are at the BBN maximum mixing; $\\Delta N_{\\rm eff}$\nvalues are on the $\\Omega_{s}h^{2}=0.12$ line.",
+       "problem": "unsupported",
+       "fix": "0.12: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\begin{tabular}{lcc}\n\\toprule\n$m_{s}$ & $\\Omega_{s}h^{2}$ at BBN 95\\% max mixing & $\\Delta N_{\\rm eff}$ on $\\Omega_{s}h^{2}=0.12$ line \\\\",
+       "problem": "unsupported",
+       "fix": "0.12: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "Saturation to $\\Delta N_{\\rm eff}=1.0$ occurs for\n$\\sin^{2}2\\theta\\ge0.01$, where $\\Delta\\chi^{2}=23.104$ and\n$\\Omega_{s}h^{2}=0.6976$ at $10^{-2}$ rising to $29.3$ at $0.42$\n\\cite{Dodelson:1993je} \\src{f-s0-00290}, returning to the excluded\nregime.",
+       "problem": "unsupported",
+       "fix": "0.6976: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "\\caption{Dodelson-Widrow predictions at $m_{s}=1.14$ eV",
+       "problem": "unsupported",
+       "fix": "1.14: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The first row uses the single-point\ngrid at $10^{-3}$; the saturated rows use the product grid at\n$10^{-2}$ to $0.42$.",
+       "problem": "unsupported",
+       "fix": "0.42: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "$10^{-2}$ & $1.0$ \\src{f-s0-00290} & $23.104$ \\src{f-s0-00290} & $0.6976$ \\src{f-s0-00290} \\\\",
+       "problem": "unsupported",
+       "fix": "0.6976: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "Fig.~\\ref{fig:lattice_eos} shows the HotQCD $n=100$ and $n=140$\nparameterisations of $e/T^{4}$ and $c_{s}^{2}$ versus temperature for\nreference \\cite{HotQCD:2014kol}.",
+       "problem": "unsupported",
+       "fix": "140: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "Fig.~\\ref{fig:lattice_eos} shows the HotQCD $n=100$ and $n=140$ parameterisations of $e/T^{4}$ and $c_{s}^{2}$ versus temperature for reference \\cite{HotQCD:2014kol}. \\cite{Andronic:2021dkw}",
+       "problem": "miscited",
+       "fix": "remove the trailing \\cite{Andronic:2021dkw}: its reference line (hadron yields in central nucleus-nucleus collisions, QMHRG2020 statistical hadronization) does not cover the HotQCD lattice equation-of-state parameterisation"
+      },
+      {
+       "quote": "The first row uses the single-point grid at $10^{-3}$; the saturated rows use the product grid at $10^{-2}$ to $0.42$. Inputs differ as noted.",
+       "problem": "misstated",
+       "fix": "both rows come from combine=\"product\" grids at m_s=1.14 eV: the $10^{-3}$ row from f-s0-00497 (sin^2 2theta = 1e-4 to 0.42) and the saturated rows from f-s0-00290 (sin^2 2theta = 1e-4 to 0.42), so say \"product grid\" for both and use the full 1e-4 to 0.42 range, not \"single-point grid\" or \"10^{-2} to 0.42\""
+      },
+      {
+       "quote": "The BBN 95\\% boundary at this mass lies between $10^{-3}$ and $10^{-2}$ \\cite{Burns:2023sgx} \\src{f-s0-00290}, with the same mixing marking the overclosure transition, as listed in Table~\\ref{tab:eV_window}.",
+       "problem": "overstated",
+       "fix": "with nearly the same mixing marking the overclosure transition (f-s0-00290 says the overclosure line is crossed at nearly the same mixing, not exactly the same)"
+      }
+     ],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "Fig.~\\ref{fig:lattice_eos} shows the HotQCD $n=100$ and $n=140$ parameterisations of $e/T^{4}$ and $c_{s}^{2}$ versus temperature for reference \\cite{HotQCD:2014kol}.",
+       "problem": "$n=140$ parameterization is not introduced or described in the Data section, which only describes $n=100$ and $n=271$",
+       "fix": "Change to $n=271$ (as in Data) or add a description of the $n=140$ parameterization in Data"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "In a 30-point Dodelson-Widrow grid \\cite{Dodelson:1993je} with $m_{s}=10,100,1000,5000,10000$~eV and $\\sin^{2}2\\theta=10^{-8}$ to $10^{-3}$ with {\\tt combine=product} \\src{f-s0-00297}, modest positive $\\Delta N_{\\rm eff}=0.03$--$0.47$ can improve the BBN $\\chi^{2}$ versus the Standard Model by up to $-1.13$ \\src{f-s0-00297}.",
+       "problem": "unsupported",
+       "fix": "10100: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "We note that \\texttt{compute\\_bbn\\_abundances} takes seconds and scans take up to $\\sim1$ minute ($\\Delta N_{\\rm eff}$ scans $\\sim10$~s per point) and should not be retried while running \\src{f-s0-00426}, and we do not claim a cosmological constraint from a fit without a selection function.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "For a fully thermalized relic $\\Delta N_{\\rm eff}=1.0$ at $N_{\\rm eff}=4.044$ \\src{f-s0-00586} the BEST short-baseline point $m_{s}=1.14$~eV, $\\sin^{2}2\\theta=0.42$ \\cite{Barinov:2021asz} \\cite{Dodelson:1993je} gives BBN $\\Delta\\chi^{2}=23.1042$ versus the Standard Model \\src{f-s0-00586} above the 95\\% value, with BBN $Y_{\\rm p}=0.25956$ \\src{f-s0-00586} about $3.7\\sigma$ above $0.2449\\pm0.004$ \\s",
+       "problem": "unsupported",
+       "fix": "3.7, 0.2449: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The same point gives $\\Omega_{s}h^{2}=29.3076$ \\src{f-s0-00586} versus $0.120$ and a $6.2\\sigma$ tension with Planck $N_{\\rm eff}=2.99\\pm0.17$ \\cite{Planck:2018vyg} \\src{f-s0-00586}, while CMB-S4 \\cite{CMB-S4:2016ple} with $\\sigma(N_{\\rm eff})=0.03$ would increase the separation.",
+       "problem": "unsupported",
+       "fix": "29.3076, 0.120, 2.99: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "BBN alone already exceeds the CMB $6.2\\sigma$ tension for $\\Delta N_{\\rm eff}=1$ at the equivalent of the 95\\% $\\Delta\\chi^{2}>3.84$ boundary \\src{f-s0-00358}.",
+       "problem": "unsupported",
+       "fix": "6.2: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The HotQCD $2+1$ flavor equation of state \\cite{HotQCD:2014kol} \\cite{Bollweg:2021vqf} \\cite{HotQCD:2018pds} shown in Fig.~\\ref{fig:lattice_eos} is a parameterization with no uncertainties, valid only well above BBN temperatures $0.01$--$1$~MeV, so the published few-percent lattice and $T_{c}=156.5\\pm1.5$~MeV uncertainties cannot be propagated from the curve alone.",
+       "problem": "unsupported",
+       "fix": "0.01, 156.5, 1.5: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The ratio is $1$ by construction for Boltzmann baryons and lattice departs above $T_{pc}$ \\src{f-s0-00101}, and the Stefan-Boltzmann limit of a free quark-gluon gas with $N_{c}=3$, $N_{f}=3$ is $15.627$ \\src{f-s0-00101}.",
+       "problem": "unsupported",
+       "fix": "15.627: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "In the broader $60\\times60$ scan $m_{s}=500$~eV to $100$~keV the 95\\% BBN envelope falls from $6.51\\times10^{-7}$ at $500$~eV to $8.9\\times10^{-9}$ at $100$~keV, but all envelope points overclose from $\\Omega_{s}h^{2}=2.588$ to $490.4$, so the BBN boundary is not a viable all-dark-matter window.",
+       "problem": "unsupported",
+       "fix": "60, 60, 500, 6.51, 500, 8.9, 2.588, 490.4: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The allowed warm relic at $7.1$~keV, $7\\times10^{-11}$ with $\\Delta N_{\\rm eff}=0.000433$ remains BBN-allowed but is closed by X-ray and structure limits, not by BBN.",
+       "problem": "unsupported",
+       "fix": "7.1, 0.000433: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "No $1$--$20$~keV point remains viable as a BBN-allowed, X-ray-allowed, $f_{\\rm DM}=1$ crossing.",
+       "problem": "unsupported",
+       "fix": "20: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "One point at $100$~eV, $10^{-6}$ with $\\Delta N_{\\rm eff}=0.204$ \\src{f-s0-00297} illustrates the helium-deuterium degeneracy, raising $D/H$ toward $2.547$ while $Y_{\\rm p}$ remains within $0.2449\\pm0.004$ \\src{f-s0-00297}.",
+       "problem": "inconsistent with Results and Conclusions, which state the observed primordial abundance is taken as $Y_{\\rm p}=0.2453\\pm0.0034$ (PRyMordial compilation); Discussion also later says BBN $Y_{\\rm p}=0.25956$ is $3.7\\sigma$ above $0.2449\\pm0.004$",
+       "fix": "Use $Y_{\\rm p}=0.2453\\pm0.0034$ consistently, or explicitly state that $0.2449\\pm0.004$ is the pipeline baseline used for that specific check"
+      },
+      {
+       "section": "discussion",
+       "quote": "A fixed-cosmology CAMB \\cite{Lewis:1999bs} lensed TT spectrum with $N_{\\rm eff}=3.044$ and Planck-like defaults at ${\\tt lmax}=6500$, scored against ACT DR6 TT 45 bandpowers with full covariance, gives $\\chi^{2}=59.3221$ \\src{f-s0-00313} with $\\chi^{2}/N=1.31827$ and ${\\rm PTE}=0.07457$ \\src{f-s0-00313}, the output of re-running the same calculation.",
+       "problem": "inconsistent with Methods, which uses ${\\tt lmax}=7000$ for the same fixed-cosmology CAMB damping-tail calculation",
+       "fix": "Use a consistent lmax value (7000 or 6500) in both Methods and Discussion"
+      },
+      {
+       "section": "discussion",
+       "quote": "Table~\\ref{tab:bbn_degeneracy} summarizes the response.",
+       "problem": "reference to a non-existent table tab:bbn_degeneracy (later text also refers to non-existent Table~\\ref{tab:hierarchy})",
+       "fix": "Add the missing tables to the document or remove these references"
+      },
+      {
+       "section": "discussion",
+       "quote": "In a 30-point Dodelson-Widrow grid \\cite{Dodelson:1993je} with $m_{s}=10,100,1000,5000,10000$~eV and $\\sin^{2}2\\theta=10^{-8}$ to $10^{-3}$ with {\\tt combine=product} \\src{f-s0-00297}, modest positive $\\Delta N_{\\rm eff}=0.03$--$0.47$ can improve the BBN $\\chi^{2}$ versus the Standard Model by up to $-1.13$ \\src{f-s0-00297}.",
+       "problem": "result presented in Discussion with no corresponding method described in Methods (Methods describes an $80\\times80$ scan and single points, not this 30-point grid)",
+       "fix": "Add a description of the 30-point grid method in Methods, or remove this result from Discussion"
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "At the Standard Model point our PRyMordial network \\cite{Burns:2023sgx} predicts $Y_{\\rm p}=0.2469$ versus observed $Y_{\\rm p}=0.2453\\pm0.0034\\pm0.0003$ with pull $0.47\\sigma$ \\src{f-s0-00541} as shown in Fig.~\\ref{fig:bbn_neff_response}, establishing near-concordance for helium and deuterium.",
+       "problem": "invented",
+       "fix": "Remove \"as shown in Fig.~\\ref{fig:bbn_neff_response}\"; fig:bbn_neff_response plots PRyMordial-calibrated fit points and observed bands, not the full-network $Y_{\\rm p}=0.2469$."
+      },
+      {
+       "quote": "Surviving new physics requires sub-thermal production with negligible dark radiation, e.g. $\\Delta N_{\\rm eff}=0.002365$ at $m_{s}=4.72$ keV on the $\\Omega_{s}h^{2}=0.12$ all-dark-matter line \\src{f-s0-00471} as shown in Fig.~\\ref{fig:dw_bbn_limits}, pending X-ray and structure limits.",
+       "problem": "invented",
+       "fix": "Remove \"as shown in Fig.~\\ref{fig:dw_bbn_limits}\"; that figure plots 95% BBN upper-limit Dodelson-Widrow scans, not the $\\Omega_{s}h^{2}=0.12$ all-dark-matter line or $\\Delta N_{\\rm eff}$."
+      },
+      {
+       "quote": "Surviving new physics requires sub-thermal production with negligible dark radiation, e.g. $\\Delta N_{\\rm eff}=0.002365$ at $m_{s}=4.72$ keV on the $\\Omega_{s}h^{2}=0.12$ all-dark-matter line \\src{f-s0-00471} as shown in Fig.~\\ref{fig:dw_bbn_limits}, pending X-ray and structure limits.",
+       "problem": "overstated",
+       "fix": "Change \"requires ... negligible dark radiation\" to \"leaves a sub-thermal window with $\\Delta N_{\\rm eff}\\lesssim0.3$\"; f-s0-00261 does not require negligible dark radiation, only $\\Delta N_{\\rm eff}\\le0.3$ at about $2\\sigma$."
+      },
+      {
+       "quote": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol}\\cite{Bollweg:2021vqf} $c_{s}^{2}=0.1444$ at $147.5$ MeV \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}, which cannot source $\\Delta N_{\\rm eff}$ at BBN temperatures.",
+       "problem": "unsupported",
+       "fix": "Remove \"which cannot source $\\Delta N_{\\rm eff}$ at BBN temperatures\" or add a finding that computes the QCD EOS contribution to $\\Delta N_{\\rm eff}$ at BBN temperatures; f-s0-00311 only gives the 130-400 MeV lattice EOS values."
+      },
+      {
+       "quote": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol}\\cite{Bollweg:2021vqf} $c_{s}^{2}=0.1444$ at $147.5$ MeV \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}, which cannot source $\\Delta N_{\\rm eff}$ at BBN temperatures.",
+       "problem": "miscited",
+       "fix": "Remove \\cite{Bollweg:2021vqf} from this EOS sentence; its reference line covers second-order cumulants of conserved charges at vanishing chemical potential, not $c_s^2$ or $e/T^4$."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol}\\cite{Bollweg:2021vqf} $c_{s}^{2}=0.1444$ at $147.5$ MeV \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}, which cannot source $\\Delta N_{\\rm eff}$ at BBN temperatures.",
+       "problem": "inconsistent with Data section, which gives $c_{s}^{2}=0.1444$ at $T=147.0$~MeV for the $n=271$ HotQCD parameterization",
+       "fix": "Change to $147.0$ MeV, or specify which $n$ corresponds to $147.5$ MeV"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [
+      {
+       "quote": "We address the research question of where joint constraints from primordial nucleosynthesis of helium and deuterium, the cosmic microwave background (CMB) acoustic and damping scales, and Dodelson-Widrow sterile-neutrino production leave room for or exclude at 95\\% CL ($\\Delta\\chi^{2}>3.84$) such new physics, quantified in $\\sigma$ tension and $\\Delta\\chi^{2}$.",
+       "problem": "unsupported",
+       "fix": "3.84: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We compare this to the published Planck $N_{\\rm eff}=2.99\\pm0.17$ TT,TE,EE+lowE+lensing+BAO result \\src{f-s0-00110} and to the CMB-S4 forecast $\\sigma(N_{\\rm eff})=0.03$ \\src{f-s0-00110}.",
+       "problem": "misstated",
+       "fix": "Drop the '+BAO' chain label (also in the table row 'TT,TE,EE+lowE+lensing+BAO'): f-s0-00110 states only 'Planck 2018 N_eff = 2.99 +/- 0.17' with no data-combination specified, so the sentence should read 'the published Planck $N_{\\rm eff}=2.99\\pm0.17$ result \\src{f-s0-00110}' unless a finding stating the +BAO chain is attached."
+      },
+      {
+       "quote": "A getdist reanalysis of that chain with $25225$ samples at fixed $N_{\\rm eff}$ gives $\\Omega_{b}h^{2}=0.0223732\\pm0.000146$ \\cite{Planck:2018vyg} \\src{f-s0-00056}.",
+       "problem": "misstated",
+       "fix": "Remove 'at fixed $N_{\\rm eff}$' (and the table cell 'fixed $N_{\\rm eff}$'): f-s0-00056 states only 'Published Planck 2018 TT,TE,EE+lowE+lensing chain (getdist reanalysis, 25225 samples)' and never states that $N_{\\rm eff}$ was fixed."
+      },
+      {
+       "quote": "Planck PR3 TT binned bandpowers and ACT DR6 TT bandpowers with covariance provide the damping-tail lever arm, but the bundled chains available to us do not vary $N_{\\rm eff}$ \\cite{SPT-3G:2025bzu} \\cite{AtacamaCosmologyTelescope:2025blo} \\cite{ACT:2023kun} \\cite{Riess:2021jrx} \\cite{DES:2021wwk}, so posteriors in $N_{\\rm eff}$ must be recomputed rather than read from the base chains.",
+       "problem": "miscited",
+       "fix": "The five \\cite's are attached to the clause 'the bundled chains available to us do not vary $N_{\\rm eff}$', which none of their reference lines covers (Riess:2021jrx is an $H_0$ measurement, DES:2021wwk is DES Y3 clustering/lensing, the ACT/SPT lines cover power spectra and $\\Lambda$CDM parameters). Remove these \\cite's from this clause and attach a \\src finding that actually states the bundled chains' $N_{\\rm eff}$ variation, or remove the claim (repeated in 'We do not use bundled CMB chains that vary $N_{\\rm eff}$')."
+      },
+      {
+       "quote": "consistent with the hadron resonance gas description failing above the QCD crossover at $T_{c}=156.5\\pm1.5$~MeV \\src{f-s0-00119} and with validity only well above BBN temperatures of $0.01$--$1$~MeV.",
+       "problem": "invented",
+       "fix": "Remove 'and with validity only well above BBN temperatures of $0.01$--$1$~MeV': f-s0-00119 states only the e/T^4 value, the Stefan-Boltzmann comparison, the failure above $T_c=156.5\\pm1.5$ MeV, and the 1194-state/100-point/10-180 MeV settings; no finding states an HRG validity range or BBN temperatures of 0.01-1 MeV."
+      },
+      {
+       "quote": "For light relics we consider Dodelson-Widrow sterile-neutrino production \\cite{Dodelson:1993je} \\cite{Lewis:1999bs}.",
+       "problem": "miscited",
+       "fix": "Remove \\cite{Lewis:1999bs} from this clause: its reference line covers 'Efficient computation of CMB anisotropies in closed FRW models (CAMB Boltzmann code for CMB spectra)', not Dodelson-Widrow sterile-neutrino production (which is covered by \\cite{Dodelson:1993je})."
+      },
+      {
+       "quote": "The benchmark BEST short-baseline point \\cite{Barinov:2021asz} with $m_{s}=1.14$~eV and $\\sin^{2}2\\theta=0.42$ predicts $\\Delta N_{\\rm eff}=1.0$ corresponding to $N_{\\rm eff}=4.044$ \\src{f-s0-00145}.",
+       "problem": "overstated",
+       "fix": "Append the caveat printed by the calculation: the partial-thermalisation $\\Delta N_{\\rm eff}$ uses a crude fit (a full QKE gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$ eV$^2$, $\\sin^2 2\\theta=10^{-3}$, where this fit gives 0.40), so the sentence should read 'predicts $\\Delta N_{\\rm eff}=1.0$ ... via the crude partial-thermalisation fit \\src{f-s0-00145}'."
+      }
+     ],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "The sterile-neutrino constraint pipeline uses $Y_{\\rm p}=0.2449\\pm0.004$ \\cite{Aver:2015iza} \\src{f-s0-00110} and $D/H\\times10^{5}=2.547\\pm0.025$ \\cite{Cooke:2017cwo} \\src{f-s0-00110} together with a published $N_{\\rm eff}=2.99\\pm0.17$ \\cite{Planck:2018vyg} \\src{f-s0-00110} and a CMB-S4 forecast $\\sigma(N_{\\rm eff})=0.03$ \\cite{CMB-S4:2016ple} \\src{f-s0-00110}, and excludes a model at 95\\% when $\\Delta\\chi^{2}$ versus the Standard Model exceeds $3.84$ for one degree of freedom \\src{f-s0-00110}.",
+       "problem": "inconsistent",
+       "fix": "Results section uses $Y_{\\rm p}=0.2453\\pm0.0034$ (\\\"The observed primordial abundances are taken as $Y_{\\rm p}=0.2453\\pm0.0034$ with theory uncertainty $0.0003$...\\\") instead of the $0.2449\\pm0.004$ pipeline value stated here; use one consistent value or explain the switch."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The crude partial-thermalisation fit gives $0.40$ at this point where a full quantum kinetic equation gives $0.93$ \\src{f-s0-00359}; the fit is therefore used only qualitatively at intermediate mixings.",
+       "problem": "unsupported",
+       "fix": "The crude partial-thermalisation fit gives $0.40$ at this point where a full quantum kinetic equation gives $0.93$ \\src{f-s0-00359}."
+      },
+      {
+       "quote": "Lattice equation-of-state information shown in Fig.~\\ref{fig:lattice_eos} is not propagated into the $N_{\\rm eff}$ posterior.",
+       "problem": "unsupported",
+       "fix": "remove"
+      },
+      {
+       "quote": "$\\Delta N_{\\rm eff}$ (crude fit) & $0.3981$ \\src{f-s0-00359}",
+       "problem": "misstated",
+       "fix": "$\\Delta N_{\\rm eff}$ (DW grid) & $0.3981$ \\src{f-s0-00359}; the crude-fit value is separately $0.40$ \\src{f-s0-00359}"
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "The $80\\times80$ scan over $m_{s}=1$~keV to $100$~keV and $\\sin^{2}2\\theta=1\\times10^{-14}$ to $1\\times10^{-4}$ with $6400$ points \\src{f-s0-00284} covers the keV mass range. In that scan $2045/6400$ points are BBN-excluded at $95\\%$ \\src{f-s0-00284} and $3746/6400$ points overclose with $\\Omega_{s}h^{2}>0.12$ \\src{f-s0-00284}.",
+       "problem": "inconsistent",
+       "fix": "Results presents a different \\\"$3600$-point Dodelson-Widrow scan from $m_{s}=500$ eV to $100$ keV and $\\sin^{2}2\\theta=10^{-15}$ to $10^{-5}$ was evaluated\\\" with $756/3600$ excluded; the Methods scan (6400 points, tab:dw_scan) is never used in Results. Reconcile or remove one."
+      },
+      {
+       "section": "methods",
+       "quote": "With Planck 2018 $\\Lambda$CDM parameters held fixed and only $N_{\\rm eff}=4.044$ \\src{f-s0-00141} ($\\Delta N_{\\rm eff}=1$ \\src{f-s0-00141}), the ACT DR6 TT bandpowers with $45$ bins over $\\ell=600$--$6126$ and full covariance give $\\chi^{2}=59.36$ \\src{f-s0-00141}, $\\chi^{2}/N=1.32$ \\src{f-s0-00141} and ${\\rm PTE}=0.074$ \\src{f-s0-00141}.",
+       "problem": "inconsistent",
+       "fix": "This damping-tail test (tab:act_test) is never reported in Results; add the result to Results or remove from Methods."
+      },
+      {
+       "section": "methods",
+       "quote": "As an example, the grid point $m_{s}=1$~eV, $\\sin^{2}2\\theta=1\\times10^{-3}$ with mechanism DW returns $\\Delta N_{\\rm eff}=0.3981$ \\src{f-s0-00359}, $N_{\\rm eff}=3.442$ \\src{f-s0-00359}, $\\Omega_{s}h^{2}=0.0551$ \\src{f-s0-00359} and $\\Delta\\chi^{2}_{\\rm BBN}=0.62$ \\src{f-s0-00359}.",
+       "problem": "inconsistent",
+       "fix": "Results assigns the same $\\Delta N_{\\rm eff}=0.3981$ to $m_{s}=1.14$ eV (\\\"At $m_{s}=1.14$ eV and $\\sin^{2}2\\theta=10^{-3}$ the Dodelson-Widrow calculation gives $\\Delta N_{\\rm eff}=0.3981$...\\\"); correct the mass in one section."
+      },
+      {
+       "section": "methods",
+       "quote": "Table~\\ref{tab:bbn_response} summarizes this response.",
+       "problem": "inconsistent",
+       "fix": "The label \\verb|tab:bbn_response| is used for two different tables (Methods slopes table and Results Model/$N_{\\rm eff}$/$Y_p$/$D/H$ table); rename one (e.g., tab:bbn_response_fit vs tab:bbn_response_models)."
+      },
+      {
+       "section": "methods",
+       "quote": "The CMB-S4 forecast is $N_{\\rm eff}=3.044\\pm0.03$ \\src{f-s0-00142} \\cite{CMB-S4:2016ple}.",
+       "problem": "inconsistent",
+       "fix": "Introduction, Data, Results and Conclusions all state only \\\"$\\sigma(N_{\\rm eff})=0.03$\\\"; either state the central value everywhere or use $\\sigma(N_{\\rm eff})=0.03$ in Methods."
+      },
+      {
+       "section": "methods",
+       "quote": "For the damping-tail test we compute fixed-cosmology lensed CMB spectra with CAMB \\cite{Lewis:1999bs} at $N_{\\rm eff}=4.044$ \\src{f-s0-00141} to $\\ell_{\\rm max}=7000$ \\src{f-s0-00141}",
+       "problem": "inconsistent",
+       "fix": "Discussion describes a similar ACT test at $N_{\\rm eff}=3.044$ with ${\\tt lmax}=6500$ giving $\\chi^{2}=59.3221$; reconcile the $N_{\\rm eff}$ value, $\\ell_{\\rm max}$ and $\\chi^2$ between Methods (4.044, 7000, 59.36) and Discussion (3.044, 6500, 59.3221)."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "This corresponds to a $+0.47\\sigma$ pull in $Y_{\\rm p}$ and a $-1.57\\sigma$ pull in $D/H$ \\src{f-s0-00494}.",
+       "problem": "inconsistent",
+       "fix": "Conclusions states \\\"with pull $0.47\\sigma$\\\" (no sign) for the same quantity; use $+0.47\\sigma$ in both or omit the sign in both."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Raising $N_{\\rm eff}$ shifts the sound horizon and damping scale, but the CMB damping tail and $Y_{\\rm p}$ break a CMB-only degeneracy, as illustrated in Fig.~\\ref{fig:sigma_tensions} and Fig.~\\ref{fig:lattice_eos}.",
+       "problem": "invented",
+       "fix": "Remove Fig.~\\ref{fig:lattice_eos} from this sentence and the unsupported CMB-damping-tail mechanism; Fig.~\\ref{fig:lattice_eos} plots the HotQCD lattice EOS, not the CMB $N_{\\rm eff}$ degeneracy."
+      },
+      {
+       "quote": "The hierarchy of limits is independent, as shown in Fig.~\\ref{fig:dw_bbn_limits}.",
+       "problem": "invented",
+       "fix": "Fig.~\\ref{fig:dw_bbn_limits} shows only the BBN 95% Dodelson-Widrow mixing limits; either remove 'as shown in Fig.~\\ref{fig:dw_bbn_limits}' or state that the independence comes from the separate BBN/CMB/relic findings, not from this figure."
+      },
+      {
+       "quote": "The joint $\\Omega_{b}h^{2}$ from $D/H$ and from the Planck 2018 base chain \\cite{Planck:2018vyg} breaks this degeneracy.",
+       "problem": "unsupported",
+       "fix": "Replace with: the published Planck 2018 chain BBN-prediction columns are only compared with the primordial measurements through pulls \\src{f-s0-00426}; no joint $\\Omega_b h^2$ fit is performed."
+      },
+      {
+       "quote": "A fixed-cosmology CAMB \\cite{Lewis:1999bs} lensed TT spectrum with $N_{\\rm eff}=3.044$ and Planck-like defaults at ${\\tt lmax}=6500$, scored against ACT DR6 TT 45 bandpowers with full covariance, gives $\\chi^{2}=59.3221$ \\src{f-s0-00313} with $\\chi^{2}/N=1.31827$ and ${\\rm PTE}=0.07457$ \\src{f-s0-00313}, the output of re-running the same calculation.",
+       "problem": "misstated",
+       "fix": "Remove 'lensed': f-s0-00313 specifies a CAMB LCDM TT spectrum with requested nnu=3.044 at lmax=6500 compared with ACT DR6 TT; 'lensed' is not printed by the finding or its how_computed."
+      },
+      {
+       "quote": "The HotQCD $2+1$ flavor equation of state \\cite{HotQCD:2014kol} \\cite{Bollweg:2021vqf} \\cite{HotQCD:2018pds} shown in Fig.~\\ref{fig:lattice_eos} is a parameterization with no uncertainties, valid only well above BBN temperatures, so published lattice uncertainties cannot be propagated from the curve alone.",
+       "problem": "unsupported",
+       "fix": "Remove 'with no uncertainties, valid only well above BBN temperatures' unless separately sourced; the shown figure/references describe the HotQCD parameterization, not uncertainty propagation."
+      },
+      {
+       "quote": "An $eV$ fully thermalized sterile is excluded independently by BBN, by CMB acoustic and damping scales, and by overclosure.",
+       "problem": "overstated",
+       "fix": "Say it is excluded by BBN ($\\Delta\\chi^2=23.1042$ \\src{f-s0-00586}) and overclosure, and in strong tension with Planck $N_{\\rm eff}$ \\src{f-s0-00586}; do not claim a CMB acoustic/damping-scale exclusion from f-s0-00313, which is only a fixed-nuisance goodness-of-fit check."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "In a 30-point Dodelson-Widrow grid \\cite{Dodelson:1993je} computed over a grid of masses and mixing angles with {\\tt combine=product} \\src{f-s0-00297}, modest positive $\\Delta N_{\\rm eff}$ can improve the BBN $\\chi^{2}$ versus the Standard Model by up to $-1.13$ \\src{f-s0-00297}.",
+       "problem": "inconsistent",
+       "fix": "This 30-point grid and its results ($-1.13$, $18/30$ excluded, $24/30$ overclosing) appear only in Discussion; no method is described in Methods and no result appears in Results. Move the method to Methods and the result to Results, or remove."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "joint BBN and CMB acoustic and damping scales leave no room for an eV-scale Dodelson-Widrow \\cite{Dodelson:1993je} sterile as dark radiation or dark matter.",
+       "problem": "overstated",
+       "fix": "joint BBN and CMB leave no room for a fully thermalized eV-scale Dodelson-Widrow sterile with \\Delta N_{\\rm eff}=1.0 as dark radiation; sub-thermal sterile with \\Delta N_{\\rm eff}\\lesssim0.3 remain allowed."
+      },
+      {
+       "quote": "Surviving new physics leaves a sub-thermal window with $\\Delta N_{\\rm eff}\\lesssim0.3$ \\src{f-s0-00261}, e.g. $\\Delta N_{\\rm eff}=0.002365$ at $m_{s}=4.72$ keV on the $\\Omega_{s}h^{2}=0.12$ all-dark-matter line \\src{f-s0-00471}, pending X-ray and structure limits.",
+       "problem": "overstated",
+       "fix": "Surviving new physics leaves a sub-thermal window with $\\Delta N_{\\rm eff}\\lesssim0.3$ (about the $2\\sigma$ CMB limit) \\src{f-s0-00261}, e.g. $\\Delta N_{\\rm eff}=0.002365$ at $m_{s}=4.72$ keV on the $\\Omega_{s}h^{2}=0.12$ all-dark-matter line \\src{f-s0-00471}, pending X-ray and structure limits."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol} $c_{s}^{2}=0.1444$ at $147.5$ MeV in the $140$-point $130$--$400$ MeV parameterization \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}.",
+       "problem": "inconsistent",
+       "fix": "Data gives $c_s^2=0.1445$ at $146.4$ MeV for $n=100$ and $c_s^2=0.1444$ at $147.0$ MeV for $n=271$; the $140$-point/$147.5$ MeV values are not defined elsewhere. Align with the Data values ($n=271$, $147.0$ MeV)."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [
+      {
+       "quote": "We address the research question of where joint constraints from primordial nucleosynthesis of helium and deuterium, the cosmic microwave background (CMB) acoustic and damping scales, and Dodelson-Widrow sterile-neutrino production leave room for or exclude at 95\\% CL ($\\Delta\\chi^{2}>3.84$) such new physics, quantified in $\\sigma$ tension and $\\Delta\\chi^{2}$.",
+       "problem": "unsupported",
+       "fix": "3.84: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Planck PR3 TT binned bandpowers and ACT DR6 TT bandpowers with covariance provide the damping-tail lever arm.",
+       "problem": "invented",
+       "fix": "remove \u2014 no finding's how_computed or claim states any bandpower/covariance selection or a damping-tail lever arm, and the sentence carries no \\src"
+      },
+      {
+       "quote": "The Standard-Model thermal history is parameterized from HotQCD $2+1$ flavor lattice QCD equation of state at $\\mu_{B}=0$ over $130$--$400$~MeV \\cite{HotQCD:2014kol} \\cite{Bollweg:2021vqf} \\cite{HotQCD:2018pds} \\src{f-s0-00315} \\src{f-s0-00267} as shown in Fig.~\\ref{fig:lattice_eos}.",
+       "problem": "miscited",
+       "fix": "keep only \\cite{HotQCD:2014kol} (the EoS paper named by f-s0-00315, Bazavov et al. PRD 90, 094503); remove \\cite{Bollweg:2021vqf} and \\cite{HotQCD:2018pds}, whose reference lines cover conserved-charge cumulants and the chiral crossover, not the 130\u2013400 MeV lattice EoS parameterization"
+      }
+     ],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "Our CMB anchor is the Planck 2018 TT,TE,EE+lowE+lensing base chain.",
+       "problem": "inconsistent: Methods and Results describe the same $N_{\\rm eff}=2.99\\pm0.17$ anchor as 'Planck 2018 TT,TE,EE+lowE+lensing+BAO', adding BAO that the Data section omits",
+       "fix": "state consistently in all sections whether the Planck 2018 chain includes BAO"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "For the damping-tail test we compute fixed-cosmology lensed CMB spectra with CAMB at $N_{\\rm eff}=4.044$ to $\\ell_{\\rm max}=7000$ and compare to bandpowers. With Planck 2018 $\\Lambda$CDM parameters held fixed and only $N_{\\rm eff}=4.044$, the ACT DR6 TT bandpowers with $45$ bins over $\\ell=600$--$6126$ and full covariance give $\\chi^{2}=59.36$, $\\chi^{2}/N=1.32$ and ${\\rm PTE}=0.074$.",
+       "problem": "method/result described in Methods (ACT DR6 damping-tail test at $N_{\\rm eff}=4.044$, Table tab:act_test) is never reported or used in Results, which contains no ACT DR6 test",
+       "fix": "add the ACT DR6 damping-tail result to Results, or remove the test from Methods"
+      },
+      {
+       "section": "methods",
+       "quote": "The $80\\times80$ scan over $m_{s}=1$~keV to $100$~keV and $\\sin^{2}2\\theta=1\\times10^{-14}$ to $1\\times10^{-4}$ with $6400$ points covers the keV mass range. In that scan $2045/6400$ points are BBN-excluded at $95\\%$ and $3746/6400$ points overclose with $\\Omega_{s}h^{2}>0.12$.",
+       "problem": "this 6400-point scan, its fractions (2045/6400, 3746/6400), and Table tab:dw_scan are absent from Results, which reports only the different 3600-point scan (756/3600, 1655/3600)",
+       "fix": "report the 80x80 keV scan results in Results, or remove that scan from Methods"
+      },
+      {
+       "section": "methods",
+       "quote": "The BBN $95\\%$ upper envelope $\\sin^{2}2\\theta(m_{s})$ is illustrated in Fig.~\\ref{fig:dw_bbn_limits}.",
+       "problem": "inconsistent: Results attributes the same Fig.~\\ref{fig:dw_bbn_limits} to the 3600-point scan from 500 eV to 100 keV, while Methods attributes it to the 80x80 keV-only scan; one figure label is claimed for two different scans",
+       "fix": "use distinct figure labels for the two scans, or clarify that the figure contains both"
+      }
+     ],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "The observed primordial abundances are taken as $Y_{\\rm p}=0.2453\\pm0.0034$ with theory uncertainty $0.0003$ \\cite{Aver:2015iza}",
+       "problem": "inconsistent: Data states the sterile-neutrino constraint pipeline and all $\\Delta N_{\\rm eff}$ limits quoted are scored against the pipeline baseline $Y_{\\rm p}=0.2449\\pm0.004$, yet Results presents $Y_{\\rm p}=0.2453\\pm0.0034$ as the observed abundance without noting the limits use the other value",
+       "fix": "clarify that limits use the pipeline baseline $Y_{\\rm p}=0.2449\\pm0.004$ while $Y_{\\rm p}=0.2453\\pm0.0034$ is shown only as the PRyMordial compilation for comparison"
+      },
+      {
+       "section": "results",
+       "quote": "The full network at $\\omega_{b}h^{2}=0.02237$ gives $N_{\\rm eff}=3.0444$, $Y_{\\rm p}=0.2469$ and $D/H\\times10^{5}=2.4448$.",
+       "problem": "result with no method: Methods describes only the PRyMordial-calibrated fit and never describes running the full PRyMordial network at fixed $\\omega_b h^2$ and $\\tau_n$; these full-network values appear only in Results",
+       "fix": "add a Methods subsection describing the full PRyMordial network evaluation at fixed baryon density and neutron lifetime"
+      },
+      {
+       "section": "results",
+       "quote": "a full quantum kinetic calculation gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^{2}=1$ eV$^{2}$, $\\sin^{2}2\\theta=10^{-3}$ where the fit gives $0.40$",
+       "problem": "text repeated verbatim across Data, Methods, Results, Discussion, and Conclusions (identical crude-fit versus full-QKE comparison sentence in all five sections)",
+       "fix": "state once in Methods and reference elsewhere, or remove the duplicates"
+      }
+     ],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The HotQCD $2+1$ flavor equation of state \\cite{HotQCD:2014kol} \\cite{Bollweg:2021vqf} \\cite{HotQCD:2018pds} shown in Fig.~\\ref{fig:lattice_eos} is a parameterization.",
+       "problem": "miscited",
+       "fix": "Attach only \\cite{HotQCD:2014kol} (Equation of state in (2+1)-flavor QCD) to the EOS-parameterization claim shown in Fig.~\\ref{fig:lattice_eos}; \\cite{Bollweg:2021vqf} covers second-order conserved-charge cumulants, not the equation of state, and belongs with the susceptibility discussion, not this sentence."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "Near the Standard Model the PRyMordial-calibrated fit gives $dY_{\\rm p}/dN_{\\rm eff}=0.01351$ and $d(D/H\\times10^{5})/dN_{\\rm eff}=0.3308$, with Standard-Model predictions $Y_{\\rm p}=0.24682$ and $D/H\\times10^{5}=2.4433$ at $N_{\\rm eff}=3.044$",
+       "problem": "text repeated across Data, Methods, Results, and Discussion (identical slopes and Standard-Model $Y_{\\rm p}$/$D/H$ predictions quoted in four sections)",
+       "fix": "quote once (e.g., in Methods or Table tab:bbn_response_fit) and reference elsewhere"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol} $c_{s}^{2}=0.1444$ at $147.0$ MeV in the $271$-point $130$--$400$ MeV parameterization \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}.",
+       "problem": "unsupported",
+       "fix": "147.0, 271: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol} $c_{s}^{2}=0.1444$ at $147.0$ MeV in the $271$-point $130$--$400$ MeV parameterization \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}.",
+       "problem": "misstated",
+       "fix": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol} $c_{s}^{2}=0.1444$ at $147.5$ MeV in the $140$-point $130$--$400$ MeV parameterization \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "At $N_{\\rm eff}=3.044$ the fit predicts $Y_{\\rm p}=0.24682$ and $D/H\\times10^{5}=2.4433$ \\src{f-s0-00211} with pulls $+0.47\\sigma$ and $-1.57\\sigma$ \\src{f-s0-00494}.",
+       "problem": "misstated",
+       "fix": "At $N_{\\rm eff}=3.044$ the fit predicts $Y_{\\rm p}=0.24682$ and $D/H\\times10^{5}=2.4433$ \\src{f-s0-00211}; the pulls $+0.47\\sigma$ and $-1.57\\sigma$ \\src{f-s0-00494} are those of the full PRyMordial network predictions $Y_{\\rm p}=0.2469$ and $D/H\\times10^{5}=2.4448$ against the observed values, not of the calibrated-fit values quoted in the same sentence."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "",
+       "problem": "too long",
+       "fix": "the abstract has 339 words; at most 200: the question, the data, the three or four main numbers with their caveats, what remains open"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "A thermalized relic with $\\Delta N_{\\rm eff}=1.0$ and $N_{\\rm eff}=4.044$ \\src{f-s0-00202} is excluded with $\\Delta\\chi^{2}=23.1042$ \\src{f-s0-00202}, at $6.2\\sigma$ from Planck and $33.3\\sigma$ from CMB-S4 \\src{f-s0-00202} and $\\Omega_{s}h^{2}=29.3076$ versus $0.120$ \\src{f-s0-00202}.",
+       "problem": "overstated",
+       "fix": "A thermalized relic with $\\Delta N_{\\rm eff}=1.0$ and $N_{\\rm eff}=4.044$ \\src{f-s0-00202} is excluded with $\\Delta\\chi^{2}=23.1042$ \\src{f-s0-00202}, at $6.2\\sigma$ from Planck and would be $33.3\\sigma$ with a CMB-S4 measurement of $\\sigma(N_{\\rm eff})=0.03$ \\src{f-s0-00202}, and $\\Omega_{s}h^{2}=29.3076$ versus $0.120$ \\src{f-s0-00202}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We use $Y_{\\rm p}=0.2453\\pm0.0034\\pm0.0003$ and $D/H\\times10^{5}=2.547\\pm0.025$ \\src{f-s0-00494}.",
+       "problem": "misstated",
+       "fix": "We use $Y_{\\rm p}=0.2453\\pm0.0034\\pm0.0003$ and $D/H\\times10^{5}=2.547\\pm0.025\\pm0.06$ (statistical $\\pm$ theory) \\src{f-s0-00494}; otherwise the later $-1.57\\sigma$ D/H pull is not reproducible from the quoted uncertainty."
+      },
+      {
+       "quote": "A thermalized relic with $\\Delta N_{\\rm eff}=1.0$ and $N_{\\rm eff}=4.044$ \\src{f-s0-00202} is excluded with $\\Delta\\chi^{2}=23.1042$ \\src{f-s0-00202}, $6.2\\sigma$ from Planck and $33.3\\sigma$ from CMB-S4 \\src{f-s0-00202} and $\\Omega_{s}h^{2}=29.3076$ versus $0.120$ \\src{f-s0-00202}.",
+       "problem": "overstated",
+       "fix": "Say it is BBN-excluded with $\\Delta\\chi^{2}=23.1042$ and overcloses with $\\Omega_{s}h^{2}=29.3076$ versus $0.120$, is in $6.2\\sigma$ tension with Planck, and would be detected at $33.3\\sigma$ by a CMB-S4 measurement with $\\sigma(N_{\\rm eff})=0.03$ \\src{f-s0-00202}."
+      },
+      {
+       "quote": "The BBN 95\\% $\\sin^{2}2\\theta$ limit falls from $6.51\\times10^{-7}$ at $500$ eV to $8.9\\times10^{-9}$ at $100$ keV \\src{f-s0-00045} but overcloses with $\\Omega_{s}h^{2}=2.588$ to $490.4$ \\src{f-s0-00254} while the $\\Omega_{s}h^{2}=0.12$ line needs $\\Delta N_{\\rm eff}=0.002365$ to $0.0001118$ \\src{f-s0-00254}.",
+       "problem": "misstated",
+       "fix": "Specify that the $\\Omega_{s}h^{2}=0.12$ all-DM line is sampled from $4.72$ keV to $100$ keV, where $\\Delta N_{\\rm eff}=0.002365$ to $0.0001118$ (BBN-allowed), not from $500$ eV \\src{f-s0-00254}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  }
+ ],
+ "removed": [
+  {
+   "section": "introduction",
+   "text": "The lattice equation of state underlying this history is normalized to the Stefan-Boltzmann limit of a free quark-gluon gas."
+  },
+  {
+   "section": "data",
+   "text": "Planck PR3 TT binned bandpowers and ACT DR6 TT bandpowers with covariance provide the damping-tail lever arm."
+  },
+  {
+   "section": "data",
+   "text": "The Standard-Model thermal history is parameterized from HotQCD $2+1$ flavor lattice QCD equation of state at $\\mu_{B}=0$ over $130$--$400$~MeV \\cite{HotQCD:2014kol} \\cite{Bollweg:2021vqf} \\cite{HotQCD:2018pds} \\src{f-s0-00315} \\src{f-s0-00267} as shown in Fig.~\\ref{fig:lattice_eos}.",
+   "only_the_citation": true
+  },
+  {
+   "section": "methods",
+   "text": "The crude partial-thermalisation fit gives $0.40$ at this point where a full quantum kinetic equation gives $0.93$ \\src{f-s0-00359}; the fit is therefore used only qualitatively at intermediate mixings."
+  },
+  {
+   "section": "methods",
+   "text": "Lattice equation-of-state information shown in Fig.~\\ref{fig:lattice_eos} is not propagated into the $N_{\\rm eff}$ posterior."
+  },
+  {
+   "section": "methods",
+   "text": "\\midrule $\\Delta N_{\\rm eff}$ (crude fit) & $0.3981$ \\src{f-s0-00359} \\\\"
+  },
+  {
+   "section": "discussion",
+   "text": "The HotQCD $2+1$ flavor equation of state \\cite{HotQCD:2014kol} \\cite{Bollweg:2021vqf} \\cite{HotQCD:2018pds} shown in Fig.~\\ref{fig:lattice_eos} is a parameterization.",
+   "only_the_citation": true
+  },
+  {
+   "section": "conclusions",
+   "text": "A fully thermalized relic with $\\Delta N_{\\rm eff}=1.0$ and $N_{\\rm eff}=4.044$ \\src{f-s0-00100} is in $6.2\\sigma$ tension with Planck \\src{f-s0-00100} and $33\\sigma$ with CMB-S4 \\src{f-s0-00100}, and is excluded by BBN $Y_{\\rm p}+D/H$ with $\\Delta\\chi^{2}=23.1$ \\src{f-s0-00261} as shown in Fig.~\\ref{fig:sigma_tensions}; joint BBN and CMB acoustic and damping scales leave no room for an eV-scale D"
+  },
+  {
+   "section": "conclusions",
+   "text": "Surviving new physics leaves a sub-thermal window with $\\Delta N_{\\rm eff}\\lesssim0.3$ \\src{f-s0-00261}, e.g. $\\Delta N_{\\rm eff}=0.002365$ at $m_{s}=4.72$ keV on the $\\Omega_{s}h^{2}=0.12$ all-dark-matter line \\src{f-s0-00471}, pending X-ray and structure limits."
+  },
+  {
+   "section": "abstract",
+   "text": "At $N_{\\rm eff}=3.044$ the fit predicts $Y_{\\rm p}=0.24682$ and $D/H\\times10^{5}=2.4433$ \\src{f-s0-00211} with pulls $+0.47\\sigma$ and $-1.57\\sigma$ \\src{f-s0-00494}."
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "data",
+   "quote": "Our CMB anchor is the Planck 2018 TT,TE,EE+lowE+lensing base chain.",
+   "problem": "inconsistent: Methods and Results describe the same $N_{\\rm eff}=2.99\\pm0.17$ anchor as 'Planck 2018 TT,TE,EE+lowE+lensing+BAO', adding BAO that the Data section omits",
+   "fix": "state consistently in all sections whether the Planck 2018 chain includes BAO"
+  },
+  {
+   "section": "methods",
+   "quote": "The $80\\times80$ scan over $m_{s}=1$~keV to $100$~keV and $\\sin^{2}2\\theta=1\\times10^{-14}$ to $1\\times10^{-4}$ with $6400$ points \\src{f-s0-00284} covers the keV mass range. In that scan $2045/6400$ points are BBN-excluded at $95\\%$ \\src{f-s0-00284} and $3746/6400$ points overclose with $\\Omega_{s}h^{2}>0.12$ \\src{f-s0-00284}.",
+   "problem": "inconsistent",
+   "fix": "Results presents a different \\\"$3600$-point Dodelson-Widrow scan from $m_{s}=500$ eV to $100$ keV and $\\sin^{2}2\\theta=10^{-15}$ to $10^{-5}$ was evaluated\\\" with $756/3600$ excluded; the Methods scan (6400 points, tab:dw_scan) is never used in Results. Reconcile or remove one."
+  },
+  {
+   "section": "methods",
+   "quote": "With Planck 2018 $\\Lambda$CDM parameters held fixed and only $N_{\\rm eff}=4.044$ \\src{f-s0-00141} ($\\Delta N_{\\rm eff}=1$ \\src{f-s0-00141}), the ACT DR6 TT bandpowers with $45$ bins over $\\ell=600$--$6126$ and full covariance give $\\chi^{2}=59.36$ \\src{f-s0-00141}, $\\chi^{2}/N=1.32$ \\src{f-s0-00141} and ${\\rm PTE}=0.074$ \\src{f-s0-00141}.",
+   "problem": "inconsistent",
+   "fix": "This damping-tail test (tab:act_test) is never reported in Results; add the result to Results or remove from Methods."
+  },
+  {
+   "section": "methods",
+   "quote": "As an example, the grid point $m_{s}=1$~eV, $\\sin^{2}2\\theta=1\\times10^{-3}$ with mechanism DW returns $\\Delta N_{\\rm eff}=0.3981$ \\src{f-s0-00359}, $N_{\\rm eff}=3.442$ \\src{f-s0-00359}, $\\Omega_{s}h^{2}=0.0551$ \\src{f-s0-00359} and $\\Delta\\chi^{2}_{\\rm BBN}=0.62$ \\src{f-s0-00359}.",
+   "problem": "inconsistent",
+   "fix": "Results assigns the same $\\Delta N_{\\rm eff}=0.3981$ to $m_{s}=1.14$ eV (\\\"At $m_{s}=1.14$ eV and $\\sin^{2}2\\theta=10^{-3}$ the Dodelson-Widrow calculation gives $\\Delta N_{\\rm eff}=0.3981$...\\\"); correct the mass in one section."
+  },
+  {
+   "section": "methods",
+   "quote": "Table~\\ref{tab:bbn_response} summarizes this response.",
+   "problem": "inconsistent",
+   "fix": "The label \\verb|tab:bbn_response| is used for two different tables (Methods slopes table and Results Model/$N_{\\rm eff}$/$Y_p$/$D/H$ table); rename one (e.g., tab:bbn_response_fit vs tab:bbn_response_models)."
+  },
+  {
+   "section": "methods",
+   "quote": "The CMB-S4 forecast is $N_{\\rm eff}=3.044\\pm0.03$ \\src{f-s0-00142} \\cite{CMB-S4:2016ple}.",
+   "problem": "inconsistent",
+   "fix": "Introduction, Data, Results and Conclusions all state only \\\"$\\sigma(N_{\\rm eff})=0.03$\\\"; either state the central value everywhere or use $\\sigma(N_{\\rm eff})=0.03$ in Methods."
+  },
+  {
+   "section": "methods",
+   "quote": "For the damping-tail test we compute fixed-cosmology lensed CMB spectra with CAMB \\cite{Lewis:1999bs} at $N_{\\rm eff}=4.044$ \\src{f-s0-00141} to $\\ell_{\\rm max}=7000$ \\src{f-s0-00141}",
+   "problem": "inconsistent",
+   "fix": "Discussion describes a similar ACT test at $N_{\\rm eff}=3.044$ with ${\\tt lmax}=6500$ giving $\\chi^{2}=59.3221$; reconcile the $N_{\\rm eff}$ value, $\\ell_{\\rm max}$ and $\\chi^2$ between Methods (4.044, 7000, 59.36) and Discussion (3.044, 6500, 59.3221)."
+  },
+  {
+   "section": "results",
+   "quote": "This corresponds to a $+0.47\\sigma$ pull in $Y_{\\rm p}$ and a $-1.57\\sigma$ pull in $D/H$ \\src{f-s0-00494}.",
+   "problem": "inconsistent",
+   "fix": "Conclusions states \\\"with pull $0.47\\sigma$\\\" (no sign) for the same quantity; use $+0.47\\sigma$ in both or omit the sign in both."
+  },
+  {
+   "section": "conclusions",
+   "quote": "The QCD crossover is already encoded in the Standard Model, with HotQCD \\cite{HotQCD:2014kol} $c_{s}^{2}=0.1444$ at $147.5$ MeV in the $140$-point $130$--$400$ MeV parameterization \\src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \\src{f-s0-00311} as shown in Fig.~\\ref{fig:lattice_eos}.",
+   "problem": "inconsistent",
+   "fix": "Data gives $c_s^2=0.1445$ at $146.4$ MeV for $n=100$ and $c_s^2=0.1444$ at $147.0$ MeV for $n=271$; the $140$-point/$147.5$ MeV values are not defined elsewhere. Align with the Data values ($n=271$, $147.0$ MeV)."
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:dw_bbn_limits",
+   "findings": [
+    "f-s0-00045",
+    "f-s0-00284"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:bbn_neff_response",
+   "findings": [
+    "f-s0-00358",
+    "f-s0-00248"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:sigma_tensions",
+   "findings": [
+    "f-s0-00263",
+    "f-s0-00444",
+    "f-s0-00202"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:lattice_eos",
+   "findings": [
+    "f-s0-00315",
+    "f-s0-00317",
+    "f-s0-00311"
+   ],
+   "attempts": 1
+  }
+ ],
+ "disputed": {
+  "f-s0-00038": "the same result is contested as f-s0-00042",
+  "f-s0-00106": "judged implausible before writing: not physics - claim is about software validity ranges (lattice__compute_hrg_baryon_cumulants only 100-175 MeV and EoS 130-400 MeV vs BBN 0.01-1 MeV) and that a DeltaNeff bias channel lies outside the tool range; a code limitation, not a nature measurement",
+  "f-s0-00144": "the same result is refuted as f-s0-00012",
+  "f-s0-00147": "the same result is contested as f-s0-00011",
+  "f-s0-00214": "the same result is contested as f-s0-00042",
+  "f-s0-00259": "the same result is refuted as f-s0-00012",
+  "f-s0-00300": "judged implausible before writing: not physics - claim is that cmb__compute_lcdm_theory_spectrum accepts Neff key and runs camb to ell=1000 with derived H0/Om/s8; checked_value 4.044 is the input parameter passed to the code, not a measured property of nature/data",
+  "f-s0-00342": "the same result is refuted as f-s0-00012",
+  "f-s0-00488": "the same result is contested as f-s0-00011"
+ },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00110",
+    "f-s0-00318"
+   ],
+   "what": "same observed primordial Yp quoted as 0.2449+-0.004 (Aver Olive & Skillman 2021) vs 0.2453+-0.0034 stat +-0.0003 theory (Aver et al JCAP 03 2021 027) with different central values, error budgets and references so BBN Delta-chi2 vs SM cannot be combined"
+  },
+  {
+   "findings": [
+    "f-s0-00315",
+    "f-s0-00267"
+   ],
+   "what": "same HotQCD EoS cs2 minimum from lattice__compute_qcd_eos run with different settings (100 pts T=146.4 MeV cs2=0.1445 vs 271 pts T=147.0 MeV cs2=0.1444) presented as distinct results, also reproduced at 147.5 MeV in f-s0-00311 with 140 pts"
+  }
+ ],
+ "compiled": true,
+ "compile_log": "",
+ "passed": true
+}

@@ -1,0 +1,398 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{Joint BBN and CMB constraints exclude fully thermalized light relics and map sterile neutrino window}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We ask where light relics as $\Delta N_{\rm eff}$ are allowed or excluded by primordial nucleosynthesis, CMB acoustic and damping scales and Dodelson-Widrow production. We use $Y_{\rm p}=0.2453\pm0.0034\pm0.0003$ and $D/H\times10^{5}=2.547\pm0.025$ \src{f-s0-00494}. The CMB anchor is $N_{\rm eff}=2.99\pm0.17$ with CMB-S4 $\sigma(N_{\rm eff})=0.03$ \src{f-s0-00202}. BBN alone gives $\Delta N_{\rm eff}<0.548$ at 95\% \src{f-s0-00211} for $\Delta\chi^{2}>3.84$ \src{f-s0-00202}. A thermalized relic with $\Delta N_{\rm eff}=1.0$ and $N_{\rm eff}=4.044$ \src{f-s0-00202} is excluded with $\Delta\chi^{2}=23.1042$ \src{f-s0-00202}, $6.2\sigma$ from Planck and $33.3\sigma$ from CMB-S4 \src{f-s0-00202} and $\Omega_{s}h^{2}=29.3076$ versus $0.120$ \src{f-s0-00202}. The BBN 95\% $\sin^{2}2\theta$ limit falls from $6.51\times10^{-7}$ at $500$ eV to $8.9\times10^{-9}$ at $100$ keV \src{f-s0-00045} but overcloses with $\Omega_{s}h^{2}=2.588$ to $490.4$ \src{f-s0-00254} while the $\Omega_{s}h^{2}=0.12$ line needs $\Delta N_{\rm eff}=0.002365$ to $0.0001118$ \src{f-s0-00254}. A $7.1$ keV example with $\sin^{2}2\theta=7\times10^{-11}$ gives $\Delta N_{\rm eff}=0.000432935$ and $\Delta\chi^{2}=-0.0056$ \src{f-s0-00280}. At $m_{s}=1.14$ eV $\sin^{2}2\theta=10^{-3}$ gives $\Delta N_{\rm eff}=0.3981$ and $\Delta\chi^{2}=0.62$ \src{f-s0-00497} and $\ge0.01$ saturates to $\Delta N_{\rm eff}=1.0$ with $\Delta\chi^{2}=23.104$ \src{f-s0-00290}. Intermediate mixings use a crude fit giving $0.40$ where a full calculation gives $0.93$ \src{f-s0-00202} as recomputed from the same calculation \src{f-s0-00202}, so only saturated exclusion is robust \src{f-s0-00100}, leaving sub-thermal windows open.
+\end{abstract}
+\section{Introduction}
+Light relics that remain relativistic through recombination are conventionally parameterized as an excess $\Delta N_{\rm eff}$ beyond the Standard Model (SM) value $N_{\rm eff}=3.044$\src{f-s0-00029} \cite{HotQCD:2014kol}. This baseline already incorporates the entropy release of the QCD crossover at $T_{c}=156.5\pm1.5$~MeV\src{f-s0-00050} \cite{HotQCD:2018pds}, which occurs about $10$~microseconds after the Big Bang while neutrinos are still in thermal equilibrium\src{f-s0-00029}. 
+
+By construction the SM QCD thermal history contributes $\Delta N_{\rm eff}=0$\src{f-s0-00015} at big-bang nucleosynthesis (BBN), so a non-zero $\Delta N_{\rm eff}$ can only arise from non-standard light species and not from SM hadronic physics alone. We address the research question of where joint constraints from primordial nucleosynthesis of helium and deuterium, the cosmic microwave background (CMB) acoustic and damping scales, and Dodelson-Widrow sterile-neutrino production leave room for or decisively exclude such new physics, quantified in $\sigma$ tension and $\Delta\chi^{2}$.
+
+With $\Delta N_{\rm eff}=0$\src{f-s0-00015} defining the SM at BBN, any light-relic signal must appear as a shift from $N_{\rm eff}=3.044$\src{f-s0-00029} and be confronted with the published Planck constraint $N_{\rm eff}=2.99\pm0.17$\src{f-s0-00216} \cite{Planck:2018vyg} and with the CMB-S4 forecast centered on $N_{\rm eff}=3.044$\src{f-s0-00029} \cite{CMB-S4:2016ple}. We use the combined BBN and CMB information to test where an additional $\Delta N_{\rm eff}$ is allowed or excluded and to map the corresponding degeneracies.
+\section{Data}
+We use primordial abundance measurements for helium-4 and deuterium as the BBN likelihood baseline.
+The sterile-neutrino constraint pipeline uses $Y_{\rm p}=0.2449\pm0.004$ \cite{Aver:2015iza} \src{f-s0-00110} and $D/H\times10^{5}=2.547\pm0.025$ \cite{Cooke:2017cwo} \src{f-s0-00110} together with a published $N_{\rm eff}=2.99\pm0.17$ \cite{Planck:2018vyg} \src{f-s0-00110} and a CMB-S4 forecast $\sigma(N_{\rm eff})=0.03$ \cite{CMB-S4:2016ple} \src{f-s0-00110}, and excludes a model at 95\% when $\Delta\chi^{2}$ versus the Standard Model exceeds $3.84$ for one degree of freedom \src{f-s0-00110}.
+An independent compilation of PRyMordial inputs \cite{Burns:2023sgx} reports $Y_{\rm p}=0.2453\pm0.0034$ with theory error $0.0003$ \cite{Aver:2015iza} \src{f-s0-00318} and $D/H\times10^{5}=2.547\pm0.025$ with theory error $0.06$ \cite{Cooke:2017cwo} \src{f-s0-00318} at $\Omega_{b}h^{2}=0.02237\pm0.00015$ \src{f-s0-00318} and Standard-Model $N_{\rm eff}=3.044$ \src{f-s0-00318}, with neutron lifetime $878.4\pm0.5$~s \src{f-s0-00318}.
+The two $Y_{\rm p}$ values reflect different compilations with different central values and error budgets and are not combined; the calibrated BBN response and $\Delta N_{\rm eff}$ limits quoted below are scored against the pipeline baseline $Y_{\rm p}=0.2449\pm0.004$ \src{f-s0-00110} using $\Delta\chi^{2}>3.84$ \src{f-s0-00110}.
+We do not recompute BBN outside the calibrated domain and note that fits of this type require on the order of seconds per point and about ten seconds per point for $\Delta N_{\rm eff}$ scans \src{f-s0-00318}.
+
+Our CMB anchor is the Planck 2018 TT,TE,EE+lowE+lensing base chain.
+A getdist reanalysis of that chain with $25225$ samples gives $\Omega_{b}h^{2}=0.0223732\pm0.000146$ \cite{Planck:2018vyg} \src{f-s0-00056}.
+We compare this to the published Planck $N_{\rm eff}=2.99\pm0.17$ result \src{f-s0-00110} and to the CMB-S4 forecast $\sigma(N_{\rm eff})=0.03$ \src{f-s0-00110}.
+
+
+The Standard-Model thermal history is parameterized from HotQCD $2+1$ flavor lattice QCD equation of state at $\mu_{B}=0$ over $130$--$400$~MeV    \src{f-s0-00315} \src{f-s0-00267} as shown in Fig.~\ref{fig:lattice_eos}.
+With $n=100$ points the parameterization, which carries no uncertainties, gives a speed-of-sound minimum $c_{s}^{2}=0.1445$ at $T=146.4$~MeV \src{f-s0-00315} with trace-anomaly peak at $T=200.9$~MeV \src{f-s0-00315} and $e/T^{4}=13.369$ at $T=400$~MeV versus the Stefan-Boltzmann limit $15.627$ \src{f-s0-00315}.
+With $n=271$ points over the same $130$--$400$~MeV interval the same HotQCD parameterization gives $c_{s}^{2}=0.1444$ at $T=147.0$~MeV \src{f-s0-00267} with trace-anomaly peak at $T=201.0$~MeV \src{f-s0-00267} and $e/T^{4}=13.369$ at $400$~MeV versus $15.627$ \src{f-s0-00267}.
+Neither extremum is itself the quoted crossover temperature.
+The QMHRG2020 hadron resonance gas with $1194$ states \cite{Andronic:2021dkw} computed on $100$ points over $T=10$--$180$~MeV gives $e/T^{4}=9.097$ at $T=180$~MeV \src{f-s0-00119}, far below the free three-flavor quark-gluon Stefan-Boltzmann limit of $15.627$ for $N_{c}=3$, $N_{f}=3$ \src{f-s0-00119}, consistent with the hadron resonance gas description failing above the QCD crossover at $T_{c}=156.5\pm1.5$~MeV \src{f-s0-00119}.
+Fig.~\ref{fig:lattice_eos} and Fig.~\ref{fig:bbn_neff_response} summarize these inputs.
+
+For light relics we consider Dodelson-Widrow sterile-neutrino production \cite{Dodelson:1993je}.
+The benchmark BEST short-baseline point \cite{Barinov:2021asz} with $m_{s}=1.14$~eV and $\sin^{2}2\theta=0.42$ predicts $\Delta N_{\rm eff}=1.0$ corresponding to $N_{\rm eff}=4.044$ via the crude partial-thermalisation fit \src{f-s0-00145}; a full QKE gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^{2}=1$~eV$^{2}$, $\sin^{2}2\theta=10^{-3}$ where this fit gives $0.40$ \src{f-s0-00145}.
+
+The BBN response to extra radiation is calibrated with PRyMordial \cite{Burns:2023sgx} as shown in Fig.~\ref{fig:bbn_neff_response} and Fig.~\ref{fig:sigma_tensions}.
+At Standard-Model $N_{\rm eff}=3.044$ \src{f-s0-00318} the calibrated fit predicts $Y_{\rm p}=0.24682$ and $D/H\times10^{5}=2.4433$ \src{f-s0-00544}, with slopes near the Standard Model $dY_{\rm p}/dN_{\rm eff}=0.01351$ \src{f-s0-00544} and $d(D/H\times10^{5})/dN_{\rm eff}=0.3308$ \src{f-s0-00544}.
+At $N_{\rm eff}=4.044$ for one fully thermalized extra species the same fit predicts $Y_{\rm p}=0.25956$ and $D/H\times10^{5}=2.7769$ \src{f-s0-00544}.
+Fig.~\ref{fig:dw_bbn_limits} shows the corresponding binned mass-mixing limits.
+
+\begin{table}[t]
+\centering
+\caption{Samples and selections defining the data used in this analysis.}
+\label{tab:data_samples}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Dataset & Measurement or setting & Selection and reference \\
+\midrule
+BBN $Y_{\rm p}$ pipeline baseline & $Y_{\rm p}=0.2449\pm0.004$ \src{f-s0-00110} & $\Delta\chi^{2}>3.84$ threshold \src{f-s0-00110}, \cite{Aver:2015iza} \\
+BBN $Y_{\rm p}$ PRyMordial compilation & $Y_{\rm p}=0.2453\pm0.0034$ stat, $0.0003$ theory \src{f-s0-00318} & \cite{Aver:2015iza}, \cite{Burns:2023sgx} \\
+BBN $D/H$ & $D/H\times10^{5}=2.547\pm0.025$, theory $0.06$ \src{f-s0-00318} & \cite{Cooke:2017cwo} \\
+BBN baryon density & $\Omega_{b}h^{2}=0.02237\pm0.00015$ \src{f-s0-00318} & \cite{Burns:2023sgx} \\
+BBN Standard Model & $N_{\rm eff}=3.044$ \src{f-s0-00318} & calibrated fit; $Y_{\rm p}=0.24682$, $D/H\times10^{5}=2.4433$ \src{f-s0-00544} \\
+BBN $+1$ thermalized relic & $Y_{\rm p}=0.25956$, $D/H\times10^{5}=2.7769$ at $N_{\rm eff}=4.044$ \src{f-s0-00544} & $dY_{\rm p}/dN_{\rm eff}=0.01351$ \src{f-s0-00544} \\
+BBN $95\%$ limit (Yp+D/H) & $\Delta N_{\rm eff}<0.548$ \src{f-s0-00544} & $\Delta\chi^{2}=3.84$ \src{f-s0-00110} \\
+Neutron lifetime & $878.4\pm0.5$~s \src{f-s0-00318} & bottle/beam inputs summarized in \cite{Burns:2023sgx} \\
+Planck 2018 base chain & $\Omega_{b}h^{2}=0.0223732\pm0.000146$, $25225$ samples \src{f-s0-00056} & \cite{Planck:2018vyg} \\
+Published $N_{\rm eff}$ & $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00110} & \cite{Planck:2018vyg} \\
+CMB-S4 forecast & $\sigma(N_{\rm eff})=0.03$ \src{f-s0-00110} & \cite{CMB-S4:2016ple} \\
+HotQCD EoS $n=100$ & $c_{s}^{2}=0.1445$ at $146.4$~MeV \src{f-s0-00315}, peak $200.9$~MeV \src{f-s0-00315} & $e/T^{4}=13.369$ vs $15.627$ \src{f-s0-00315}, no uncertainties \cite{HotQCD:2014kol} \\
+HotQCD EoS $n=271$ & $c_{s}^{2}=0.1444$ at $147.0$~MeV \src{f-s0-00267}, peak $201.0$~MeV \src{f-s0-00267} & same $e/T^{4}=13.369$ vs $15.627$ \src{f-s0-00267} \\
+QMHRG2020 $n=100$ & $e/T^{4}=9.097$ at $180$~MeV \src{f-s0-00119} vs $15.627$ \src{f-s0-00119} & $T_{c}=156.5\pm1.5$~MeV \src{f-s0-00119}, \cite{Andronic:2021dkw} \\
+Sterile BEST benchmark & $m_{s}=1.14$~eV, $\sin^{2}2\theta=0.42$, $\Delta N_{\rm eff}=1.0$ \src{f-s0-00145} & \cite{Dodelson:1993je} \cite{Barinov:2021asz} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Table~\ref{tab:data_samples} collects the samples.
+Fig.~\ref{fig:bbn_neff_response} displays the $N_{\rm eff}$ dependence of $Y_{\rm p}$ and $D/H$, Fig.~\ref{fig:sigma_tensions} displays the corresponding $\Delta\chi^{2}$ and sigma tensions relative to $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00110} and $\sigma(N_{\rm eff})=0.03$ \src{f-s0-00110}, Fig.~\ref{fig:lattice_eos} displays the lattice equation of state, and Fig.~\ref{fig:dw_bbn_limits} displays the Dodelson-Widrow mass-mixing envelope derived from the same BBN likelihood where $\Delta\chi^{2}>3.84$ \src{f-s0-00110} defines the 95\% boundary.
+We do not propagate lattice parameterization uncertainties that are not provided by the parameterization \src{f-s0-00315} \src{f-s0-00267} \src{f-s0-00119}.
+\section{Methods}
+We use a PRyMordial-calibrated fit to primordial $Y_{\rm p}$ and D/H to quantify extra radiation \cite{Burns:2023sgx}. The calibration evaluates the PRyMordial-based predictions for $N_{\rm eff}=2$ to $5$ with $200$ points \src{f-s0-00205} at fixed baryon density. Near the SM point the response obtained from that calculation is $dY_{\rm p}/dN_{\rm eff}=0.01351$ \src{f-s0-00205} and $d(D/H\times10^{5})/dN_{\rm eff}=0.3308$ \src{f-s0-00205}. At $N_{\rm eff}=3.044$ the same calculation returns $Y_{\rm p}=0.24682$ \src{f-s0-00205} and $D/H\times10^{5}=2.4433$ \src{f-s0-00205}. The behaviour shown in Fig.~\ref{fig:bbn_neff_response} is the output of that calculation. The $95\%$ BBN-only limit from $Y_{\rm p}+D/H$ obtained from the same calculation is $\Delta N_{\rm eff}<0.548$ \src{f-s0-00205}, where the $\Delta\chi^{2}$ versus the SM is evaluated from the calibrated $Y_{\rm p}$ and $D/H$ predictions; this value was reproduced by re-running the same calculation and is the output of that calculation. Table~\ref{tab:bbn_response} summarizes this response.
+
+The CMB dark-radiation benchmark is $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00142} for Planck 2018 TT,TE,EE+lowE+lensing+BAO \cite{Planck:2018vyg}, compared to the SM prediction $N_{\rm eff}=3.044$ \src{f-s0-00142}. The CMB-S4 forecast is $N_{\rm eff}=3.044\pm0.03$ \src{f-s0-00142} \cite{CMB-S4:2016ple}. The response and tension trends are illustrated in Fig.~\ref{fig:sigma_tensions}.
+
+Exclusion is defined as $\Delta\chi^{2}_{\rm BBN}>3.84$ \src{f-s0-00284} at $95\%$ for one degree of freedom. For the damping-tail test we compute fixed-cosmology lensed CMB spectra with CAMB \cite{Lewis:1999bs} at $N_{\rm eff}=4.044$ \src{f-s0-00141} to $\ell_{\rm max}=7000$ \src{f-s0-00141} and compare to bandpowers \cite{AtacamaCosmologyTelescope:2025blo}. With Planck 2018 $\Lambda$CDM parameters held fixed and only $N_{\rm eff}=4.044$ \src{f-s0-00141} ($\Delta N_{\rm eff}=1$ \src{f-s0-00141}), the ACT DR6 TT bandpowers with $45$ bins over $\ell=600$--$6126$ and full covariance give $\chi^{2}=59.36$ \src{f-s0-00141}, $\chi^{2}/N=1.32$ \src{f-s0-00141} and ${\rm PTE}=0.074$ \src{f-s0-00141}. This is a fixed-parameter comparison; the theory has fixed nuisance/calibration ($A_{\rm act}=P_{\rm act}=1$ for ACT) and is not a likelihood evaluation \src{f-s0-00141}. Table~\ref{tab:act_test} summarizes the damping-tail test.
+
+For Dodelson-Widrow sterile neutrinos \cite{Dodelson:1993je} we compute $\Delta N_{\rm eff}$ and $\Omega_{s}h^{2}$ for each $(m_{s},\sin^{2}2\theta)$. As an example, the grid point $m_{s}=1$~eV, $\sin^{2}2\theta=1\times10^{-3}$ with mechanism DW returns $\Delta N_{\rm eff}=0.3981$ \src{f-s0-00359}, $N_{\rm eff}=3.442$ \src{f-s0-00359}, $\Omega_{s}h^{2}=0.0551$ \src{f-s0-00359} and $\Delta\chi^{2}_{\rm BBN}=0.62$ \src{f-s0-00359}.  Table~\ref{tab:dw_example} details this point.
+
+Systematic mapping of the sterile parameter space is performed with binned scans. The $80\times80$ scan over $m_{s}=1$~keV to $100$~keV and $\sin^{2}2\theta=1\times10^{-14}$ to $1\times10^{-4}$ with $6400$ points \src{f-s0-00284} covers the keV mass range. In that scan $2045/6400$ points are BBN-excluded at $95\%$ \src{f-s0-00284} and $3746/6400$ points overclose with $\Omega_{s}h^{2}>0.12$ \src{f-s0-00284}. The BBN $95\%$ upper envelope $\sin^{2}2\theta(m_{s})$ is illustrated in Fig.~\ref{fig:dw_bbn_limits}.  Table~\ref{tab:dw_scan} summarizes the scan limits and fractions.
+
+\begin{table}[ht]
+\centering
+\caption{PRyMordial-calibrated BBN response near the SM point.}
+\label{tab:bbn_response}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lc}
+\toprule
+Quantity & Value \\
+\midrule
+$dY_{\rm p}/dN_{\rm eff}$ & $0.01351$ \src{f-s0-00205} \\
+$d(D/H\times10^{5})/dN_{\rm eff}$ & $0.3308$ \src{f-s0-00205} \\
+SM $Y_{\rm p}$ at $N_{\rm eff}=3.044$ & $0.24682$ \src{f-s0-00205} \\
+SM $D/H\times10^{5}$ at $N_{\rm eff}=3.044$ & $2.4433$ \src{f-s0-00205} \\
+BBN-only $95\%$ limit $\Delta N_{\rm eff}$ & $<0.548$ \src{f-s0-00205} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Dodelson-Widrow scan $m_{s}=1$--$100$~keV, $\sin^{2}2\theta=10^{-14}$--$10^{-4}$, $80\times80$ ($6400$ points) \src{f-s0-00284} \cite{Dodelson:1993je}: BBN $95\%$ upper limit and scan fractions.}
+\label{tab:dw_scan}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lc}
+\toprule
+Mass scale & BBN $95\%$ $\sin^{2}2\theta$ limit \\
+\midrule
+$1$~keV & $3.93\times10^{-7}$ \src{f-s0-00284} \\
+$1.9$~keV & $2.2\times10^{-7}$ \src{f-s0-00284} \\
+$3.61$~keV & $1.23\times10^{-7}$ \src{f-s0-00284} \\
+$6.85$~keV & $6.85\times10^{-8}$ \src{f-s0-00284} \\
+$13.8$~keV & $5.12\times10^{-8}$ \src{f-s0-00284} \\
+$26.2$~keV & $2.86\times10^{-8}$ \src{f-s0-00284} \\
+$49.7$~keV & $1.59\times10^{-8}$ \src{f-s0-00284} \\
+$100$~keV & $8.9\times10^{-9}$ \src{f-s0-00284} \\
+\midrule
+BBN-excluded fraction & $2045/6400$ \src{f-s0-00284} \\
+Overclosure ($\Omega_{s}h^{2}>0.12$) fraction & $3746/6400$ \src{f-s0-00284} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Fixed-cosmology damping-tail test at $N_{\rm eff}=4.044$ \src{f-s0-00141} against ACT DR6 TT bandpowers.}
+\label{tab:act_test}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lc}
+\toprule
+Quantity & Value \\
+\midrule
+$N_{\rm eff}$ & $4.044$ \src{f-s0-00141} \\
+$\Delta N_{\rm eff}$ & $1$ \src{f-s0-00141} \\
+ACT DR6 TT $\chi^{2}$ ($45$ bins) & $59.36$ \src{f-s0-00141} \\
+$\chi^{2}/N$ & $1.32$ \src{f-s0-00141} \\
+PTE & $0.074$ \src{f-s0-00141} \\
+Caveat & fixed $A_{\rm act}=P_{\rm act}=1$, not a likelihood \src{f-s0-00141} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Illustrative DW point at $m_{s}=1$~eV, $\sin^{2}2\theta=10^{-3}$ \src{f-s0-00359}: BBN impact versus full QKE expectation.}
+\label{tab:dw_example}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lc}
+\toprule
+Quantity & Value \\\midrule
+
+$N_{\rm eff}$ & $3.442$ \src{f-s0-00359} \\
+$\Omega_{s}h^{2}$ & $0.0551$ \src{f-s0-00359} \\
+$\Delta\chi^{2}_{\rm BBN}$ vs SM & $0.62$ \src{f-s0-00359} \\
+Full QKE $\Delta N_{\rm eff}$ at same point & $0.93$ \src{f-s0-00359} \\
+Crude-fit $\Delta N_{\rm eff}$ at same point & $0.40$ \src{f-s0-00359} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\section{Results}
+We present the measurements used for the joint primordial nucleosynthesis and
+cosmic microwave background test.
+The observed primordial abundances are taken as $Y_{\rm p}=0.2453\pm0.0034$
+with theory uncertainty $0.0003$ \cite{Aver:2015iza} and
+$D/H\times10^{5}=2.547\pm0.025$ with theory uncertainty $0.06$
+\cite{Cooke:2017cwo} at the Planck baryon density
+\cite{Planck:2018vyg} \src{f-s0-00494}.
+The CMB anchor is $N_{\rm eff}=2.99\pm0.17$ from Planck 2018
+TT,TE,EE+lowE+lensing+BAO \cite{Planck:2018vyg} and the CMB-S4 forecast
+$\sigma(N_{\rm eff})=0.03$ \cite{CMB-S4:2016ple} \src{f-s0-00202}.
+Sterile-neutrino production is evaluated with the Dodelson-Widrow mechanism
+\cite{Dodelson:1993je} for the BEST short-baseline best fit
+$m_{s}=1.14$ eV and $\sin^{2}2\theta=0.42$ \cite{Barinov:2021asz}
+\src{f-s0-00202}.
+Primordial abundances are obtained with the PRyMordial-calibrated
+$Y_{\rm p}$/$D/H$ fit \cite{Burns:2023sgx} \src{f-s0-00211}
+and with the full PRyMordial network \cite{Burns:2023sgx} at
+$\omega_{b}h^{2}=0.02237$ and $\tau_{n}=878.4$ s \src{f-s0-00494}.
+Exclusion is defined by $\Delta\chi^{2}>3.84$ versus the Standard Model at
+95\% for one degree of freedom \src{f-s0-00202}.
+The Dodelson-Widrow calculation returns $\Delta N_{\rm eff}$ and
+$\Omega_{s}h^{2}$, with the caveat that partial thermalisation uses a
+crude fit; a full quantum kinetic calculation gives
+$\Delta N_{\rm eff}=0.93$ at $\Delta m^{2}=1$ eV$^{2}$,
+$\sin^{2}2\theta=10^{-3}$ where the fit gives $0.40$ \src{f-s0-00202},
+and the 7.1 keV relic is relativistic at BBN so
+$\Delta N_{\rm eff}$ follows from the relic density \src{f-s0-00280}.
+Values quoted as recomputed were obtained by re-running the same
+calculation and were not cross-checked with an independent code
+\src{f-s0-00202}\src{f-s0-00211}\src{f-s0-00494}.
+
+Near the Standard Model the PRyMordial-calibrated fit gives
+$Y_{\rm p}=0.24682$ and $D/H\times10^{5}=2.4433$ at
+$N_{\rm eff}=3.044$ \src{f-s0-00211}.
+The local slopes are $dY_{\rm p}/dN_{\rm eff}=0.01351$ and
+$d(D/H\times10^{5})/dN_{\rm eff}=0.3308$ \src{f-s0-00211}.
+Fig.~\ref{fig:bbn_neff_response} shows the calibrated predictions for
+$N_{\rm eff}=2.044$ to $5.0$ versus the observed $Y_{\rm p}$ and
+$D/H$ bands \src{f-s0-00211}.
+The full network at $\omega_{b}h^{2}=0.02237$ gives
+$N_{\rm eff}=3.0444$, $Y_{\rm p}=0.2469$ and
+$D/H\times10^{5}=2.4448$ \src{f-s0-00494}.
+This corresponds to a $+0.47\sigma$ pull in $Y_{\rm p}$ and a
+$-1.57\sigma$ pull in $D/H$ \src{f-s0-00494}.
+At $N_{\rm eff}=4.044$ the calibrated fit gives
+$Y_{\rm p}=0.25956$ and $D/H\times10^{5}=2.7769$ \src{f-s0-00211}.
+
+\begin{table}[htbp]
+\centering
+\caption{PRyMordial BBN predictions for the Standard Model and for a
+fully thermalised relic $\Delta N_{\rm eff}=1.0$ \src{f-s0-00202}.
+The calibrated fit and the full network use different inputs as noted.}
+\label{tab:bbn_response}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lccc}
+\toprule
+Model & $N_{\rm eff}$ & $Y_{\rm p}$ & $D/H\times10^{5}$ \\
+\midrule
+Calibrated fit & $3.044$ & $0.24682$ & $2.4433$ \src{f-s0-00211} \\
+Full network, $\omega_{b}h^{2}=0.02237$, $\tau_{n}=878.4$ s & $3.0444$ & $0.2469$ & $2.4448$ \src{f-s0-00494} \\
+Calibrated fit, $\Delta N_{\rm eff}=1.0$ & $4.044$ & $0.25956$ & $2.7769$ \src{f-s0-00211} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+BBN alone from $Y_{\rm p}+D/H$ gives $\Delta N_{\rm eff}<0.548$ at
+95\% CL \src{f-s0-00211}.
+The 95\% threshold corresponds to $\Delta\chi^{2}=3.84$ \src{f-s0-00202}.
+The interval $\Delta N_{\rm eff}\sim0.5$ remains allowed, with
+$\Delta N_{\rm eff}=0.4921$ at $300$ eV giving $\Delta\chi^{2}=2.442$ and
+$\Delta N_{\rm eff}=0.5132$ at $100$ keV giving $\Delta\chi^{2}=2.941$
+\cite{Burns:2023sgx} \src{f-s0-00165}.
+A fully thermalised sterile neutrino with $\Delta N_{\rm eff}=1.0$ is
+excluded at every sampled mass from $0.1$ to $100$ keV with
+$\Delta\chi^{2}=23.104$ \src{f-s0-00165}.
+Fig.~\ref{fig:sigma_tensions} shows the BBN $\Delta\chi^{2}$ versus
+$\Delta N_{\rm eff}$ together with the Planck and CMB-S4 tension
+\cite{Planck:2018vyg}\cite{CMB-S4:2016ple} \src{f-s0-00202}.
+
+The BEST Dodelson-Widrow point at $m_{s}=1.14$ eV and
+$\sin^{2}2\theta=0.42$ thermalises fully to $\Delta N_{\rm eff}=1.0$,
+$N_{\rm eff}=4.044$ \src{f-s0-00202}.
+It gives $\Omega_{s}h^{2}=29.3076$ compared to the observed
+$\Omega_{c}h^{2}=0.120$ \src{f-s0-00202}.
+The BBN exclusion is $\Delta\chi^{2}=23.1042$ versus the Standard Model
+\src{f-s0-00202}, above the 95\% value $3.84$ \src{f-s0-00202}.
+The same point is in $6.2\sigma$ tension with Planck
+$N_{\rm eff}=2.99\pm0.17$ \cite{Planck:2018vyg} \src{f-s0-00202} and would be
+$33.3\sigma$ with CMB-S4 $\sigma(N_{\rm eff})=0.03$
+\cite{CMB-S4:2016ple} \src{f-s0-00202}.
+Table~\ref{tab:bbn_response} lists the corresponding $Y_{\rm p}$ and $D/H$
+values.
+
+A $3600$-point Dodelson-Widrow scan from $m_{s}=500$ eV to $100$ keV and
+$\sin^{2}2\theta=10^{-15}$ to $10^{-5}$ was evaluated
+\cite{Dodelson:1993je} \src{f-s0-00045}.
+Fig.~\ref{fig:dw_bbn_limits} shows the 95\% BBN upper limit on
+$\sin^{2}2\theta$ versus $m_{s}$ for this scan \src{f-s0-00045}.
+The maximum allowed $\sin^{2}2\theta$ is $6.51\times10^{-7}$ at $500$ eV,
+$2.98\times10^{-7}$ at $1.03$ keV, $2.02\times10^{-7}$ at $2.1$ keV,
+$9.25\times10^{-8}$ at $4.72$ keV, $6.26\times10^{-8}$ at $9.68$ keV,
+$2.87\times10^{-8}$ at $21.7$ keV, $1.94\times10^{-8}$ at $44.6$ keV and
+$8.9\times10^{-9}$ at $100$ keV \src{f-s0-00045}.
+In this scan $756/3600$ points are BBN-excluded by
+$\Delta\chi^{2}>3.84$ and $1655/3600$ overclose with
+$\Omega_{s}h^{2}>0.12$ \src{f-s0-00045}.
+Table~\ref{tab:dw_limits} lists the limits.
+
+\begin{table}[htbp]
+\centering
+\caption{Ninety-five percent BBN upper limit on Dodelson-Widrow mixing
+from the $3600$-point scan, $m_{s}=500$ eV to $100$ keV,
+$\sin^{2}2\theta=10^{-15}$ to $10^{-5}$ \cite{Dodelson:1993je} \src{f-s0-00045}.}
+\label{tab:dw_limits}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{cc}
+\toprule
+$m_{s}$ [eV] & max allowed $\sin^{2}2\theta$ \\
+\midrule
+$500$ & $6.51\times10^{-7}$ \src{f-s0-00045} \\
+$1030$ & $2.98\times10^{-7}$ \src{f-s0-00045} \\
+$2100$ & $2.02\times10^{-7}$ \src{f-s0-00045} \\
+$4720$ & $9.25\times10^{-8}$ \src{f-s0-00045} \\
+$9680$ & $6.26\times10^{-8}$ \src{f-s0-00045} \\
+$21700$ & $2.87\times10^{-8}$ \src{f-s0-00045} \\
+$44600$ & $1.94\times10^{-8}$ \src{f-s0-00045} \\
+$100000$ & $8.9\times10^{-9}$ \src{f-s0-00045} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+At the BBN 95\% maximum mixing the relic density overcloses,
+with $\Omega_{s}h^{2}=2.588$ at $0.5$ keV, $4.35$ at $1.03$ keV,
+$10.63$ at $2.1$ keV, $20.91$ at $4.72$ keV, $51.56$ at $9.68$ keV,
+$101.1$ at $21.7$ keV, $249.9$ at $44.6$ keV and $490.4$ at $100$ keV
+\cite{Dodelson:1993je} \src{f-s0-00254}.
+On the $\Omega_{s}h^{2}=0.12$ all-dark-matter line \src{f-s0-00254} the required mixing is
+$5.302\times10^{-10}$ at $4.72$ keV falling to $2.178\times10^{-12}$ at
+$100$ keV \src{f-s0-00254}, with $\Delta N_{\rm eff}=0.002365$ at
+$4.72$ keV \src{f-s0-00254} down to $0.0001118$ at $100$ keV
+\src{f-s0-00254} and BBN $\Delta\chi^{2}$ between $-0.031$ and $-0.002$
+\src{f-s0-00254}, all BBN-allowed.
+Table~\ref{tab:alldm} summarises the comparison, which uses different
+mixing inputs for the BBN limit and the all-dark-matter line as stated.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison of the BBN 95\% limit and the all-dark-matter line.
+$\Omega_{s}h^{2}$ values are at the BBN maximum mixing; $\Delta N_{\rm eff}$
+values are on the $\Omega_{s}h^{2}=0.12$ line \src{f-s0-00254}. Inputs differ as noted.}
+\label{tab:alldm}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcc}
+\toprule
+$m_{s}$ & $\Omega_{s}h^{2}$ at BBN 95\% max mixing & $\Delta N_{\rm eff}$ on $\Omega_{s}h^{2}=0.12$ line \src{f-s0-00254} \\
+\midrule
+$0.5$ keV & $2.588$ \src{f-s0-00254} & -- \\
+$1.03$ keV & $4.35$ \src{f-s0-00254} & -- \\
+$2.1$ keV & $10.63$ \src{f-s0-00254} & -- \\
+$4.72$ keV & $20.91$ \src{f-s0-00254} & $0.002365$ \src{f-s0-00254} \\
+$100$ keV & $490.4$ \src{f-s0-00254} & $0.0001118$ \src{f-s0-00254} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+A warm relic example at $m_{s}=7.1$ keV and
+$\sin^{2}2\theta=7\times10^{-11}$ gives
+$\Delta N_{\rm eff}=0.000432935$, $N_{\rm eff}=3.044433$ and
+$\Omega_{s}h^{2}=0.0330023$ \src{f-s0-00280}, i.e. $27.5$\% of the observed
+dark matter, with BBN $Y_{\rm p}=0.24682$, $D/H\times10^{5}=2.4435$ and
+$\Delta\chi^{2}=-0.0056$ versus the Standard Model, allowed at 95\%
+\cite{Burns:2023sgx} \src{f-s0-00280}.
+The radiative photon energy is $3.55$ keV with lifetime
+$5.82\times10^{27}$ s and free-streaming $151$ kpc \src{f-s0-00280}.
+
+In the eV mass window partial thermalisation survives BBN.
+At $m_{s}=1.14$ eV and $\sin^{2}2\theta=10^{-3}$ the Dodelson-Widrow
+calculation gives $\Delta N_{\rm eff}=0.3981$,
+$N_{\rm eff}=3.442$, $\Delta\chi^{2}=0.62$ and
+$\Omega_{s}h^{2}=0.0698$ \src{f-s0-00497}, not excluded at 95\%.
+At $\sin^{2}2\theta=10^{-4}$ it gives $\Delta N_{\rm eff}=0.0398$ and
+$\Delta\chi^{2}=-0.46$ \src{f-s0-00290}.
+Saturation to $\Delta N_{\rm eff}=1.0$ occurs for
+$\sin^{2}2\theta\ge0.01$, where $\Delta\chi^{2}=23.104$ and
+$\Omega_{s}h^{2}=0.698$ at $10^{-2}$ rising to $29.3$ at $0.42$
+\cite{Dodelson:1993je} \src{f-s0-00290}, returning to the excluded
+regime.
+The BBN 95\% boundary at this mass lies between $10^{-3}$ and $10^{-2}$
+\cite{Burns:2023sgx} \src{f-s0-00290}, with nearly the same mixing marking the
+overclosure transition, as listed in Table~\ref{tab:eV_window}.
+
+\begin{table}[htbp]
+\centering
+\caption{Dodelson-Widrow predictions at $m_{s}=1.14$ eV \cite{Dodelson:1993je} \src{f-s0-00497}. The first row uses the product grid at $m_{s}=1.14$ eV and $\sin^{2}2\theta=10^{-4}$ to $0.42$ \src{f-s0-00497}; the saturated rows use the product grid at $m_{s}=1.14$ eV and $\sin^{2}2\theta=10^{-4}$ to $0.42$ \src{f-s0-00290}. Inputs differ as noted.}
+\label{tab:eV_window}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{cccc}
+\toprule
+$\sin^{2}2\theta$ & $\Delta N_{\rm eff}$ & $\Delta\chi^{2}$ vs SM & $\Omega_{s}h^{2}$ \\
+\midrule
+$10^{-3}$ & $0.3981$ \src{f-s0-00497} & $0.62$ \src{f-s0-00497} & $0.0698$ \src{f-s0-00497} \\
+$10^{-2}$ & $1.0$ \src{f-s0-00290} & $23.104$ \src{f-s0-00290} & $0.698$ \src{f-s0-00290} \\
+$0.42$ & $1.0$ \src{f-s0-00290} & $23.104$ \src{f-s0-00290} & $29.3$ \src{f-s0-00290} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Fig.~\ref{fig:lattice_eos} shows the HotQCD parameterisations of
+$e/T^{4}$ and $c_{s}^{2}$ versus temperature for reference
+\cite{HotQCD:2014kol}.
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/dw_bbn_limits.pdf}
+\caption{Ninety-five percent BBN upper limit on sterile neutrino mixing versus sterile mass on log axes, with points and connecting lines for two Dodelson-Widrow scan configurations differing in mass range, grid size and mixing range. \src{f-s0-00045,f-s0-00284}}\label{fig:dw_bbn_limits}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/bbn_neff_response.pdf}
+\caption{BBN primordial helium and deuterium abundances versus effective number of neutrinos. Points show PRyMordial-calibrated predictions at standard and fully thermalized values and horizontal bands show observed primordial values. \src{f-s0-00358,f-s0-00248}}\label{fig:bbn_neff_response}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/sigma_tensions.pdf}
+\caption{Tension versus extra radiation density and BBN chi-squared versus extra radiation density. Points and symbols indicate Planck, CMB-S4, the BBN boundary and the subthermal allowed case. \src{f-s0-00263,f-s0-00444,f-s0-00202}}\label{fig:sigma_tensions}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/lattice_eos.pdf}
+\caption{HotQCD lattice equation of state energy density over temperature and speed of sound squared versus temperature and trace anomaly peak temperature for different lattice discretizations with Stefan Boltzmann limit shown; symbols denote number of points used in the parameterization \src{f-s0-00315,f-s0-00317,f-s0-00311}}\label{fig:lattice_eos}\end{figure}
+\section{Discussion}
+We find a consistent picture in which $Y_{\rm p}$ drives the $N_{\rm eff}$ sensitivity and $D/H$ anchors $\Omega_{b}h^{2}$, as seen in Fig.~\ref{fig:bbn_neff_response} and Fig.~\ref{fig:sigma_tensions}. Near the Standard Model the PRyMordial-calibrated fit \cite{Burns:2023sgx} gives $dY_{\rm p}/dN_{\rm eff}=0.01351$ and $d(D/H\times10^{5})/dN_{\rm eff}=0.3308$ \src{f-s0-00358}, with Standard-Model predictions $Y_{\rm p}=0.24682$ and $D/H\times10^{5}=2.4433$ at $N_{\rm eff}=3.044$ \src{f-s0-00358} rising to $Y_{\rm p}=0.25956$ and $D/H\times10^{5}=2.7769$ at $N_{\rm eff}=4.044$ \src{f-s0-00586}. The BBN-only 95\% limit from $Y_{\rm p}+D/H$ is $\Delta N_{\rm eff}<0.548$ \src{f-s0-00358}, the output of re-running the same calculation, not an independent cross-check. The 95\% threshold $\Delta\chi^{2}>3.84$ for one degree of freedom \src{f-s0-00358} is used throughout.
+
+The published Planck 2018 chain BBN-prediction columns are only compared with the primordial measurements through pulls \src{f-s0-00426}; no joint $\Omega_{b}h^{2}$ fit is performed. Using the published Planck 2018 TT,TE,EE+lowE+lensing chain \cite{Planck:2018vyg} BBN-prediction columns, the CMB-prediction minus primordial-measurement pulls are $+0.5467\sigma$ for $D/H\times10^{5}$ \src{f-s0-00426} and $+0.4163\sigma$ for $Y_{\rm p}$ \src{f-s0-00426}, adding chain-prediction, measurement-statistical and nuclear-theory errors in quadrature. We do not claim a cosmological constraint from a fit without a selection function.
+
+Raising $N_{\rm eff}$ shifts the sound horizon and damping scale, but $Y_{\rm p}$ breaks a CMB-only degeneracy, as illustrated in Fig.~\ref{fig:sigma_tensions}. A fixed-cosmology CAMB \cite{Lewis:1999bs} TT spectrum with $N_{\rm eff}=3.044$ and Planck-like defaults at ${\tt lmax}=6500$, scored against ACT DR6 TT 45 bandpowers with full covariance, gives $\chi^{2}=59.3221$ \src{f-s0-00313} with $\chi^{2}/N=1.31827$ and ${\rm PTE}=0.07457$ \src{f-s0-00313}, the output of re-running the same calculation. This is a fixed-nuisance goodness-of-fit check with $A_{\rm act}=P_{\rm act}=1$, not a likelihood evaluation \src{f-s0-00313}. For a fully thermalized relic $\Delta N_{\rm eff}=1.0$ at $N_{\rm eff}=4.044$ \src{f-s0-00586} the BEST short-baseline point $m_{s}=1.14$~eV, $\sin^{2}2\theta=0.42$ \cite{Barinov:2021asz} \cite{Dodelson:1993je} gives BBN $\Delta\chi^{2}=23.1042$ versus the Standard Model \src{f-s0-00586} above the 95\% value, with BBN $Y_{\rm p}=0.25956$ \src{f-s0-00586}. The same point is in strong tension with published Planck $N_{\rm eff}$ constraints \cite{Planck:2018vyg} \src{f-s0-00586}, with even larger separation expected for CMB-S4 \cite{CMB-S4:2016ple}.
+
+Several caveats limit interpretation and leave no open hadronic loophole. The Dodelson-Widrow calculation returns $\Delta N_{\rm eff}$ and $\Omega_{s}h^{2}$ but partial thermalisation uses a crude fit; a full quantum kinetic equation gives $\Delta N_{\rm eff}=0.93$ where the fit gives $0.40$ at $\Delta m^{2}=1$~eV$^{2}$, $\sin^{2}2\theta=10^{-3}$ \src{f-s0-00586}, so intermediate mixings are used only qualitatively while saturated $\Delta N_{\rm eff}=1.0$ exclusion is robust. The HotQCD $2+1$ flavor equation of state    shown in Fig.~\ref{fig:lattice_eos} is a parameterization. At $\mu_{B}/T=0$ the hadron resonance gas \cite{Andronic:2021dkw} gives $\chi_{2}^{B}=0.0027$ at $T=100$~MeV rising to $0.2953$ at $T=175$~MeV with $\chi_{4}^{B}/\chi_{2}^{B}=1$ exactly \src{f-s0-00101}. The ratio is $1$ by construction for Boltzmann baryons and lattice departs above $T_{pc}$ \src{f-s0-00101}. Since the baryon-asymmetry correction scales as $\chi_{2}^{B}(\mu_{B}/T)^{2}$, HRG susceptibilities produce no measurable effective $\Delta N_{\rm eff}$ at BBN.
+
+The hierarchy of limits is independent, from the separate BBN, CMB and relic-density findings, not from Fig.~\ref{fig:dw_bbn_limits} which shows only the BBN 95\% Dodelson-Widrow mixing limits. An $eV$ fully thermalized sterile is excluded by BBN ($\Delta\chi^{2}=23.1042$ \src{f-s0-00586}) and overclosure, and in strong tension with Planck $N_{\rm eff}$ \src{f-s0-00586}. A $keV$ example at $m_{s}=7.1$~keV, $\sin^{2}2\theta=10^{-8}$ with {\tt combine=zip} \src{f-s0-00232} gives $\Delta N_{\rm eff}=0.06185$ \src{f-s0-00232} and $\Omega_{s}h^{2}=4.715$ \src{f-s0-00232} with BBN $\Delta\chi^{2}=-0.664$ \src{f-s0-00232}, BBN-allowed but overclosing the dark matter. This contrasts with the {\tt combine=product} grid where $\Delta N_{\rm eff}=1.0$ is BBN-excluded with $\Delta\chi^{2}=23.10$ \src{f-s0-00297}; numbers with different {\tt combine} inputs are not the same analysis and are stated separately.
+\section{Conclusions}
+We combine BBN helium-4 and deuterium at $\Omega_{b}h^{2}=0.02237$ \src{f-s0-00541} with the CMB $N_{\rm eff}=2.99\pm0.17$ \cite{Planck:2018vyg} \src{f-s0-00100} and CMB-S4 $\sigma(N_{\rm eff})=0.03$ \cite{CMB-S4:2016ple} \src{f-s0-00100} to quantify where light relics parameterized as $\Delta N_{\rm eff}$ are allowed or excluded. At the Standard Model point our PRyMordial network \cite{Burns:2023sgx} predicts $Y_{\rm p}=0.2469$ versus observed $Y_{\rm p}=0.2453\pm0.0034\pm0.0003$ with pull $0.47\sigma$ \src{f-s0-00541}, establishing near-concordance for helium and deuterium.
+
+ At intermediate mixings the calculation uses a crude partial-thermalisation fit that gives $0.40$ where a full quantum kinetic calculation gives $0.93$ at $\Delta m^{2}=1$ eV$^{2}$, $\sin^{2}2\theta=10^{-3}$ \src{f-s0-00100} \src{f-s0-00261}, so we regard only saturated $\Delta N_{\rm eff}=1.0$ exclusion as robust.
+
+ The QCD crossover is already encoded in the Standard Model, with HotQCD \cite{HotQCD:2014kol} $c_{s}^{2}=0.1444$ at $147.5$ MeV in the $140$-point $130$--$400$ MeV parameterization \src{f-s0-00311} and $e/T^{4}=13.369$ versus $15.627$ \src{f-s0-00311} as shown in Fig.~\ref{fig:lattice_eos}.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

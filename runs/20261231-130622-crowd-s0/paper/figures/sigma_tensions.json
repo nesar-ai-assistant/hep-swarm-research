@@ -1,0 +1,81 @@
+{
+ "caption": "Tension versus extra radiation density and BBN chi-squared versus extra radiation density. Points and symbols indicate Planck, CMB-S4, the BBN boundary and the subthermal allowed case.",
+ "panels": [
+  {
+   "xlabel": "Delta N_eff",
+   "ylabel": "Tension [sigma]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Planck 2018",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1.0,
+       "y": 6.2,
+       "finding": "f-s0-00263"
+      }
+     ]
+    },
+    {
+     "label": "CMB-S4 forecast",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1.0,
+       "y": 33.3,
+       "finding": "f-s0-00263"
+      }
+     ]
+    },
+    {
+     "label": "BBN 95% limit",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.548,
+       "y": 3.541,
+       "finding": "f-s0-00444"
+      }
+     ]
+    },
+    {
+     "label": "Sub-thermal allowed",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.398107,
+       "y": 2.659,
+       "finding": "f-s0-00444"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "Delta N_eff",
+   "ylabel": "Delta chi^2 [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "BBN Yp+D/H",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 1.0,
+       "y": 23.1042,
+       "finding": "f-s0-00202"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

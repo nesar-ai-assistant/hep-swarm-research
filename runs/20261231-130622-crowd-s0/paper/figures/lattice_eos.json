@@ -1,0 +1,123 @@
+{
+ "caption": "HotQCD lattice equation of state energy density over temperature and speed of sound squared versus temperature and trace anomaly peak temperature for different lattice discretizations with Stefan Boltzmann limit shown; symbols denote number of points used in the parameterization",
+ "panels": [
+  {
+   "xlabel": "T [MeV]",
+   "ylabel": "e/T^4 [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "HotQCD $n=100$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 400.0,
+       "y": 13.369,
+       "finding": "f-s0-00315"
+      },
+      {
+       "x": 400.0,
+       "y": 13.369,
+       "finding": "f-s0-00317"
+      }
+     ]
+    },
+    {
+     "label": "HotQCD $n=140$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 400.0,
+       "y": 13.369,
+       "finding": "f-s0-00311"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "SB limit",
+     "value": 15.627,
+     "finding": "f-s0-00315"
+    }
+   ]
+  },
+  {
+   "xlabel": "T [MeV]",
+   "ylabel": "$c_s^2$ [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "HotQCD $n=100$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 146.4,
+       "y": 0.1445,
+       "finding": "f-s0-00315"
+      },
+      {
+       "x": 146.4,
+       "y": 0.1445,
+       "finding": "f-s0-00317"
+      }
+     ]
+    },
+    {
+     "label": "HotQCD $n=140$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 147.5,
+       "y": 0.1444,
+       "finding": "f-s0-00311"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "setup",
+   "ylabel": "$T_{\\mathrm{peak}}$ [MeV]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "HotQCD $n=100$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "n=100",
+       "y": 200.9,
+       "finding": "f-s0-00315"
+      },
+      {
+       "x": "n=100",
+       "y": 200.9,
+       "finding": "f-s0-00317"
+      }
+     ]
+    },
+    {
+     "label": "HotQCD $n=140$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "n=140",
+       "y": 201.9,
+       "finding": "f-s0-00311"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

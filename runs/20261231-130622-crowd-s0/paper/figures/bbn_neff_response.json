@@ -1,0 +1,71 @@
+{
+ "caption": "BBN primordial helium and deuterium abundances versus effective number of neutrinos. Points show PRyMordial-calibrated predictions at standard and fully thermalized values and horizontal bands show observed primordial values.",
+ "panels": [
+  {
+   "xlabel": "$N_{\\rm eff}$",
+   "ylabel": "$Y_{\\rm p}$ [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PRyMordial fit $N_{\\rm eff}=2.0$--$5.0$ ($\\omega_b h^2=0.02237$)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 3.044,
+       "y": 0.24682,
+       "finding": "f-s0-00358"
+      },
+      {
+       "x": 4.044,
+       "y": 0.25956,
+       "finding": "f-s0-00358"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "observed $Y_{\\rm p}$",
+     "value": 0.2449,
+     "err": 0.004,
+     "finding": "f-s0-00358"
+    }
+   ]
+  },
+  {
+   "xlabel": "$N_{\\rm eff}$",
+   "ylabel": "$D/H \\times 10^5$ [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "PRyMordial fit $N_{\\rm eff}=2.0$--$5.0$ ($\\omega_b h^2=0.02237$)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 3.044,
+       "y": 2.4433,
+       "finding": "f-s0-00358"
+      },
+      {
+       "x": 4.044,
+       "y": 2.7769,
+       "finding": "f-s0-00358"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "observed $D/H \\times 10^5$",
+     "value": 2.547,
+     "err": 0.025,
+     "finding": "f-s0-00248"
+    }
+   ]
+  }
+ ]
+}

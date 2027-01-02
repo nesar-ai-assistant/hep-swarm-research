@@ -1,0 +1,197 @@
+{
+  "wall_s": 19510.4,
+  "agents": 555,
+  "agent_status": {
+    "done": 522,
+    "quota": 13,
+    "error": 20
+  },
+  "board": {
+    "tool_calls": 2239,
+    "tool_errors": 673,
+    "built_in_calls": 81,
+    "built_in_errors": 2,
+    "scripts_run": 198,
+    "script_errors": 115,
+    "scripts_that_called_tools": 23,
+    "findings": 801,
+    "findings_by_evidence": {
+      "tools_or_built_in_only": 757,
+      "with_own_code": 42,
+      "own_code_only": 2
+    },
+    "finding_status": {
+      "verified": 295,
+      "contested": 15,
+      "refuted": 7,
+      "posted": 480,
+      "withdrawn": 4
+    },
+    "agents_with_calls": 121,
+    "top_tools": [
+      [
+        "bbn__scan_bbn_parameter",
+        255
+      ],
+      [
+        "sbbn__predict_sterile_nu",
+        226
+      ],
+      [
+        "bbn__scan_bbn_grid",
+        218
+      ],
+      [
+        "cmb__compute_lcdm_theory_spectrum",
+        191
+      ],
+      [
+        "bbn__compute_bbn_abundances",
+        170
+      ],
+      [
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        133
+      ],
+      [
+        "sbbn__predict_sterile_nu_grid",
+        125
+      ],
+      [
+        "bbn__describe_bbn_inputs",
+        120
+      ],
+      [
+        "sbbn__describe_sterile_nu_tools",
+        105
+      ],
+      [
+        "sbbn__predict_sterile_nu_xray_line",
+        84
+      ],
+      [
+        "lattice__compute_qcd_eos",
+        69
+      ],
+      [
+        "sbbn__scan_sterile_nu_parameters",
+        64
+      ]
+    ],
+    "questions": 119,
+    "questions_answered": 67,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 801,
+    "findings_building_on_others": 359,
+    "build_on_rate": 0.448,
+    "board_reads": 480,
+    "agents_that_read_board": 120,
+    "questions_posted": 119,
+    "questions_answered": 67
+  },
+  "llm_total": {
+    "calls": 2553,
+    "prompt_tokens": 78007526,
+    "completion_tokens": 4021584,
+    "cached_tokens": 0,
+    "errors": 8,
+    "retries": 99,
+    "latency_s": 86060.0
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 2895,
+      "completion_tokens": 4888,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 27.6
+    },
+    "member": {
+      "calls": 2480,
+      "prompt_tokens": 76379320,
+      "completion_tokens": 3304224,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 33,
+      "latency_s": 78217.5
+    },
+    "synthesizer": {
+      "calls": 38,
+      "prompt_tokens": 905346,
+      "completion_tokens": 436007,
+      "cached_tokens": 0,
+      "errors": 8,
+      "retries": 66,
+      "latency_s": 5948.1
+    },
+    "auditor": {
+      "calls": 29,
+      "prompt_tokens": 626752,
+      "completion_tokens": 267360,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 1824.3
+    },
+    "scout": {
+      "calls": 5,
+      "prompt_tokens": 93213,
+      "completion_tokens": 9105,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 42.6
+    }
+  },
+  "llm_by_model": {
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "calls": 848,
+      "prompt_tokens": 27959512,
+      "completion_tokens": 2106792,
+      "cached_tokens": 0,
+      "errors": 1,
+      "retries": 6,
+      "latency_s": 18149.1
+    },
+    "alcf-tara:muse-spark-bf16": {
+      "calls": 708,
+      "prompt_tokens": 20974938,
+      "completion_tokens": 870124,
+      "cached_tokens": 0,
+      "errors": 7,
+      "retries": 91,
+      "latency_s": 45312.0
+    },
+    "alcf-minerva:ergo": {
+      "calls": 997,
+      "prompt_tokens": 29073076,
+      "completion_tokens": 1044668,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 2,
+      "latency_s": 22599.0
+    }
+  },
+  "llm_failures": {
+    "alcf-tara:muse-spark-bf16": {
+      "HTTP 429": 24,
+      "ReadTimeout": 67
+    },
+    "alcf-minerva:ergo": {
+      "HTTP 503": 2
+    },
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "HTTP 429": 6
+    }
+  },
+  "tool_calls_sharing_an_earlier_result": 860,
+  "llm_peak_in_flight": 112,
+  "providers_unavailable": {
+    "alcf-tara": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"unauthorized\",\"code\":\"unauthorized\",\"message\":\"Token is either not active or invalid\",\"info\":{}}}",
+    "alcf-minerva": "HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"unauthorized\",\"code\":\"unauthorized\",\"message\":\"Token introspection: Token is either not active or invalid\",\"info\":{}}}"
+  }
+}

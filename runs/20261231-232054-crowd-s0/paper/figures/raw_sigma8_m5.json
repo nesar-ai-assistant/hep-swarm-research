@@ -1,0 +1,38 @@
+{
+ "caption": "Raw Poisson best-fit sigma eight at fixed Planck cosmology for a common mass threshold with no selection, scatter or Eddington modelling for three cluster catalogues. Points show best-fit values with Poisson statistical uncertainty and are plotted by survey.",
+ "panels": [
+  {
+   "xlabel": "Cluster catalogue",
+   "ylabel": "best-fit sigma8 [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Common $M_{500c} \\geq 5\\times10^{14} M_{\\odot}$ threshold, no selection/scatter",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "SPT-SZ",
+       "y": 0.762,
+       "yerr": 0.006,
+       "finding": "f-s0-00559"
+      },
+      {
+       "x": "ACT DR6",
+       "y": 0.771,
+       "yerr": 0.002,
+       "finding": "f-s0-00559"
+      },
+      {
+       "x": "eRASS1-cosmo",
+       "y": 0.77,
+       "yerr": 0.003,
+       "finding": "f-s0-00559"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

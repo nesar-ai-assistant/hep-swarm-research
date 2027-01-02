@@ -1,0 +1,374 @@
+[
+  {
+    "hid": "h-r1-000",
+    "round": 1,
+    "move": "",
+    "title": "A non-empty joint BBN+CMB window exists somewhere in the sterile-neutrino production plane",
+    "statement": "Mapping the sterile-neutrino plane (m_s, sin^2 2theta) to (Delta N_eff, Y_p, D/H) with the sbbn tools, and intersecting that mapping with the BBN Omega_b h^2 x Delta N_eff constraint grid and the published CMB N_eff marginal from a Planck chain, leaves at least one production point that is simultaneously allowed by BBN light elements and by the CMB dark-radiation constraint. If no such point exists, the joint budget is incompatible even if separate probes individually admit points.",
+    "kill_criterion": "Falsified if the intersection contains zero sbbn grid points: every point that passes the BBN Y_p/D/H cuts has returned Delta N_eff outside the CMB N_eff interval, or every point inside the CMB N_eff interval fails the BBN abundance cuts, while the returned minimum joint tension is above the joint contour threshold drawn by bbn__plot_bbn_grid.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1401.5488",
+        "arXiv:2307.07061"
+      ]
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "Delta N_eff = 0.0398 (N_eff = 3.084) at m_s = 0.3-3 eV, sin^2 2theta = 1e-4; joint chi^2 = 0.621, well below the 2-dof 68% threshold 2.30"
+    ],
+    "summaries": [
+      "The joint BBN+CMB intersection is non-empty, so the hypothesis survives its kill criterion. In the 8100-point Dodelson-Widrow scan (0.1 eV-100 keV, sin^2 2theta = 1e-14 to 1), 3032 points are BBN-excluded and 3628 overclose, but BBN-allowed points persist up to sin^2 2theta ~ 1e-3 for m_s <= 4.85 eV. The completed BBN Omega_b h^2 x Delta N_eff grid (Yp+D/H, no CMB prior) has best fit Delta N_eff = -0.095 with 68% profile interval [-0.325, 0.14] and BBN-only 95% limit Delta N_eff < 0.548. Sterile points at m_s = 0.3-3 eV, sin^2 2theta = 1e-4 return Delta N_eff = 0.0398 and sit inside both 68% regions: Delta chi^2_BBN = 0.316 at Omega_b h^2 = 0.02187 (full-network Yp pull 0.57 sigma, D/H pull 0.06 sigma) and chi^2_CMB = 0.305 (0.55 sigma) against N_eff = 2.99 +/- 0.17; even sin^2 2theta = 3e-4 (Delta N_eff = 0.1194) stays inside both 68% regions. By contrast the BEST point (Delta N_eff = 1"
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "My bbn__scan_bbn_grid calls timed out three times; the BBN profile interval and joint chi^2 values are taken from board findings f-s0-00002 and f-s0-00003, not from a grid run I completed myself.",
+      "The bundled Planck PR3 chain is base-LCDM with N_eff fixed at 3.044 (no free N_eff column), so the CMB interval is the published Planck base_nnu value N_eff = 2.99 +/- 0.17 including BAO, not a marginal extracted from that chain.",
+      "sbbn BBN abundances are a PRyMordial-calibrated fit at fixed Omega_b h^2 = 0.02237 and tau_n = 878.4 s; the joint test uses the BBN grid profiled over Omega_b h^2, which is more permissive.",
+      "Results are for Dodelson-Widrow production only; no relic-density requirement was imposed, so the surviving window does not imply the sterile state is the dark matter.",
+      "BBN validity is for m_s below ~100 keV; the scan covered 0.1 eV to 100 keV."
+    ],
+    "investigators": [
+      "inv-h-r1-000-0"
+    ],
+    "finding_ids": [
+      "f-s0-00004",
+      "f-s0-00005"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00004",
+        "claim": "The 8100-point Dodelson-Widrow production-plane scan (m_s = 0.1 eV to 100 keV, sin^2 2theta = 1e-14 to 1) returns 3032 BBN-excluded points and 3628 overclosing points, but BBN-allowed points persist up to sin^2 2theta ~ 1e-3 at m_s <= 4.85 eV, so the BBN cut alone does not empty the plane; the joint BBN+CMB window is non-empty at m_s = 0.3-3 eV, sin^2 2theta = 1e-4 (Delta N_eff = 0.0398, joint chi^2 = 0.621 < 2.30).",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00005",
+        "claim": "The bundled Planck PR3 chain is base-LCDM with N_eff fixed at 3.044 (no free N_eff parameter among its 93 columns; only derived YpBBN/DHBBN), so the CMB dark-radiation interval used in the intersection is the published Planck base_nnu result N_eff = 2.99 +/- 0.17 (TT,TE,EE+lowE+lensing+BAO), i.e. Delta N_eff = -0.054 +/- 0.17, not a marginal extracted from this chain.",
+        "status": "verified",
+        "votes": {
+          "supported": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 2,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1034.8,
+    "matches": [
+      {
+        "judge": "judge-r1-0000",
+        "a": "h-r1-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "B is supported by two verified findings with no major flaws and establishes a surviving joint BBN+CMB window, while A is refuted, contested, and carries a major flaw."
+      },
+      {
+        "judge": "judge-r1-0001",
+        "a": "h-r1-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome B carries mild surprise and identifies a consequential non-empty joint BBN+CMB window with equal verification and no flaws, whereas A merely confirms the expected CMB-dominated exclusion with no surprise."
+      },
+      {
+        "judge": "judge-r1-0003",
+        "a": "h-r1-000",
+        "b": "h-r1-001",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is supported by verified, uncontested findings with no major flaws and identifies a concrete surviving intersection point, while Outcome B is refuted by that same point and contains a major flaw."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-002",
+    "round": 1,
+    "move": "",
+    "title": "For the best short-baseline sterile point, the CMB N_eff/acoustic-scale budget sets the joint exclusion sigma, not BBN helium/deuterium",
+    "statement": "For the fixed best short-baseline point assessed by sbbn__check_sterile_nu_sbl_anomaly, the joint BBN+Planck exclusion is dominated by the published CMB N_eff marginal: the point's returned Delta N_eff falls outside the CMB interval and produces a larger returned sigma than the Y_p/D/H shift inferred from the BBN grid. If instead BBN abundances dominate or the CMB interval contains the point, the hypothesis is false.",
+    "kill_criterion": "Falsified if the returned joint-budget sigma from sbbn__check_sterile_nu_sbl_anomaly is not larger than the BBN-only exclusion inferred from the bbn grid contours, or if the published CMB N_eff interval from cmb__analyze_chain contains the point's returned Delta N_eff while the BBN Y_p/D/H cuts remain the sole excluder.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1309.3192",
+        "arXiv:1407.3806",
+        "arXiv:1302.6720",
+        "arXiv:2307.07061",
+        "arXiv:1303.5368"
+      ]
+    },
+    "verdicts": [
+      "supported"
+    ],
+    "key_numbers": [
+      "CMB N_eff tension 6.2 sigma (N_eff = 4.044 vs published 2.99 +/- 0.17) versus BBN-only Delta chi^2 = 23.10 (95% excluded; BBN-only 95% limit Delta N_eff < 0.548)"
+    ],
+    "summaries": [
+      "For the fixed BEST point (m_s = 1.14 eV, sin^2 2theta = 0.42, Dodelson-Widrow), sbbn__check_sterile_nu_sbl_anomaly returns Delta N_eff = 1.0, i.e. N_eff = 4.044, a 6.2 sigma tension with the adopted published Planck N_eff = 2.99 +/- 0.17, and a BBN Delta chi^2 = 23.10 versus the SM. The independent PRyMordial BBN grid (Yp and D/H, no CMB prior) gives best fit Delta N_eff = -0.095 with 68% profile interval [-0.325, 0.14]; the full-network point at Delta N_eff = 1 predicts Yp = 0.2595 (4.17 sigma pull) and D/H x 1e5 = 2.777 (3.54 sigma pull), and the sterile-server BBN impact calculation gives a BBN-only 95% limit Delta N_eff < 0.548 with the fully thermalised Yp 3.7 sigma high. Thus the point's Delta N_eff is far outside the CMB interval and the returned 6.2 sigma CMB penalty exceeds the BBN-only helium/deuterium penalty: the CMB N_eff/acoustic-scale budget sets the joint exclusion, and n"
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The published Planck PR3 base chain that was fetched does not sample N_eff as a free parameter, and cmb__analyze_chain was refused by the tool quota, so the CMB interval used is the sterile-server's adopted Planck 2018 TT,TE,EE+lowE+lensing+BAO marginal (2.99 +/- 0.17), not a freshly computed chain marginal.",
+      "The exact profiled grid chi^2 at the Delta N_eff = 1 boundary could not be extracted after the quota refusal; the BBN-only significance is established from the returned Delta chi^2 = 23.10, the grid 68% interval, the BBN-only 95% limit Delta N_eff < 0.548, and the full-network Yp/D/H pulls.",
+      "The DW partial-thermalisation Delta N_eff is a crude fit according to the server (a full quantum-kinetic treatment can differ), so 6.2 sigma is the operational returned value, not a precision QKE result.",
+      "The same point independently overcloses the universe (Omega_s h^2 ~ 29.3 versus 0.120), an exclusion channel outside the N_eff/BBN sigma budget considered here.",
+      "The BBN server and sterile-neutrino server use slightly different observed Yp values (0.2453 +/- 0.0034 versus 0.2449 +/- 0.004), which changes the detailed Yp pull but not the conclusion."
+    ],
+    "investigators": [
+      "inv-h-r1-002-0"
+    ],
+    "finding_ids": [
+      "f-s0-00001",
+      "f-s0-00002"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00001",
+        "claim": "For the fixed BEST short-baseline point (m_s = 1.14 eV, sin^2 2theta = 0.42, DW), the returned Delta N_eff = 1.0 (N_eff = 4.044) lies far outside the adopted published CMB interval N_eff = 2.99 +/- 0.17, giving a 6.2 sigma CMB tension that is larger than the BBN-only penalty (Delta chi^2 = 23.10, excluded at 95%; BBN-only 95% limit Delta N_eff < 0.548), so the CMB N_eff budget dominates the joint exclusion.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00002",
+        "claim": "The PRyMordial BBN Omega_b h^2 x Delta N_eff grid (Yp and D/H, no CMB prior) has best fit Delta N_eff = -0.095 with 68% profile interval [-0.325, 0.14], and the full-network point at Delta N_eff = 1 pulls Yp by 4.17 sigma and D/H by 3.54 sigma; thus BBN alone excludes the BEST point but with a smaller penalty than the 6.2 sigma CMB N_eff tension.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "minor_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 2,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1023.2,
+    "matches": [
+      {
+        "judge": "judge-r1-0001",
+        "a": "h-r1-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome B carries mild surprise and identifies a consequential non-empty joint BBN+CMB window with equal verification and no flaws, whereas A merely confirms the expected CMB-dominated exclusion with no surprise."
+      },
+      {
+        "judge": "judge-r1-0004",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is supported with two verified findings and no major flaws, yielding a decisive 6.2 sigma CMB-driven exclusion for the BEST point, while Outcome B is inconclusive with only the Delta N_eff = 0 case completed and the claimed growth and 3 sigma separation untested due to timeouts."
+      },
+      {
+        "judge": "judge-r1-0005",
+        "a": "h-r1-002",
+        "b": "h-r1-001",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is better supported with two verified findings, no major flaws, and no contested points, whereas Outcome B is refuted with a major flaw and a contested point."
+      },
+      {
+        "judge": "judge-r1-0007",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is a supported, decisive result with verified findings and a clear quantitative conclusion that the CMB N_eff budget dominates the joint exclusion, whereas Outcome B is inconclusive because the scans needed to test the hypothesized >3-sigma growth timed out."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-003",
+    "round": 1,
+    "move": "",
+    "title": "Fixed-Delta-N_eff split: deuterium-only vs helium-4-only baryon density and whether the CMB value lies between them",
+    "statement": "At each fixed Delta N_eff, fitting omega_b h^2 to deuterium alone versus to helium-4 alone gives two baryon-density determinations whose separation in sigma depends on Delta N_eff. Hypothesis: the separation grows in magnitude with Delta N_eff, exceeds 3 sigma for some sampled Delta N_eff in [0, 1.5], and at that point the published CMB baryon density does not lie between the two BBN determinations, so D/H, Yp and the CMB cannot all be satisfied by one (omega_b h^2, Delta N_eff) there.",
+    "kill_criterion": "Falsified if for every sampled Delta N_eff in {0.0, 0.5, 1.0, 1.5} the separation is below 3 sigma AND the CMB omega_b h^2 lies within both the D-only and Yp-only 68% intervals simultaneously (D, Yp and CMB mutually consistent everywhere sampled); the growth-and-exclusion claim is falsified if separation never exceeds 3 sigma in the sampled range.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1912.01132",
+        "arXiv:1401.5488",
+        "arXiv:2011.13874"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "At Delta N_eff = 0, D-only versus Yp-only separation is approximately 0.36 sigma"
+    ],
+    "summaries": [
+      "Completed the fixed-Delta-N_eff = 0 comparison: omega_b h^2 = 0.02190 +/- 0.00032 from D/H and 0.01901 +0.00804/-0.00531 from Yp. Using the Yp upper-side error, their separation is about 0.36 sigma. The published Planck-chain value, 0.0223732 +/- 0.0001457, lies within the Yp-only 68% interval but just above the D-only interval; the fit tool reports a 1.36-sigma D-versus-CMB difference. Scans at Delta N_eff = 0.5, 1.0 and 1.5 timed out, so the predicted growth, any >3-sigma separation, and CMB-betweenness failure could not be tested."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The separation uses the asymmetric Yp upper-side error because the D-only central value lies above the Yp-only central value; using a symmetrized Yp error would give a different but still sub-sigma value.",
+      "The CMB central value lying just outside the D-only 68% interval is not itself a >3-sigma inconsistency.",
+      "No conclusion is drawn for Delta N_eff = 0.5, 1.0 or 1.5 because those scans did not return results."
+    ],
+    "investigators": [
+      "inv-h-r1-003-0"
+    ],
+    "finding_ids": [
+      "f-s0-00006"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00006",
+        "claim": "At fixed Delta N_eff = 0, the separate BBN fits give omega_b h^2 = 0.02190 +/- 0.00032 (D/H only) and 0.01901 +0.00804/-0.00531 (Yp only); their central separation is only about 0.36 sigma using the Yp upper-side error, and the Planck chain value 0.0223732 +/- 0.0001457 lies inside the Yp-only 68% interval but just above the D-only 68% interval (D-versus-CMB tension 1.36 sigma). The Delta N_eff = 0.5, 1.0 and 1.5 scans did not complete, so the growth and >3-sigma parts of h-r1-003 remain untested.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 976.5,
+    "matches": [
+      {
+        "judge": "judge-r1-0002",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-001",
+        "reason": "Outcome A delivers a clean, decisive refutation by exhibiting an explicit sterile-neutrino point that survives inside both the BBN and CMB 68% regions, whereas Outcome B is inconclusive with only one Delta N_eff sample completed and the predicted >3 sigma separation untested due to timeouts."
+      },
+      {
+        "judge": "judge-r1-0004",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is supported with two verified findings and no major flaws, yielding a decisive 6.2 sigma CMB-driven exclusion for the BEST point, while Outcome B is inconclusive with only the Delta N_eff = 0 case completed and the claimed growth and 3 sigma separation untested due to timeouts."
+      },
+      {
+        "judge": "judge-r1-0006",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-003",
+        "reason": "Outcome B is better supported with verified findings, no major flaws, no unresolved conflict, and transparent caveats about its incomplete scan, whereas Outcome A carries a major flaw and a contested element despite its refutation."
+      },
+      {
+        "judge": "judge-r1-0007",
+        "a": "h-r1-002",
+        "b": "h-r1-003",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is a supported, decisive result with verified findings and a clear quantitative conclusion that the CMB N_eff budget dominates the joint exclusion, whereas Outcome B is inconclusive because the scans needed to test the hypothesized >3-sigma growth timed out."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-001",
+    "round": 1,
+    "move": "",
+    "title": "A single partially thermalized sterile neutrino cannot occupy the BBN-allowed positive-Delta N_eff island without leaving the CMB-allowed region",
+    "statement": "For one sterile neutrino in the short-baseline-relevant mass/mixing plane, every (m_s, sin^2 2theta) point whose predicted Delta N_eff and BBN Yp/D/H shift fall inside the BBN 68% joint region maps to a point in the (Omega_b h^2, Delta N_eff) plane that is outside the CMB 68% bandpower region, and the joint exclusion significance is larger than either the BBN-only or CMB-only exclusion significance at that point.",
+    "kill_criterion": "Falsified if there exists at least one sterile-neutrino point with Delta N_eff > 0 that lies inside both the BBN 68% region and the CMB 68% region, or if the joint exclusion is not larger than both individual exclusions; i.e. a surviving overlapping positive-Delta N_eff sterile window kills the hypothesis.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488",
+        "arXiv:1303.5368",
+        "arXiv:1411.6005"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "Delta N_eff = 0.0398 at (m_s = 1.14 eV, sin^2 2theta = 1e-4): BBN profile Delta chi^2 = 0.316 at Omega_b h^2 = 0.02187, CMB chi^2 = 0.305 (0.55 sigma), joint chi^2 = 0.621 < 2.30"
+    ],
+    "summaries": [
+      "A surviving positive-Delta N_eff window exists, so the hypothesis is falsified as stated. In the Dodelson-Widrow scan, m_s = 0.3, 1.14 and 3 eV with sin^2 2theta = 1e-4 all give Delta N_eff = 0.0398. Interpolating the PRyMordial BBN Yp+D/H grid (best fit Delta N_eff = -0.095, 68% profile interval [-0.325, 0.14]) gives Delta chi^2_BBN = 0.316 at Omega_b h^2 = 0.02187, well inside the joint 68% region (Delta chi^2 <= 2.30); a full 63-reaction network run at that point confirms Yp = 0.2472 (0.57 sigma pull) and D/H = 2.5506e-5 (0.06 sigma pull). The same point has N_eff = 3.0846, only 0.55 sigma from Planck's N_eff = 2.99 +/- 0.17, hence chi^2_CMB = 0.305 and joint chi^2 = 0.621: it is inside both 68% regions and is not jointly excluded. Even sin^2 2theta = 3e-4 (Delta N_eff = 0.1194) remains inside both joint 68% regions (BBN 0.816, CMB 1.041). The nominal BEST point (1.14 eV, 0.42) is ind"
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The CMB 68% region is represented by the published Planck 2018 TT,TE,EE+lowE+lensing+BAO N_eff posterior supplied by the sterile server, not by a fresh (Omega_b h^2, Delta N_eff) bandpower likelihood evaluation; a full 2D CMB treatment could shift the boundary but not the existence of very-low-Delta N_eff points deep inside it.",
+      "Delta N_eff values use the server's Dodelson-Widrow partial-thermalization fit, which it flags as crude (a full QKE gives 0.93 where the fit gives 0.40 at sin^2 2theta = 1e-3); because Delta N_eff scales continuously to zero as mixing decreases, a surviving small-mixing point persists under any smooth rescaling.",
+      "The BBN chi^2 surface is an 8x4 PRyMordial grid interpolated with a cubic spline; the decisive point was independently verified with the full 63-reaction network, whose Yp/D/H pulls are both below 0.6 sigma.",
+      "The surviving points have sin^2 2theta = 1e-4 to 3e-4, far from the BEST anomaly mixing (0.42); if 'short-baseline-relevant plane' were artificially restricted to the large-mixing anomaly island, no BBN-allowed points would exist there at all, making the hypothesis vacuous rather than confirmed.",
+      "Relic-density overclosure was not imposed in the kill test; the quoted m_s = 0.3 and 1.14 eV survivors do not overclose (Omega_s h^2 = 0.00063 and 0.0070), while the 3 eV survivor at sin^2 2theta = 1e-4 has Omega_s h^2 = 0.0398, still below 0.12."
+    ],
+    "investigators": [
+      "inv-h-r1-001-0"
+    ],
+    "finding_ids": [
+      "f-s0-00003"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00003",
+        "claim": "The kill criterion is met: Dodelson-Widrow sterile points with m_s = 0.3-3 eV and sin^2 2theta = 1e-4 have Delta N_eff = 0.0398 (N_eff = 3.084) and lie inside BOTH 68% regions: the BBN Yp+D/H grid profiled over Omega_b h^2 gives Delta chi^2_BBN = 0.316 at Omega_b h^2 = 0.02187 (full-network check: Yp pull 0.57 sigma, D/H pull 0.06 sigma), and the Planck N_eff = 2.99 +/- 0.17 constraint gives chi^2_CMB = 0.305 (0.55 sigma). The joint chi^2 = 0.621 is far below the 2-dof 68% threshold 2.30, so no joint exclusion exists for these positive-Delta N_eff points; even sin^2 2theta = 3e-4 (Delta N_eff = 0.1194) stays inside both joint 68% regions (BBN 0.816, CMB 1.041).",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 965.5,
+    "matches": [
+      {
+        "judge": "judge-r1-0000",
+        "a": "h-r1-001",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "B is supported by two verified findings with no major flaws and establishes a surviving joint BBN+CMB window, while A is refuted, contested, and carries a major flaw."
+      },
+      {
+        "judge": "judge-r1-0002",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-001",
+        "reason": "Outcome A delivers a clean, decisive refutation by exhibiting an explicit sterile-neutrino point that survives inside both the BBN and CMB 68% regions, whereas Outcome B is inconclusive with only one Delta N_eff sample completed and the predicted >3 sigma separation untested due to timeouts."
+      },
+      {
+        "judge": "judge-r1-0003",
+        "a": "h-r1-000",
+        "b": "h-r1-001",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is supported by verified, uncontested findings with no major flaws and identifies a concrete surviving intersection point, while Outcome B is refuted by that same point and contains a major flaw."
+      },
+      {
+        "judge": "judge-r1-0005",
+        "a": "h-r1-002",
+        "b": "h-r1-001",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is better supported with two verified findings, no major flaws, and no contested points, whereas Outcome B is refuted with a major flaw and a contested point."
+      },
+      {
+        "judge": "judge-r1-0006",
+        "a": "h-r1-001",
+        "b": "h-r1-003",
+        "winner": "h-r1-003",
+        "reason": "Outcome B is better supported with verified findings, no major flaws, no unresolved conflict, and transparent caveats about its incomplete scan, whereas Outcome A carries a major flaw and a contested element despite its refutation."
+      }
+    ]
+  }
+]

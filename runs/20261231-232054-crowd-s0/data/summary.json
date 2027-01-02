@@ -1,0 +1,190 @@
+{
+  "wall_s": 5337.7,
+  "agents": 458,
+  "agent_status": {
+    "done": 369,
+    "error": 81,
+    "quota": 8
+  },
+  "board": {
+    "tool_calls": 1636,
+    "tool_errors": 64,
+    "built_in_calls": 35,
+    "built_in_errors": 16,
+    "scripts_run": 201,
+    "script_errors": 61,
+    "scripts_that_called_tools": 22,
+    "findings": 642,
+    "findings_by_evidence": {
+      "tools_or_built_in_only": 578,
+      "with_own_code": 45,
+      "own_code_only": 19
+    },
+    "finding_status": {
+      "verified": 116,
+      "posted": 516,
+      "contested": 9,
+      "refuted": 1
+    },
+    "agents_with_calls": 101,
+    "top_tools": [
+      [
+        "clusters__fetch_cluster_catalog",
+        583
+      ],
+      [
+        "clusters__predict_cluster_counts_lcdm",
+        286
+      ],
+      [
+        "clusters__crossmatch_catalogs",
+        203
+      ],
+      [
+        "clusters__load_clusters_skill",
+        124
+      ],
+      [
+        "clusters__list_clusters_datasets",
+        116
+      ],
+      [
+        "clusters__list_clusters_skills",
+        92
+      ],
+      [
+        "clusters__compare_mass_calibration",
+        68
+      ],
+      [
+        "clusters__describe_clusters_dataset",
+        41
+      ],
+      [
+        "clusters__fetch_cluster_selection_function",
+        30
+      ],
+      [
+        "clusters__describe_catalog_columns",
+        28
+      ],
+      [
+        "clusters__fit_cluster_wl_mass",
+        23
+      ],
+      [
+        "clusters__compute_cluster_counts",
+        19
+      ]
+    ],
+    "questions": 25,
+    "questions_answered": 21,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 642,
+    "findings_building_on_others": 275,
+    "build_on_rate": 0.428,
+    "board_reads": 400,
+    "agents_that_read_board": 100,
+    "questions_posted": 25,
+    "questions_answered": 21
+  },
+  "llm_total": {
+    "calls": 1817,
+    "prompt_tokens": 34179876,
+    "completion_tokens": 2822939,
+    "cached_tokens": 0,
+    "errors": 280,
+    "retries": 12,
+    "latency_s": 46855.7
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 1335,
+      "completion_tokens": 3900,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 15.8
+    },
+    "member": {
+      "calls": 1735,
+      "prompt_tokens": 32945901,
+      "completion_tokens": 2146870,
+      "cached_tokens": 0,
+      "errors": 280,
+      "retries": 9,
+      "latency_s": 40517.7
+    },
+    "synthesizer": {
+      "calls": 32,
+      "prompt_tokens": 425136,
+      "completion_tokens": 258299,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 3,
+      "latency_s": 3936.7
+    },
+    "auditor": {
+      "calls": 44,
+      "prompt_tokens": 766551,
+      "completion_tokens": 405021,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 2323.6
+    },
+    "scout": {
+      "calls": 5,
+      "prompt_tokens": 40953,
+      "completion_tokens": 8849,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 61.9
+    }
+  },
+  "llm_by_model": {
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "calls": 617,
+      "prompt_tokens": 12271440,
+      "completion_tokens": 1394294,
+      "cached_tokens": 0,
+      "errors": 84,
+      "retries": 4,
+      "latency_s": 11868.3
+    },
+    "alcf-tara:muse-spark-bf16": {
+      "calls": 506,
+      "prompt_tokens": 9231233,
+      "completion_tokens": 695930,
+      "cached_tokens": 0,
+      "errors": 101,
+      "retries": 8,
+      "latency_s": 26922.6
+    },
+    "alcf-minerva:ergo": {
+      "calls": 694,
+      "prompt_tokens": 12677203,
+      "completion_tokens": 732715,
+      "cached_tokens": 0,
+      "errors": 95,
+      "retries": 0,
+      "latency_s": 8064.8
+    }
+  },
+  "llm_failures": {
+    "alcf-tara:muse-spark-bf16": {
+      "HTTP 429": 5,
+      "ReadTimeout": 3
+    },
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "HTTP 429": 4
+    }
+  },
+  "tool_calls_sharing_an_earlier_result": 386,
+  "llm_peak_in_flight": 100,
+  "providers_unavailable": {}
+}

@@ -1,0 +1,670 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We then compare Poisson count predictions at a Planck-like cosmology using the same halo mass function and linear power spectrum framework \\cite{Eisenstein:1997ik} \\cite{Diemer:2014gba}.",
+       "problem": "miscited",
+       "fix": "Attach \\cite{Diemer:2014gba} to the NFW halo-concentration relation, not to the halo mass function: Diemer:2014gba's reference line covers concentration only, while the mass function actually used in the results is the Tinker08 HMF (uncited here). Keep \\cite{Eisenstein:1997ik} for the linear power spectrum."
+      }
+     ],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "We address whether, at a common cosmology and a common mass definition, the abundances of the eRASS1, PSZ2, ACT DR6, SPT-SZ, SPT-ECS and DES Y6 catalogues are mutually consistent and which relative mass-bias factors reconcile them.",
+       "problem": "inconsistent",
+       "fix": "Qualify that SPT-ECS and DES Y6 abundance comparisons are not yet available (as noted in Results/Discussion), or add the missing SPT-ECS and DES Y6 raw abundance analyses to the Results."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [
+      {
+       "quote": "The Planck PSZ2 union catalogue \\cite{Planck:2015koh}, fetched as dataset psz2 with $\\rm require\\_mass=true$, $\\rm require\\_redshift=true$, retains $1093$ of $1653$ detections \\src{f-s0-00035} over a registry area of $34487$ deg$^{2}$ \\src{f-s0-00035}, spanning $z=0.011$--$0.972$ with median $z=0.224$ \\src{f-s0-00035} and $M_{500c}=0.79$--$16.12\\times10^{14}\\,M_{\\odot}$ with median $4.73\\times10^{",
+       "problem": "unsupported",
+       "fix": "16.12: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The same fetch gives median $M_{500c}=4.7336\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00035}.",
+       "problem": "unsupported",
+       "fix": "4.7336: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The SPT-SZ catalogue \\cite{SPT:2014wbo,SPT:2018njh}, fetched as dataset spt\\_sz with $\\rm require\\_mass=true$, $\\rm require\\_redshift=true$, retains $516$ of $677$ candidates \\src{f-s0-00030} over $2500$ deg$^{2}$ \\src{f-s0-00030}, spanning $z=0.055$--$1.70$ with median $z=0.55$ \\src{f-s0-00030} and $M_{500c}=2.47$--$15.71\\times10^{14}\\,M_{\\odot}$ with median $4.0723\\times10^{14}\\,M_{\\odot}$ \\src{",
+       "problem": "unsupported",
+       "fix": "4.0723: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The ACT DR6 catalogue \\cite{HSC:2025lum}, fetched as dataset act\\_dr6 with $\\rm require\\_mass=true$, $\\rm require\\_redshift=true$, retains $10040$ of $10040$ clusters \\src{f-s0-00077} over $16293$ deg$^{2}$ \\src{f-s0-00077}, spanning $z=0.028$--$2.0$ with median $z=0.576$ \\src{f-s0-00077} and $M_{500c}=1.3074$--$22.9264\\times10^{14}\\,M_{\\odot}$ with median $2.8012\\times10^{14}\\,M_{\\odot}$ \\src{f-s",
+       "problem": "unsupported",
+       "fix": "1.3074, 22.9264, 2.8012: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The DES Y6 WaZP clean cosmology sample \\cite{DES:2025mqm,DES:2020ezr}, fetched as dataset des\\_y6\\_wazp with $\\rm in\\_cosmo\\_only=true$, $\\rm richness\\_min=25$ and $\\rm require\\_redshift=true$, contains $33304$ clusters \\src{f-s0-00041} of $416947$ catalogue entries \\src{f-s0-00148} over an effective footprint of $4544.7$ deg$^{2}$ \\src{f-s0-00058}, spanning $z=0.057$--$0.943$ with median $z=0.553",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The richness cut and $\\rm in\\_cosmo\\_only$ flag differ from the other samples' $\\rm require\\_mass$ selections, so the DES numbers are not directly comparable without stating that differing input.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "A PSZ2 completeness grid and an SPT-SZ selection-function area are available for count modelling, with the SPT selection-function area slightly below the registry $2500$ deg$^{2}$.",
+       "problem": "unsupported",
+       "fix": "2500: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "ACT DR6 & act\\_dr6, require\\_mass+require\\_redshift & $10040$ of $10040$ \\src{f-s0-00077} & $16293$ \\src{f-s0-00077} & $0.028$--$2.0$, $0.576$ \\src{f-s0-00077} & $1.3074$--$22.9264$, $2.8012$ \\src{f-s0-00077} \\\\",
+       "problem": "unsupported",
+       "fix": "1.3074, 22.9264, 2.8012: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "DES Y6 WaZP & des\\_y6\\_wazp, in\\_cosmo\\_only+richness$\\geq25$+require\\_redshift & $33304$ of $416947$ \\src{f-s0-00148} & $4544.7$ \\src{f-s0-00058} & $0.057$--$0.943$, $0.553$ \\src{f-s0-00148} & richness $25.0$--$308.8$, $34.9$; $0$ with $M_{500c}$ \\src{f-s0-00148} \\src{f-s0-00041} \\src{f-s0-00058} \\\\",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "A PSZ2 completeness grid and an SPT-SZ selection-function area are available for count modelling, with the SPT selection-function area slightly below the registry $2500$ deg$^{2}$.",
+       "problem": "unsupported",
+       "fix": "Remove, or attach a finding/source that states the PSZ2 completeness grid, the SPT-SZ selection-function area, and that it is slightly below the registry 2500 deg^2."
+      },
+      {
+       "quote": "The SPT-SZ catalogue \\cite{SPT:2014wbo,SPT:2018njh}, fetched as dataset spt\\_sz with $\\rm require\\_mass=true$, $\\rm require\\_redshift=true$, retains $516$ of $677$ candidates \\src{f-s0-00030} over $2500$ deg$^{2}$ \\src{f-s0-00030}, spanning $z=0.055$--$1.70$ with median $z=0.55$ \\src{f-s0-00030} and $M_{500c}=2.47$--$15.71\\times10^{14}\\,M_{\\odot}$ with median $4.0723\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00032} on the Bocquet et al. WL+X-ray calibrated scale \\src{f-s0-00032}.",
+       "problem": "invented",
+       "fix": "Say only what the findings state: the SPT-SZ scale is WL-calibrated per f-s0-00030 (f-s0-00032 gives the numbers but not a WL+X-ray calibration), or remove the calibration clause."
+      },
+      {
+       "quote": "The SPT-ECS catalogue \\cite{SPT:2019hnt}, fetched as dataset spt\\_ecs with $\\rm require\\_mass=true$, $\\rm require\\_redshift=true$, retains $448$ of $470$ candidates \\src{f-s0-00304} over $2770$ deg$^{2}$ \\src{f-s0-00304}, spanning $z=0.045$--$1.395$ with median $z=0.492$ \\src{f-s0-00304} and $M_{500c}=2.876$--$14.446\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00304} with median $4.413\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00223}; no cross-match mass ratio is yet available for this sample.",
+       "problem": "mixed",
+       "fix": "Use f-s0-00304 for the median too (it states median 4.413e14 under the same require_mass/require_redshift fetch), or explicitly state that f-s0-00223 was an unfiltered fetch later subsetted to the same 448 clusters."
+      },
+      {
+       "quote": "The SPT-ECS catalogue \\cite{SPT:2019hnt}, fetched as dataset spt\\_ecs with $\\rm require\\_mass=true$, $\\rm require\\_redshift=true$, retains $448$ of $470$ candidates \\src{f-s0-00304} over $2770$ deg$^{2}$ \\src{f-s0-00304}, spanning $z=0.045$--$1.395$ with median $z=0.492$ \\src{f-s0-00304} and $M_{500c}=2.876$--$14.446\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00304} with median $4.413\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00223}; no cross-match mass ratio is yet available for this sample.",
+       "problem": "unsupported",
+       "fix": "Remove the final clause 'no cross-match mass ratio is yet available for this sample', or cite a finding/figure that establishes which samples have cross-match mass ratios."
+      }
+     ],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "The same fetch gives median $M_{500c}=4.7336\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00035}.",
+       "problem": "inconsistent",
+       "fix": "State a single value for the PSZ2 median mass; earlier in the same section it is given as $4.73\\times10^{14}\\,M_{\\odot}$. Use one consistent figure (e.g., $4.7336\\times10^{14}\\,M_{\\odot}$) and remove the duplicate."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [
+      {
+       "quote": "For DES Y6 we fetched the WaZP catalogue with {\\tt dataset=des\\_y6\\_wazp}, {\\tt in\\_cosmo\\_only=true}, {\\tt require\\_redshift=true} and {\\tt richness\\_min=25} and computed the footprint area on a $z$ grid from $0.1$ to $1.2$ \\src{f-s0-00058}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "Counts per deg$^{2}$ at $z$ are obtained by dividing $N(z)$ of in-cosmo clusters by ${\\rm area\\_zmax\\_gt\\_z\\_deg2}$, and Benoist et al.\\ quote 4545~deg$^{2}$ for the footprint \\src{f-s0-00058}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We validated the lensing scale by fitting NFW models with the Diemer \\& Kravtsov concentration relation at $\\Omega_{m0}=0.3$ and $h=0.7$ over $0$--$10$~Mpc to the 19 SPT-SZ Megacam shear profiles with $r_{\\rm min}=0$~Mpc and $r_{\\rm max}=10$~Mpc \\src{f-s0-00065} \\cite{SPT:2017pbk} \\cite{Diemer:2014gba}.",
+       "problem": "overstated",
+       "fix": "Replace 'We validated the lensing scale' with 'We validated the NFW fit against the Dietrich+19 comparison masses' and state that this is not yet an absolute SPT mass-bias measurement."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "The in-cosmo, ${\\rm NGALS}\\geq25$ clean sample contains 33304 clusters spanning $z=0.057$ to $0.943$ with median $0.553$ over an effective footprint of 4544.7~deg$^{2}$ \\src{f-s0-00058} \\cite{DES:2025mqm}.",
+       "problem": "inconsistent",
+       "fix": "Replace '${\\rm NGALS}\\geq25$' with '$\\rm richness\\_min=25$' (or 'richness$\\geq25$') to match the dataset selection flags stated in the Data section."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "Cross-matching is one-to-one positional matches within $2.0$--$3.0$ arcmin plus $|dz|/(1+z)<0.05$--$0.1$ with median mass ratio, bootstrap/median-ratio error and log-normal scatter in $\\ln$ ratio; redshift bins are resolved where the ratio trends.",
+       "problem": "unsupported",
+       "fix": "2.0, 3.0, 0.05, 0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "Counts are Tinker08 HMF times Eisenstein-Hu $P(k)$ at flat $\\Lambda$CDM $\\Omega_{m0}=0.315$, $\\Omega_{b0}=0.049$, $h=0.674$, $n_{s}=0.965$ with Poisson profile over $\\sigma_{8}$ around $\\sigma_{8}=0.811$ with no selection function, mass scatter or Eddington bias in raw comparisons.",
+       "problem": "unsupported",
+       "fix": "0.315, 0.049, 0.674, 0.965, 0.811: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "Fig.~\\ref{fig:mass_bias_anchor} shows the median ratio relative to SPT-SZ for $2.0$ arcmin crossmatches (2 points) and $3.0$ arcmin crossmatches (1 point).",
+       "problem": "unsupported",
+       "fix": "2.0, 3.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The parent catalogues differ between the full eRASS1 catalogue ($12247$ objects) and the eRASS1 cosmology catalogue ($5259$ objects) versus the PSZ2 union catalogue ($1653$ objects), and the redshift-dependent ratio is resolved in bins.",
+       "problem": "unsupported",
+       "fix": "12247, 5259, 1653: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "Fig.~\\ref{fig:psz2_erass1_ztrend} shows the median ratio of PSZ2 to eRASS1 $M_{500c}$ in redshift bins for the $3$ arcmin $|dz|/(1+z)<0.1$ match (4 points) and the overall median reference line.",
+       "problem": "unsupported",
+       "fix": "0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{Direct eRASS1--PSZ2 $M_{500c}$ ratios for $3.0'$ $|dz|/(1+z)<0.1$ crossmatches.",
+       "problem": "unsupported",
+       "fix": "3.0, 0.1: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "PSZ2 ($1653$) $\\times$ eRASS1 ($12247$) & $437$ ($432$) & $0.755 \\pm 0.009$ $M_{500}({\\rm PSZ2})/M_{500}({\\rm eRASS1})$ \\src{f-s0-00194} & $0$--$0.2$ & $174$ & $0.711 \\pm 0.010$ \\src{f-s0-00194} \\\\",
+       "problem": "unsupported",
+       "fix": "1653, 12247: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "Raw common-threshold abundance checks at fixed Planck-like cosmology $\\Omega_{m0}=0.315$, $\\Omega_{b0}=0.049$, $h=0.674$, $n_{s}=0.965$, $\\sigma_{8}=0.811$, Tinker08 HMF $\\times$ Eisenstein-Hu 1998 no-wiggle $P(k)$, flat $\\Lambda$CDM, no selection/scatter, catalogue masses survey-dependent, with $M_{500c}\\ge 5\\times10^{14}M_{\\odot}$ and no selection/scatter/Eddington correction are listed in Table",
+       "problem": "unsupported",
+       "fix": "0.315, 0.049, 0.674, 0.965, 0.811: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{Raw $M_{500c}\\ge 5\\times10^{14}M_{\\odot}$ Poisson profiles at $\\Omega_{m0}=0.315$, $\\Omega_{b0}=0.049$, $h=0.674$, $n_{s}=0.965$, no selection function/scatter/Eddington bias.",
+       "problem": "unsupported",
+       "fix": "0.315, 0.049, 0.674, 0.965: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\begin{tabular}{lcccccc}\n\\toprule\nCatalogue & Area & $z$ bins & $N_{\\rm obs}$ vs $N_{\\rm pred}$ at $\\sigma_{8}=0.811$ & obs/pred & $\\sigma_{8}$ best (stat) & \\\\",
+       "problem": "unsupported",
+       "fix": "0.811: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "Fig.~\\ref{fig:erass1_threshold_scan} shows raw Poisson $\\sigma_{8}$ from eROSITA cumulative counts versus mass threshold for $z$ $0.1$--$0.8$ in $0.1$ bins (4 points) and with $0.6$--$0.8$ merged (1 point).",
+       "problem": "unsupported",
+       "fix": "0.1, 0.8, 0.1, 0.6, 0.8: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{eRASS1 cosmo raw cumulative counts at $\\Omega_{m0}=0.315$, $\\Omega_{b0}=0.049$, $h=0.674$, $n_{s}=0.965$, Tinker08 HMF $\\times$ Eisenstein-Hu, no selection/scatter/Eddington, catalogue masses survey-dependent.",
+       "problem": "unsupported",
+       "fix": "0.315, 0.049, 0.674, 0.965: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\begin{tabular}{lccccc}\n\\toprule\n$M_{500c}$ threshold & $z$ edges & $N_{\\rm obs}$ vs $N_{\\rm pred}$ at $\\sigma_{8}=0.811$ & obs/pred & $\\sigma_{8}$ best (stat) & \\\\",
+       "problem": "unsupported",
+       "fix": "0.811: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "$\\ge 7\\times10^{14}M_{\\odot}$ & $0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8$ \\src{f-s0-00179} & $213$ vs $323.36$ \\src{f-s0-00179} & $0.659$ \\src{f-s0-00179} & $0.782 \\pm 0.004$ \\src{f-s0-00179} & \\\\",
+       "problem": "unsupported",
+       "fix": "213, 323.36: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "Fig.~\\ref{fig:mass_bias_anchor} shows the median ratio relative to SPT-SZ for $2.0$ arcmin crossmatches (2 points) and $3.0$ arcmin crossmatches (1 point).",
+       "problem": "inconsistent",
+       "fix": "Update the point counts to match Table~\\ref{tab:anchor}, which lists four $2.0'$ entries and two $3.0'$ entries (or specify exactly which subset of rows is plotted)."
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "For samples fetched with $\\rm require\\_redshift=true$ and $\\rm require\\_mass=true$, the eRASS1 cosmology sample as dataset {\\tt erass1\\_cosmo} has median $M_{500c}$ $2.4335\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00007}.",
+       "problem": "misstated",
+       "fix": "The stated fetch setting (require_redshift=true and require_mass=true) differs from how_computed of f-s0-00007, which is a plain fetch_cluster_catalog(dataset=\"erass1_cosmo\") with neither flag; the median 2.4335e14 Msun was computed over the full 5259-cluster catalogue (5012 non-NaN mass estimates). Should say: 'The eRASS1 cosmology sample as dataset erass1_cosmo, fetched with no redshift/mass flags (full 5259 clusters, 5012 mass estimates), has median M500c 2.4335x10^14 Msun \\src{f-s0-00007}.'"
+      },
+      {
+       "quote": "For the PSZ2 sample as dataset {\\tt psz2} with the same flags the median $M_{500c}$ is $4.73364\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00040}.",
+       "problem": "misstated",
+       "fix": "'With the same flags' implies require_mass=true, but f-s0-00040's how_computed is fetch_cluster_catalog(dataset=\"psz2\", require_redshift=true) with require_mass not given (the 1093 redshift-selected clusters all happen to carry finite M500). Should say: 'For the PSZ2 sample as dataset psz2 fetched with require_redshift=true (require_mass not set), the median M500c is 4.73364x10^14 Msun \\src{f-s0-00040}.'"
+      },
+      {
+       "quote": "The eRASS1 cosmology sample as dataset {\\tt erass1\\_cosmo} with $\\rm require\\_redshift=true$ and $\\rm require\\_mass=true$ retains $5012$ clusters \\src{f-s0-00018} compared to $1093$ for PSZ2 as dataset {\\tt psz2} with the same flags \\src{f-s0-00040}, both outputs of the fetch operation re-run and not independently cross-checked.",
+       "problem": "misstated",
+       "fix": "The 5012 count with both flags correctly matches f-s0-00018, but the 1093 is cited to f-s0-00040, whose how_computed used require_redshift=true only (require_mass not given); 'with the same flags' is a setting that differs from that finding's how_computed. Should say: 'compared to 1093 for PSZ2 as dataset psz2 with require_redshift=true \\src{f-s0-00040} (1093 under both flags is the f-s0-00018 setting).'"
+      },
+      {
+       "quote": "The eRASS1 cosmology sample as dataset {\\tt erass1\\_cosmo} with $\\rm require\\_redshift=true$ and $\\rm require\\_mass=true$ retains $5012$ clusters \\src{f-s0-00018} compared to $1093$ for PSZ2 as dataset {\\tt psz2} with the same flags \\src{f-s0-00040}, both outputs of the fetch operation re-run and not independently cross-checked.",
+       "problem": "misstated",
+       "fix": "The clause 'both outputs ... not independently cross-checked' is accurate for the 5012 (f-s0-00018: 'recomputed 2 times, each time by re-running the same calculation: the calculation itself was not cross-checked') but misstates f-s0-00040, whose confirmation is 'value recomputed 2 times, 1 by a different route' \u2014 the 1093 was checked once by a different route. Should say: 'the 5012 output was re-run but not independently cross-checked \\src{f-s0-00018}, while the 1093 output was recomputed twice, once by a different route \\src{f-s0-00040}.'"
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "For the PSZ2 sample as dataset {\\tt psz2} with the same flags the median $M_{500c}$ is $4.73364\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00040}.",
+       "problem": "inconsistent",
+       "fix": "Change to $4.7336\\times10^{14}\\,M_{\\odot}$ to match the value given in the Data section (or adopt a single rounded value consistently)."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "Direct eRASS1 (12247) $\\times$ PSZ2 (1653) at $3.0'$ gives $M_{500}({\\rm PSZ2})/M_{500}({\\rm eRASS1})=0.755 \\pm 0.009$ \\src{f-s0-00194}, but $0.711 \\pm 0.010$ at $z=0$--$0.2$ \\src{f-s0-00194} to $0.998 \\pm 0.098$ at $z=0.6$--$0.8$ \\src{f-s0-00194}, so a single factor hides a low-$z$ trend; no measurement-error deconvolution was applied \\src{f-s0-00194}.",
+       "problem": "unsupported",
+       "fix": "12247, 1653: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We harmonised catalogues to $M_{500c}$ in $10^{14}\\,M_{\\odot}$ and cross-matched them one-to-one within $2.0$--$3.0$ arcmin and $|dz|/(1+z)<0.1$ \\src{f-s0-00023} \\src{f-s0-00143} \\src{f-s0-00142} \\src{f-s0-00194} and compared raw Poisson counts with Tinker08 HMF $\\times$ Eisenstein-Hu no-wiggle $P(k)$, flat $\\Lambda$CDM at fixed Planck $\\Omega_{m0}=0.315$, $\\Omega_{b0}=0.049$, $h=0.674$, $n_{s}=0.965$, $\\sigma_{8}=0.811$, with no selection function, scatter or Eddington bias; catalogue masses are survey-dependent and errors are Poisson statistical only \\src{f-s0-00559} \\src{f-s0-00194}.",
+       "problem": "miscited",
+       "fix": "Remove \\src{f-s0-00194} from this sentence: f-s0-00194 is the eRASS1 x PSZ2 3-arcmin mass-ratio crossmatch (its caveat concerns OLS-slope Malmquist bias, not cluster counts), so it does not cover the raw Poisson counts / Tinker08 / no-selection / Poisson-error clause, which is supported only by \\src{f-s0-00559}."
+      },
+      {
+       "quote": "PSZ2's lower raw abundance is qualitatively consistent with its lower hydrostatic scale, but selection-function-corrected $\\sigma_{8}$ under one mass scale, SPT-ECS anchoring, DES Y6 mass calibration and full systematic errors remain open.",
+       "problem": "unsupported",
+       "fix": "Remove the first clause 'PSZ2's lower raw abundance is qualitatively consistent with its lower hydrostatic scale', or attach the PSZ2 raw-counts finding(s) plus \\src{f-s0-00142} (PSZ2 hydrostatic masses ~17-18% below the SPT-SZ WL scale) and state it explicitly as an inference from those findings; no finding provided supports a link between PSZ2 raw abundance and its mass scale, and the clause carries no \\src."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "Table~\\ref{tab:conc_anchor} and Table~\\ref{tab:conc_sigma8} summarise the results.",
+       "problem": "inconsistent",
+       "fix": "Refer to the tables that actually exist in the text, e.g., Table~\\ref{tab:anchor} and Table~\\ref{tab:rawm5}, or rename the existing tables accordingly."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We then compare Poisson count predictions at a Planck-like cosmology using the Tinker08 halo mass function and the linear power spectrum framework \\cite{Eisenstein:1997ik}, with NFW halo concentrations following \\cite{Diemer:2014gba}.",
+       "problem": "invented",
+       "fix": "Remove the NFW-halo-concentration clause (no finding's how_computed and no section given for reference applies a Diemer:2014gba concentration relation; the count pipeline is stated only as Tinker08 HMF x Eisenstein-Hu P(k) with a Poisson profile over sigma8, no selection/scatter/Eddington), or attach the \\src of the finding whose how_computed actually applies the Diemer:2014gba concentration relation."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [
+      {
+       "quote": "The SPT-SZ catalogue \\cite{SPT:2014wbo,SPT:2018njh}, requiring redshift and $M_{500c}$, retains $516$ of $677$ candidates \\src{f-s0-00030} over $2500$ deg$^{2}$ \\src{f-s0-00030}, spanning $z=0.055$--$1.70$ with median $z=0.55$ \\src{f-s0-00030} and $M_{500c}=2.47$--$15.71\\times10^{14}\\,M_{\\odot}$ with median $4.07\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00030} on the WL-calibrated scale \\src{f-s0-00030}",
+       "problem": "unsupported",
+       "fix": "15.71: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "SPT-SZ & SPT-SZ survey, redshift and $M_{500c}$ required & $516$ of $677$ \\src{f-s0-00030} & $2500$ \\src{f-s0-00030} & $0.055$--$1.70$, $0.55$ \\src{f-s0-00030} & $2.47$--$15.71$, $4.07$ \\src{f-s0-00030} \\\\",
+       "problem": "unsupported",
+       "fix": "15.71: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The eRASS1 cosmology sample \\cite{Bulbul:2024mfj}, requiring redshift and $M_{500c}$, retains $5012$ of $5259$ clusters \\src{f-s0-00025} over $12791$ deg$^{2}$ \\src{f-s0-00027}, spanning $z=0.100$--$0.798$ with median $z=0.288$ \\src{f-s0-00027} and $M_{500c}=0.076$--$16.18\\times10^{14}\\,M_{\\odot}$ with median $2.43\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00025}.",
+       "problem": "miscited",
+       "fix": "Remove \\cite{Bulbul:2024mfj} from the eRASS1 cosmology-sample sentence, or reattach it to the eRASS1 primary-catalogue statement covered by f-s0-00042/f-s0-00059; the Bulbul:2024mfj reference line covers only f-s0-00042 and f-s0-00059, not f-s0-00025/f-s0-00027."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "The SPT selection-function characterisation gives a smaller effective area than the registry area and should be used for counts.",
+       "problem": "inconsistent",
+       "fix": "Results Table~\\ref{tab:rawm5} lists SPT-SZ with '2500.0 deg$^{2}$' (the registry area from the Data section); either replace this with the smaller selection-function effective area stated here, or revise the Methods sentence to state that the registry area was used for the raw counts."
+      },
+      {
+       "section": "methods",
+       "quote": "We harmonise all catalogues to the server-wide $M_{500}$ column at $500c$ and require redshift and mass for any count sample, keeping catalogue-native mass scales explicit for cross-matching. Cross-matches are one-to-one positional matches with a redshift tolerance, from which we report the median mass ratio with its bootstrap and median-ratio error and the log-normal scatter in $\\ln$ ratio, resolving redshift bins where the ratio trends.",
+       "problem": "inconsistent",
+       "fix": "This paragraph is repeated nearly verbatim in the Results section (which only adds the specific '2.0--3.0 arcmin' and '$|dz|/(1+z)<0.05$--$0.1$' values); remove the duplicated text from either Methods or Results."
+      },
+      {
+       "section": "methods",
+       "quote": "We validated the NFW fit against the Dietrich+19 comparison masses by fitting NFW models with the Diemer \\& Kravtsov concentration relation at $\\Omega_{m0}=0.3$ and $h=0.7$ over $0$--$10$~Mpc to the 19 SPT-SZ Megacam shear profiles with $r_{\\rm min}=0$~Mpc and $r_{\\rm max}=10$~Mpc \\src{f-s0-00065} \\cite{SPT:2017pbk} \\cite{Diemer:2014gba}; this is not yet an absolute SPT mass-bias measurement.",
+       "problem": "inconsistent",
+       "fix": "The Results section uses catalogue-native cross-matched masses anchored to SPT-SZ and never mentions these NFW fits or the Dietrich+19 validation; either remove this validation from Methods or reference it in Results where the SPT-SZ reference scale is used."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Fig.~\\ref{fig:mass_bias_anchor} shows the median ratio relative to SPT-SZ for $2.0$\\src{f-s0-00023} arcmin crossmatches (4 points) and $3.0$\\src{f-s0-00142} arcmin crossmatches (2 points) \\src{f-s0-00142}.",
+       "problem": "invented",
+       "fix": "Fig.~\\ref{fig:mass_bias_anchor} shows the median ratio relative to SPT-SZ for $2.0$ arcmin crossmatches (2 points) and $3.0$ arcmin crossmatches (1 point)."
+      },
+      {
+       "quote": "We have not applied selection functions, mass scatter, Eddington bias, or a common weak-lensing mass calibration to the count fits; catalogue masses remain survey-dependent and SPT-ECS has no cross-match mass ratio available yet, so reconciled cosmological $\\sigma_{8}$ per catalogue under one mass scale remains to be established.",
+       "problem": "unsupported",
+       "fix": "Remove the SPT-ECS clause or add a \\src/finding showing no SPT-ECS cross-match mass ratio is available; keep: 'We have not applied selection functions, mass scatter, Eddington bias, or a common weak-lensing mass calibration to the count fits; catalogue masses remain survey-dependent, so reconciled cosmological \u03c38 per catalogue under one mass scale remains to be established.'"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The eRASS1 cosmology sample in the western Galactic hemisphere \\cite{Bulbul:2024mfj} has been published with a high amplitude of fluctuations \\cite{Ghirardini:2024yni}, while Planck SZ counts have historically preferred a lower amplitude \\cite{Planck:2015lwi} \\cite{Planck:2015koh} and SZE-selected samples from SPT \\cite{SPT:2014wbo} \\cite{SPT:2018njh} and ACT \\cite{HSC:2025lum} lie between, together with the SPTpol Extended Cluster Survey \\cite{SPT:2019hnt} and the DES WaZP samples \\cite{DES:2020ezr} \\cite{DES:2025mqm}.",
+       "problem": "miscited",
+       "fix": "Keep \\cite{Planck:2015lwi} for the lower-amplitude SZ-count claim and do not attach \\cite{Planck:2015koh} to it, since its reference line is the Second Planck Catalogue of SZ Sources, not the SZ-count cosmology/amplitude result."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We validated the NFW fit against the Dietrich+19 comparison masses by fitting NFW models with the Diemer & Kravtsov concentration relation at $\\Omega_{m0}=0.3$ and $h=0.7$ over $0$--$10$~Mpc to the 19 SPT-SZ Megacam shear profiles with $r_{\\rm min}=0$~Mpc and $r_{\\rm max}=10$~Mpc \\src{f-s0-00065} \\cite{SPT:2017pbk} \\cite{Diemer:2014gba}; this is not yet an absolute SPT mass-bias measurement and the SPT-SZ reference scale for the anchored mass ratios used in Results is the catalogue-native WL+X-ray calibrated scale independent of these validation fits.",
+       "problem": "unsupported",
+       "fix": "Remove the final clause about the SPT-SZ reference scale for the anchored mass ratios being the catalogue-native WL+X-ray calibrated scale; keep only that this is not yet an absolute SPT mass-bias measurement."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "Fig.~\\ref{fig:mass_bias_anchor} shows the median ratio relative to SPT-SZ for $2.0$ arcmin crossmatches (2 points) and $3.0$ arcmin crossmatches (1 point).",
+       "problem": "unsupported",
+       "fix": "2.0, 3.0: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "The eRASS1 cosmology sample as dataset {\\tt erass1\\_cosmo} with $\\rm require\\_redshift=true$ and $\\rm require\\_mass=true$ retains $5012$ clusters \\src{f-s0-00018} compared to $1093$ for PSZ2 as dataset {\\tt psz2} with $\\rm require\\_redshift=true$ \\src{f-s0-00040} (1093 under both flags is the f-s0-00018 setting \\src{f-s0-00018}).",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The eRASS1 cosmology sample as dataset {\\tt erass1\\_cosmo} with $\\rm require\\_redshift=true$ and $\\rm require\\_mass=true$ retains $5012$ clusters \\src{f-s0-00018} compared to $1093$ for PSZ2 as dataset {\\tt psz2} with $\\rm require\\_redshift=true$ \\src{f-s0-00040} (1093 under both flags is the f-s0-00018 setting \\src{f-s0-00018}).",
+       "problem": "unsupported",
+       "fix": "00018: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "we obtain $\\sigma_8=0.762 \\pm 0.006$ for SPT-SZ \\src{f-s0-00559}, $0.771 \\pm 0.002$ for ACT DR6 \\src{f-s0-00559} and $0.770 \\pm 0.003$ for eRASS1 \\src{f-s0-00559}, mutually consistent as a diagnostic but not final constraints.",
+       "problem": "misstated",
+       "fix": "we obtain $\\sigma_8=0.762 \\pm 0.006$ for SPT-SZ \\src{f-s0-00559}, $0.771 \\pm 0.002$ for ACT DR6 \\src{f-s0-00559} and $0.770 \\pm 0.003$ for the eRASS1 cosmology sample (erass1_cosmo, 12791 deg$^2$, z 0.1-0.8) \\src{f-s0-00559}, mutually consistent as a diagnostic but not final constraints. The label 'eRASS1' differs from how_computed (observed_catalog=\"erass1_cosmo\"), and the paper's own data section states the eRASS1 primary and cosmology samples are not interchangeable; the same abstract uses 'eRASS1' for the primary-catalogue cross-match f-s0-00023."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  }
+ ],
+ "removed": [
+  {
+   "section": "introduction",
+   "text": "We then compare Poisson count predictions at a Planck-like cosmology using the Tinker08 halo mass function and the linear power spectrum framework \\cite{Eisenstein:1997ik}, with NFW halo concentrations following \\cite{Diemer:2014gba}."
+  },
+  {
+   "section": "results",
+   "text": "Fig.~\\ref{fig:mass_bias_anchor} shows the median ratio relative to SPT-SZ for $2.0$\\src{f-s0-00023} arcmin crossmatches (4 points) and $3.0$\\src{f-s0-00142} arcmin crossmatches (2 points) \\src{f-s0-00142}."
+  },
+  {
+   "section": "results",
+   "text": "We have not applied selection functions, mass scatter, Eddington bias, or a common weak-lensing mass calibration to the count fits; catalogue masses remain survey-dependent and SPT-ECS has no cross-match mass ratio available yet, so reconciled cosmological $\\sigma_{8}$ per catalogue under one mass scale remains to be established."
+  },
+  {
+   "section": "discussion",
+   "text": "For samples fetched with $\\rm require\\_redshift=true$ and $\\rm require\\_mass=true$, the eRASS1 cosmology sample as dataset {\\tt erass1\\_cosmo} has median $M_{500c}$ $2.4335\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00007}."
+  },
+  {
+   "section": "discussion",
+   "text": "For the PSZ2 sample as dataset {\\tt psz2} with the same flags the median $M_{500c}$ is $4.73364\\times10^{14}\\,M_{\\odot}$ \\src{f-s0-00040}."
+  },
+  {
+   "section": "discussion",
+   "text": "The eRASS1 cosmology sample as dataset {\\tt erass1\\_cosmo} with $\\rm require\\_redshift=true$ and $\\rm require\\_mass=true$ retains $5012$ clusters \\src{f-s0-00018} compared to $1093$ for PSZ2 as dataset {\\tt psz2} with the same flags \\src{f-s0-00040}, both outputs of the fetch operation re-run and not independently cross-checked."
+  }
+ ],
+ "open_issues": [],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:mass_bias_anchor",
+   "findings": [
+    "f-s0-00023",
+    "f-s0-00143",
+    "f-s0-00142"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:raw_sigma8_m5",
+   "findings": [
+    "f-s0-00559"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:psz2_erass1_ztrend",
+   "findings": [
+    "f-s0-00194"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:erass1_threshold_scan",
+   "findings": [
+    "f-s0-00190",
+    "f-s0-00191",
+    "f-s0-00179",
+    "f-s0-00147"
+   ],
+   "attempts": 1
+  }
+ ],
+ "disputed": {
+  "f-s0-00017": "judged implausible before writing: not physics: claim is about availability/format of PSZ2 selection function (32x30 grid at 12 SNR thresholds, CSV slice) i.e. software/tool capability not an astrophysical quantity",
+  "f-s0-00033": "the same result is contested as f-s0-00028",
+  "f-s0-00081": "the same result is contested as f-s0-00095",
+  "f-s0-00087": "the same result is contested as f-s0-00095",
+  "f-s0-00127": "judged implausible before writing: not physics: claim is about selection-function tool returning 19 SPT-SZ fields area 2459.39 deg2 and that SPT-ECS selection function was not available from tool, i.e. software coverage note not data",
+  "f-s0-00273": "judged implausible before writing: median redshift offset 4.1e-10 is ~1e6-1e7 smaller than expected phot/spec-z error ~0.001-0.01 and than quoted |dz|/(1+z)<0.1 tolerance, indicates duplicate/copied redshifts not independent physics - off by >1e6",
+  "f-s0-00299": "the same result is contested as f-s0-00261",
+  "f-s0-00300": "the same result is contested as f-s0-00095",
+  "f-s0-00312": "the same result is contested as f-s0-00095",
+  "f-s0-00322": "the same result is contested as f-s0-00095",
+  "f-s0-00425": "judged implausible before writing: not physics: claim is about regenerated file path output/m0007_wl_cycle3/spt_wl_masses_diemer15.csv and that table has no 0.938 WLsimcalib correction, i.e. software output location and usage note not a measurement of nature"
+ },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00008",
+    "f-s0-00025"
+   ],
+   "what": "same erass1_cosmo fetch with require_mass not given vs true gives 5259 vs 5012 clusters with different z/M ranges, cannot be used interchangeably for abundance"
+  },
+  {
+   "findings": [
+    "f-s0-00042",
+    "f-s0-00059"
+   ],
+   "what": "same erass1 require_mass+require_redshift but f-s0-00042 is joint erass1+psz2 parent sample while f-s0-00059/00007 quote erass1_cosmo with different area 13116 vs 12791 deg2 and M/z cuts"
+  },
+  {
+   "findings": [
+    "f-s0-00017",
+    "f-s0-00127"
+   ],
+   "what": "selection function for dataset psz2 vs spt_sz: 12 SNR thresholds vs 19 fields xi_cut=5.0 area 2459 deg2, different instrument/pipeline not comparable"
+  },
+  {
+   "findings": [
+    "f-s0-00017",
+    "f-s0-00040"
+   ],
+   "what": "same psz2 selection function but variant not given vs MMF3_cosmology, different SNR grid definition"
+  },
+  {
+   "findings": [
+    "f-s0-00065",
+    "f-s0-00425"
+   ],
+   "what": "same 19-cluster NFW WL fit rerun with different Om0/h/concentration_model/r_max (default vs Om0=0.3 h=0.7 diemer15 0-10 Mpc) and same 0.995 validation ratio presented as separate result"
+  },
+  {
+   "findings": [
+    "f-s0-00143",
+    "f-s0-00117"
+   ],
+   "what": "same SPT-SZ x ACT DR6 2 arcmin crossmatch with max_dz 0.1 vs 0.05 gives 419 vs 414 matches and reciprocal convention 0.968 vs 1.031"
+  },
+  {
+   "findings": [
+    "f-s0-00319",
+    "f-s0-00117"
+   ],
+   "what": "same ACT vs SPT ratio at 2 arcmin but max_dz 0.1 vs 0.05 and 419 vs 414 pairs, different redshift tolerance"
+  },
+  {
+   "findings": [
+    "f-s0-00184",
+    "f-s0-00373"
+   ],
+   "what": "same 3 arcmin |dz|/(1+z)<0.1 PSZ2/eRASS1 ratio but full erass1 12247 vs erass1_cosmo 5259 parent (437 vs 281 matches) and median 0.755 vs 0.764 with different z-dependent trends"
+  },
+  {
+   "findings": [
+    "f-s0-00194",
+    "f-s0-00273",
+    "f-s0-00373"
+   ],
+   "what": "same erass1 x psz2 3 arcmin max_dz 0.1 crossmatch compared with fit_slope not given vs true, OLS slope without deconvolution biases comparison"
+  },
+  {
+   "findings": [
+    "f-s0-00190",
+    "f-s0-00191",
+    "f-s0-00199",
+    "f-s0-00179",
+    "f-s0-00147"
+   ],
+   "what": "same Tinker08 no-selection LCDM prediction for erass1_cosmo at Om0=0.315 h=0.674 but different M500c thresholds 2 vs 3 vs 5 vs 6 vs 7e14 and z_edges 0.1-0.8 vs 0.1-0.8 with 0.6-0.8 merged, giving sigma8 0.658 to 0.783 that tracks incompleteness not cosmology"
+  },
+  {
+   "findings": [
+    "f-s0-00151",
+    "f-s0-00061",
+    "f-s0-00068",
+    "f-s0-00441"
+   ],
+   "what": "same PSZ2 no-selection counts at M>=6e14 but different cosmology Om0 0.3153/0.315 vs 0.3 h 0.6736 vs 0.7 z_edges 0.05-0.7 vs 0.1-0.6 and sigma8_scan 0.65-0.95 vs 0.7-0.86 lower-edge 0.70, not comparable"
+  },
+  {
+   "findings": [
+    "f-s0-00559",
+    "f-s0-00393",
+    "f-s0-00180"
+   ],
+   "what": "same M>=5e14 Planck cosmology counts for SPT-SZ/ACT/eRASS1 but different area/z-binning and sigma8_scan giving 210 vs 1611 predicted and sigma8 0.762 vs 0.769 raw, catalogue masses survey-dependent no selection/scatter"
+  }
+ ],
+ "compiled": true,
+ "compile_log": "",
+ "passed": true
+}

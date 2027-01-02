@@ -1,0 +1,45 @@
+{
+ "caption": "Median mass ratio of cross-matched clusters relative to the SPT-SZ weak-lensing calibrated scale. Points show the median ratio for each external catalogue with error bars indicating uncertainty and different symbols denote the cross-match radius.",
+ "panels": [
+  {
+   "xlabel": "External catalogue",
+   "ylabel": "Median M500 ratio to SPT-SZ [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "2.0 arcmin crossmatch",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "eRASS1",
+       "y": 0.947,
+       "yerr": 0.014,
+       "finding": "f-s0-00023"
+      },
+      {
+       "x": "ACT DR6",
+       "y": 0.968,
+       "yerr": 0.012,
+       "finding": "f-s0-00143"
+      }
+     ]
+    },
+    {
+     "label": "3.0 arcmin crossmatch",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "PSZ2",
+       "y": 0.827,
+       "yerr": 0.026,
+       "finding": "f-s0-00142"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

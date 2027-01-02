@@ -1,0 +1,57 @@
+{
+ "caption": "Raw Poisson sigma eight from eROSITA cumulative counts versus mass threshold at fixed Planck cosmology. Points with error bars show estimates for different mass cuts and symbol type denotes redshift binning.",
+ "panels": [
+  {
+   "xlabel": "M500c threshold [1e14 Msun]",
+   "ylabel": "sigma8 []",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "z 0.1-0.8 in 0.1 bins",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 2,
+       "y": 0.6576731525763644,
+       "yerr": 0.001188,
+       "finding": "f-s0-00190"
+      },
+      {
+       "x": 3,
+       "y": 0.7155000168835132,
+       "yerr": 0.001646,
+       "finding": "f-s0-00191"
+      },
+      {
+       "x": 5,
+       "y": 0.7699,
+       "yerr": 0.0027,
+       "finding": "f-s0-00179"
+      },
+      {
+       "x": 7,
+       "y": 0.7815688279306504,
+       "yerr": 0.0041,
+       "finding": "f-s0-00179"
+      }
+     ]
+    },
+    {
+     "label": "z 0.1-0.8 with 0.6-0.8 merged",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 6,
+       "y": 0.7827004565849219,
+       "yerr": 0.00335,
+       "finding": "f-s0-00147"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

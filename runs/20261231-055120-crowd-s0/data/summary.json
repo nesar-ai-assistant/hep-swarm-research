@@ -1,0 +1,189 @@
+{
+  "wall_s": 26089.7,
+  "agents": 162,
+  "agent_status": {
+    "done": 150,
+    "quota": 12
+  },
+  "board": {
+    "tool_calls": 430,
+    "tool_errors": 131,
+    "built_in_calls": 28,
+    "built_in_errors": 0,
+    "scripts_run": 52,
+    "script_errors": 19,
+    "scripts_that_called_tools": 4,
+    "findings": 138,
+    "findings_by_evidence": {
+      "tools_or_built_in_only": 115,
+      "with_own_code": 21,
+      "own_code_only": 2
+    },
+    "finding_status": {
+      "refuted": 2,
+      "posted": 93,
+      "verified": 40,
+      "contested": 2,
+      "withdrawn": 1
+    },
+    "agents_with_calls": 25,
+    "top_tools": [
+      [
+        "bbn__scan_bbn_grid",
+        59
+      ],
+      [
+        "bbn__scan_bbn_parameter",
+        44
+      ],
+      [
+        "bbn__compute_bbn_abundances",
+        39
+      ],
+      [
+        "cmb__compute_lcdm_theory_spectrum",
+        34
+      ],
+      [
+        "bbn__describe_bbn_inputs",
+        32
+      ],
+      [
+        "sbbn__describe_sterile_nu_tools",
+        30
+      ],
+      [
+        "sbbn__predict_sterile_nu",
+        24
+      ],
+      [
+        "sbbn__scan_sterile_nu_parameters",
+        17
+      ],
+      [
+        "sbbn__plot_sterile_nu_bbn_impact",
+        13
+      ],
+      [
+        "lattice__compute_hrg_baryon_cumulants",
+        11
+      ],
+      [
+        "sbbn__predict_sterile_nu_xray_line",
+        11
+      ],
+      [
+        "cmb__compute_cmb_residuals",
+        11
+      ]
+    ],
+    "questions": 13,
+    "questions_answered": 4,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 138,
+    "findings_building_on_others": 67,
+    "build_on_rate": 0.486,
+    "board_reads": 96,
+    "agents_that_read_board": 24,
+    "questions_posted": 13,
+    "questions_answered": 4
+  },
+  "llm_total": {
+    "calls": 616,
+    "prompt_tokens": 16995226,
+    "completion_tokens": 1438281,
+    "cached_tokens": 0,
+    "errors": 27,
+    "retries": 79,
+    "latency_s": 20359.3
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 2895,
+      "completion_tokens": 4780,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 29.9
+    },
+    "member": {
+      "calls": 526,
+      "prompt_tokens": 15845663,
+      "completion_tokens": 586829,
+      "cached_tokens": 0,
+      "errors": 12,
+      "retries": 2,
+      "latency_s": 11356.8
+    },
+    "synthesizer": {
+      "calls": 41,
+      "prompt_tokens": 436571,
+      "completion_tokens": 450048,
+      "cached_tokens": 0,
+      "errors": 15,
+      "retries": 77,
+      "latency_s": 6222.6
+    },
+    "auditor": {
+      "calls": 42,
+      "prompt_tokens": 570079,
+      "completion_tokens": 384945,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 2622.7
+    },
+    "scout": {
+      "calls": 6,
+      "prompt_tokens": 140018,
+      "completion_tokens": 11679,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 127.3
+    }
+  },
+  "llm_by_model": {
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "calls": 224,
+      "prompt_tokens": 6130664,
+      "completion_tokens": 982364,
+      "cached_tokens": 0,
+      "errors": 12,
+      "retries": 2,
+      "latency_s": 6815.7
+    },
+    "alcf-minerva:ergo": {
+      "calls": 219,
+      "prompt_tokens": 6046960,
+      "completion_tokens": 254328,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 3489.9
+    },
+    "alcf-tara:muse-spark-bf16": {
+      "calls": 173,
+      "prompt_tokens": 4817602,
+      "completion_tokens": 201589,
+      "cached_tokens": 0,
+      "errors": 15,
+      "retries": 77,
+      "latency_s": 10053.6
+    }
+  },
+  "llm_failures": {
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "HTTP 503": 2
+    },
+    "alcf-tara:muse-spark-bf16": {
+      "ReadTimeout": 77
+    }
+  },
+  "tool_calls_sharing_an_earlier_result": 173,
+  "llm_peak_in_flight": 24,
+  "providers_unavailable": {}
+}

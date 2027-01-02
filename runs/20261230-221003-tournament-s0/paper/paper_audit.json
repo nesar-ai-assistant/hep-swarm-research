@@ -1,0 +1,501 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [
+      {
+       "quote": "Over $30\\leq\\ell\\leq2500$, the calculation gives $\\chi^2=82.72$ for $83$ bandpowers and a probability-to-exceed of $0.488$.",
+       "problem": "unsupported",
+       "fix": "30, 2500, 82.72, 83, 0.488: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The associated ACT chain fixes $N_{\\rm eff}$ and consequently cannot provide a map-level $N_{\\rm eff}$ posterior \\src{f-s0-00008}.",
+       "problem": "misstated",
+       "fix": "The associated ACT chain fixes $N_{\\rm eff}$ and consequently cannot provide a chain-level $N_{\\rm eff}$ posterior \\src{f-s0-00008} (the finding f-s0-00008, computed via cmb__fetch_cmb_chain, states that a chain-level N_eff posterior is unavailable; 'map-level' is a label the finding does not use or support)."
+      }
+     ],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "The QCD input consists of $100$ lattice equation-of-state temperatures spanning $130$--$400$~MeV and $100$ hadron-resonance-gas temperatures spanning $30$--$180$~MeV \\src{f-s0-00001}.",
+       "problem": "inconsistent",
+       "fix": "State $271$ lattice and $151$ hadron-resonance-gas points (and change Table~\\ref{tab:data_samples} accordingly) to match the $271$/$151$ points listed in Methods Table~\\ref{tab:fixed_inputs}, or correct Methods Table~\\ref{tab:fixed_inputs} to $100$/$100$."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The CMB diagnostics comprise a published-posterior fallback, published binned TT bandpowers with diagonal errors as a damping-tail diagnostic \\cite{Planck:2019nip}, and ACT lite TT full-covariance fixed-cosmology steps without nuisance or cosmological marginalization \\cite{AtacamaCosmologyTelescope:2025blo}.",
+       "problem": "miscited",
+       "fix": "The CMB diagnostics comprise a published-posterior fallback, published binned TT bandpowers as damping-tail chi2 diagnostics \\cite{Planck:2019nip}, and ACT lite TT damping-tail bandpowers with fixed-cosmology chi2 \\cite{AtacamaCosmologyTelescope:2025blo}."
+      },
+      {
+       "quote": "The Boltzmann-solver neutrino-count settings were checked to be inert to redundant aliases, so the bandpower steps are direct fixed-cosmology steps rather than a marginalized chain \\cite{Lewis:1999bs}.",
+       "problem": "invented",
+       "fix": "The bandpower steps are direct fixed-cosmology steps rather than a marginalized chain \\cite{Lewis:1999bs}."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "the entropy-conserving prescription carries $\\Delta N_{\\rm eff,QCD}=0$, so no additive BBN radiation floor is applied \\src{f-s0-00020}.",
+       "problem": "repeated",
+       "fix": "Remove the identical clause 'so no additive BBN radiation floor is applied' from Results (or Methods) and keep the statement in only one section."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "\\caption{Fixed-cosmology ACT DR6 TT joint diagnostic, $1000\\leq\\ell\\leq3000$.}",
+       "problem": "unsupported",
+       "fix": "1000, 3000: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\midrule\n$\\sin^2 2\\theta=1e-4$ & 0.03981 & 2.555 & 1.60 sigma & \\src{f-s0-00025}\\\\",
+       "problem": "unsupported",
+       "fix": "0.03981: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "for eV-scale masses, $\\sin^2 2\\theta=1e-4$, 1e-3, and 1e-2 give $\\Delta N_{\\rm eff}=0.0398$, 0.398, and 1.0 with BBN $\\Delta\\chi^2=-0.46$, 0.62, and 23.10, respectively \\cite{Dodelson:1993je} \\src{f-s0-00009}.",
+       "problem": "inconsistent",
+       "fix": "Use $\\Delta N_{\\rm eff}=0.03981$ consistently for $\\sin^2 2\\theta=1e-4$ (as in Table~\\ref{tab:act}, the robustness paragraph, Discussion, and Conclusions), or use $0.0398$ everywhere."
+      },
+      {
+       "section": "results",
+       "quote": "These are fixed-cosmology, full-covariance steps with fixed nuisance/calibration and are not a likelihood evaluation with nuisance or cosmological marginalization \\src{f-s0-00025}.",
+       "problem": "repeated",
+       "fix": "Remove the near-verbatim repetition in Discussion ('those ACT steps are fixed-cosmology, full-covariance steps with fixed nuisance/calibration parameters and are not a likelihood evaluation with nuisance or cosmological marginalization') or reduce one to a cross-reference."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Thus the short-baseline thermalized point is decisively removed mainly by the radiation-content constraint from the CMB sector.",
+       "problem": "overstated",
+       "fix": "Thus the short-baseline thermalized point is excluded at 8.27 sigma combined, driven mainly by the CMB N_eff radiation-content constraint."
+      },
+      {
+       "quote": "What survives is a degeneracy direction in the $(\\sin^2 2\\theta,\\Delta N_{\\rm eff},m_s,\\Omega_b h^2,\\tau_n)$ plane, not a detection.",
+       "problem": "unsupported",
+       "fix": "What survives is a small-mixing Dodelson--Widrow island/branch under the stated current-data inputs, not a detection."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Larger mixings are excluded: $\\Delta N_{\\rm eff}=0.398$ lies outside the Planck 95\\% interval \\cite{Planck:2018vyg} \\src{f-s0-00010} and is excluded at 10.15 sigma by the BBN+ACT steps \\src{f-s0-00025}, while the thermalized BEST point ($m_s=1.14$ eV, $\\Delta N_{\\rm eff}=1$) \\cite{Barinov:2022wfh} is excluded at 8.27 sigma by BBN+Planck in the partial-thermalization fit \\src{f-s0-00013} and at 23.15 sigma ($\\Delta\\chi^2=535.708$) by BBN+ACT \\src{f-s0-00025}, dominated by the CMB $N_{\\rm eff}$ term \\src{f-s0-00013}.",
+       "problem": "mixed",
+       "fix": "The 'dominated by the CMB $N_{\\rm eff}$ term' clause belongs only to the 8.27-sigma BBN+Planck result (f-s0-00013: the CMB $N_{\\rm eff}$ posterior supplies 56% of that chi^2); in the 23.15-sigma BBN+ACT result (f-s0-00025) the dominant term is the fixed-cosmology ACT DR6 Delta chi^2 (~512.6 of 535.7), and the two analyses use different CMB constraints and BBN chi^2 conventions that must not be combined in one clause. Rewrite as: '...is excluded at 8.27 sigma by BBN+Planck in the partial-thermalization fit, where the CMB $N_{\\rm eff}$ posterior supplies 56% of the chi^2 \\src{f-s0-00013}, and at 23.15 sigma ($\\Delta\\chi^2=535.708$) by BBN+ACT \\src{f-s0-00025}, dominated there by the ACT DR6 term.'"
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "for $m_s=0.1$--$3$ eV at $\\sin^2 2\\theta=1e-4$, $\\Delta N_{\\rm eff}=0.03981$ and the combined pull is 1.59 sigma",
+       "problem": "inconsistent",
+       "fix": "State $m_s=0.1$--$5$ eV for $\\sin^2 2\\theta=1e-4$ (6 eV overcloses) to match the Results forecast and Table~\\ref{tab:forecast}; 3 eV is the cutoff for $\\sin^2 2\\theta=3e-4$, not $1e-4$."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Light sterile neutrinos produced via oscillations with active species can contribute an additional $\\Delta N_{\\rm eff}$, while simultaneously shifting the primordial helium-4 mass fraction $Y_p$ and the deuterium abundance D/H produced during Big-Bang nucleosynthesis, and altering the CMB damping tail \\cite{Fields:2019pfx,Dodelson:1993je}.",
+       "problem": "miscited",
+       "fix": "Attach the CMB damping-tail clause to references whose lines cover it, e.g. '...and altering the CMB damping tail \\cite{Planck:2019nip,AtacamaCosmologyTelescope:2025blo}' rather than \\cite{Fields:2019pfx,Dodelson:1993je}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "The QCD input consists of $100$ lattice equation-of-state temperatures spanning $130$--$400$~MeV and $100$ hadron-resonance-gas temperatures spanning $30$--$180$~MeV \\src{f-s0-00001}.",
+       "problem": "inconsistent",
+       "fix": "State $271$ lattice-QCD points and $151$ HRG points (or correct Methods Table~\\ref{tab:fixed_inputs} to $100$ each) so the grid sizes agree."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Against the published Planck 2018 best-fit reference, the official Planck PR3 binned TT bandpowers give $\\chi^2=47.07$ for 40 bandpowers over $800<\\ell<2000$ ($\\chi^2/N=1.177$, diagonal-error PTE=0.206), while the full $30\\leq\\ell\\leq2500$ range gives $\\chi^2=82.72/83$ with PTE=0.488; no damping-tail-specific excess is found, and these are diagonal-error diagnostics rather than the full Planck likelihood \\cite{Planck:2019nip} \\src{f-s0-00002}.",
+       "problem": "overstated",
+       "fix": "Change \"no damping-tail-specific excess is found\" to \"no significant damping-tail-specific excess is found\"; f-s0-00002 reports PTE=0.206 and stresses these are diagonal-error diagnostics, not the full Planck likelihood."
+      },
+      {
+       "quote": "In the separate 100-point grid spanning 0.1 eV--10 keV with $\\sin^2 2\\theta$ from 1e-12 to 1e-2, 27 points are BBN-excluded at 95\\% and 33 overclose; for eV-scale masses, $\\sin^2 2\\theta=1e-4$, 1e-3, and 1e-2 have BBN $\\Delta\\chi^2=-0.46$, 0.62, and 23.10, respectively \\cite{Dodelson:1993je} \\src{f-s0-00009}.",
+       "problem": "miscited",
+       "fix": "Keep Dodelson:1993je for the Dodelson-Widrow production/Delta N_eff/BBN Delta chi^2 statements, but cite Mirizzi:2013kva for the \"33 overclose\" overclosure statement, or remove \"33 overclose\" from the Dodelson-cited clause."
+      },
+      {
+       "quote": "The lattice-QCD equation of state is strongly non-ideal over the computed range: at 400 MeV the pressure is 0.728 of the free quark-gluon Stefan--Boltzmann value, with $e/T^4=13.369$ versus 15.627, while the hadron-resonance-gas evaluation gives $e/T^4=9.097$ at 180 MeV \\cite{Borsanyi:2013bia} \\src{f-s0-00001}.",
+       "problem": "miscited",
+       "fix": "Attach Borsanyi:2013bia only to the lattice-QCD equation-of-state/Stefan-Boltzmann comparison; provide an HRG source for the HRG $e/T^4=9.097$ at 180 MeV or remove the citation from that HRG clause."
+      },
+      {
+       "quote": "The small-mixing branch remains near the 2-sigma boundary under single-assumption changes, with each changed input stated beside the result: at $\\Delta N_{\\rm eff}=0.03981$, using the beam neutron lifetime $\\tau_n=887.7$ s gives 1.759 sigma, while shifting only the baryon density to $\\Omega_b h^2=0.0224891$ gives 1.912 sigma \\cite{Yeh:2023nve} \\src{f-s0-00028}.",
+       "problem": "miscited",
+       "fix": "Cite Yeh:2023nve only for the beam-neutron-lifetime change; add a proper P-ACT source for $\\Omega_b h^2=0.0224891$ or remove the Yeh citation from the baryon-density clause."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "With entropy-conserving QCD matching giving $\\Delta N_{\\rm eff,QCD}=0$ \\src{f-s0-00020}\\cite{Borsanyi:2013bia,Saikawa:2018rcs}, the joint BBN+Planck data leave the small-mixing Dodelson-Widrow branch \\cite{Dodelson:1993je} alive: for $m_s=0.1$--$5$ eV \\src{f-s0-00010} at $\\sin^2 2\\theta=1e-4$, $\\Delta N_{\\rm eff}=0.03981$ and the combined pull is 1.59 sigma \\src{f-s0-00012}; the fixed-cosmology ACT DR6 diagnostic without marginalization \\cite{AtacamaCosmologyTelescope:2025blo} gives $\\Delta\\chi^2=2.555$, 1.60 sigma \\src{f-s0-00025}.",
+       "problem": "miscited",
+       "fix": "Attach Borsanyi:2013bia only to the lattice EoS/Stefan-Boltzmann comparison; for the entropy-conserving matching / Delta N_eff,QCD=0 statement keep Saikawa:2018rcs (and \\src{f-s0-00020}), or remove Borsanyi from this clause."
+      },
+      {
+       "quote": "With entropy-conserving QCD matching giving $\\Delta N_{\\rm eff,QCD}=0$ \\src{f-s0-00020}\\cite{Borsanyi:2013bia,Saikawa:2018rcs}, the joint BBN+Planck data leave the small-mixing Dodelson-Widrow branch \\cite{Dodelson:1993je} alive: for $m_s=0.1$--$5$ eV \\src{f-s0-00010} at $\\sin^2 2\\theta=1e-4$, $\\Delta N_{\\rm eff}=0.03981$ and the combined pull is 1.59 sigma \\src{f-s0-00012}; the fixed-cosmology ACT DR6 diagnostic without marginalization \\cite{AtacamaCosmologyTelescope:2025blo} gives $\\Delta\\chi^2=2.555$, 1.60 sigma \\src{f-s0-00025}.",
+       "problem": "mixed",
+       "fix": "Do not merge the 100-point DW grid (f-s0-00010: masses 0.1 eV-10 keV, sin^2 2theta 1e-12-1e-2) with the separate 7x9 joint-pull grid (f-s0-00012: m_s=0.1-3 eV at sin^2 2theta=1e-4, Omega_b h^2=0.02237, tau_n=878.4 s). State that the 0.1-5 eV branch range comes from one grid while Delta N_eff=0.03981 and the 1.59 sigma pull come from the other, with different inputs."
+      },
+      {
+       "quote": "Larger mixings are excluded: $\\Delta N_{\\rm eff}=0.398$ lies outside the Planck 95\\% interval \\cite{Planck:2018vyg} \\src{f-s0-00010} and is excluded at 10.15 sigma by the BBN+ACT steps \\src{f-s0-00025}, while the thermalized BEST point ($m_s=1.14$ eV, $\\Delta N_{\\rm eff}=1$) \\cite{Barinov:2022wfh} is excluded at 8.27 sigma by BBN+Planck in the partial-thermalization fit, where the CMB $N_{\\rm eff}$ posterior drives the exclusion \\src{f-s0-00013}, and at 23.15 sigma ($\\Delta\\chi^2=535.708$) by BBN+ACT \\src{f-s0-00025}, dominated there by the ACT DR6 term.",
+       "problem": "mixed",
+       "fix": "Report the BEST point exclusions as different calculations: 8.27 sigma = published Planck N_eff=2.99+/-0.17 posterior plus BBN chi2_BBN=29.92 (f-s0-00013); 23.15 sigma / Delta chi^2=535.708 = fixed-cosmology ACT DR6 TT 1000<=ell<=3000 plus BBN Delta chi^2=23.104 (f-s0-00025). State the different CMB constraint and BBN chi2 convention; do not present them as one exclusion."
+      },
+      {
+       "quote": "Larger mixings are excluded: $\\Delta N_{\\rm eff}=0.398$ lies outside the Planck 95\\% interval \\cite{Planck:2018vyg} \\src{f-s0-00010} and is excluded at 10.15 sigma by the BBN+ACT steps \\src{f-s0-00025}, while the thermalized BEST point ($m_s=1.14$ eV, $\\Delta N_{\\rm eff}=1$) \\cite{Barinov:2022wfh} is excluded at 8.27 sigma by BBN+Planck in the partial-thermalization fit, where the CMB $N_{\\rm eff}$ posterior drives the exclusion \\src{f-s0-00013}, and at 23.15 sigma ($\\Delta\\chi^2=535.708$) by BBN+ACT \\src{f-s0-00025}, dominated there by the ACT DR6 term.",
+       "problem": "overstated",
+       "fix": "For the BBN+ACT 10.15 and 23.15 sigma statements, retain f-s0-00025's printed caveat: fixed nuisance/calibration (A_act=P_act=1), fixed-cosmology, not a likelihood evaluation; phrase as 'excluded in this fixed-cosmology approximation' rather than an unqualified exclusion."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Light sterile neutrinos produced via oscillations with active species can contribute an additional $\\Delta N_{\\rm eff}$, while simultaneously shifting the primordial helium-4 mass fraction $Y_p$ and the deuterium abundance D/H produced during Big-Bang nucleosynthesis, and altering the CMB damping tail \\cite{Fields:2019pfx,Dodelson:1993je}.",
+       "problem": "miscited",
+       "fix": "Attach the CMB damping-tail alteration to \\cite{Planck:2019nip} or \\cite{AtacamaCosmologyTelescope:2025blo}, whose reference lines cover damping-tail diagnostics, or remove that clause from this sentence; Fields:2019pfx covers only BBN helium-4/deuterium and Dodelson:1993je covers only production and $\\Delta N_{\\rm eff}$."
+      },
+      {
+       "quote": "The open question we address is where the combination of BBN $Y_p$+D/H constraints, Planck and ACT acoustic and damping-scale diagnostics, Dodelson-Widrow sterile-neutrino production, and the QCD equation of state leaves room for new physics, and where it decisively excludes it \\cite{Planck:2018vyg,Planck:2019nip,AtacamaCosmologyTelescope:2025blo}.",
+       "problem": "overstated",
+       "fix": "Replace 'decisively excludes' with wording that keeps the caveats, e.g. 'excludes within the stated diagonal-error and fixed-cosmology diagnostics', since the findings state the Planck damping-tail numbers are diagonal-error diagnostics rather than the full likelihood and the ACT steps are fixed-cosmology and not a likelihood evaluation."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "data",
+       "quote": "The QCD input consists of the two returned $100$-point calculation grids: lattice equation-of-state temperatures spanning $130$--$400$~MeV and hadron-resonance-gas temperatures spanning $30$--$180$~MeV \\src{f-s0-00001}; these are the same $100$-point grids listed in Table~\\ref{tab:data_samples}.",
+       "problem": "inconsistent",
+       "fix": "Methods Table~\\ref{tab:fixed_inputs} states the lattice-QCD grid has 271 points and the HRG grid has 151 points; change these to 100 points (or update the Data section and Data table to 271/151) so the grid size is stated identically in both sections."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "At the same $\\Delta N_{\\rm eff}=0.03981$ and $\\Omega_b h^2=0.02237$, the bottle/beam spread $\\tau_n=877.75$ s and $\\tau_n=887.7$ s gives 1.63 sigma and 1.76 sigma, respectively \\cite{Yeh:2023nve} \\src{f-s0-00033}.",
+       "problem": "inconsistent",
+       "fix": "The baryon-density anchor is stated in the Data and Methods sections as $\\Omega_b h^2=0.0223732\\pm0.0001457$; use a single consistent value (e.g., 0.0223732) for $\\Omega_b h^2$ in all sections, or explicitly label 0.02237 as a distinct rounded fixed input."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Joint BBN, CMB, and QCD constraints exclude thermalized dark radiation, leaving a small-mixing island",
+       "problem": "overstated",
+       "fix": "Joint BBN, CMB, and QCD constraints exclude the thermalized BEST benchmark point, leaving a small-mixing island"
+      },
+      {
+       "quote": "Entropy-conserving QCD matching gives $\\Delta N_{\\rm eff,QCD}=0$, with the $T_c=156.5$ MeV $g_s$ mismatch of $-0.08764$ treated as systematics \\src{f-s0-00020}, and the Planck PR3 damping tail shows no excess ($\\chi^2/N=1.177$, PTE$=0.206$, diagonal errors only) \\src{f-s0-00002}.",
+       "problem": "overstated",
+       "fix": "Entropy-conserving QCD matching gives $\\Delta N_{\\rm eff,QCD}=0$, with the $T_c=156.5$ MeV $g_s$ mismatch of $-0.08764$ treated as systematics \\src{f-s0-00020}, and the Planck PR3 damping tail shows no significant damping-tail-specific excess ($\\chi^2/N=1.177$, diagonal-error PTE$=0.206$; diagonal-error diagnostic, not the full Planck likelihood) \\src{f-s0-00002}."
+      },
+      {
+       "quote": "The small-mixing branch $\\sin^2 2\\theta=10^{-4}$ with $\\Delta N_{\\rm eff}=0.03981$ survives at $1.59\\sigma$ in combined BBN+Planck \\src{f-s0-00012} and at $\\Delta\\chi^2=2.555$ ($1.60\\sigma$) in fixed-cosmology BBN+ACT steps without nuisance or cosmological marginalization \\src{f-s0-00025}, but relic density restricts its mass to $\\le 5$ eV \\src{f-s0-00031} and a CMB-S4 forecast would raise the pull to $2.013\\sigma$ \\src{f-s0-00029}.",
+       "problem": "mixed",
+       "fix": "State that the $1.59\\sigma$ BBN+Planck pull comes from the f-s0-00012 subset with sampled masses $m_s=0.1$--$3$ eV and combine/mechanism not given, whereas the relic-density cutoff comes from the separate f-s0-00031 grid with combine='product', mechanism='DW' and a different sampled mass list; report the cutoff as largest allowed sampled mass $5$ eV ($6$ eV overcloses), not a continuous $\\le 5$ eV range, and do not pool the Dodelson-Widrow grids."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "",
+       "problem": "too long",
+       "fix": "the abstract has 345 words; at most 200: the question, the data, the three or four main numbers with their caveats, what remains open"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "In the grid run underlying the BBN+Planck pull, whose sampled masses are $m_s=0.1$--$3$ eV and whose grid-combination settings are not specified, the small-mixing branch $\\sin^2 2\\theta=10^{-4}$ with $\\Delta N_{\\rm eff}=0.03981$ survives at $1.59\\sigma$ in combined BBN+Planck \\cite{Planck:2018vyg,Fields:2019pfx} \\src{f-s0-00012}.",
+       "problem": "misstated",
+       "fix": "In the grid run underlying the BBN+Planck pull, whose sampled masses include $m_s=0.1,0.3,1,3$ eV (the run also sampled 10, 30 and 100 eV) and whose grid-combination settings are not specified, the small-mixing branch $\\sin^2 2\\theta=10^{-4}$ with $\\Delta N_{\\rm eff}=0.03981$ survives at $1.59\\sigma$ in combined BBN+Planck \\cite{Planck:2018vyg,Fields:2019pfx} \\src{f-s0-00012}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "",
+       "problem": "too long",
+       "fix": "the abstract has 359 words; at most 200: the question, the data, the three or four main numbers with their caveats, what remains open"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  }
+ ],
+ "removed": [
+  {
+   "section": "abstract",
+   "text": "Entropy-conserving QCD matching gives $\\Delta N_{\\rm eff,QCD}=0$, with the $T_c=156.5$ MeV $g_s$ mismatch of $-0.08764$ treated as systematics \\src{f-s0-00020}, and the Planck PR3 damping tail shows no excess ($\\chi^2/N=1.177$, PTE$=0.206$, diagonal errors only) \\src{f-s0-00002}."
+  },
+  {
+   "section": "abstract",
+   "text": "The small-mixing branch $\\sin^2 2\\theta=10^{-4}$ with $\\Delta N_{\\rm eff}=0.03981$ survives at $1.59\\sigma$ in combined BBN+Planck \\src{f-s0-00012} and at $\\Delta\\chi^2=2.555$ ($1.60\\sigma$) in fixed-cosmology BBN+ACT steps without nuisance or cosmological marginalization \\src{f-s0-00025}, but relic density restricts its mass to $\\le 5$ eV \\src{f-s0-00031} and a CMB-S4 forecast would raise the pul"
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "data",
+   "quote": "The QCD input consists of $100$ lattice equation-of-state temperatures spanning $130$--$400$~MeV and $100$ hadron-resonance-gas temperatures spanning $30$--$180$~MeV \\src{f-s0-00001}.",
+   "problem": "inconsistent",
+   "fix": "State $271$ lattice-QCD points and $151$ HRG points (or correct Methods Table~\\ref{tab:fixed_inputs} to $100$ each) so the grid sizes agree."
+  },
+  {
+   "section": "results",
+   "quote": "At the same $\\Delta N_{\\rm eff}=0.03981$ and $\\Omega_b h^2=0.02237$, the bottle/beam spread $\\tau_n=877.75$ s and $\\tau_n=887.7$ s gives 1.63 sigma and 1.76 sigma, respectively \\cite{Yeh:2023nve} \\src{f-s0-00033}.",
+   "problem": "inconsistent",
+   "fix": "The baryon-density anchor is stated in the Data and Methods sections as $\\Omega_b h^2=0.0223732\\pm0.0001457$; use a single consistent value (e.g., 0.0223732) for $\\Omega_b h^2$ in all sections, or explicitly label 0.02237 as a distinct rounded fixed input."
+  },
+  {
+   "section": "abstract",
+   "quote": "Joint BBN, CMB, and QCD constraints exclude thermalized dark radiation, leaving a small-mixing island",
+   "problem": "overstated",
+   "fix": "Joint BBN, CMB, and QCD constraints exclude the thermalized BEST benchmark point, leaving a small-mixing island"
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:dw_mixing_neff",
+   "findings": [
+    "f-s0-00009",
+    "f-s0-00010"
+   ],
+   "attempts": 2
+  },
+  {
+   "label": "fig:joint_pull_vs_neff",
+   "findings": [
+    "f-s0-00012",
+    "f-s0-00013",
+    "f-s0-00025"
+   ],
+   "attempts": 2
+  },
+  {
+   "label": "fig:qcd_entropy_eos",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00020"
+   ],
+   "attempts": 1
+  }
+ ],
+ "disputed": {
+  "f-s0-00005": "judged implausible before writing: not physics: it reports that the CMB wrapper ignores nnu (maximum absolute spectral difference 0.0 for N_eff 3.044 vs 4.044). A real Delta N_eff=1 raises the neutrino radiation density by 1/3.044 ~= 33% and total radiation by ~13% [0.2271/(1+0.2271*3.044)], so bit-identical spectra are a software parameter-handling result, not a physical spectrum difference.",
+  "f-s0-00019": "judged implausible before writing: not physics: it is an alias-handling test showing nnu/N_eff/num_nnu return identical derived H0=67.309, Omega_m=0.315935, sigma8=0.811995 and identical ACT chi2=29.137349; physically Delta N_eff=1 changes radiation density by ~13% total (~33% in the neutrino part) and cannot leave the derived cosmology and damping-tail chi2 exactly unchanged.",
+  "f-s0-00024": "judged implausible before writing: Delta chi2_ACT=512.604 for Delta N_eff=1 implies an ACT-only N_eff precision of about 1/sqrt(512.604)=0.044, whereas the established CMB constraint is N_eff=2.99+/-0.17, for which Delta N_eff=1 should be about (1/0.17)^2=34.6 chi2; the reported value is ~15x larger and is most likely an artefact of the fixed-cosmology A_act=P_act=1, no-marginalization diagnostic (and f-s0-00025 inherits this via 5"
+ },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00005",
+    "f-s0-00019",
+    "f-s0-00024",
+    "f-s0-00025"
+   ],
+   "what": "Same ACT DR6 TT 1000<=ell<=3000, 28 bandpowers is reported as N_eff-independent with chi2=29.1373493 for nnu/N_eff/num_nnu=3.044 vs 4.044 in the wrapper (f-s0-00005/f-s0-00019), but as chi2=29.044 at N_eff=3.044 and 541.648 at 4.044, Delta chi2=512.604, with direct CAMB 1.6.5 and lens_potential_accuracy=1 (f-s0-00024/f-s0-00025); the theory engine/settings and even the N_eff=3.044 baseline chi2 di"
+  },
+  {
+   "findings": [
+    "f-s0-00004",
+    "f-s0-00013",
+    "f-s0-00025"
+   ],
+   "what": "For the same thermalized BEST point m_s=1.14 eV, sin^2 2theta=0.42, Delta N_eff=1 at Omega_b h^2=0.02237 and tau_n=878.4 s, f-s0-00004 gives BBN Delta chi2=23.104 with absolute chi2=25.876, while f-s0-00013 uses chi2_BBN=29.92 (Yp 17.39 + D/H 12.53) and f-s0-00025 adds 23.104 to the ACT step; the BBN chi2 convention/numerical pulls differ (25.876 vs 29.92 absolute; 23.104 Delta vs the larger pull-"
+  },
+  {
+   "findings": [
+    "f-s0-00013",
+    "f-s0-00025"
+   ],
+   "what": "The same thermalized short-baseline point is excluded at 8.27 sigma using Planck N_eff=2.99+/-0.17 plus BBN chi2_BBN=29.92 (f-s0-00013), but at 23.15 sigma / Delta chi2=535.708 using fixed-cosmology ACT DR6 Delta chi2=512.604 plus BBN Delta chi2=23.104 (f-s0-00025); different CMB constraint (published Planck posterior vs ACT fixed-cosmology full-covariance diagnostic) and different BBN chi2 conven"
+  },
+  {
+   "findings": [
+    "f-s0-00012",
+    "f-s0-00026",
+    "f-s0-00028",
+    "f-s0-00033",
+    "f-s0-00034"
+   ],
+   "what": "The same combined BBN+Planck pull at Delta N_eff~=0.0398 is reported as 1.59/1.58866 sigma at tau_n=878.4 s and Omega_b h^2=0.02237 (f-s0-00012/f-s0-00026), but as 1.63-1.76 sigma for tau_n=877.75-887.7 s, 1.759 sigma at tau_n=887.7 s, 1.912 sigma at Omega_b h^2=0.0224891, and 1.48-2.61 sigma when profiling Omega_b h^2=0.0220-0.02237; these are different settings of the same calculation (tau_n, Om"
+  },
+  {
+   "findings": [
+    "f-s0-00008",
+    "f-s0-00010",
+    "f-s0-00012",
+    "f-s0-00026"
+   ],
+   "what": "Planck N_eff is used with the same central value 2.99 but different error budgets/CL: 2.99+/-0.17 (68%) in the pulls of f-s0-00008/f-s0-00012/f-s0-00026, giving Delta N_eff 68% range [-0.224,0.116], versus 2.99+/-0.34 labelled as a 95% interval in f-s0-00010, giving [-0.394,0.286]; a factor-2 threshold/error-budget difference for the same quantity, so the interval statements cannot be mixed."
+  },
+  {
+   "findings": [
+    "f-s0-00004",
+    "f-s0-00009",
+    "f-s0-00010",
+    "f-s0-00012",
+    "f-s0-00031"
+   ],
+   "what": "The 'Dodelson-Widrow grid' results are not one grid: f-s0-00004 uses 8 masses x 8 mixings (0.05-20 eV, 1e-5 to 1) with 43/64 BBN-excluded, f-s0-00009/f-s0-00010 use 10x10 (0.1 eV-10 keV, 1e-12 to 1e-2) with 27/100 excluded and 33 overclose, f-s0-00012 uses a 7x9 subset, and f-s0-00031 uses yet another mass list with explicit combine='product', mechanism='DW' while the others leave combine/mechanis"
+  }
+ ],
+ "compiled": true,
+ "compile_log": "",
+ "passed": true
+}

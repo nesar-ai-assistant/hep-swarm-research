@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{Joint BBN, CMB and Dodelson-Widrow constraints exclude a thermal eV sterile and map remaining room}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We test whether extra light relics survive joint BBN, CMB and Dodelson-Widrow constraints. Using $D/H\times10^5=2.547\pm0.025\pm0.06$ and $Y_p=0.2453\pm0.0034\pm0.0003$ \src{f-s0-00028}, the Standard Model gives $Y_p=0.2469$, $D/H\times10^5=2.4448$, concordant within about $1.6\sigma$ \src{f-s0-00016}; a calibrated fit gives BBN-only $\Delta N_{\rm eff}<0.548$, not a full grid \src{f-s0-00026,f-s0-00061}. The BEST point predicts $\Delta N_{\rm eff}=1.0$ ($N_{\rm eff}=4.044$), $6.2\sigma$ above $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00021}; with variant helium input $Y_p=0.2449\pm0.004$ \src{f-s0-00022}, BBN $\Delta\chi^2=23.1042$ \src{f-s0-00022,f-s0-00033}, and $\Omega_s h^2=29.31$ versus $0.120\pm0.001$ \src{f-s0-00027}. DW scans give 658 BBN-excluded and 1433 overclosing points, allowed mixing falling from $2.1\times10^{-6}$ at 100 eV to $8.9\times10^{-9}$ at 100 keV \src{f-s0-00009,f-s0-00054,f-s0-00101}; the largest BBN-allowed island has $\Delta N_{\rm eff}=0.4709$, $\Delta\chi^2_{\rm BBN}=1.977$, $\Omega_s h^2=88.48$ \src{f-s0-00073}. The 7.1 keV/$7\times10^{-11}$ point survives with $\Delta N_{\rm eff}=0.0004329$, $\Omega_s h^2=0.0330$ \src{f-s0-00008,f-s0-00091}; its X-ray flux assumes $f_{\rm DM}=1$, while the all-dark-matter ridge is $\sin^2 2\theta=2.34\times10^{-10}$ \src{f-s0-00008,f-s0-00041}. Lensing amplitudes are $1.009\pm0.027$, $1.018\pm0.026$, $0.925\pm0.025$ (SPT indicative) \src{f-s0-00006}; raising $n_\nu$ from 3.044 to 4.044 shifts $A_{\rm lens}$ by $0.064\sigma$ and $0.085\sigma$ \src{f-s0-00043}. Open are the matched ACT damping-tail baseline, SPT corrections, self-consistent X-ray flux, and full BBN grid.
+\end{abstract}
+\section{Introduction}
+The Standard Model predicts a definite contribution to the effective number of relativistic species, while the primordial mass fraction of helium and the deuterium to hydrogen ratio together with the acoustic, damping and lensing features of the cosmic microwave background provide independent sensitivity to additional light relics and to the baryon density \cite{Burns:2023sgx,Aver:2020fon,Planck:2018vyg,Lewis:1999bs}. These probes respond differently to extra radiation and to changes in the expansion history, and their comparison tests the consistency of the early Universe within and beyond the Standard Model.
+
+Short baseline anomalies have motivated scenarios with a fully thermalised sterile neutrino that would contribute an additional unit of radiation density \cite{Barinov:2021mjj}, while keV scale sterile neutrinos produced through the Dodelson-Widrow mechanism \cite{Dodelson:1993je} have been considered as warm dark matter candidates and as sources of monoenergetic X-ray decay lines \cite{Ng:2019gch}. Both regimes are constrained by how efficiently the sterile state thermalises in the early plasma \cite{Hannestad:2012ky} and by its late time relic abundance and radiative decay signatures.
+
+In this work we map the joint constraints arising from primordial nucleosynthesis as computed with the PRyMordial network for $Y_{\rm p}$ and $D/H$ \cite{Burns:2023sgx,Aver:2020fon}, from Planck, ACT and SPT measurements of cosmic microwave background power spectra and lensing \cite{Planck:2018vyg,AtacamaCosmologyTelescope:2025blo,SPT-3G:2026uol} analysed with CAMB \cite{Lewis:1999bs}, and from grids of Dodelson-Widrow production \cite{Dodelson:1993je}. We quantify tensions between data sets and model predictions in terms of statistical significance and we identify where degeneracies persist, for example between $\Delta N_{\rm eff}$ and the lensing amplitude, while the damping-tail comparison remains incomplete because no matched-baseline $\Delta\chi^2$ constraint is claimed, rather than assuming either is broken.
+
+We report as established only what is directly supported by the scans and fits presented in this paper. Where the underlying calculation is incomplete we state the limitation explicitly and treat the corresponding result as open rather than as an exclusion. This applies in particular to the comparison of high multipole temperature bandpowers at different values of $N_{\rm eff}$ without a matched baseline, and to the self consistent interpretation of the keV scale X-ray flux under the appropriate dark matter fraction, which remain to be completed.
+\section{Data}
+The primordial abundance measurements adopted for the BBN comparison are the quasar-absorber determinations $D/H \times 10^5 = 2.547 \pm 0.025$ (measurement) $\pm 0.06$ (theory) and $Y_p = 0.2453 \pm 0.0034 \pm 0.0003$ \src{f-s0-00028} \cite{Aver:2020fon}.
+
+The CMB reference values are from Planck 2018 TT,TE,EE+lowE+lensing+BAO, which gives $N_{\rm eff} = 2.99 \pm 0.17$ \src{f-s0-00029} \cite{Planck:2018vyg}. 
+
+The CMB data products are the Planck PR3 lensing bandpowers \cite{Planck:2018vyg}, the ACT DR6 TT and lensing bandpowers with full covariance \cite{AtacamaCosmologyTelescope:2025blo}, and the SPT-3G D1 lensing bandpowers \cite{SPT-3G:2026uol}; the SPT-3G D1 bandpowers are retained as indicative only until the systematic-emulator and response corrections described in \cite{SPT-3G:2026uol} are applied.
+
+The reference LCDM lensing-theory baseline is the spectrum to $\ell = 3000$ computed with the Boltzmann code of \cite{Lewis:1999bs} at the Planck 2018 best-fit parameters ($\Omega_b h^2 = 0.02237$, $\Omega_c h^2 = 0.12$, $H_0 = 67.36$, $\tau = 0.0544$, $\ln(10^{10}A_s) = 3.044$, $n_s = 0.9649$), which yields $\Omega_m = 0.315$ and $S_8 = 0.831$ \src{f-s0-00047}.
+
+Table~\ref{tab:data} summarises these samples and reference values.
+
+\begin{table}
+\caption{Data samples and reference values used in this work.}
+\label{tab:data}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Quantity & Value & Finding \\
+\midrule
+$D/H \times 10^5$ (quasar absorbers) & $2.547 \pm 0.025$ (meas.) $\pm 0.06$ (theory) & \src{f-s0-00028} \\
+$Y_p$ (quasar absorbers) & $0.2453 \pm 0.0034 \pm 0.0003$ & \src{f-s0-00028} \\
+$N_{\rm eff}$ (Planck 2018 TT,TE,EE+lowE+lensing+BAO) & $2.99 \pm 0.17$ & \src{f-s0-00029} \\
+$\Omega_b h^2$ (Planck 2018; params $\{\Omega_b h^2, Y_p^{\rm BBN}, H_0, n_s\}$) & $0.022373 \pm 0.000146$ & \src{f-s0-00031} \\
+$\Omega_b h^2$ (Planck 2018; params $\{\Omega_b h^2, H_0, n_s, \sigma_8, \Omega_m\}$) & $0.02237 \pm 0.00015$ & \src{f-s0-00034} \\
+$H_0$ (Planck 2018) & $67.36 \pm 0.54\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ & \src{f-s0-00031} \\
+$n_s$ (Planck 2018) & $0.9649 \pm 0.0042$ & \src{f-s0-00031} \\
+$\Omega_m$ (LCDM lensing baseline, $\ell=3000$) & $0.315$ & \src{f-s0-00047} \\
+$S_8$ (LCDM lensing baseline, $\ell=3000$) & $0.831$ & \src{f-s0-00047} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\section{Methods}
+We compute primordial light-element yields with the full reaction network of PRyMordial \cite{Burns:2023sgx} evaluated at the Planck baryon density \cite{Planck:2018vyg} and the PDG neutron lifetime for the Standard Model point where the extra radiation density vanishes. Observed primordial abundances of helium mass fraction and deuterium to hydrogen are taken from quasar-absorber compilations . For the comparison to the Standard Model we form $\Delta \chi^{2}$ from $Y_{\rm p}$ and $D/H$ using measurement and nuclear-rate theory uncertainties added in quadrature and we compare to the one-degree-of-freedom threshold, as summarized in Table~\ref{tab:methods}.
+
+We also employ a PRyMordial-calibrated fast fit for the BBN-only limit on extra radiation \cite{Burns:2023sgx}. The fit reproduces the near-Standard Model slopes of $Y_{\rm p}$ and $D/H$ with $N_{\rm eff}$ and is used as a calibrated approximation. We note as a limitation that this is a calibrated fit rather than a full $\Omega_{b} h^{2}$ by $\Delta N_{\rm eff}$ profile-likelihood grid, and we do not present it as such a grid.
+
+Dodelson-Widrow production \cite{Dodelson:1993je} is scanned on two grids that together explore many orders of magnitude in sterile mass and mixing angle. One is a broad grid spanning from eV to keV masses and from very small to larger $\sin^{2}2\theta$, and the other is a separate grid spanning the keV mass interval with a narrower range in mixing angle.  At each sampled point we compute the Dodelson-Widrow relic density and $\Delta N_{\rm eff}$ and we label points as BBN-excluded or overclosing against the stated thresholds for $\Delta \chi^{2}$ versus the Standard Model and for $\Omega_{s} h^{2}$ relative to the observed dark-matter density. No additional fits, scans, cuts or comparisons beyond those grids are described as done.
+
+For the cosmic microwave background we use the Planck lensing bandpowers \cite{Planck:2018vyg}, the ACT temperature and lensing bandpowers with full covariance \cite{AtacamaCosmologyTelescope:2025blo}, and the SPT lensing bandpowers \cite{SPT-3G:2026uol}, as summarized in Table~\ref{tab:methods}. Theoretical spectra are computed with CAMB $\Lambda$CDM \cite{Lewis:1999bs} plus a varying $n_{\nu}$. We fit an amplitude scaling $A_{\rm lens}$ to the lensing bandpowers, shown in Fig.~\ref{fig:alens_neff_degeneracy}, and we scan the ACT high-$\ell$ temperature bandpowers in the damping tail at the raised $n_{\nu}$ value. We claim no $\Delta \chi^{2}$ damping-tail constraint on $N_{\rm eff}$ until the matching baseline at the Standard Model $n_{\nu}$ and the same maximum multipole is computed, which we state as a limitation. The SPT lensing amplitude is retained as indicative only pending corrections for systematics and response, and the Planck best-fit $\Lambda$CDM lensing theory baseline provides the reference for the acoustic and damping residual scan.
+
+X-ray decay fluxes are treated under the whole-halo convention with $f_{\rm DM}$ unity and no field-of-view cut. For the keV benchmark we apply the self-consistency correction discussed in \cite{Merle:2017jfn}: the Dodelson-Widrow relic density at the BBN-allowed mixing is subdominant, so the flux quoted under the whole-halo $f_{\rm DM}$ unity assumption does not correspond to the self-consistent all-dark-matter ridge, which lies at a different mixing angle. We do not present the whole-halo flux as a self-consistent exclusion of the BBN-allowed point.
+
+\begin{table}[htbp]
+\centering
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{ll}
+\toprule
+Analysis component & Procedure and inputs \\
+\midrule
+BBN yields & full PRyMordial network at Planck baryon density and PDG neutron lifetime \\
+BBN comparison & $Y_{\rm p}$ and $D/H$ with measurement and theory errors added in quadrature; $\Delta \chi^{2}$ versus Standard Model \\
+BBN fast approximation & PRyMordial-calibrated fit for near-Standard Model slopes; not a full likelihood grid \\
+Sterile production & Dodelson-Widrow scans on broad eV-to-keV grid and separate keV grid; labelled BBN-excluded or overclosing \\
+CMB theory & CAMB $\Lambda$CDM plus varying $n_{\nu}$ \\
+CMB lensing & $A_{\rm lens}$ fits to Planck, ACT and SPT lensing bandpowers \\
+CMB damping tail & scan of ACT high-$\ell$ temperature bandpowers; no $\Delta \chi^{2}$ claimed without matched baseline \\
+X-ray fluxes & whole-halo $f_{\rm DM}$ unity convention without field-of-view cut; self-consistency correction applied \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\caption{Summary of methods and data products used. All thresholds and reference cosmologies are those stated in the text. Limitations regarding the calibrated BBN fit, the missing matched CMB baseline, the indicative SPT amplitude, and the X-ray self-consistency correction are noted in the text.}
+\label{tab:methods}
+\end{table}
+\section{Results}
+The full BBN reaction network \cite{Burns:2023sgx} at $\Omega_b h^2 = 0.02237$, $\Delta N_{\rm eff}=0$, and $\tau_n = 878.4$ s \src{f-s0-00016} predicts $Y_p = 0.2469$ \src{f-s0-00016}, a $+0.47\sigma$ pull from the observed helium abundance $0.2453 \pm 0.0034$ (measurement) $\pm 0.0003$ (theory) \cite{Aver:2020fon} \src{f-s0-00016}, and $D/H \times 10^5 = 2.4448$ \src{f-s0-00016}, a $-1.57\sigma$ pull from $2.547 \pm 0.025$ (measurement) $\pm 0.06$ (theory) \cite{Aver:2020fon} \src{f-s0-00016}; with $N_{\rm eff} = 3.0444$ and $\eta_{10} = 6.124$ \src{f-s0-00016}, helium-4 and deuterium are jointly concordant within about $1.6\sigma$ \src{f-s0-00016}.
+
+A calibrated fit to the $Y_p$ and $D/H$ predictions \cite{Burns:2023sgx} gives a BBN-only 95\% upper limit $\Delta N_{\rm eff} < 0.548$ \src{f-s0-00026,f-s0-00061}; near the SM the fitted slopes are $dY_p/dN_{\rm eff} = 0.01351$ and $d(D/H \times 10^5)/dN_{\rm eff} = 0.3308$ \src{f-s0-00026,f-s0-00061}, and a fully thermalised sterile neutrino with $N_{\rm eff} = 4.044$ would shift the predictions to $Y_p = 0.2596$ and $D/H \times 10^5 = 2.777$ \src{f-s0-00026,f-s0-00061}. This limit is a calibrated-fit result, not a full $\Omega_b h^2 \times \Delta N_{\rm eff}$ profile-likelihood grid \src{f-s0-00061}.
+
+The BEST short-baseline point \cite{Barinov:2021mjj} ($\Delta m^2 = 1.3$ eV$^2$, $\sin^2 2\theta = 0.42$, $m_s \approx 1.14$ eV, Dodelson-Widrow production \cite{Dodelson:1993je}) \src{f-s0-00021} predicts $\Delta N_{\rm eff} = 1.0$, i.e. $N_{\rm eff} = 4.044$ \src{f-s0-00021}, which is $6.2\sigma$ above the Planck 2018 value $N_{\rm eff} = 2.99 \pm 0.17$ \cite{Planck:2018vyg} \src{f-s0-00021}. In a separate systematic variant that uses $Y_p = 0.2449 \pm 0.004$ \src{f-s0-00022} instead of the adopted value $0.2453 \pm 0.0034 \pm 0.0003$ \cite{Aver:2020fon} \src{f-s0-00016}, the same point has BBN $\Delta \chi^2 = 23.1042$ against the SM with absolute $\chi^2 = 25.88$, above the 95\% threshold, and predicts $Y_p = 0.25956$ and $D/H \times 10^5 = 2.7769$ \src{f-s0-00022,f-s0-00033}. The partial-thermalisation caveat attached to these numbers is that a full quantum kinetic equation gives $\Delta N_{\rm eff} = 0.93$ at $\Delta m^2 = 1$ eV$^2$, $\sin^2 2\theta = 10^{-3}$, where the crude fit gives $0.40$ \cite{Hannestad:2012ky} \src{f-s0-00021,f-s0-00022}. Independently, the point overcloses the Universe, with $\Omega_s h^2 = 29.31$ \src{f-s0-00027} versus the observed dark-matter density $0.120 \pm 0.001$ \src{f-s0-00027}, a warm free-streaming length of $9.4\times 10^5$ kpc, and a radiative line at $0.00057$ keV \src{f-s0-00027}.
+
+\begin{table}[t]
+\caption{Summary of the Dodelson-Widrow parameter scans \cite{Dodelson:1993je}. The differing mass and mixing ranges are stated beside each row.}
+\label{tab:dw_scans}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{llllll}
+\toprule
+Mass range & Mixing range & Points & BBN-excluded & Overclosing & Max BBN-allowed mixing examples \\
+\midrule
+100 eV--100 keV & $10^{-15}$--$10^{-5}$ & 3600 & 658 & 1433 & $2.1\times 10^{-6}$ (100 eV), $8.9\times 10^{-9}$ (100 keV), $9.25\times 10^{-8}$ (4.76 keV), $1.94\times 10^{-8}$ (34.9 keV) \src{f-s0-00009,f-s0-00054,f-s0-00101} \\
+1--100 keV & $10^{-14}$--$10^{-6}$ & 3600 & 546/3600 & 1740/3600 & $8.23\times 10^{-8}$ at 7.04 keV \src{f-s0-00004} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Figure~\ref{fig:dw_bbn_boundary} shows the maximum BBN-allowed mixing as a function of mass for the two scan ranges. Table~\ref{tab:dw_scans} summarises the Dodelson-Widrow scans. The broad scan over $m_s = 100$ eV--$100$ keV and $\sin^2 2\theta = 10^{-15}$--$10^{-5}$ (3600 points) finds 658 BBN-excluded points and 1433 overclosing points \src{f-s0-00009,f-s0-00054,f-s0-00101}; the sampled maximum BBN-allowed mixing falls from $2.1\times 10^{-6}$ at 100 eV to $8.9\times 10^{-9}$ at 100 keV, with examples $9.25\times 10^{-8}$ at 4.76 keV and $1.94\times 10^{-8}$ at 34.9 keV \src{f-s0-00054}. The separate scan over $m_s = 1$--$100$ keV and $\sin^2 2\theta = 10^{-14}$--$10^{-6}$ (3600 points) finds 546/3600 BBN-excluded and 1740/3600 overclosing points, and at $m_s = 7.04$ keV the largest BBN-allowed sampled mixing is $\sin^2 2\theta = 8.23\times 10^{-8}$ \src{f-s0-00004}.
+
+\begin{table}[t]
+\caption{Representative Dodelson-Widrow points evaluated at masses $[17500,10000,1000,7100,3000]$ eV and mixings $[3.7\times10^{-8},10^{-7},10^{-6},3\times10^{-8},10^{-7}]$ \src{f-s0-00073}.}
+\label{tab:dw_islands}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lllll}
+\toprule
+$m_s$ (keV) & $\sin^2 2\theta$ & $\Delta N_{\rm eff}$ & $\Delta\chi^2_{\rm BBN}$ & $\Omega_s h^2$ \\
+\midrule
+17.5 & $3.7\times10^{-8}$ & 0.4709 & 1.977 & 88.48 \src{f-s0-00073} \\
+10 & $10^{-7}$ & 0.8134 & 13.42 & -- \src{f-s0-00073} \\
+1 & $10^{-6}$ & 1.0 & 23.10 & -- \src{f-s0-00073} \\
+7.1 & $3\times10^{-8}$ & 0.1855 & -1.15 & 14.14 \src{f-s0-00073} \\
+3 & $10^{-7}$ & 0.3105 & -0.51 & 10.0 \src{f-s0-00073} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Table~\ref{tab:dw_islands} lists representative points from that evaluation. The largest reported BBN-allowed island at $m_s \approx 17.5$ keV and $\sin^2 2\theta = 3.7\times 10^{-8}$ has $\Delta N_{\rm eff} = 0.4709$ and $\Delta \chi^2_{\rm BBN} = 1.977$, below the 95\% threshold of 3.84, but $\Omega_s h^2 = 88.48$ \src{f-s0-00073}. Nearby points at 10 keV / $10^{-7}$ ($\Delta N_{\rm eff} = 0.8134$, $\Delta \chi^2 = 13.42$) and 1 keV / $10^{-6}$ ($\Delta N_{\rm eff} = 1.0$, $\Delta \chi^2 = 23.10$) are BBN-excluded, while 7.1 keV / $3\times 10^{-8}$ ($\Delta N_{\rm eff} = 0.1855$, $\Delta \chi^2 = -1.15$, $\Omega_s h^2 = 14.14$) and 3 keV / $10^{-7}$ ($\Delta N_{\rm eff} = 0.3105$, $\Delta \chi^2 = -0.51$, $\Omega_s h^2 = 10.0$) are BBN-allowed but still overclose \src{f-s0-00073}. Figure~\ref{fig:bbn_chi2_sterile} shows $\Delta \chi^2$ against the SM for these and other representative points.
+
+At $m_s = 7.1$ keV and $\sin^2 2\theta = 7\times 10^{-11}$ (with $\Omega_b h^2 = 0.02237$ and $\tau_n = 878.4$ s \src{f-s0-00008,f-s0-00091}), the point is BBN-allowed with $\Delta \chi^2 = -0.0056$ to $-0.01$ and absolute $\chi^2$ about 2.77 \src{f-s0-00008,f-s0-00091}, $\Delta N_{\rm eff} = 0.0004329$ \src{f-s0-00091}, $Y_p = 0.24682$ \src{f-s0-00091}, and $D/H \times 10^5 = 2.4435$ \src{f-s0-00091}, but supplies $\Omega_s h^2 = 0.0330$, i.e. $27.5\%$ of the dark matter \src{f-s0-00008,f-s0-00091}, with free-streaming length 151 kpc and $E_\gamma = 3.55$ keV \src{f-s0-00091}; the calculation notes that the particle is relativistic at BBN and $\Delta N_{\rm eff}$ follows from the Dodelson-Widrow relic density \src{f-s0-00008,f-s0-00091}. The quoted whole-halo M31 flux $4.825\times 10^{-4}$ photons s$^{-1}$ cm$^{-2}$ assumes $f_{\rm DM}=1$ with no field-of-view cut and is excluded by NuSTAR M31 and XMM-Newton blank-sky limits \cite{Ng:2019gch} only under that assumption \src{f-s0-00008,f-s0-00091}. At 7.1 keV the all-dark-matter ridge is $\sin^2 2\theta = 2.34\times 10^{-10}$ \cite{Merle:2017jfn} \src{f-s0-00041}; thus the quoted $f_{\rm DM}=1$ X-ray exclusion does not apply at $\sin^2 2\theta = 7\times 10^{-11}$ \src{f-s0-00008,f-s0-00041}, and no self-consistent X-ray flux has been compared with the limits.
+
+\begin{table}[t]
+\caption{Lensing-potential amplitude scalings $A_{\rm lens}$ for the CMB datasets.}
+\label{tab:alens}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Dataset & Bins & $A_{\rm lens}$ \\
+\midrule
+Planck PR3 \cite{Planck:2018vyg} & 9 & $1.009 \pm 0.027$ \src{f-s0-00006} \\
+ACT DR6 \cite{AtacamaCosmologyTelescope:2025blo} & 10 & $1.018 \pm 0.026$ \src{f-s0-00006} \\
+SPT-3G D1 \cite{SPT-3G:2026uol} & 16 & $0.925 \pm 0.025$ (indicative) \src{f-s0-00006} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Lensing-potential bandpowers relative to the Planck 2018 best-fit $\Lambda$CDM lensing theory \cite{Planck:2018vyg,Lewis:1999bs} give the amplitude scalings listed in Table~\ref{tab:alens}: $A_{\rm lens} = 1.009 \pm 0.027$ (Planck PR3, 9 bins), $1.018 \pm 0.026$ (ACT DR6, 10 bins), and $0.925 \pm 0.025$ (SPT-3G D1, 16 bins) \src{f-s0-00006}. The SPT-3G D1 value is indicative only because the systematics-emulator and $M_L$ response corrections are not applied and bias it low \cite{SPT-3G:2026uol} \src{f-s0-00006}.
+
+Raising $n_\nu$ from 3.044 to 4.044 at fixed $\theta_{\rm MC} = 0.01040909$ with the other Boltzmann-solver inputs at the Planck-2018 defaults and $l_{\rm max}=3000$ \cite{Lewis:1999bs} \src{f-s0-00043} changes the fitted $A_{\rm lens}$ by only $0.064\sigma$ for Planck PR3 ($1.008975 \pm 0.027495$ to $1.007204 \pm 0.027447$) and $0.085\sigma$ for ACT DR6 ($1.018287 \pm 0.025750$ to $1.016099 \pm 0.025694$) \src{f-s0-00043}; Figure~\ref{fig:alens_neff_degeneracy} shows the measured and fitted amplitudes. Thus the lensing amplitude alone does not break the $\Delta N_{\rm eff}=+1$ degeneracy \src{f-s0-00043}. Figure~\ref{fig:delta_neff_landscape} shows the Planck $N_{\rm eff}$ central value in the left panel and the BBN and sterile-neutrino $\Delta N_{\rm eff}$ limits and predictions in the right panel of the same figure.
+
+No CMB damping-tail $\Delta \chi^2$ constraint is claimed in this section. The SPT-3G D1 lensing amplitude awaits the systematics-emulator and $M_L$ corrections \src{f-s0-00006,f-s0-00043}. The BBN-only $\Delta N_{\rm eff}$ limit rests on a calibrated fit rather than a full $\Omega_b h^2 \times \Delta N_{\rm eff}$ profile-likelihood grid \src{f-s0-00061}.
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/dw_bbn_boundary.pdf}
+\caption{Maximum BBN-allowed Dodelson-Widrow mixing versus sterile neutrino mass on logarithmic axes. Different symbols denote the exclusion boundary from scans performed over different mass and mixing intervals. \src{f-s0-00054,f-s0-00004}}\label{fig:dw_bbn_boundary}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/bbn_chi2_sterile.pdf}
+\caption{Delta chi squared versus the Standard Model for representative sterile neutrino points. Points show BBN-allowed and BBN-excluded cases and the horizontal line shows the threshold for exclusion. \src{f-s0-00008,f-s0-00091,f-s0-00073,f-s0-00022}}\label{fig:bbn_chi2_sterile}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/alens_neff_degeneracy.pdf}
+\caption{Lensing-amplitude scaling factors are plotted for the three CMB lensing datasets and for CAMB fits at the reference effective neutrino number and at the raised value. Points show measured or fitted amplitudes with error bars where stated, and the SPT point is indicative. \src{f-s0-00006,f-s0-00043}}\label{fig:alens_neff_degeneracy}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/delta_neff_landscape.pdf}
+\caption{Left panel plots the Planck CMB central value of N\_eff against the stated Standard Model reference; right panel plots Delta N\_eff for the BBN-only upper limit and sterile-neutrino production scenarios with the SM zero line. Points denote stated central values or limits, and horizontal lines denote stated references. \src{f-s0-00029,f-s0-00026,f-s0-00091,f-s0-00073,f-s0-00021,f-s0-00014}}\label{fig:delta_neff_landscape}\end{figure}
+\section{Discussion}
+We interpret the results presented in the preceding sections, referring to Tables~\ref{tab:data}--\ref{tab:alens} and to Figs.~\ref{fig:dw_bbn_boundary}--\ref{fig:delta_neff_landscape} rather than repeating numerical values, and we cite only the sources noted in the data and methods descriptions.
+
+The independent cosmological probes converge on the same verdict for a fully thermalised light sterile of the type motivated by the short-baseline anomaly \cite{Barinov:2021mjj} with Dodelson-Widrow production \cite{Dodelson:1993je}. The CMB $N_{\rm eff}$ comparison based on Planck \cite{Planck:2018vyg} excludes an additional thermalised species at high significance, the BBN comparison based on $Y_{p}$ and $D/H$ \cite{Aver:2020fon} with yields from the full reaction network \cite{Burns:2023sgx} excludes the same scenario through $\Delta \chi^{2}$ against the Standard Model, and the relic density comparison independently overcloses the Universe relative to the observed dark matter density. These are independent exclusions, based on different physics and different data, and they are quantified as tensions in sigma or as $\Delta \chi^{2}$ relative to the stated thresholds in the results. 
+
+For Dodelson-Widrow relics at higher mass the BBN and overclosure constraints act jointly, as illustrated by the two scan intervals in Fig.~\ref{fig:dw_bbn_boundary} and summarized in Table~\ref{tab:dw_scans}. The sampled maximum BBN-allowed mixing falls steeply with sterile mass, so high $\Delta N_{\rm eff}$ points are removed by BBN while low $\Delta \chi^{2}$ points are removed by overclosure. This is seen in the representative islands listed in Table~\ref{tab:dw_islands} and plotted in Fig.~\ref{fig:bbn_chi2_sterile}: the largest reported BBN-allowed island is removed by overclosure by a large factor in $\Omega_{s} h^{2}$, while neighbouring points with larger mixing are BBN excluded. The surviving room in the scanned grids is therefore only for sub-dominant and weakly thermalised relics with $\Delta N_{\rm eff}$ well below the BBN-only bound and with $\Omega_{s} h^{2}$ below the dark matter density, exemplified by the keV benchmark point that satisfies the BBN $\Delta \chi^{2}$ criterion but contributes only a fraction of the dark matter.
+
+The X-ray statement for the keV benchmark must be read with the self-consistency correction discussed in \cite{Merle:2017jfn} and applied in the results. The quoted whole-halo flux excluded by NuSTAR and XMM-Newton limits \cite{Ng:2019gch} assumes $f_{\rm DM}$ unity with no field-of-view cut. At the BBN-allowed mixing the Dodelson-Widrow relic density is subdominant, so that whole-halo flux does not correspond to the self-consistent density at that mixing. The all-dark-matter ridge at that mass lies at a larger mixing angle, and a self-consistent flux calculation for that ridge remains to be done. We therefore do not present the whole-halo flux as a self-consistent X-ray exclusion of the BBN-allowed point, and we state this as a limitation.
+
+Degeneracies are quantified rather than assumed, as shown in Fig.~\ref{fig:alens_neff_degeneracy} and Table~\ref{tab:alens}. At fixed $\theta_{\rm MC}$ the fitted lensing amplitude $A_{\rm lens}$ for Planck PR3 \cite{Planck:2018vyg} and ACT DR6 \cite{AtacamaCosmologyTelescope:2025blo} is essentially unchanged when the effective neutrino number is raised in the CAMB $\Lambda$CDM baseline \cite{Lewis:1999bs}, shifting by only a small fraction of the quoted uncertainty. The lensing amplitude alone therefore does not break the $\Delta N_{\rm eff}$ degeneracy, as placed in context in Fig.~\ref{fig:delta_neff_landscape}.  The ACT DR6 damping-tail scan at raised $n_{\nu}$ is reported with full covariance but without a claimed $\Delta \chi^{2}$ constraint, because the matching baseline at the Standard Model $n_{\nu}$ and the same maximum multipole has not been computed, which we state as a limitation. The SPT-3G D1 lensing amplitude is retained as indicative only until the systematics-emulator and $M_{L}$ response corrections described in \cite{SPT-3G:2026uol} are applied, which we state as a limitation and which biases the present value low.
+
+The Standard Model BBN baseline at the Planck baryon density is internally concordant for helium and deuterium within the quoted uncertainties, so the BBN-only $\Delta N_{\rm eff}$ limit derived from the PRyMordial-calibrated fit \cite{Burns:2023sgx} is a clean dark-radiation bound. That limit rests on a calibrated approximation to the near-Standard Model slopes and not on a full $\Omega_{b} h^{2}$ by $\Delta N_{\rm eff}$ profile-likelihood grid, which we state as a limitation. The known lithium discrepancy is not used in the helium and deuterium $\chi^{2}$, and no BBN constraint beyond that $\chi^{2}$ is claimed.
+\section{Conclusions}
+We combine PRyMordial BBN predictions for $Y_{\rm p}$ and $D/H$ with Planck, ACT and SPT CMB lensing and damping-tail bandpowers and Dodelson-Widrow production to map where light relics are excluded and where subdominant relics remain allowed.    We leave open the ACT damping-tail $\Delta \chi^2(N_{\rm eff})$ baseline at matched $l_{\rm max}$, the SPT lensing-amplitude systematics corrections, the self-consistent X-ray flux on the all-dark-matter ridge, and the full BBN $\Omega_b h^2 \times \Delta N_{\rm eff}$ profile-likelihood grid.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

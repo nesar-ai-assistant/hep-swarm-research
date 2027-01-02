@@ -1,0 +1,895 @@
+{
+  "investigated": [
+    {
+      "title": "Adding a lattice-QCD-derived radiation floor changes the joint BBN+CMB exclusion significance of a partially thermalized sterile neutrino in the (m_s, sin^2 2theta) plane",
+      "statement": "Compute the same Delta N_eff_QCD from the lattice-QCD/HRG entropy as a baseline radiation floor, then for a grid of sterile-neutrino points obtain each point's Delta N_eff_sterile and relic density, form Delta N_eff_tot = Delta N_eff_sterile + Delta N_eff_QCD, run the BBN abundance computation at the CMB-preferred baryon density with Delta N_eff_tot, and compare each cell against the tool-returned Y_p and D/H bands plus the published CMB N_eff. Test whether any (m_s, sin^2 2theta) cell crosses a joint contour, i.e. whether the QCD floor is the deciding contribution that changes an exclusion or allowance by a resolvable sigma.",
+      "test_plan": [
+        "Call sbbn__describe_sterile_nu_tools and sbbn__list_sterile_nu_skills to learn inputs, validity range and returned observables.",
+        "Reuse the lattice chain: lattice__compute_qcd_eos, lattice__compute_hrg_thermodynamics and python_sandbox to produce the single Delta N_eff_QCD.",
+        "Call sbbn__predict_sterile_nu_grid on a coarse (m_s, sin^2 2theta) grid (within the 400-point cap) to get Delta N_eff_sterile, relic density and implied abundances per cell; call sbbn__check_sterile_nu_sbl_anomaly for the canonical short-baseline point.",
+        "For each grid cell set Delta N_eff_tot = Delta N_eff_sterile + Delta N_eff_QCD and call bbn__compute_bbn_abundances at the CMB-preferred baryon density; also call bbn__scan_bbn_grid and bbn__plot_bbn_grid for the joint (baryon density, Delta N_eff) contour.",
+        "Obtain the Y_p and D/H observational bands from bbn__plot_bbn_scan and the published CMB N_eff central value and 1-sigma from cmb__compare_with_published_constraints or cmb__analyze_chain; build a chi^2 in (Y_p, D/H, N_eff) per cell with and without Delta N_eff_QCD.",
+        "Call sbbn__plot_sterile_nu_exclusion and sbbn__plot_sterile_nu_bbn_impact to see which cells move across BBN or N_eff contours; call arxiv_search/inspire_search to verify no published analysis adds a lattice-QCD Delta N_eff floor to the sterile exclusion plane."
+      ],
+      "kill_criterion": "Falsified if, across the entire sbbn grid, adding Delta N_eff_QCD changes every cell's joint (Y_p, D/H, CMB N_eff) chi^2 by less than 1, i.e. no exclusion significance moves by even 1 sigma and no cell crosses the 95 percent contour returned by bbn__plot_bbn_grid or sbbn__plot_sterile_nu_exclusion; the hypothesis survives if at least one cell moves by 1 sigma or more or crosses a 95 percent contour because of the QCD floor.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__list_sterile_nu_skills",
+        "sbbn__predict_sterile_nu_grid",
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        "sbbn__plot_sterile_nu_exclusion",
+        "sbbn__plot_sterile_nu_bbn_impact",
+        "lattice__compute_qcd_eos",
+        "lattice__compute_hrg_thermodynamics",
+        "python_sandbox",
+        "bbn__describe_bbn_inputs",
+        "bbn__compute_bbn_abundances",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "bbn__plot_bbn_scan",
+        "cmb__compare_with_published_constraints",
+        "arxiv_search",
+        "inspire_search"
+      ],
+      "expected": "A careful physicist would predict the sterile-neutrino Delta N_eff dominates over the tiny QCD floor, so the joint exclusion plane should be essentially unchanged (every cell moving by far less than 1 sigma); a genuinely surprising result would be a marginal short-baseline cell tipped across a contour by the QCD term.",
+      "novelty": "Sterile-neutrino BBN+CMB constraints are normally computed with the standard g* history; no published work adds a lattice-QCD-derived Delta N_eff floor and re-weights the (m_s, sin^2 2theta) exclusion, so the sign and size of the shift are open.",
+      "proposer": "prop-r1-004",
+      "lens": "Compute the lattice QCD equation of state and hadron-resonance-gas thermodynamics through the crossover, convert their entropy density into an effective number of relativistic degrees of freedom at BBN temperatures with a short sandbox script, and feed that as extra dark radiation into the BBN abundance computation to test whether QCD thermodynamics shifts helium-4 and deuterium enough to change the sigma tension with the CMB N_eff value.",
+      "round": 1,
+      "hid": "h-r1-000",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Establishes the methodology of combining BBN abundances with the CMB N_eff to break degeneracies for extra radiation, but treats Delta N_nu as a free parameter rather than a lattice-QCD-derived floor, and does not scan sterile-neutrino (m_s, sin^2 2theta) cells."
+          },
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Compares BBN-inferred N_eff/Delta N_nu with Planck CMB values, providing the joint-constraint framework the hypothesis would reuse; uses standard radiation history with no QCD entropy floor and no sterile-neutrino mixing plane."
+          },
+          {
+            "ref": "arXiv:1512.05369",
+            "title": "Dodelson-Widrow Production of Sterile Neutrino Dark Matter with Non-Trivial Initial Abundance",
+            "relation": "Computes sterile-neutrino thermalization/relic abundance from active-sterile mixing, the Delta N_eff_sterile side of the hypothesis, but does not add any QCD-derived radiation floor or re-evaluate BBN+CMB contours."
+          }
+        ],
+        "novel_angle": "No paper returned by these searches adds a lattice-QCD/HRG entropy-derived Delta N_eff floor to a partially thermalized sterile neutrino and tests whether the sum shifts joint BBN+CMB exclusion/allowance by a resolvable sigma in the (m_s, sin^2 2theta) plane; that specific shift, including its sign and size, remains untested in the retrieved literature. Caveat: the lattice-QCD/HRG entropy searches returned no records, so the QCD-floor component is unverified here rather than confirmed absent.",
+        "note": "",
+        "scout": "scout-h-r1-000"
+      }
+    },
+    {
+      "title": "Map-level Planck TT damping tail shifts the BBN-CMB dark-radiation tension beyond quoted uncertainty",
+      "statement": "Measuring the TT power spectrum directly from a Planck PR3 component-separated map with its common mask, restricting the fit to the damping tail, and comparing against LCDM theory spectra computed with and without extra radiation will yield a Delta N_eff and baryon-density inference whose difference from the official bandpower and published-chain result, when propagated into the joint BBN Yp and D/H versus CMB constraint, changes the BBN-CMB dark-radiation tension by more than the quoted measurement uncertainty. The working hypothesis is that map-level mask, foreground-residual, or beam systematics are not fully captured by the quoted likelihood uncertainty and therefore move the tension.",
+      "test_plan": [
+        "cmb__list_cmb_datasets to identify the PR3 component-separated map, common mask, and TT bandpower products",
+        "cmb__describe_cmb_dataset for the chosen map and TT spectrum to fix conventions, units, mask, and covariance availability",
+        "cmb__fetch_cmb_map to obtain the component-separated CMB map and mask",
+        "cmb__plot_cmb_map to inspect masked pixels and visible residuals before any spectrum measurement",
+        "cmb__measure_cmb_power_spectrum to compute TT from the map and write a tidy spectrum",
+        "cmb__fetch_cmb_spectrum to obtain the official TT bandpowers for the same sky cut",
+        "cmb__compute_lcdm_theory_spectrum repeatedly with extra radiation off and on while varying N_eff, building the theory grid used for both map and official spectra",
+        "cmb__compute_cmb_residuals to compute chi-squared and residuals of the map-derived spectrum and official bandpowers against the same theory grid, including a damping-tail-only subset",
+        "bbn__scan_bbn_grid to produce the joint Omega_b h^2 versus Delta N_eff BBN contour from PRyMordial",
+        "bbn__plot_bbn_grid and bbn__fit_bbn_baryon_density to compare the BBN-preferred baryon density and Delta N_eff region with the CMB values",
+        "cmb__fetch_cmb_chain and cmb__analyze_chain, or cmb__compare_with_published_constraints, to anchor the comparison to published CMB constraints",
+        "python_sandbox to compute the map-versus-official shift in Delta N_eff and Omega_b h^2 and propagate it into the BBN-CMB tension expressed in sigma"
+      ],
+      "kill_criterion": "Falsified if the damping-tail-only map-derived Delta N_eff credible interval is contained within the official or published interval, the map-versus-official residuals show no damping-tail-specific excess, and the induced change in the BBN-CMB tension is smaller than the quoted measurement uncertainty; also falsified if the BBN grid and map-level CMB constraint remain consistent within the quoted joint credible region.",
+      "tools": [
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_map",
+        "cmb__plot_cmb_map",
+        "cmb__measure_cmb_power_spectrum",
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_lcdm_theory_spectrum",
+        "cmb__compute_cmb_residuals",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "bbn__fit_bbn_baryon_density",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "cmb__compare_with_published_constraints",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect a map analyzed with the official component separation and mask, using the same theory code, to reproduce the official damping-tail constraints within the quoted uncertainties, so the BBN-CMB tension should not move by more than the reported uncertainty.",
+      "novelty": "Published CMB constraints come from official likelihoods and bandpowers; a direct map-level TT spectrum from the component-separated map, with a damping-tail-only Delta N_eff inference and explicit propagation into the BBN-CMB tension, is not a standard published product, and whether map-level systematics exceed the quoted likelihood uncertainty is genuinely open.",
+      "proposer": "prop-r1-005",
+      "lens": "Measure the TT power spectrum directly from the Planck component-separated map, compare its damping tail to LCDM theory spectra computed with and without extra radiation, and combine that map-level N_eff inference with the BBN abundance scans to quantify whether map-level systematics move the BBN-CMB dark-radiation tension by more than the quoted measurement uncertainty.",
+      "round": 1,
+      "hid": "h-r1-001",
+      "prior_art": {
+        "status": "unknown",
+        "closest": [],
+        "novel_angle": "The searches did not retrieve a study performing the full proposed test: a masked Planck PR3 component-separated-map TT estimate, a damping-tail-only inference of Delta N_eff and baryon density relative to LCDM spectra, and explicit propagation of the shift into the joint BBN Yp/D/H-CMB tension. The retrieved records were general Planck mission or instrument papers, while the targeted INSPIRE searches returned no results. Thus, whether map-level systematics move the tension by more than the quoted uncertainty remains unverified by these searches rather than established.",
+        "note": "",
+        "scout": "scout-h-r1-001"
+      }
+    },
+    {
+      "title": "Existence and combined-sigma exclusion of a sterile-neutrino island inside the joint BBN+CMB dark-radiation window",
+      "statement": "Map a grid of one-sterile-neutrino points (m_s, sin^2 2theta) onto their induced Delta N_eff and test whether any point lands simultaneously inside the BBN Yp+D/H 68% region at the CMB baryon density and inside the Planck 68% N_eff interval; quantify the combined sigma at which the best short-baseline point is excluded and identify whether helium-4, deuterium, or the CMB N_eff posterior drives that exclusion.",
+      "test_plan": [
+        "sbbn__describe_sterile_nu_tools to learn the validity range and the observational data the server uses",
+        "sbbn__predict_sterile_nu_grid for up to 400 points in (m_s, sin^2 2theta), returning Delta N_eff, relic density and implied BBN abundances per point",
+        "sbbn__check_sterile_nu_sbl_anomaly to assess the best short-baseline point (Delta m^2 = 1.3 eV^2, sin^2 2theta = 0.42) against BBN and Planck N_eff",
+        "bbn__scan_bbn_grid for the Yp+D/H chi2 as a function of Delta N_eff at the Planck Omega_b h^2 (or the full two-dimensional grid if call budget allows)",
+        "bbn__plot_bbn_grid to overlay the 68/95% contours",
+        "cmb__fetch_cmb_chain and cmb__analyze_chain to obtain the Planck N_eff 68% and 95% interval",
+        "sbbn__plot_sterile_nu_bbn_impact to see Yp and D/H versus N_eff against the observed bands and the Planck N_eff band",
+        "sbbn__scan_sterile_nu_parameters and sbbn__plot_sterile_nu_exclusion to place the BBN exclusion, overclosure, X-ray and Lyman-alpha limits in the (m_s, sin^2 2theta) plane",
+        "python_sandbox to combine the sterile grid table with the BBN chi2(Delta N_eff) and the Planck N_eff posterior: per-point combined sigma, the minimum combined sigma over the plane (viable island or empty), the SBL point's exclusion sigma, and which observable contributes the largest chi2"
+      ],
+      "kill_criterion": "The proposed claim that the joint window is empty is falsified if the scan finds any (m_s, sin^2 2theta) point whose induced Delta N_eff lies inside the Planck 68% N_eff interval and whose BBN Yp+D/H chi2 at the CMB baryon density is below the 2-sigma threshold (combined pull < 2 sigma); likewise falsified if the best short-baseline point is excluded at less than 3 sigma combined or if D/H rather than Yp dominates its chi2",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid",
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        "sbbn__plot_sterile_nu_bbn_impact",
+        "sbbn__scan_sterile_nu_parameters",
+        "sbbn__plot_sterile_nu_exclusion",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect full thermalization (Delta N_eff near 1) to be excluded by helium-4 at high sigma while tiny mixing gives Delta N_eff near 0 (standard-model-like), so the outcome hinges on whether a narrow partially thermalized band survives the joint BBN+CMB cut below 2 sigma, which is genuinely uncertain before computing",
+      "novelty": "Sterile-neutrino exclusion plots in the (m_s, sin^2 2theta) plane are published, but the explicit per-point mapping onto the intersection of the BBN two-dimensional abundance region and the Planck chain N_eff interval, reported as a combined sigma with the dominant observable identified, is not a standard published number",
+      "proposer": "prop-r1-000",
+      "lens": "Run the joint BBN scan over baryon density and dark radiation to obtain the helium-4 and deuterium constraint in the Omega_b h^2 versus Delta N_eff plane, then overlay the N_eff interval from a published Planck chain and report the sigma-level overlap or exclusion of the dark-radiation region.",
+      "round": 1,
+      "hid": "h-r1-002",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Closely overlaps the sterile-neutrino production and CMB parts: it calculates the cosmological effect of a light sterile neutrino and uses Planck measurements of N_eff and Omega_nu h^2 to constrain the (3+1) mass-mixing parameter space. The search result does not establish the proposed explicit intersection with a two-dimensional BBN Yp-D/H confidence region or a combined-sigma decomposition."
+          },
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Uses primordial helium and deuterium together with BBN and CMB information to constrain extra radiation, providing methodological overlap. It concerns light WIMPs and equivalent neutrinos rather than a sterile-neutrino (m_s, sin^2 2theta) grid."
+          }
+        ],
+        "novel_angle": "The searches did not establish a published per-point mapping that simultaneously requires membership in the BBN Yp-D/H 68% region at the CMB baryon density and in the Planck N_eff interval, then reports the best short-baseline point's combined exclusion significance and identifies helium-4, deuterium, or CMB N_eff as dominant. That specific joint-region and observable-attribution test remains the potentially untested component; full joint BBN+CMB sterile-neutrino analyses would still need checking before claiming novelty.",
+        "note": "",
+        "scout": "scout-h-r1-002"
+      }
+    },
+    {
+      "title": "Sterile-neutrino realization of the Delta N_eff wedge that minimizes the BBN-CMB tension",
+      "statement": "A concrete one-sterile-neutrino point (m_s, sin^2 2theta) maps to a Delta N_eff and to BBN helium-4 and deuterium shifts. The hypothesis is that at least one sterile point in the BBN-allowed region produces a Delta N_eff lying in the wedge where the Omega_b h^2 versus Delta N_eff degeneracy lowers the BBN-CMB tension of the first hypothesis, while remaining consistent with the CMB N_eff interval and with the sterile-sector relic, BBN, X-ray and Lyman-alpha constraints returned by the sterile tools.",
+      "test_plan": [
+        "Call sbbn__describe_sterile_nu_tools and sbbn__list_sterile_nu_skills, then load the relevant sterile skill if one covers grids plus constraints.",
+        "Call sbbn__predict_sterile_nu_grid on up to 400 (m_s, sin^2 2theta) points to obtain Delta N_eff, relic density and implied BBN abundances.",
+        "Call sbbn__scan_sterile_nu_parameters and sbbn__plot_sterile_nu_exclusion to obtain BBN, overclosure, X-ray and Lyman-alpha exclusion status, and sbbn__plot_sterile_nu_bbn_impact to see how Yp and D/H move with N_eff.",
+        "Reuse the first hypothesis: bbn__scan_bbn_grid and bbn__plot_bbn_grid at the sterile-implied Delta N_eff values, with bbn__fit_bbn_baryon_density or a python_sandbox chi^2 from the scan CSV, plus cmb__fetch_cmb_chain, cmb__analyze_chain and a python_sandbox conditional bin of Omega_b h^2 versus N_eff.",
+        "Use python_sandbox to cross-match sterile points whose Delta N_eff lies in the tension-minimizing wedge, compute residual sigma_t for those points, and apply the returned Yp/D/H, N_eff, relic-density, X-ray and Lyman-alpha flags.",
+        "Call sbbn__check_sterile_nu_sbl_anomaly only as a benchmark endpoint to confirm the tool chain treats the best short-baseline point consistently with the grid flags."
+      ],
+      "kill_criterion": "The hypothesis is falsified if the set of sterile points that reduce sigma_t by at least 1 sigma relative to Delta N_eff = 0 is empty, or if every such point has Yp or D/H outside the BBN observed bands used by the BBN tools, or has Delta N_eff outside the CMB 95% interval returned from the chain, or is flagged excluded by the sterile relic/X-ray/Lyman-alpha outputs; i.e. no surviving point lies inside both the 68% BBN-CMB overlap and the sterile-allowed region.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__list_sterile_nu_skills",
+        "sbbn__load_sterile_nu_skill",
+        "sbbn__predict_sterile_nu_grid",
+        "sbbn__scan_sterile_nu_parameters",
+        "sbbn__plot_sterile_nu_exclusion",
+        "sbbn__plot_sterile_nu_bbn_impact",
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "bbn__fit_bbn_baryon_density",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect only a narrow (m_s, sin^2 2theta) band near the BBN-allowed N_eff edge to be relevant, with most of the sterile plane excluded; whether any concrete point survives in the tension-minimizing wedge is not known before the grid and chain are combined.",
+      "novelty": "Existing sterile-neutrino BBN/Planck studies usually present exclusion regions or N_eff bounds separately. This asks whether a specific mixing point can sit in the Omega_b h^2-Delta N_eff wedge that minimizes the BBN-CMB baryon tension, a joint-sector question not answered by marginal limits alone.",
+      "proposer": "prop-r1-002",
+      "lens": "Use the BBN baryon-density fit against helium-4 and deuterium at fixed dark radiation together with the CMB-preferred baryon density from a published chain as Delta N_eff is varied, to quantify in sigma how the Omega_b h^2 versus Delta N_eff degeneracy shifts the apparent BBN-CMB tension.",
+      "round": 1,
+      "hid": "h-r1-003",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Compares BBN and Planck determinations of Omega_B h^2 and constrains N_eff and equivalent extra neutrinos, providing the relevant BBN-CMB degeneracy framework but not a sterile-neutrino mixing-point realization."
+          },
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Maps light (3+1) sterile-neutrino parameters to Delta N_eff and present-day neutrino density and derives Planck bounds, but does not identify a point minimizing the BBN-CMB baryon tension."
+          },
+          {
+            "ref": "arXiv:1302.1200",
+            "title": "Multi-momentum and multi-flavour active-sterile neutrino oscillations in the early universe: role of neutrino asymmetries and effects on nucleosynthesis",
+            "relation": "Calculates active-sterile flavor evolution and nucleosynthesis effects for early-universe sterile scenarios, but does not perform the proposed joint wedge-minimization test."
+          }
+        ],
+        "novel_angle": "The retrieved papers do not report a scan over concrete light-sterile points (m_s, sin^2 2theta) to find one whose Delta N_eff and Omega_b h^2 lie in the BBN-CMB tension-minimizing wedge while simultaneously satisfying helium-4, deuterium, CMB N_eff, relic-density, X-ray and Lyman-alpha constraints. That point-by-point joint-sector minimization and tension quantification remains untested in the retrieved literature.",
+        "note": "",
+        "scout": "scout-h-r1-003"
+      }
+    },
+    {
+      "title": "Joint BBN plus ACT DR6 damping-tail exclusion of the sterile-neutrino (m_s, sin^2 2theta) plane",
+      "statement": "Each point of the sterile-neutrino mixing plane produces a definite Delta N_eff and definite BBN light-element abundances; mapping those predictions onto (a) the BBN chi2 from helium-4 and deuterium and (b) an independent CMB chi2 from ACT DR6 damping-tail bandpowers computed with N_eff stepped by that Delta N_eff identifies whether any mixing angle survives both sectors, and at what sigma the short-baseline-favored region is excluded.",
+      "test_plan": [
+        "Call sbbn__describe_sterile_nu_tools to establish the valid (m_s, sin^2 2theta) range and the observables returned.",
+        "Call sbbn__predict_sterile_nu_grid over a grid of at most 400 points spanning the mixing plane, returning Delta N_eff, relic density, and implied BBN abundances per point; call sbbn__check_sterile_nu_sbl_anomaly for the canonical short-baseline point.",
+        "Call sbbn__scan_sterile_nu_parameters and sbbn__plot_sterile_nu_bbn_impact to get the BBN-only view of Yp and D/H versus Delta N_eff with the observed bands.",
+        "Call cmb__list_cmb_datasets, cmb__describe_cmb_dataset, and cmb__fetch_cmb_spectrum for ACT DR6 TT/TE/EE high-ell bandpowers.",
+        "For a coarse subset of grid points, call cmb__compute_lcdm_theory_spectrum with N_eff = 3.044 + Delta N_eff(point) and then cmb__compute_cmb_residuals against the ACT DR6 damping tail to obtain chi2_CMB(point).",
+        "In python_sandbox, assemble the joint chi2(point) = chi2_BBN(Yp, D/H) + chi2_CMB(Delta N_eff) over the grid, locate the minimum joint chi2 and the 95% CL region in the (m_s, sin^2 2theta) plane, and compute the sigma at which the short-baseline-favored region is excluded."
+      ],
+      "kill_criterion": "The claim that a thermalized sterile neutrino is decisively excluded by the two sectors jointly is falsified if the minimum joint chi2 over the grid lies below the 95% chi2 threshold for the relevant degrees of freedom, i.e. if the 95% CL region is non-empty; the short-baseline-favored point is excluded at 3 sigma or more only if its joint chi2 exceeds the corresponding 3-sigma threshold.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid",
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        "sbbn__scan_sterile_nu_parameters",
+        "sbbn__plot_sterile_nu_bbn_impact",
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_lcdm_theory_spectrum",
+        "cmb__compute_cmb_residuals",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would predict that the short-baseline-favored region, which implies a large extra radiation density, is excluded by both BBN light elements and the CMB damping tail at high significance, while only very small extra-radiation points survive; the genuinely uncertain outcome is whether any intermediate-mixing region survives the joint constraint or whether the joint 95% CL region is empty.",
+      "novelty": "The sterile-neutrino server already combines BBN abundances with a published Planck N_eff bound, but no published product tabulates the full (m_s, sin^2 2theta) exclusion in sigma when the CMB leg is replaced by an independent ACT DR6 damping-tail chi2 with stepped Delta N_eff; that cross-sector, sigma-quantified joint constraint is what this hypothesis computes.",
+      "proposer": "prop-r1-001",
+      "lens": "Extract an independent N_eff measurement from the high-ell damping tail of ACT DR6 or SPT-3G bandpowers by computing LCDM theory spectra with stepped Delta N_eff and evaluating chi2 residuals, then compare that interval against the BBN Omega_b h^2 x Delta N_eff contour to state in sigma whether the CMB damping scale confirms or contradicts primordial nucleosynthesis.",
+      "round": 1,
+      "hid": "h-r1-004",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Constrains light sterile-neutrino mixing using cosmological radiation and matter-density measurements, but does not perform the proposed BBN-plus-ACT-DR6 damping-tail chi2 analysis or tabulate its exclusion significance over the mixing plane."
+          }
+        ],
+        "novel_angle": "The retrieved literature does not establish a joint BBN helium-4/deuterium and independent ACT DR6 damping-tail likelihood analysis over the full (m_s, sin^2 2theta) plane, nor the resulting sigma-level exclusion of the short-baseline-favored region.",
+        "note": "",
+        "scout": "scout-h-r1-004"
+      }
+    },
+    {
+      "title": "Sigma-shift of the BBN-CMB baryon-density tension along the Delta N_eff degeneracy",
+      "statement": "At fixed dark radiation, the joint helium-4 plus deuterium BBN fit defines Omega_b h^2_BBN(Delta N_eff) with an uncertainty, while a published CMB chain that includes N_eff defines a conditional Omega_b h^2_CMB(N_eff). The hypothesis is that the apparent BBN-CMB baryon-density tension, expressed as sigma_t(Delta N_eff) = |Omega_b h^2_BBN(Delta N_eff) - Omega_b h^2_CMB(Delta N_eff)| / sqrt(sigma_BBN^2 + sigma_CMB^2), is not flat but shifts monotonically and reaches a minimum away from Delta N_eff = 0, meaning the Omega_b h^2 versus Delta N_eff degeneracy materially moves the tension.",
+      "test_plan": [
+        "Call bbn__describe_bbn_inputs to learn the tunable Delta N_eff input, the available abundance measurements, and whether fits can be made at fixed Delta N_eff.",
+        "Call cmb__list_cmb_datasets and cmb__describe_cmb_dataset to select a published chain containing both Omega_b h^2 and N_eff.",
+        "Call cmb__fetch_cmb_chain for that chain and cmb__analyze_chain for published marginal statistics; then use python_sandbox only to load the already-fetched local chain file and bin Omega_b h^2 mean and scatter versus N_eff, because no CMB tool returns conditional bins.",
+        "Call bbn__scan_bbn_grid over Omega_b h^2 x Delta N_eff and bbn__plot_bbn_grid to obtain the 68% and 95% joint BBN contours.",
+        "For each fixed Delta N_eff slice, call bbn__fit_bbn_baryon_density if it accepts fixed dark radiation; otherwise use python_sandbox to build chi^2(Omega_b h^2) from the scan CSV using helium-4 and deuterium, returning Omega_b h^2_BBN(Delta N_eff) and sigma_BBN.",
+        "Use python_sandbox to combine the BBN slices with the CMB conditional bins, compute sigma_t(Delta N_eff), fit its slope versus Delta N_eff, and locate its minimum over the scanned range."
+      ],
+      "kill_criterion": "The hypothesis is falsified if, over the scanned Delta N_eff range, the minimum sigma_t is not lower than the Delta N_eff = 0 value by at least 1 sigma of its own uncertainty, or if the fitted slope of sigma_t versus Delta N_eff is consistent with zero, or if no scanned Delta N_eff slice has 68% overlap between the BBN Omega_b h^2 interval and the CMB conditional Omega_b h^2 interval.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "bbn__fit_bbn_baryon_density",
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would predict a nonzero, sign-definite degeneracy and therefore a sigma_t(Delta N_eff) curve that moves with Delta N_eff, but would not assume in advance the sign, the size of the shift, or whether a 68% overlap ever occurs; those are what the tools must return.",
+      "novelty": "Published BBN-CMB baryon-density comparisons usually quote a marginal tension at fixed N_eff or use analytic N_eff corrections. This hypothesis instead quantifies the conditional sigma trajectory of the tension as Delta N_eff is varied and tests whether the degeneracy can move the tension, not merely whether marginal values disagree.",
+      "proposer": "prop-r1-002",
+      "lens": "Use the BBN baryon-density fit against helium-4 and deuterium at fixed dark radiation together with the CMB-preferred baryon density from a published chain as Delta N_eff is varied, to quantify in sigma how the Omega_b h^2 versus Delta N_eff degeneracy shifts the apparent BBN-CMB tension.",
+      "round": 1,
+      "hid": "h-r1-005",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Direct precursor using updated helium and deuterium abundances to infer the baryon density and constrain N_eff or equivalent additional neutrinos, then comparing BBN with independent Planck CMB results. It addresses the same parameter degeneracy, but the retrieved record does not establish the proposed conditional sigma_t(Delta N_eff) trajectory or a tension minimum away from zero."
+          },
+          {
+            "ref": "arXiv:0807.3004",
+            "title": "Neutrinos and BBN (and the CMB)",
+            "relation": "Reviews complementary BBN and CMB constraints on baryon density and additional relativistic species, without reporting the specific conditional tension scan."
+          },
+          {
+            "ref": "arXiv:1907.11594",
+            "title": "The BAO+BBN take on the Hubble tension",
+            "relation": "Studies BBN and extra radiation in extended cosmological models, but focuses on BAO-BBN/Hubble constraints rather than the conditional BBN-CMB baryon-density tension."
+          }
+        ],
+        "novel_angle": "The untested element is an explicit like-for-like conditional sigma_t(Delta N_eff), constructed from a modern joint helium-4 plus deuterium BBN fit and the corresponding slices of a public CMB N_eff chain, with a demonstrated monotonic shift and interior minimum. Existing retrieved work motivates that calculation but does not report this specific result.",
+        "note": "",
+        "scout": "scout-h-r1-005"
+      }
+    },
+    {
+      "title": "Damping-tail-only Delta N_eff from ACT DR6/SPT-3G versus the BBN Omega_b h^2 x Delta N_eff contour",
+      "statement": "The high-ell damping tail of the ACT DR6 (and, as a cross-check, SPT-3G) TT/TE/EE bandpowers contains an independent measurement of the radiation density: LCDM theory spectra computed with stepped Delta N_eff change the Silk-damping scale and the small phase shifts at ell beyond the last acoustic peaks, so a chi2 profile of the damping-tail residuals alone yields a Delta N_eff interval that does not use the acoustic-peak information. Comparing that interval with the BBN joint contour in (Omega_b h^2, Delta N_eff) from the PRyMordial grid tests whether the CMB damping scale confirms or contradicts primordial nucleosynthesis, stated as a sigma-level offset.",
+      "test_plan": [
+        "Call cmb__list_cmb_datasets and cmb__describe_cmb_dataset for the ACT DR6 and SPT-3G releases to identify the high-ell bandpower products, error columns, and whether a full covariance is available.",
+        "Call cmb__fetch_cmb_spectrum for ACT DR6 TT, TE, EE (and SPT-3G equivalents) to write tidy bandpower CSVs.",
+        "Call bbn__describe_bbn_inputs, then bbn__scan_bbn_grid over the Omega_b h^2 x Delta N_eff plane to produce the BBN joint-contour CSV, and bbn__plot_bbn_grid to render the 68% and 95% Delta chi2 contours.",
+        "Call bbn__fit_bbn_baryon_density to anchor the baryon density preferred by BBN against the CMB value.",
+        "For each step of Delta N_eff, call cmb__compute_lcdm_theory_spectrum with the LCDM parameters held at the CMB-preferred values and N_eff stepped as 3.044 plus Delta N_eff, writing each theory spectrum to CSV.",
+        "For each theory spectrum, call cmb__compute_cmb_residuals against the ACT DR6 bandpowers restricted to the damping-tail ell range (and repeat for SPT-3G), accumulating chi2(Delta N_eff) with the full covariance when available.",
+        "In python_sandbox, fit chi2(Delta N_eff) to extract the damping-tail-only best-fit Delta N_eff and its 68% interval, read the BBN contour's Delta N_eff range at the CMB Omega_b h^2, and compute the offset divided by the quadrature sum of the two uncertainties."
+      ],
+      "kill_criterion": "The claim of a BBN-versus-damping-tail tension is falsified if the damping-tail-only Delta N_eff 68% interval overlaps the BBN 68% contour at the CMB baryon density with |Delta N_eff,CMB - Delta N_eff,BBN| / sqrt(sigma_CMB^2 + sigma_BBN^2) below 2; a value at or above 3 would constitute a contradiction, and anything in between leaves the sectors consistent.",
+      "tools": [
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_lcdm_theory_spectrum",
+        "cmb__compute_cmb_residuals",
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "bbn__fit_bbn_baryon_density",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would predict before computing that both sectors are sensitive to the same expansion history and should agree within the quadrature-combined uncertainty, i.e. a sub-2-sigma offset; the genuinely uncertain part is whether the high-ell tail alone, with the acoustic-peak information removed, still carries enough independent N_eff sensitivity to make the comparison decisive rather than vacuous.",
+      "novelty": "Published CMB constraints on N_eff combine all angular scales and often external priors, so the published number is not an independent damping-scale measurement; extracting a Delta N_eff chi2 profile from the damping tail alone and contrasting it with the BBN Omega_b h^2 x Delta N_eff contour in sigma is a cross-sector comparison that is not a restatement of any published joint constraint.",
+      "proposer": "prop-r1-001",
+      "lens": "Extract an independent N_eff measurement from the high-ell damping tail of ACT DR6 or SPT-3G bandpowers by computing LCDM theory spectra with stepped Delta N_eff and evaluating chi2 residuals, then compare that interval against the BBN Omega_b h^2 x Delta N_eff contour to state in sigma whether the CMB damping scale confirms or contradicts primordial nucleosynthesis.",
+      "round": 1,
+      "hid": "h-r1-006",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:2503.20002",
+            "title": "Predictions for new physics in the CMB damping tail",
+            "relation": "Directly examines how early-universe new physics can alter the CMB damping tail, making it the closest conceptual predecessor. The retrieved abstract does not establish the proposed ACT DR6/SPT-3G damping-tail-only Delta N_eff profile or a sigma-level comparison with BBN."
+          },
+          {
+            "ref": "arXiv:2503.14454",
+            "title": "The Atacama Cosmology Telescope: DR6 Constraints on Extended Cosmological Models",
+            "relation": "Uses ACT DR6 temperature and polarization measurements to constrain cosmological-model extensions, including radiation-related extensions. It is the key ACT DR6 reference, but the retrieved text does not show an acoustic-peak-excluded, damping-tail-only Delta N_eff measurement compared independently with BBN."
+          },
+          {
+            "ref": "arXiv:1301.7343",
+            "title": "Tickling the CMB damping tail: scrutinizing the tension between the ACT and SPT experiments",
+            "relation": "An earlier damping-tail-focused analysis of ACT and SPT data and possible new physics. It predates ACT DR6 and SPT-3G and does not establish the proposed PRyMordial BBN-contour comparison."
+          },
+          {
+            "ref": "arXiv:2307.07061",
+            "title": "PRyMordial: The First Three Minutes, Within and Beyond the Standard Model",
+            "relation": "Provides the BBN framework needed to calculate light-element abundances and N_eff effects and hence construct the (Omega_b h^2, Delta N_eff) comparison contour, but is not itself the proposed CMB damping-tail test."
+          }
+        ],
+        "novel_angle": "The specific remaining test is a likelihood profile using only ACT DR6 and SPT-3G high-ell TT/TE/EE bandpowers, with acoustic-peak multipoles excluded and other LCDM/foreground parameters consistently marginalized, followed by a like-for-like sigma-offset comparison against the PRyMordial helium-4/deuterium contour. Robustness to the multipole cut, phase shifts, lensing and foreground modeling would also need to be demonstrated.",
+        "note": "",
+        "scout": "scout-h-r1-006"
+      }
+    },
+    {
+      "title": "Sigma-level overlap of the BBN (Yp+D/H) dark-radiation region with the Planck N_eff interval in the Omega_b h^2 vs Delta N_eff plane",
+      "statement": "Run the joint BBN scan over baryon density and dark radiation and overlay the published Planck chain's N_eff posterior: is the region of the (Omega_b h^2, Delta N_eff) plane preferred by helium-4 plus deuterium at 68% consistent with the CMB's N_eff interval when the baryon density is pinned by the CMB, and do Yp alone and D/H alone, evaluated at the CMB baryon density, pull Delta N_eff in mutually inconsistent directions at a quantifiable sigma?",
+      "test_plan": [
+        "bbn__describe_bbn_inputs to confirm the three tunable parameters (baryon density, extra radiation, third input) and which abundance measurements the chi2 uses",
+        "bbn__scan_bbn_grid over Omega_b h^2 x Delta N_eff to tabulate Yp and D/H chi2 across the plane",
+        "bbn__plot_bbn_grid to draw the 68% and 95% joint contours",
+        "cmb__list_cmb_datasets to locate the Planck PR3 published chain that has N_eff as a free parameter",
+        "cmb__fetch_cmb_chain to download that one chain",
+        "cmb__analyze_chain to get getdist mean, std, 68% and 95% of N_eff (and Omega_b h^2 if present in the chain)",
+        "python_sandbox to combine the grid CSV with the chain statistics: compute (a) the BBN chi2 at the Planck (Omega_b h^2, N_eff) central point and its sigma pull, (b) the BBN best-fit Delta N_eff at the Planck Omega_b h^2 with its 1-sigma interval, (c) the pull of that best-fit against the Planck N_eff posterior, (d) the Delta N_eff intervals allowed by Yp alone and by D/H alone at fixed Planck Omega_b h^2 and the sigma of their mutual offset"
+      ],
+      "kill_criterion": "The claimed tension/exclusion is falsified if the BBN 68% joint region evaluated at the Planck N_eff central value contains the Planck Omega_b h^2 central value with a pull below 1 sigma AND the Yp-only and D/H-only Delta N_eff intervals at that baryon density overlap within 1 sigma; any quantified disagreement at or above the stated sigma is required for the hypothesis to survive",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "cmb__list_cmb_datasets",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would predict rough consistency at the 1-2 sigma level since both sectors point near the standard-model value, but the internal Yp-vs-D/H split of the Delta N_eff interval at fixed CMB baryon density, and the exact sigma of the two-dimensional plane intersection, are not known before computing",
+      "novelty": "Published analyses quote one-dimensional N_eff intervals from each sector separately; the explicit two-dimensional (Omega_b h^2, Delta N_eff) plane intersection of the BBN grid with the published Planck chain, decomposed per abundance and expressed as a sigma pull, is not a standard quoted number",
+      "proposer": "prop-r1-000",
+      "lens": "Run the joint BBN scan over baryon density and dark radiation to obtain the helium-4 and deuterium constraint in the Omega_b h^2 versus Delta N_eff plane, then overlay the N_eff interval from a published Planck chain and report the sigma-level overlap or exclusion of the dark-radiation region.",
+      "round": 1,
+      "hid": "h-r1-007",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Steigman and Nollett combine updated helium-4 and deuterium abundance determinations with BBN calculations to infer the baryon density and constrain N_eff and equivalent-neutrino contributions, then compare the BBN results with independent Planck CMB constraints. This substantially overlaps the proposed BBN-CMB comparison, although the available abstract does not establish the specific published-Planck-chain overlay in the two-dimensional plane or separate Yp and D/H sigma pulls at fixed CMB baryon density."
+          }
+        ],
+        "novel_angle": "A reproducible chain-level overlay of the joint Yp+D/H BBN likelihood and the published Planck posterior in the (Omega_b h^2, Delta N_eff) plane, followed by fixed-CMB-baryon-density likelihood pulls for Yp alone and D/H alone, their difference in sigma, and a quantitative joint-overlap statistic. The searches did not establish that this exact decomposition and sigma-pull test has already been reported.",
+        "note": "",
+        "scout": "scout-h-r1-007"
+      }
+    },
+    {
+      "title": "Bypass the no-op nnu input and extract an independent ACT DR6/SPT-3G damping-tail Delta N_eff interval",
+      "statement": "The high-ell damping-tail N_eff measurement is blocked by the verified no-op nnu path in the CMB theory tool, not by the data; after finding the parameter that actually changes the damping tail or building a validated damping-tail-only proxy, ACT DR6 and SPT-3G bandpowers should yield a finite chi2(Delta N_eff) profile whose interval can be compared in sigma against the BBN Omega_b h^2 x Delta N_eff contour.",
+      "test_plan": [
+        "Call cmb__list_cmb_skills and cmb__load_cmb_skill to find any recipe for radiation density, damping scale, or N_eff stepping; call cmb__list_cmb_datasets and cmb__describe_cmb_dataset to confirm which ACT DR6 and SPT-3G bandpowers and covariances are exposed.",
+        "Attack the weakest step directly: rerun cmb__compute_lcdm_theory_spectrum for nnu=3.044 vs 4.044 only as a control, then test candidate inputs that could carry radiation density indirectly and measure maximum absolute TT/TE/EE difference plus cmb__compute_cmb_residuals on ACT DR6.",
+        "Fetch the needed spectra with cmb__fetch_cmb_spectrum, compute residuals with cmb__compute_cmb_residuals against the best available LCDM reference, and restrict to the high-ell damping tail already used by the team.",
+        "If no theory-tool parameter reproduces an N_eff-like damping-tail shift, use arxiv_search and inspire_search to fix an analytic high-ell damping-tail scaling for D_ell(Delta N_eff), then use python_sandbox to apply that scaling to the fetched bandpowers and build chi2(Delta N_eff) with the full ACT covariance where available and the fetched SPT-3G errors.",
+        "Compare the resulting Delta N_eff interval with the BBN Omega_b h^2 x Delta N_eff contour from the companion wedge computation and state in sigma whether the damping scale confirms or contradicts primordial nucleosynthesis for the surviving Delta N_eff=0.0398 island and the excluded Delta N_eff=0.398 branch."
+      ],
+      "kill_criterion": "Falsified if, after the control confirms nnu is still a no-op and after testing all exposed theory parameters, the ACT/SPT high-ell chi2(Delta N_eff) remains flat across the Planck interval so no finite damping-tail interval exists, or if the extracted interval is consistent with every BBN-allowed point so no sigma confirmation or contradiction can be stated.",
+      "tools": [
+        "cmb__list_cmb_skills",
+        "cmb__load_cmb_skill",
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_lcdm_theory_spectrum",
+        "cmb__compute_cmb_residuals",
+        "arxiv_search",
+        "inspire_search",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect the high-ell damping tail to retain finite sensitivity to Delta N_eff through the damping scale, but because f-s0-00005 verified the literal nnu path is a no-op, any literal theory-tool stepping must first be replaced or validated by a proxy before an interval is quoted.",
+      "novelty": "No completed result here obtained an ACT/SPT damping-tail-only Delta N_eff interval; f-s0-00006 records that the grid timed out and f-s0-00005 records that nnu does not change spectra, so the independent damping-scale test against BBN remains open rather than already published in this workflow.",
+      "move": "attack",
+      "builds_on": [
+        "f-s0-00005",
+        "f-s0-00006",
+        "h-r1-006",
+        "h-r1-004",
+        "q-s0-00002"
+      ],
+      "proposer": "prop-r2-001",
+      "lens": "Extract an independent N_eff measurement from the high-ell damping tail of ACT DR6 or SPT-3G bandpowers by computing LCDM theory spectra with stepped Delta N_eff and evaluating chi2 residuals, then compare that interval against the BBN Omega_b h^2 x Delta N_eff contour to state in sigma whether the CMB damping scale confirms or contradicts primordial nucleosynthesis.",
+      "round": 2,
+      "hid": "h-r2-000",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:2503.14454",
+            "title": "The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models",
+            "relation": "Closest ACT DR6 analysis of extended-model constraints using the same primary CMB spectra. It makes a general ACT N_eff analysis prior art, but the returned record does not establish the proposed damping-tail-only chi-squared profile or its comparison with the BBN Omega_b h^2 contour."
+          },
+          {
+            "ref": "arXiv:2203.03666",
+            "title": "Exploring LambdaCDM extensions with SPT-3G and Planck data: 4 sigma evidence for neutrino masses and implications of extended dark energy models for cosmological tensions",
+            "relation": "Related SPT-3G/Planck analysis of cosmological extensions, but the returned abstract does not report a standalone SPT-3G damping-tail Delta N_eff interval or the specified BBN contour comparison."
+          }
+        ],
+        "novel_angle": "The distinct untested component is a validated ACT DR6/SPT-3G high-ell damping-tail-only likelihood or proxy that produces reproducible chi2(Delta N_eff) intervals and quantifies their sigma-level agreement or tension with the BBN Omega_b h^2-Delta N_eff contour. A conventional full-CMB N_eff fit would not itself be novel.",
+        "note": "",
+        "scout": "scout-h-r2-000"
+      }
+    },
+    {
+      "title": "Entropy-conserving QCD floor as a universal offset to the sterile-neutrino joint island",
+      "statement": "Define Delta N_eff_QCD at BBN from the lattice-QCD and HRG entropy density s(T), not from the energy-density ratio, by matching across the crossover and applying entropy conservation to the post-electron-positron-annihilation baseline; then add that floor as a universal radiation offset to every sterile Delta N_eff and recompute helium-4, deuterium and the combined BBN plus Planck N_eff pull. This directly tests the unresolved lattice-to-BBN mapping and whether QCD thermodynamics can shift the already located sterile island.",
+      "test_plan": [
+        "Call lattice__describe_qcd_thermodynamics, then lattice__compute_qcd_eos at high temperature and lattice__compute_hrg_thermodynamics at low temperature so both write CSV tables with entropy columns.",
+        "Use python_sandbox with numpy/scipy to read those CSVs, compute s/T^3 and the entropy-based relativistic degrees of freedom g_*s(T), interpolate across the crossover where lattice and HRG meet, and redshift with s a^3 constant to the BBN baseline; record the reference ideal-gas entropy, matching temperature and redshift factor explicitly.",
+        "Call bbn__describe_bbn_inputs, then bbn__compute_bbn_abundances at the CMB baryon anchor and at the BBN-preferred baryon density for N_eff equal to the standard value plus Delta N_eff_QCD, and again for the standard value plus Delta N_eff_QCD plus each sterile Delta N_eff already identified as BBN-allowed or excluded.",
+        "Call sbbn__describe_sterile_nu_tools and sbbn__predict_sterile_nu_grid on the surviving joint island and the best short-baseline point with the QCD floor added, and recompute the combined pulls using the published Planck N_eff interval already documented in the findings.",
+        "Compare the recomputed island and best-point pulls against the previously verified combined pulls and decide whether the floor moves any point across the CMB interval or the BBN 95% boundary."
+      ],
+      "kill_criterion": "If the entropy-conserving prescription gives a Delta N_eff_QCD indistinguishable from zero within the numerical matching precision, or if adding it leaves bbn__compute_bbn_abundances outputs and the combined BBN+CMB pulls unchanged within tool precision, then the QCD floor does not shift the sterile exclusion and the hypothesis is falsified; a nonzero floor that moves Yp, D/H or any combined pull would be the falsifying signal in the opposite direction.",
+      "tools": [
+        "lattice__describe_qcd_thermodynamics",
+        "lattice__compute_qcd_eos",
+        "lattice__compute_hrg_thermodynamics",
+        "python_sandbox",
+        "bbn__describe_bbn_inputs",
+        "bbn__compute_bbn_abundances",
+        "bbn__scan_bbn_grid",
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid"
+      ],
+      "expected": "A careful physicist would expect the standard-model QCD crossover itself to give no extra BBN radiation once entropy conservation and the post-annihilation baseline are used correctly, because lattice QCD and HRG describe the standard background already present in the BBN expansion rate; an apparent floor from the non-ideal e/T^4 alone should disappear under the entropy-based map, leaving the sterile island at its previously computed pull unless the matching prescription injects spurious entropy.",
+      "novelty": "The open question is precisely the missing prescription, and no verified result converts lattice/HRG entropy into a BBN Delta N_eff floor or applies such a floor to the surviving sterile island; standard treatments already include QCD in the background, so a nonzero additive floor would expose a double-counting or normalization issue at the joint BBN-CMB level rather than a new physical relic.",
+      "move": "answer",
+      "builds_on": [
+        "q-s0-00001",
+        "h-r1-000",
+        "f-s0-00001",
+        "f-s0-00012",
+        "f-s0-00013"
+      ],
+      "proposer": "prop-r2-004",
+      "lens": "Compute the lattice QCD equation of state and hadron-resonance-gas thermodynamics through the crossover, convert their entropy density into an effective number of relativistic degrees of freedom at BBN temperatures with a short sandbox script, and feed that as extra dark radiation into the BBN abundance computation to test whether QCD thermodynamics shifts helium-4 and deuterium enough to change the sigma tension with the CMB N_eff value.",
+      "round": 2,
+      "hid": "h-r2-001",
+      "prior_art": {
+        "status": "open",
+        "closest": [],
+        "novel_angle": "The retrieved searches did not identify a paper implementing the specified lattice-QCD/HRG entropy-matching prescription as a BBN radiation floor, nor one propagating that floor through helium-4, deuterium, and a joint BBN-plus-Planck sterile-neutrino island fit. That end-to-end test remains unevaluated, including whether the proposed offset is genuinely physical or instead double-counts standard QCD thermodynamics.",
+        "note": "",
+        "scout": "scout-h-r2-001"
+      }
+    },
+    {
+      "title": "Complete the BBN Omega_b h^2 x Delta N_eff contour and overlay the Planck N_eff interval",
+      "statement": "Use a skill-guided reduced joint BBN helium-4 plus deuterium scan over baryon density and dark radiation to obtain Delta chi^2 contours in the Omega_b h^2 versus Delta N_eff plane, then project the published Planck chain N_eff 68/95% interval onto the Delta N_eff axis and report the sigma-level overlap or exclusion of the BBN dark-radiation region; along the same scan compute sigma_t(Delta N_eff) against the published P-ACT LCDM baryon density to locate any tension-minimizing wedge.",
+      "test_plan": [
+        "Call bbn__list_bbn_skills and bbn__load_bbn_skill to select the joint-grid recipe, and bbn__describe_bbn_inputs for valid input ranges; choose the smallest Omega_b h^2 x Delta N_eff grid that still brackets the P-ACT baryon-density central value and the Planck N_eff interval.",
+        "Call bbn__scan_bbn_grid on that reduced grid; if it times out again, call bbn__auth_status and bbn__get_dispatch, then retry with fewer Delta N_eff slices and wider spacing rather than the previous dense scan.",
+        "Call bbn__plot_bbn_grid to draw the 68/95% Delta chi^2 contours and bbn__fit_bbn_baryon_density on each Delta N_eff slice to extract Omega_b h^2_BBN(Delta N_eff) and sigma_t(Delta N_eff) versus the published P-ACT value.",
+        "Call cmb__list_cmb_datasets and then cmb__fetch_cmb_chain plus cmb__analyze_chain for a Planck chain that samples N_eff; if the exposed chains still fix N_eff, use arxiv_search and inspire_search only to confirm the published Planck TT,TE,EE+lowE+lensing+BAO N_eff interval already recorded in f-s0-00008 and overlay that interval.",
+        "Use python_sandbox to compute the two-sector overlap: for each Delta N_eff combine the BBN Delta chi^2 with the Planck N_eff likelihood and report the combined pull and the sigma level at which the BBN dark-radiation contour intersects or excludes the Planck interval."
+      ],
+      "kill_criterion": "Falsified if the reduced grid still returns no CSV, or if the completed contour shows no overlap between the BBN 95% Delta N_eff region and the Planck 95% N_eff interval at exclusion above 5 sigma, or if sigma_t(Delta N_eff) has its minimum at Delta N_eff = 0 with no tension reduction of at least one sigma at any BBN-allowed positive Delta N_eff.",
+      "tools": [
+        "bbn__list_bbn_skills",
+        "bbn__load_bbn_skill",
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "bbn__fit_bbn_baryon_density",
+        "bbn__auth_status",
+        "bbn__get_dispatch",
+        "cmb__list_cmb_datasets",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "arxiv_search",
+        "inspire_search",
+        "python_sandbox"
+      ],
+      "expected": "Before computing, the careful expectation is that helium-4 drives Omega_b h^2_BBN upward with positive Delta N_eff while deuterium keeps a correlated band, so the BBN 68% region should intersect the Planck N_eff 68% interval only for modest positive Delta N_eff near the already BBN-allowed small-mixing sterile branch; the P-ACT baryon tension should be smallest on that branch, but the exact sigma overlap is unknown until the grid returns.",
+      "novelty": "The endpoints are verified separately: the Delta N_eff = 0 baryon tension and the published N_eff interval are known, but no completed Omega_b h^2 x Delta N_eff plane with a chain-overlaid sigma-level overlap or exclusion exists; the literature usually quotes BBN and Planck N_eff constraints independently rather than as a joint dark-radiation wedge in sigma.",
+      "move": "answer",
+      "builds_on": [
+        "h-r1-007",
+        "h-r1-005",
+        "f-s0-00007",
+        "f-s0-00008",
+        "q-s0-00002"
+      ],
+      "proposer": "prop-r2-000",
+      "lens": "Run the joint BBN scan over baryon density and dark radiation to obtain the helium-4 and deuterium constraint in the Omega_b h^2 versus Delta N_eff plane, then overlay the N_eff interval from a published Planck chain and report the sigma-level overlap or exclusion of the dark-radiation region.",
+      "round": 2,
+      "hid": "h-r2-002",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Uses primordial helium-4 and deuterium to constrain Omega_B h^2, N_eff and equivalent neutrinos, then compares BBN with independently derived Planck CMB constraints; closely related, but the abstract does not report the proposed P-ACT sigma_t(Delta N_eff) scan or tension-minimizing wedge."
+          },
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Combines BBN and CMB information to break degeneracies involving light WIMPs and Delta N_nu, establishing that joint BBN-CMB dark-radiation analyses exist, though for a different model and dataset."
+          },
+          {
+            "ref": "arXiv:hep-ph/0305075",
+            "title": "Effective number of neutrinos and baryon asymmetry from BBN and WMAP",
+            "relation": "Earlier joint constraint on relativistic degrees of freedom and baryon asymmetry using deuterium, helium and CMB data, predating the specified Planck-chain and P-ACT implementation."
+          }
+        ],
+        "novel_angle": "The returned literature does not establish the exact completed Omega_b h^2 by Delta N_eff Delta-chi-square plane with the published Planck-chain N_eff interval projected onto it, nor the sigma_t(Delta N_eff) profile relative to the published P-ACT LCDM baryon density and its tension-minimizing wedge. That specific, reproducible joint-scan and sigma-level comparison remains untested in the retrieved results.",
+        "note": "",
+        "scout": "scout-h-r2-002"
+      }
+    },
+    {
+      "title": "Combine the map-level Delta N_eff with BBN Yp+D/H scans to quantify whether map systematics move the BBN-CMB dark-radiation tension beyond quoted uncertainty",
+      "statement": "Using the map-level Delta N_eff interval from the first hypothesis, recompute the joint BBN+CMB pull at the BBN-allowed sterile branches identified in f-s0-00009 and f-s0-00012 and compare with the published-CMB combined pull; this tests whether map-level systematics shift the tension-minimizing wedge in q-s0-00002 by more than the quoted CMB measurement uncertainty.",
+      "test_plan": [
+        "Take the Delta N_eff_map central value and 68%/95% edges from the first hypothesis; if that hypothesis is killed, fall back to the published Planck interval f-s0-00008.",
+        "At Omega_b h^2 fixed to the Planck anchor f-s0-00003, run bbn__compute_bbn_abundances and bbn__scan_bbn_parameter over Delta N_eff slices spanning Delta N_eff_map to obtain Yp and D/H and their chi2.",
+        "Run bbn__fit_bbn_baryon_density at each Delta N_eff slice to reconstruct Omega_b h^2_BBN(Delta N_eff) and the sigma_t(Delta N_eff) trajectory, comparing with the Delta N_eff=0 baseline in f-s0-00007.",
+        "For the sterile grid points in f-s0-00009 and f-s0-00012, combine chi2_BBN(Delta N_eff) with the map-level chi2_CMB(Delta N_eff) from the first hypothesis, using python_sandbox to form joint pull = sqrt(chi2_BBN + chi2_CMB) for each branch.",
+        "Compute Delta_sigma = joint_pull_map minus joint_pull_published and compare it with the quoted CMB N_eff uncertainty propagated into the joint pull; identify the Delta N_eff wedge that minimizes the tension and state whether it lies inside or outside the published interval.",
+        "If available without timing out, cross-check the wedge with a coarse bbn__scan_bbn_grid and sbbn__predict_sterile_nu_grid around the surviving mixing range."
+      ],
+      "kill_criterion": "If Delta_sigma is smaller than the quoted measurement uncertainty propagated into the joint pull, map-level systematics do not move the BBN-CMB dark-radiation tension beyond quoted uncertainty; if Delta_sigma exceeds that threshold or the tension-minimizing Delta N_eff wedge moves outside the published Planck interval, they do.",
+      "tools": [
+        "bbn__compute_bbn_abundances",
+        "bbn__scan_bbn_parameter",
+        "bbn__fit_bbn_baryon_density",
+        "bbn__scan_bbn_grid",
+        "sbbn__predict_sterile_nu_grid",
+        "cmb__compute_cmb_residuals",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would predict the small BBN-allowed branch keeps a joint pull near the verified 1.59 sigma combined value, the larger BBN-allowed partial-thermalization branch remains excluded by the CMB side, and the map-level correction changes the joint pull by less than the quoted CMB N_eff uncertainty, so the tension-minimizing wedge stays inside the published interval.",
+      "novelty": "The surviving joint island f-s0-00012 used the published CMB N_eff posterior, not a map-level spectrum, and the BBN Omega_b h^2 x Delta N_eff grid behind q-s0-00002 timed out, so the map-systematics-propagated joint sigma is not already computed.",
+      "move": "combine",
+      "builds_on": [
+        "h-r1-001",
+        "f-s0-00004",
+        "f-s0-00007",
+        "f-s0-00009",
+        "f-s0-00010",
+        "f-s0-00012",
+        "q-s0-00002"
+      ],
+      "proposer": "prop-r2-005",
+      "lens": "Measure the TT power spectrum directly from the Planck component-separated map, compare its damping tail to LCDM theory spectra computed with and without extra radiation, and combine that map-level N_eff inference with the BBN abundance scans to quantify whether map-level systematics move the BBN-CMB dark-radiation tension by more than the quoted measurement uncertainty.",
+      "round": 2,
+      "hid": "h-r2-003",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Combines BBN and CMB constraints on light relics and additional radiation, but does not propagate a map-level Delta N_eff systematic interval through sterile-neutrino BBN branches or compare map-based and published-CMB pulls."
+          },
+          {
+            "ref": "arXiv:2503.11643",
+            "title": "From few to many maps: A fast map-level emulator for extreme augmentation of CMB systematics datasets",
+            "relation": "Addresses map-level CMB instrumental-systematics simulations, but does not derive Delta N_eff or combine it with BBN helium and deuterium scans."
+          }
+        ],
+        "novel_angle": "The returned literature does not report the specific test of propagating a map-level Delta N_eff interval into the joint BBN+CMB pull on BBN-allowed sterile branches and determining whether the resulting shift in the tension-minimizing region exceeds the quoted CMB measurement uncertainty.",
+        "note": "",
+        "scout": "scout-h-r2-003"
+      }
+    },
+    {
+      "title": "Complete the BBN Omega_b h^2 x Delta N_eff wedge and locate the tension-minimizing Delta N_eff",
+      "statement": "The BBN baryon-density tension sigma_t(Delta N_eff) is not minimized at Delta N_eff=0; because the computed BBN Omega_b h^2 rises monotonically with Delta N_eff while the P-ACT value is fixed, a small positive Delta N_eff inside the Planck CMB 95% interval should reduce sigma_t(0)=1.807, and the CMB-compatible BBN-allowed sterile branch at Delta N_eff=0.0398 is the candidate tension-minimizing wedge rather than the CMB-excluded Delta N_eff=0.398 branch.",
+      "test_plan": [
+        "Call bbn__describe_bbn_inputs to confirm the exact grid inputs, timeout behavior, and whether Delta N_eff is a direct input.",
+        "Run bbn__scan_bbn_grid on a minimal sparse grid at Delta N_eff = -0.5, 0, 0.0398, 0.116, 0.286, 0.398, 1.0 and omega_b_h2 near 0.0224; if it times out again, fall back to per-slice bbn__scan_bbn_parameter over omega_b_h2 at each fixed Delta N_eff plus bbn__fit_bbn_baryon_density for each slice.",
+        "Use python_sandbox to compute Omega_b h^2_BBN(Delta N_eff) +/- sigma and sigma_t(Delta N_eff) against the published P-ACT LCDM value 0.0224891 +/- 0.0001126 already returned in f-s0-00007.",
+        "Overlay the Planck CMB 95% Delta N_eff interval [-0.394, 0.286] from f-s0-00010 and the sterile branches Delta N_eff=0.0398 and 0.398 from f-s0-00009; evaluate the combined pull already defined in f-s0-00012.",
+        "State in sigma whether any BBN-allowed, CMB-compatible Delta N_eff reduces the baryon-density tension by at least one sigma relative to sigma_t(0)=1.807."
+      ],
+      "kill_criterion": "Falsified if sigma_t(0)=1.807 is the global minimum within sampling resolution, or if no point with Delta N_eff inside [-0.394, 0.286] lowers sigma_t below the Delta N_eff=0 baseline by at least one sigma; then there is no tension-minimizing wedge and the Delta N_eff=0.0398 island is not a tension reducer.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__scan_bbn_parameter",
+        "bbn__fit_bbn_baryon_density",
+        "bbn__plot_bbn_grid",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect sigma_t(Delta N_eff) to fall for small positive Delta N_eff because the returned BBN Omega_b h^2 slices rise monotonically from 0.0209607 at Delta N_eff=-0.5 to 0.0235403 at Delta N_eff=1 toward the P-ACT anchor, with the largest CMB-allowed reduction before Delta N_eff=0.286; this curve has not been computed.",
+      "novelty": "Prior work stopped at the single verified point sigma_t(0)=1.807 and left the sigma_t(Delta N_eff) trajectory untestable because the dense grid timed out and no available P-ACT chain samples N_eff; this completes exactly that missing curve with a sparse fallback instead of repeating the timed-out scan.",
+      "move": "answer",
+      "builds_on": [
+        "q-s0-00002",
+        "f-s0-00007",
+        "f-s0-00009",
+        "f-s0-00010",
+        "f-s0-00011",
+        "f-s0-00012",
+        "h-r1-003",
+        "h-r1-005"
+      ],
+      "proposer": "prop-r2-001",
+      "lens": "Extract an independent N_eff measurement from the high-ell damping tail of ACT DR6 or SPT-3G bandpowers by computing LCDM theory spectra with stepped Delta N_eff and evaluating chi2 residuals, then compare that interval against the BBN Omega_b h^2 x Delta N_eff contour to state in sigma whether the CMB damping scale confirms or contradicts primordial nucleosynthesis.",
+      "round": 2,
+      "hid": "h-r2-004",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Uses helium and deuterium to infer Omega_B h^2 and constrain N_eff and equivalent extra neutrinos, then compares BBN with Planck CMB results. This establishes the broader BBN-CMB degeneracy, but not the specified P-ACT tension trajectory or its minimum."
+          },
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Combines BBN and CMB constraints on additional radiation and discusses their complementarity, but does not report the proposed sigma_t(Delta N_eff) calculation or sterile-branch comparison."
+          },
+          {
+            "ref": "arXiv:1312.5725",
+            "title": "BBN And The CMB Constrain Light, Electromagnetically Coupled WIMPs",
+            "relation": "Closely related joint BBN-CMB treatment of degeneracies involving Delta N_nu, without testing the particular P-ACT wedge or the Delta N_eff=0.0398 and 0.398 branches."
+          }
+        ],
+        "novel_angle": "The untested part is the explicit P-ACT sigma_t(Delta N_eff) curve, whether its minimum occurs near Delta N_eff=0.0398, and whether that CMB-compatible branch is favored over Delta N_eff=0.398 under a consistent BBN and CMB error budget.",
+        "note": "",
+        "scout": "scout-h-r2-004"
+      }
+    },
+    {
+      "title": "Map-level Planck TT damping tail versus extra-radiation theory: attack the inert nnu switch and extract a map-level Delta N_eff",
+      "statement": "The map-level Delta N_eff inference in h-r1-001 stalled because the CMB theory tool returned bit-identical spectra for different nnu values (f-s0-00005). This hypothesis attacks that weakest step: measure the TT power spectrum directly from a Planck PR3 component-separated map with its common mask, build LCDM damping-tail spectra with and without extra radiation by first probing every accepted radiation parameter key and, if all remain inert, constructing the extra-radiation direction from the damping-scale/H0 dependence calibrated to the published Planck N_eff interval, then fit the map damping tail for Delta N_eff_map.",
+      "test_plan": [
+        "List and describe CMB datasets with cmb__list_cmb_datasets and cmb__describe_cmb_dataset to select the Planck PR3 component-separated map and common mask.",
+        "Fetch the map and mask with cmb__fetch_cmb_map; verify masking and pixel coverage with cmb__plot_cmb_map.",
+        "Measure the masked-map TT power spectrum with cmb__measure_cmb_power_spectrum and keep the bandpowers in the damping tail 800<ell<2000 used in f-s0-00002.",
+        "Compute the LCDM reference with cmb__compute_lcdm_theory_spectrum at the Planck PR3 best fit with Omega_b h^2 anchored to f-s0-00003; call it with nnu and alternate radiation keys such as N_eff or num_nu at the standard value and at plus one extra relativistic degree of freedom, recording the maximum absolute spectral difference in 800<ell<2000.",
+        "If any radiation key changes the spectra, use those with/without-extra-radiation theory spectra directly; if all remain identical as in f-s0-00005, use python_sandbox to build a one-parameter extra-radiation damping-tail template from the H0/damping-scale dependence of cmb__compute_lcdm_theory_spectrum, anchored so the published Planck N_eff interval f-s0-00008 maps onto the published one-sigma width.",
+        "Compute chi2(Delta N_eff) for the map spectrum against the theory/template grid with cmb__compute_cmb_residuals and python_sandbox, and also compute the map-versus-official-bandpower residual in the same ell range against f-s0-00002.",
+        "Report the map-level Delta N_eff 68% and 95% interval and state whether it overlaps the published Planck interval and the BBN-allowed sterile branches."
+      ],
+      "kill_criterion": "If Delta N_eff_map lies inside the published Planck N_eff interval and the map-versus-official damping-tail residual is consistent with the quoted errors, map-level systematics do not move the BBN-CMB dark-radiation tension beyond quoted uncertainty; if Delta N_eff_map excludes the BBN-allowed branch or the map residual exceeds the quoted uncertainty, the h-r1-001 shift is real.",
+      "tools": [
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_map",
+        "cmb__plot_cmb_map",
+        "cmb__measure_cmb_power_spectrum",
+        "cmb__compute_lcdm_theory_spectrum",
+        "cmb__compute_cmb_residuals",
+        "cmb__fetch_cmb_spectrum",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would predict that the component-separated map spectrum reproduces the official Planck bandpowers within quoted errors, that any working radiation key or calibrated damping-tail proxy returns Delta N_eff_map consistent with the published Planck interval, and therefore that no map-level shift beyond the quoted uncertainty appears before combining with BBN.",
+      "novelty": "No map-level Delta N_eff extraction has been produced so far; the existing damping-tail diagnostic f-s0-00002 is diagonal-error bandpowers against the published best fit, while the theory tool's nnu switch is inert in f-s0-00005, so the map-versus-extra-radiation comparison is not already in the literature.",
+      "move": "attack",
+      "builds_on": [
+        "h-r1-001",
+        "f-s0-00002",
+        "f-s0-00003",
+        "f-s0-00005",
+        "f-s0-00008"
+      ],
+      "proposer": "prop-r2-005",
+      "lens": "Measure the TT power spectrum directly from the Planck component-separated map, compare its damping tail to LCDM theory spectra computed with and without extra radiation, and combine that map-level N_eff inference with the BBN abundance scans to quantify whether map-level systematics move the BBN-CMB dark-radiation tension by more than the quoted measurement uncertainty.",
+      "round": 2,
+      "hid": "h-r2-005",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1807.06209",
+            "title": "Planck 2018 results. VI. Cosmological parameters",
+            "relation": "Uses final full-mission Planck CMB measurements for cosmological-parameter inference, including extra-radiation constraints. It establishes that map/spectrum-level Planck inference of N_eff is not new, although the searches did not show this exact single-map damping-tail estimator."
+          },
+          {
+            "ref": "arXiv:1507.02704",
+            "title": "Planck 2015 results. XI. CMB power spectra, likelihoods, and robustness of parameters",
+            "relation": "Develops Planck two-point likelihoods and tests parameter robustness against foreground and instrumental modelling. This is directly relevant prior art for deriving cosmological constraints from Planck spectra and assessing estimator systematics."
+          },
+          {
+            "ref": "arXiv:1303.5075",
+            "title": "Planck 2013 results. XV. CMB power spectra and likelihood",
+            "relation": "Derives the Planck TT power spectrum and likelihood over a wide multipole range. It predates the proposed work as a Planck spectrum-to-cosmology analysis, but does not implement the specified PR3 component-separated-map, common-mask damping-tail fit."
+          }
+        ],
+        "novel_angle": "The searches did not surface the precise proposed test: one PR3 component-separated TT map, its common mask, a damping-tail-only Delta N_eff_map fit, and an extra-radiation direction synthesized by calibrating damping-scale/H0 dependence to the published Planck interval. That implementation could serve as a simplified independent robustness diagnostic. The inert nnu software switch and the absence of an internal result are not evidence of literature novelty, and the calibrated direction must be validated against a Boltzmann calculation before supporting a physical constraint.",
+        "note": "",
+        "scout": "scout-h-r2-005"
+      }
+    },
+    {
+      "title": "Sigma_t(Delta N_eff) curve from joint Yp+D/H BBN and a published CMB chain",
+      "statement": "Complete the unresolved BBN-CMB baryon-density tension as a function of fixed dark radiation: fit Omega_b h^2 from helium-4 plus deuterium at each Delta N_eff slice, pair it with the CMB-preferred Omega_b h^2 from a published chain in which N_eff is varied or constrained, and compute the combined pull sigma_t(Delta N_eff) to locate any tension-minimizing wedge.",
+      "test_plan": [
+        "Call bbn__describe_bbn_inputs and bbn__list_bbn_skills, then load any BBN skill that chains grid scans with baryon-density fits; record the exact extra-radiation parameter name and timeout-safe grid settings.",
+        "Run a coarse bbn__scan_bbn_grid over a reduced Omega_b h^2 x Delta N_eff rectangle spanning the CMB N_eff interval and the BBN-preferred baryon region; if it times out, fall back to bbn__scan_bbn_parameter scanning omega_b_h2 at fixed Delta N_eff slices.",
+        "For each Delta N_eff slice, fit chi2(Omega_b h^2) against the Yp and D/H measurements, or use bbn__fit_bbn_baryon_density if it accepts fixed extra radiation, to obtain Omega_b h^2_BBN(Delta N_eff) and its uncertainty.",
+        "Enumerate cmb__list_cmb_datasets and inspect with cmb__describe_cmb_dataset for a published chain containing both Omega_b h^2 and N_eff; fetch it with cmb__fetch_cmb_chain and, if a joint file is available, bin Omega_b h^2 in Delta N_eff using cmb__analyze_chain plus python_sandbox; otherwise use arxiv_search and inspire_search only to locate a published conditional CMB constraint and document the limitation.",
+        "Compute sigma_t(Delta N_eff) as the absolute Omega_b h^2 difference divided by the quadrature sum of BBN and CMB uncertainties, plot it with bbn__plot_bbn_grid where applicable, and compare its minimum with the verified Delta N_eff = 0 baseline."
+      ],
+      "kill_criterion": "Falsified if sigma_t(Delta N_eff) has no finite minimum inside the CMB N_eff interval, or never falls below the verified Delta N_eff = 0 baseline under the team's one-sigma tension-reduction criterion; also falsified if no published CMB chain or literature constraint can define the conditional CMB baryon density as N_eff varies.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "bbn__list_bbn_skills",
+        "bbn__load_bbn_skill",
+        "bbn__scan_bbn_grid",
+        "bbn__scan_bbn_parameter",
+        "bbn__fit_bbn_baryon_density",
+        "bbn__plot_bbn_grid",
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "cmb__plot_triangle",
+        "arxiv_search",
+        "inspire_search",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist expects a positive dark-radiation increment to raise the BBN-preferred Omega_b h^2 toward the CMB-preferred value, so sigma_t should decrease from the fixed-Delta-N_eff baseline and reach a minimum at small positive Delta N_eff inside the CMB interval; the exact location and depth are not assumed.",
+      "novelty": "Published BBN and CMB results usually quote either N_eff or Omega_b h^2 separately; the combined conditional sigma_t(Delta N_eff) curve from joint helium-4 plus deuterium at fixed radiation crossed with a published CMB chain is exactly the open q-s0-00002 and is not among the verified team results.",
+      "move": "answer",
+      "builds_on": [
+        "h-r1-005",
+        "f-s0-00007",
+        "q-s0-00002",
+        "f-s0-00003",
+        "f-s0-00008",
+        "f-s0-00010"
+      ],
+      "proposer": "prop-r2-002",
+      "lens": "Use the BBN baryon-density fit against helium-4 and deuterium at fixed dark radiation together with the CMB-preferred baryon density from a published chain as Delta N_eff is varied, to quantify in sigma how the Omega_b h^2 versus Delta N_eff degeneracy shifts the apparent BBN-CMB tension.",
+      "round": 2,
+      "hid": "h-r2-006",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Closely related: jointly uses primordial helium and deuterium to infer the baryon density and constrain extra radiation, then compares BBN with independent Planck CMB constraints. The retrieved result does not establish the exact conditional sigma_t(Delta N_eff) construction using a published CMB chain."
+          },
+          {
+            "ref": "arXiv:astro-ph/0101386",
+            "title": "How Does CMB + BBN Constrain New Physics?",
+            "relation": "Earlier combined CMB-BBN study of additional relativistic degrees of freedom, but not the requested modern joint Yp+D/H conditional tension curve."
+          }
+        ],
+        "novel_angle": "Explicitly profile Omega_b h^2 from a joint helium-4 plus deuterium likelihood at each fixed Delta N_eff, combine that conditional constraint with a modern published CMB chain including its parameter covariance, and report the resulting sigma_t(Delta N_eff) curve and tension minimum.",
+        "note": "",
+        "scout": "scout-h-r2-006"
+      }
+    },
+    {
+      "title": "QCD-entropy floor propagated into the Omega_b h^2 versus Delta N_eff baryon-tension curve",
+      "statement": "Combine the verified lattice-QCD/HRG non-ideal equation of state with the BBN Omega_b h^2 x Delta N_eff degeneracy by defining an entropy-conserving BBN-epoch Delta N_eff_QCD floor and adding it to any sterile or generic dark-radiation Delta N_eff before recomputing sigma_t against the CMB baryon density.",
+      "test_plan": [
+        "Call lattice__describe_qcd_thermodynamics, then compute lattice__compute_qcd_eos and lattice__compute_hrg_thermodynamics over the full valid temperature range and inspect lattice__plot_qcd_eos.",
+        "In python_sandbox compute entropy density s = (e + p)/T from the returned columns, integrate entropy conservation from the QCD/HRG matching region down to a BBN reference temperature, and convert the entropy excess or deficit to Delta N_eff_QCD using the same per-relativistic-degree-of-freedom reference convention that bbn__describe_bbn_inputs specifies for N_eff.",
+        "Use the resulting floor as the minimum total Delta N_eff in a coarse bbn__scan_bbn_grid, or add it to sbbn__predict_sterile_nu_grid Delta N_eff values for the surviving island, then fit Omega_b h^2 from Yp+D/H at each total Delta N_eff.",
+        "Pair the BBN fit with the conditional CMB Omega_b h^2 from cmb__fetch_cmb_chain/cmb__analyze_chain or a located published chain, and recompute sigma_t(total Delta N_eff) to test whether the QCD floor alone or only with additional sterile radiation shifts the apparent BBN-CMB baryon tension."
+      ],
+      "kill_criterion": "Falsified if the entropy-conserving mapping gives Delta N_eff_QCD consistent with zero, or if adding the floor leaves sigma_t(Delta N_eff) unchanged within the BBN and CMB uncertainties; also falsified if the lattice/HRG entropy cannot be matched to the BBN tool's N_eff convention in a well-defined way.",
+      "tools": [
+        "lattice__describe_qcd_thermodynamics",
+        "lattice__compute_qcd_eos",
+        "lattice__compute_hrg_thermodynamics",
+        "lattice__plot_qcd_eos",
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__fit_bbn_baryon_density",
+        "sbbn__predict_sterile_nu_grid",
+        "cmb__list_cmb_datasets",
+        "cmb__describe_cmb_dataset",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist expects the QCD floor after entropy conservation to be a small positive offset relative to the standard radiation reference, so it should shift the sigma_t minimum only modestly and should not by itself reconcile the BBN and CMB baryon densities; a material tension reduction would require additional positive dark radiation beyond the QCD floor.",
+      "novelty": "Lattice QCD thermodynamics and BBN N_eff constraints exist separately in the literature, but the team has no verified mapping from QCD/HRG entropy to a BBN Delta N_eff floor propagated into the baryon-density sigma_t curve; this directly closes q-s0-00001 and generalizes the degeneracy beyond sterile-only Delta N_eff.",
+      "move": "combine",
+      "builds_on": [
+        "h-r1-000",
+        "f-s0-00001",
+        "q-s0-00001",
+        "q-s0-00002",
+        "h-r1-005",
+        "f-s0-00007"
+      ],
+      "proposer": "prop-r2-002",
+      "lens": "Use the BBN baryon-density fit against helium-4 and deuterium at fixed dark radiation together with the CMB-preferred baryon density from a published chain as Delta N_eff is varied, to quantify in sigma how the Omega_b h^2 versus Delta N_eff degeneracy shifts the apparent BBN-CMB tension.",
+      "round": 2,
+      "hid": "h-r2-007",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Constrains Omega_b h^2 and N_eff/Delta N_nu from helium and deuterium and compares BBN with CMB baryon densities, but treats extra radiation generically rather than deriving an entropy floor from the QCD/HRG equation of state."
+          },
+          {
+            "ref": "arXiv:0912.2541",
+            "title": "QCD Equation of State and Hadron Resonance Gas",
+            "relation": "Compares lattice-QCD thermodynamics with a hadron resonance gas and supplies relevant non-ideal QCD equation-of-state physics, but does not propagate it into BBN Delta N_eff or a baryon-density tension curve."
+          },
+          {
+            "ref": "arXiv:2011.01466",
+            "title": "Deconfinement and Hadron Resonance Gas for Heavy Quarks",
+            "relation": "Discusses QCD deconfinement and hadron-resonance-gas thermodynamics without mapping QCD entropy into an effective BBN radiation floor."
+          }
+        ],
+        "novel_angle": "The untested step is an explicit entropy-conserving conversion of the lattice-QCD/HRG equation of state into an additive BBN-epoch Delta N_eff floor, followed by adding sterile or other dark radiation and recomputing the Omega_b h^2-dependent sigma_t tension against the CMB baryon density.",
+        "note": "",
+        "scout": "scout-h-r2-007"
+      }
+    }
+  ],
+  "dropped_as_established": []
+}

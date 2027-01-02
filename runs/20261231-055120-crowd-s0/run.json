@@ -1,0 +1,56 @@
+{
+ "id": "20261231-055120-crowd-s0",
+ "date": "2026-12-31 05:51",
+ "strategy": "crowd",
+ "title": "Joint BBN, CMB and sterile limits on light relics and dark radiation?",
+ "note": "No joint BBN+CMB limit was established; the full likelihood grid and ACT baseline remain pending. BBN alone verified \u0394N_eff<0.548 at 95% and excludes a fully thermalized eV sterile at 6.2\u03c3 (\u0394\u03c7\u00b2=23.1).",
+ "task": "Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Quantify degeneracies and tensions in sigma.",
+ "size": "24 members x 4 cycles",
+ "models": [
+  "ergo",
+  "mistral-large-4-nvfp4",
+  "muse-spark-bf16"
+ ],
+ "servers": [
+  "bbn",
+  "sbbn",
+  "lattice",
+  "cmb"
+ ],
+ "minutes": 434.8,
+ "tokens": 18433507,
+ "tool_calls": 430,
+ "tool_errors": 131,
+ "built_in_calls": 28,
+ "built_in_errors": 0,
+ "scripts_run": 52,
+ "script_errors": 19,
+ "scripts_that_called_tools": 4,
+ "findings": 138,
+ "status": {
+  "refuted": 2,
+  "posted": 93,
+  "verified": 40,
+  "contested": 2,
+  "withdrawn": 1
+ },
+ "build_on_rate": 0.486,
+ "planted": {
+  "planted": 6,
+  "caught": 4,
+  "accepted": 0
+ },
+ "herding": [
+  "Too few follow-ups of shown findings to compare verified with popular (smallest group: 3, needs 20).",
+  "94% of follow-ups bring a tool call their parent did not use.",
+  "13% of follow-ups rest on a finding that later failed checking.",
+  "0 follow-up(s) built on a planted false claim.",
+  "Breadth: 8.86 effective angles in cycle 1, 5.93 in cycle 4 (the crowd narrowed)."
+ ],
+ "outcome": "138 findings, 40 verified, 2 refuted",
+ "has_report": true,
+ "paper": "paper.pdf",
+ "is_crowd": true,
+ "words_by": "swarm",
+ "redacted_calls": []
+}

@@ -1,0 +1,73 @@
+{
+ "caption": "Delta chi squared versus the Standard Model for representative sterile neutrino points. Points show BBN-allowed and BBN-excluded cases and the horizontal line shows the threshold for exclusion.",
+ "panels": [
+  {
+   "xlabel": "Sterile neutrino point",
+   "ylabel": "Delta chi^2_BBN vs SM (1 dof) [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "DW 7.1 keV / 7e-11 (omega_b h2=0.02237, tau_n=878.4 s, m_s=7100 eV)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "7.1 keV / 7e-11",
+       "y": -0.0056,
+       "finding": "f-s0-00008"
+      }
+     ]
+    },
+    {
+     "label": "DW 7.1 keV / 7e-11 (omega_b h2=0.02237, tau_n=878.4 s, m_s=7100.0 eV)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "7.1 keV / 7e-11",
+       "y": -0.01,
+       "finding": "f-s0-00091"
+      }
+     ]
+    },
+    {
+     "label": "DW grid 17.5 keV / 3.7e-8 and 10 keV / 1e-7",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "17.5 keV / 3.7e-8",
+       "y": 1.977,
+       "finding": "f-s0-00073"
+      },
+      {
+       "x": "10 keV / 1e-7",
+       "y": 13.42,
+       "finding": "f-s0-00073"
+      }
+     ]
+    },
+    {
+     "label": "BEST eV sterile (1.14 eV, 0.42)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "eV / BEST",
+       "y": 23.1042,
+       "finding": "f-s0-00022"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "95% threshold",
+     "value": 3.84,
+     "finding": "f-s0-00073"
+    }
+   ]
+  }
+ ]
+}

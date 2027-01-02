@@ -1,0 +1,216 @@
+{
+  "wall_s": 4309.5,
+  "agents": 96,
+  "agent_status": {
+    "done": 90,
+    "blocked": 1,
+    "quota": 5
+  },
+  "board": {
+    "tool_calls": 104,
+    "tool_errors": 32,
+    "built_in_calls": 42,
+    "built_in_errors": 0,
+    "scripts_run": 21,
+    "script_errors": 10,
+    "scripts_that_called_tools": 1,
+    "findings": 6,
+    "findings_by_evidence": {
+      "tools_or_built_in_only": 4,
+      "with_own_code": 2,
+      "own_code_only": 0
+    },
+    "finding_status": {
+      "verified": 5,
+      "contested": 1
+    },
+    "agents_with_calls": 33,
+    "top_tools": [
+      [
+        "bbn__scan_bbn_grid",
+        19
+      ],
+      [
+        "sbbn__describe_sterile_nu_tools",
+        13
+      ],
+      [
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        11
+      ],
+      [
+        "sbbn__predict_sterile_nu_grid",
+        11
+      ],
+      [
+        "bbn__scan_bbn_parameter",
+        11
+      ],
+      [
+        "bbn__fit_bbn_baryon_density",
+        8
+      ],
+      [
+        "bbn__compute_bbn_abundances",
+        7
+      ],
+      [
+        "bbn__describe_bbn_inputs",
+        5
+      ],
+      [
+        "cmb__analyze_chain",
+        5
+      ],
+      [
+        "cmb__list_cmb_datasets",
+        3
+      ],
+      [
+        "sbbn__predict_sterile_nu",
+        3
+      ],
+      [
+        "cmb__fetch_cmb_chain",
+        3
+      ]
+    ],
+    "questions": 0,
+    "questions_answered": 0,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 6,
+    "findings_building_on_others": 1,
+    "build_on_rate": 0.167,
+    "board_reads": 7,
+    "agents_that_read_board": 4,
+    "questions_posted": 0,
+    "questions_answered": 0
+  },
+  "llm_total": {
+    "calls": 224,
+    "prompt_tokens": 4029728,
+    "completion_tokens": 827205,
+    "cached_tokens": 0,
+    "errors": 0,
+    "retries": 0,
+    "latency_s": 6198.1
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 2878,
+      "completion_tokens": 4476,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 18.7
+    },
+    "proposer": {
+      "calls": 7,
+      "prompt_tokens": 39606,
+      "completion_tokens": 31705,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 191.2
+    },
+    "scout": {
+      "calls": 18,
+      "prompt_tokens": 85628,
+      "completion_tokens": 15270,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 316.6
+    },
+    "investigator": {
+      "calls": 28,
+      "prompt_tokens": 895784,
+      "completion_tokens": 43516,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 510.0
+    },
+    "verifier": {
+      "calls": 60,
+      "prompt_tokens": 1547726,
+      "completion_tokens": 67772,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 702.7
+    },
+    "refuter": {
+      "calls": 34,
+      "prompt_tokens": 991055,
+      "completion_tokens": 78228,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 894.1
+    },
+    "consistency": {
+      "calls": 2,
+      "prompt_tokens": 5971,
+      "completion_tokens": 8000,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 41.7
+    },
+    "judge": {
+      "calls": 9,
+      "prompt_tokens": 20667,
+      "completion_tokens": 26911,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 152.0
+    },
+    "synthesizer": {
+      "calls": 24,
+      "prompt_tokens": 86539,
+      "completion_tokens": 208438,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 1163.8
+    },
+    "auditor": {
+      "calls": 41,
+      "prompt_tokens": 353874,
+      "completion_tokens": 342889,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 2207.3
+    }
+  },
+  "llm_by_model": {
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "calls": 176,
+      "prompt_tokens": 3043966,
+      "completion_tokens": 755710,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 5188.8
+    },
+    "alcf-minerva:ergo": {
+      "calls": 48,
+      "prompt_tokens": 985762,
+      "completion_tokens": 71495,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 1009.3
+    }
+  },
+  "llm_failures": {},
+  "tool_calls_sharing_an_earlier_result": 34,
+  "llm_peak_in_flight": 24,
+  "providers_unavailable": {}
+}

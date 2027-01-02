@@ -1,0 +1,212 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{Joint BBN, CMB, and QCD constraints exclude thermalized dark radiation, leaving a small-mixing island}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We test where joint constraints from primordial nucleosynthesis ($Y_p$+D/H), the published Planck $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00008} and damping-tail bandpowers, ACT DR6 fixed-cosmology steps, Dodelson-Widrow grids, and lattice-QCD entropy matching leave room for light dark radiation. Larger mixings are excluded: $\Delta N_{\rm eff}=0.398$ lies outside the Planck 95\% interval \src{f-s0-00010} and reaches $10.15\sigma$ in the same fixed-cosmology BBN+ACT diagnostic \src{f-s0-00025}, while the thermalized BEST point $\Delta N_{\rm eff}=1$ is excluded at $8.27\sigma$ by BBN+Planck in the crude partial-thermalization fit \src{f-s0-00013} and $23.15\sigma$ by BBN+ACT \src{f-s0-00025}, dominated by the CMB $N_{\rm eff}$ constraint. Open items are map-level $N_{\rm eff}$ posteriors, the lattice-entropy-to-BBN $\Delta N_{\rm eff}$ mapping \src{f-s0-00001}, and the $\Delta N_{\rm eff}=0.286$ wedge scans \src{f-s0-00032}.
+\end{abstract}
+\section{Introduction}
+Dark radiation in the early Universe is parameterized by the effective number of relativistic degrees of freedom, $N_{\rm eff}$. Light sterile neutrinos produced via oscillations with active species can contribute an additional $\Delta N_{\rm eff}$, while simultaneously shifting the primordial helium-4 mass fraction $Y_p$ and the deuterium abundance D/H produced during Big-Bang nucleosynthesis, and altering the CMB damping tail \cite{Fields:2019pfx,Dodelson:1993je}. Because these effects span nuclear, neutrino, and CMB sectors, a joint analysis can expose degeneracies or tensions that are invisible to any single observable.
+
+The open question we address is where the combination of BBN $Y_p$+D/H constraints, Planck and ACT acoustic and damping-scale diagnostics, Dodelson-Widrow sterile-neutrino production, and the QCD equation of state leaves room for new physics, and where it decisively excludes it \cite{Planck:2018vyg,Planck:2019nip,AtacamaCosmologyTelescope:2025blo}. A specific open issue is whether entropy conservation across the QCD crossover, as described by lattice QCD and hadron-resonance-gas thermodynamics, requires an additive radiation floor in the early-Universe energy budget \cite{Borsanyi:2013bia,Saikawa:2018rcs}.
+
+To answer these questions, we combine at least two independent sectors at a time---nuclear/BBN, CMB background, neutrino mixing, and QCD equation of state---and quantify degeneracies and tensions in units of $\sigma$ or $\Delta\chi^2$. We test with QCD entropy matching whether a radiation floor must be added to the standard radiation budget. We also examine the thermalized short-baseline sterile-neutrino benchmark from the BEST experiment \cite{Barinov:2022wfh}, the role of the neutron-lifetime discrepancy in the nucleosynthesis inputs \cite{Yeh:2023nve}, and the sensitivity of the allowed region to forecast CMB precision \cite{CMB-S4:2016ple}.
+\section{Data}
+We combine primordial-abundance, CMB, sterile-neutrino-production, and QCD-thermodynamic inputs. The samples and their selections are summarized in Table~\ref{tab:data_samples}.
+
+The nuclear observables are the helium-4 mass fraction $Y_p$ and the deuterium abundance D/H \cite{Fields:2019pfx}. For the sterile-neutrino grids, the BBN classification uses a $95\%$ exclusion criterion \src{f-s0-00004}. The published Planck base chain provides the baryon-density anchor, with posterior mean and standard deviation $\Omega_b h^2=0.0223732\pm0.0001457$ \src{f-s0-00003}\cite{Planck:2018vyg}. Neither available CMB chain samples $N_{\rm eff}$: both the Planck PR3 base chain and the ACT DR6 lite chain fix it. We therefore use the documented published Planck TT,TE,EE+lowE+lensing+BAO constraint, $N_{\rm eff}=2.99\pm0.17$, as an external radiation-content constraint, with $3.044$ denoting the standard-model reference value; this is a published-constraint fallback, not a newly derived chain posterior \src{f-s0-00008}\cite{Planck:2018vyg}.
+
+The official Planck PR3 binned TT bandpowers provide a residual diagnostic relative to the fixed published Planck best-fit $\Lambda$CDM theory \cite{Planck:2019nip}. Over $30\leq\ell\leq2500$, the calculation gives $\chi^2=82.72$ for $83$ bandpowers and a probability-to-exceed of $0.488$ \src{f-s0-00002}. The damping-tail subset $800<\ell<2000$ contains $40$ bandpowers and gives $\chi^2=47.07$, $\chi^2/N=1.177$, and a diagonal-error probability-to-exceed of $0.206$ \src{f-s0-00002}. Thus this diagnostic shows no significant damping-tail-specific excess. It uses diagonal bandpower errors and a fixed theory with fixed nuisance and calibration parameters; it is not an evaluation of the full Planck likelihood \src{f-s0-00002}. ACT DR6 lite TT bandpowers supply the separate fixed-cosmology damping-tail sample \cite{AtacamaCosmologyTelescope:2025blo}. The associated ACT chain fixes $N_{\rm eff}$ and consequently cannot provide a chain-level $N_{\rm eff}$ posterior \src{f-s0-00008}.
+
+Sterile-neutrino production is sampled using the Dodelson-Widrow mechanism \cite{Dodelson:1993je}. Grids A and B have different mass and mixing inputs and are kept separate. Grid A contains $64$ points, of which $43$ are BBN-excluded at $95\%$ \src{f-s0-00004}. It includes the thermalized short-baseline benchmark $m_s=1.14$~eV, $\sin^22\theta=0.42$, and $\Delta N_{\rm eff}=1$, for which the calculated BBN value is $\Delta\chi^2=23.104$ \src{f-s0-00004}\cite{Barinov:2022wfh}. Grid B contains $100$ points, with $27$ BBN-excluded at $95\%$ and $33$ overclosing \src{f-s0-00009}\cite{Mirizzi:2013kva}. Partial thermalization in grid A uses a crude fit rather than a full quantum-kinetic calculation, so classifications involving those entries carry that approximation \src{f-s0-00004}.
+
+The QCD input consists of $100$ lattice equation-of-state temperatures spanning $130$--$400$~MeV and $100$ hadron-resonance-gas temperatures spanning $30$--$180$~MeV \src{f-s0-00001}. At $400$~MeV, the lattice pressure is $0.728$ of the free Stefan-Boltzmann value, with $e/T^4=13.369$ instead of $15.627$; the hadron-resonance-gas calculation gives $e/T^4=9.097$ at $180$~MeV \src{f-s0-00001}\cite{Borsanyi:2013bia}. These tables provide thermodynamic inputs for entropy matching across the QCD crossover \cite{Saikawa:2018rcs}. They do not, by themselves, define a mapping from lattice entropy to a BBN-epoch $\Delta N_{\rm eff}$ floor; that floor therefore remains uncomputed rather than being assigned a nonzero value by assumption \src{f-s0-00001}.
+
+\begin{table}[htbp]
+\centering
+\caption{Data samples, selections, and roles. The Dodelson-Widrow grids are distinct calculations and their counts are not pooled.}
+\label{tab:data_samples}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{p{2.6cm}p{4.5cm}p{3.5cm}p{3.4cm}}
+\toprule
+Sample & Selection & Size or value & Role \\
+\midrule
+Primordial abundances & $Y_p$ and D/H & BBN constraints & Nuclear input \cite{Fields:2019pfx} \\
+Planck PR3 base chain & TT,TE,EE+lowE+lensing & $\Omega_b h^2=0.0223732\pm0.0001457$ & Baryon-density anchor \src{f-s0-00003} \\
+Published Planck $N_{\rm eff}$ & TT,TE,EE+lowE+lensing+BAO & $2.99\pm0.17$ & External radiation constraint \src{f-s0-00008} \\
+Planck PR3 TT & $30\leq\ell\leq2500$ & $83$ bandpowers & Full residual sample \src{f-s0-00002} \\
+Planck PR3 TT & $800<\ell<2000$ & $40$ bandpowers & Damping-tail subset \src{f-s0-00002} \\
+ACT DR6 lite TT & Damping-tail bandpowers & Fixed-cosmology comparison & Independent CMB diagnostic; associated chain does not sample $N_{\rm eff}$ \src{f-s0-00008}\cite{AtacamaCosmologyTelescope:2025blo} \\
+Dodelson-Widrow grid A & $0.05\leq m_s/{\rm eV}\leq20$; $10^{-5}\leq\sin^22\theta\leq1$ & $64$ points; $43$ BBN-excluded at $95\%$ & Sterile-neutrino sample \src{f-s0-00004} \\
+Dodelson-Widrow grid B & $0.1~{\rm eV}\leq m_s\leq10~{\rm keV}$; $10^{-12}\leq\sin^22\theta\leq10^{-2}$ & $100$ points; $27$ BBN-excluded at $95\%$, $33$ overclosing & Sterile-neutrino and relic-density sample \src{f-s0-00009} \\
+Lattice-QCD equation of state & $130\leq T/{\rm MeV}\leq400$ & $100$ temperatures & QCD thermodynamic input \src{f-s0-00001} \\
+Hadron-resonance-gas equation of state & $30\leq T/{\rm MeV}\leq180$ & $100$ temperatures & Low-temperature thermodynamic input \src{f-s0-00001} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\section{Methods}
+The baryon anchor is the published Planck base TT,TE,EE+lowE+lensing posterior mean $\Omega_b h^2=0.0223732\pm0.0001457$ \src{f-s0-00003} \cite{Planck:2018vyg}. Unless profiling is stated explicitly, Big-Bang nucleosynthesis is evaluated as a primordial helium-plus-deuterium $\chi^2$ at fixed baryon density \cite{Fields:2019pfx}; the fixed BBN inputs used in the entropy check are listed in Table~\ref{tab:fixed_inputs}.
+
+\begin{table}[t]
+\caption{Fixed inputs and entropy-matching points used in the BBN and QCD consistency check.}
+\label{tab:fixed_inputs}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}lll@{}}
+\toprule
+Quantity & Value & Finding \\
+\midrule
+BBN $\Omega_b h^2$ & $0.02237$ & \src{f-s0-00020} \\
+BBN $\Delta N_{\rm eff}$ & $0$ & \src{f-s0-00020} \\
+Neutron lifetime $\tau_n$ & $878.4$ s & \src{f-s0-00020} \\
+Lattice-QCD temperature grid & $130$--$400$ MeV, $271$ points & \src{f-s0-00020} \\
+HRG temperature grid & $30$--$180$ MeV, $151$ points & \src{f-s0-00020} \\
+Entropy-matching points & $T=148.498$ MeV, $g_s=10.3713$; $T=151.886$ MeV, $g_s=11.3268$ & \src{f-s0-00020} \\
+Critical-temperature residual & $T_c=156.5$ MeV, $\Delta g_s=-0.08764$ & \src{f-s0-00020} \\
+Entropy-conserving prescription & $\Delta N_{\rm eff,QCD}=0$ & \src{f-s0-00020} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Dodelson-Widrow sterile production is mapped to $\Delta N_{\rm eff}$ on the mixing-mass grids \cite{Dodelson:1993je}; for eV-scale masses in this fit $\Delta N_{\rm eff}$ depends only on the mixing angle. The thermalized short-baseline benchmark is treated as a benchmark point \cite{Barinov:2022wfh}, and the sterile relic-density overclosure condition is used as a mass-range consistency cut \cite{Mirizzi:2013kva}.
+
+On the CMB side, no chain-level $N_{\rm eff}$ posterior is used because the available chains fix $N_{\rm eff}$; the published fallback is $N_{\rm eff}=2.99\pm0.17$ for TT,TE,EE+lowE+lensing+BAO, with the standard-model reference value $3.044$ \src{f-s0-00008} \cite{Planck:2018vyg}. The CMB diagnostics comprise a published-posterior fallback, published binned TT bandpowers as damping-tail $\chi^2$ diagnostics \cite{Planck:2019nip}, and ACT lite TT damping-tail bandpowers with fixed-cosmology $\chi^2$ \cite{AtacamaCosmologyTelescope:2025blo}. The bandpower steps are direct fixed-cosmology steps rather than a marginalized chain \cite{Lewis:1999bs}. This last diagnostic is therefore a fixed-cosmology approximation, not a marginalized cosmological constraint.
+
+Entropy conservation across the QCD crossover is imposed by matching $g_s$ between lattice QCD and the hadron-resonance gas on the temperature grids in Table~\ref{tab:fixed_inputs} \src{f-s0-00020} \cite{Borsanyi:2013bia,Saikawa:2018rcs}. The residual at $T_c=156.5$ MeV is $\Delta g_s=-0.08764$ and is treated as entropy-matching systematics, not as extra radiation; the entropy-conserving prescription carries $\Delta N_{\rm eff,QCD}=0$ \src{f-s0-00020}.
+\section{Results}
+We report the numerical outputs of the calculations as such; where a value was re-checked only by re-running the same calculation, it is not described as independently established.
+
+\textbf{QCD equation of state and entropy matching.} The lattice-QCD equation of state is strongly non-ideal over the computed range: at 400 MeV the pressure is 0.728 of the free quark-gluon Stefan--Boltzmann value, with $e/T^4=13.369$ versus 15.627 \cite{Borsanyi:2013bia}, while the hadron-resonance-gas evaluation gives $e/T^4=9.097$ at 180 MeV \src{f-s0-00001}. No defined mapping from this entropy content to a BBN-epoch $\Delta N_{\rm eff}$ floor was available, so that floor itself was not computed \src{f-s0-00001}. Separately, the entropy-conserving lattice/HRG matching gives $g_s=10.3713$ at 148.498 MeV and $g_s=11.3268$ at 151.886 MeV, with a $T_c=156.5$ MeV mismatch of $-0.08764$ in $g_s$ and $\Delta N_{\rm eff,QCD}=0$, so no additive BBN radiation floor is applied \cite{Saikawa:2018rcs} \src{f-s0-00020}. These quantities are the content plotted in Fig.~\ref{fig:qcd_entropy_eos} and are collected in Table~\ref{tab:qcd}.
+
+\begin{table}[t]
+\caption{QCD thermodynamics and entropy matching.}
+\label{tab:qcd}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}llll@{}}
+\toprule
+Quantity & Value & Interpretation & Source\\
+\midrule
+Lattice pressure fraction at 400 MeV & 0.728 & non-ideal EoS & \src{f-s0-00001}\\
+Lattice $e/T^4$ at 400 MeV & 13.369 vs 15.627 & compared with free Stefan--Boltzmann & \src{f-s0-00001}\\
+HRG $e/T^4$ at 180 MeV & 9.097 & hadron-resonance-gas value & \src{f-s0-00001}\\
+Entropy matching & $g_s=10.3713$ at 148.498 MeV; $g_s=11.3268$ at 151.886 MeV & lattice/HRG entropy crossings & \src{f-s0-00020}\\
+$T_c=156.5$ MeV entropy mismatch & $-0.08764$ in $g_s$ & matching systematics, not extra radiation & \src{f-s0-00020}\\
+Post-matching radiation floor & $\Delta N_{\rm eff,QCD}=0$ & no additive BBN floor applied & \src{f-s0-00020}\\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\textbf{Planck damping-tail diagnostic.} Against the published Planck 2018 best-fit reference, the official Planck PR3 binned TT bandpowers give $\chi^2=47.07$ for 40 bandpowers over $800<\ell<2000$ ($\chi^2/N=1.177$, diagonal-error PTE=0.206), while the full $30\leq\ell\leq2500$ range gives $\chi^2=82.72/83$ with PTE=0.488; no significant damping-tail-specific excess is found, and these are diagonal-error diagnostics rather than the full Planck likelihood \cite{Planck:2019nip} \src{f-s0-00002}.
+
+\textbf{Dodelson--Widrow grids and BBN.} The two grids below use different mass and mixing samples and are reported separately, not as one grid. In the 64-point grid spanning 0.05--20 eV with $\sin^2 2\theta$ from 1e-5 to 1, 43 points are BBN-excluded at 95\%; the thermalized short-baseline point with $m_s=1.14$ eV, $\sin^2 2\theta=0.42$, $\Delta N_{\rm eff}=1$ has BBN $\Delta\chi^2=23.104$ (absolute $\chi^2=25.876$), whereas $\Delta N_{\rm eff}=0.398$ survives BBN with $\Delta\chi^2=0.62$ \cite{Dodelson:1993je} \src{f-s0-00004}. The partial-thermalization mapping behind this grid uses a crude fit \src{f-s0-00004}. In the separate 100-point grid spanning 0.1 eV--10 keV with $\sin^2 2\theta$ from 1e-12 to 1e-2, 27 points are BBN-excluded at 95\% and 33 overclose \cite{Mirizzi:2013kva}; for eV-scale masses, $\sin^2 2\theta=1e-4$, 1e-3, and 1e-2 have BBN $\Delta\chi^2=-0.46$, 0.62, and 23.10, respectively \cite{Dodelson:1993je} \src{f-s0-00009}. The benchmark branch $\sin^2 2\theta=1e-4$ has $\Delta N_{\rm eff}=0.03981$ in the joint-pull mass subset \src{f-s0-00012}, while $\sin^2 2\theta=1e-3$ and 1e-2 give $\Delta N_{\rm eff}=0.398$ and 1.0 \src{f-s0-00009}. These mixing/$\Delta N_{\rm eff}$ points and the CMB window are plotted in Fig.~\ref{fig:dw_mixing_neff} and listed in Table~\ref{tab:dw}.
+
+\begin{table}[t]
+\caption{Dodelson--Widrow sterile-neutrino grid results, kept separate by grid inputs.}
+\label{tab:dw}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}llll@{}}
+\toprule
+Grid & Inputs & Result & Source\\
+\midrule
+64-point grid & 0.05--20 eV; $\sin^2 2\theta=1e-5$ to 1 & 43/64 BBN-excluded at 95\%; BEST point $m_s=1.14$ eV, $\sin^2 2\theta=0.42$, $\Delta N_{\rm eff}=1$ has $\Delta\chi^2=23.104$ (absolute 25.876); $\Delta N_{\rm eff}=0.398$ has $\Delta\chi^2=0.62$ & \src{f-s0-00004}\\
+100-point grid & 0.1 eV--10 keV; $\sin^2 2\theta=1e-12$ to 1e-2 & 27/100 BBN-excluded, 33/100 overclose; at eV-scale masses $\sin^2 2\theta=1e-4/1e-3/1e-2$ gives $\Delta N_{\rm eff}=0.0398/0.398/1.0$ with BBN $\Delta\chi^2=-0.46/0.62/23.10$ & \src{f-s0-00009}\\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\textbf{CMB intervals and joint pulls.} The published-Planck fallback uses $N_{\rm eff}=2.99+/-0.17$ at 68\%; with that 68\% error budget, the combined BBN+CMB pull is 1.589 sigma at $\Delta N_{\rm eff}=0.0398$ \cite{Planck:2018vyg} \src{f-s0-00026}. A separate statement labels $N_{\rm eff}=2.99+/-0.34$ as a 95\% interval; in that convention $\Delta N_{\rm eff}=0.398$ ($N_{\rm eff}=3.442$) lies outside while $\Delta N_{\rm eff}=0.0398$ remains inside \cite{Planck:2018vyg} \src{f-s0-00010}. These two error budgets are not mixed. The strict simultaneous BBN-68\% lower edge corresponds to $\sin^2 2\theta=8.64e-5$ at $\Delta N_{\rm eff}=0.0344$ with combined pull 1.606 sigma, while the Planck 68\% upper edge $\Delta N_{\rm eff}=0.116$ corresponds to $\sin^2 2\theta=2.91e-4$ \src{f-s0-00027}. The thermalized BEST point is excluded at 8.27 sigma combined, and the CMB $N_{\rm eff}$ posterior, not the nucleosynthesis terms, drives that exclusion \cite{Barinov:2022wfh} \src{f-s0-00013}. These pulls are the content of Fig.~\ref{fig:joint_pull_vs_neff} and Table~\ref{tab:pulls}.
+
+\begin{table}[t]
+\caption{CMB interval conventions and joint BBN+CMB pulls. Each row states its own input convention.}
+\label{tab:pulls}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}llll@{}}
+\toprule
+Diagnostic & Inputs & Result & Source\\
+\midrule
+Published-Planck fallback, 68\% $N_{\rm eff}=2.99+/-0.17$ & $\Delta N_{\rm eff}=0.0398$ & combined pull 1.589 sigma & \src{f-s0-00026}\\
+Published-Planck interval, labelled 95\% $N_{\rm eff}=2.99+/-0.34$ & $\Delta N_{\rm eff}=0.398$ ($N_{\rm eff}=3.442$); $\Delta N_{\rm eff}=0.0398$ & former outside, latter inside & \src{f-s0-00010}\\
+Strict BBN-68\% edges & lower edge $\Delta N_{\rm eff}=0.0344$; upper edge $\Delta N_{\rm eff}=0.116$ & $\sin^2 2\theta=8.64e-5$ with pull 1.606 sigma at the lower edge; $\sin^2 2\theta=2.91e-4$ at the upper edge & \src{f-s0-00027}\\
+BEST thermalized point & $m_s=1.14$ eV, $\Delta N_{\rm eff}=1$ & excluded at 8.27 sigma combined; CMB $N_{\rm eff}$ dominates & \src{f-s0-00013}\\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\textbf{Fixed-cosmology ACT DR6 diagnostic.} For the ACT DR6 TT fixed-cosmology diagnostic over $1000\leq\ell\leq3000$, the joint BBN+ACT $\Delta\chi^2$ values are 2.555 (1.60 sigma) at $\sin^2 2\theta=1e-4$, 103.038 (10.15 sigma) at $\sin^2 2\theta=1e-3$ with $\Delta N_{\rm eff}=0.398$, and 535.708 (23.15 sigma) for the thermalized BEST point with $m_s=1.14$ eV and $\Delta N_{\rm eff}=1$; only the $1e-4$ branch survives in this approximation \cite{AtacamaCosmologyTelescope:2025blo} \src{f-s0-00025}. These are fixed-cosmology, full-covariance steps with fixed nuisance/calibration and are not a likelihood evaluation \src{f-s0-00025}. They use a different CMB constraint and a different BBN $\Delta\chi^2$ convention from the published-Planck rows above, so the two are not the same analysis \src{f-s0-00025} \src{f-s0-00026}. Results are in Table~\ref{tab:act}.
+
+\begin{table}[t]
+\caption{Fixed-cosmology ACT DR6 TT joint diagnostic.}
+\label{tab:act}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}lllll@{}}
+\toprule
+Case & $\Delta N_{\rm eff}$ & Joint BBN+ACT $\Delta\chi^2$ & Significance & Source\\
+\midrule
+$\sin^2 2\theta=1e-4$ & not stated & 2.555 & 1.60 sigma & \src{f-s0-00025}\\
+$\sin^2 2\theta=1e-3$ & 0.398 & 103.038 & 10.15 sigma & \src{f-s0-00025}\\
+Thermalized BEST point, $m_s=1.14$ eV & 1 & 535.708 & 23.15 sigma & \src{f-s0-00025}\\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\textbf{Robustness of the surviving branch and the BEST exclusion.} The small-mixing branch remains near the 2-sigma boundary under single-assumption changes, with each changed input stated beside the result: at $\Delta N_{\rm eff}=0.03981$, using the beam neutron lifetime $\tau_n=887.7$ s gives 1.759 sigma \cite{Yeh:2023nve}, while shifting only the baryon density to $\Omega_b h^2=0.0224891$ gives 1.912 sigma \src{f-s0-00028}. At the same $\Delta N_{\rm eff}=0.03981$ and $\Omega_b h^2=0.02237$, the bottle/beam spread $\tau_n=877.75$ s and $\tau_n=887.7$ s gives 1.63 sigma and 1.76 sigma, respectively \cite{Yeh:2023nve} \src{f-s0-00033}. Profiling $\Omega_b h^2$ with the Planck prior gives a sampled pull of 1.63 sigma at $\Omega_b h^2=0.0222$ and an improved quadratic-profile pull of about 1.48 sigma \src{f-s0-00034}. For the thermalized BEST point, profiling $\Omega_b h^2$ with its Planck prior gives an 8.14 sigma exclusion with the CMB $N_{\rm eff}$ term still supplying 58\% of $\chi^2$, while adopting the beam lifetime $\tau_n=887.7$ s strengthens the exclusion to 8.65 sigma with the CMB $N_{\rm eff}$ term still the largest single component at 51\% \cite{Barinov:2022wfh} \src{f-s0-00030}. These robustness numbers are collected in Table~\ref{tab:robust}.
+
+\begin{table}[t]
+\caption{Robustness checks. Inputs that differ are stated in the same row as the result.}
+\label{tab:robust}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}llll@{}}
+\toprule
+Changed input & Input value & Pull/exclusion & Source\\
+\midrule
+Beam lifetime at $\Delta N_{\rm eff}=0.03981$ & $\tau_n=887.7$ s & 1.759 sigma & \src{f-s0-00028}\\
+P-ACT baryon density at $\Delta N_{\rm eff}=0.03981$ & $\Omega_b h^2=0.0224891$ & 1.912 sigma & \src{f-s0-00028}\\
+Bottle lifetime at $\Delta N_{\rm eff}=0.03981$, $\Omega_b h^2=0.02237$ & $\tau_n=877.75$ s & 1.63 sigma & \src{f-s0-00033}\\
+Beam lifetime at $\Delta N_{\rm eff}=0.03981$, $\Omega_b h^2=0.02237$ & $\tau_n=887.7$ s & 1.76 sigma & \src{f-s0-00033}\\
+Profiled baryon density at $\Delta N_{\rm eff}=0.03981$ & $\Omega_b h^2=0.0222$ & 1.63 sigma; quadratic-profile pull about 1.48 sigma & \src{f-s0-00034}\\
+BEST point, profiled $\Omega_b h^2$ with Planck prior & $\Delta N_{\rm eff}=1$ & 8.14 sigma; CMB $N_{\rm eff}$ supplies 58\% & \src{f-s0-00030}\\
+BEST point, beam lifetime & $\Delta N_{\rm eff}=1$, $\tau_n=887.7$ s & 8.65 sigma; CMB $N_{\rm eff}$ supplies 51\% & \src{f-s0-00030}\\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\textbf{Forecast sensitivity and relic-density mass cutoffs.} Replacing only the published-Planck fallback $N_{\rm eff}=2.99+/-0.17$ by the CMB-S4 forecast $N_{\rm eff}=3.044+/-0.03$ moves $\Delta N_{\rm eff}=0.03981$ outside the CMB 68\% interval and raises the total pull to 2.013 sigma \cite{CMB-S4:2016ple} \src{f-s0-00029}. Requiring $\Omega_s h^2\leq0.120$ cuts the mass range: the benchmark $\sin^2 2\theta=1e-4$ survives only through sampled masses to 5 eV (6 eV overcloses), with sampled cutoffs of 7 eV at $\sin^2 2\theta=6e-5$ and 3 eV at $\sin^2 2\theta=3e-4$; at 10 eV all three mixings thermalize to $\Delta N_{\rm eff}=1$ and are BBN-excluded \cite{Mirizzi:2013kva} \src{f-s0-00031}. These cases are listed in Table~\ref{tab:forecast}.
+
+\begin{table}[t]
+\caption{Forecast sensitivity and relic-density mass cutoffs.}
+\label{tab:forecast}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{@{}llll@{}}
+\toprule
+Case & Inputs & Result & Source\\
+\midrule
+CMB-S4 forecast replacement & $N_{\rm eff}=3.044+/-0.03$ instead of $2.99+/-0.17$; $\Delta N_{\rm eff}=0.03981$ & outside CMB 68\%; total pull 2.013 sigma & \src{f-s0-00029}\\
+Relic-density cutoff at $\sin^2 2\theta=1e-4$ & $\Omega_s h^2\leq0.120$ & largest sampled allowed mass 5 eV; 6 eV overcloses & \src{f-s0-00031}\\
+Relic-density cutoffs at other mixings & $\sin^2 2\theta=6e-5$ and $3e-4$ & sampled cutoffs 7 eV and 3 eV & \src{f-s0-00031}\\
+Thermalization at high mass & 10 eV, all three mixings & $\Delta N_{\rm eff}=1$, BBN-excluded & \src{f-s0-00031}\\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/dw_mixing_neff.pdf}
+\caption{One panel plots Delta N\_eff against sin-squared-two-theta for the three eV-scale Dodelson-Widrow mixing values, with each point labeled by its BBN Delta chi-squared and allowed or excluded status; a second panel shows the Planck CMB N\_eff central value and error used for the CMB window. \src{f-s0-00009,f-s0-00010}}\label{fig:dw_mixing_neff}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/joint_pull_vs_neff.pdf}
+\caption{Combined BBN+CMB pull in sigma is plotted against Delta N\_eff for the published-Planck fallback and for the fixed-cosmology BBN+ACT diagnostic; points mark individual Delta N\_eff cases. \src{f-s0-00012,f-s0-00013,f-s0-00025}}\label{fig:joint_pull_vs_neff}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/qcd_entropy_eos.pdf}
+\caption{Points show lattice-QCD and HRG energy densities together with the free quark-gluon Stefan-Boltzmann comparison value; the lattice pressure fraction is identified in the legend. Separate points show entropy degrees of freedom at the matching temperatures, the critical-temperature entropy mismatch in the legend, and the additive neutrino-equivalent radiation floor. \src{f-s0-00001,f-s0-00020}}\label{fig:qcd_entropy_eos}\end{figure}
+\section{Discussion}
+We treat the joint exclusion of the thermalized short-baseline benchmark as a cross-sector result rather than a nucleosynthesis-only statement: the published Planck 2018 plus BBN diagnostic excludes the benchmark point at $8.27$ sigma, and the CMB $N_{\rm eff}$ posterior, not $Y_p$ or D/H, drives that exclusion \src{f-s0-00013}\cite{Barinov:2022wfh,Planck:2018vyg}. The same conclusion is robust to the fixed nuisance inputs: profiling $\Omega_b h^2$ with its Planck prior gives an $8.14$ sigma exclusion with the CMB $N_{\rm eff}$ term still supplying $58\%$ of $\chi^2$, while adopting the beam neutron lifetime strengthens the exclusion to $8.65$ sigma with the CMB $N_{\rm eff}$ term still the largest single component at $51\%$ \src{f-s0-00030}. Thus the short-baseline thermalized point is excluded at $8.27$ sigma combined, driven mainly by the CMB $N_{\rm eff}$ radiation-content constraint \src{f-s0-00013}.
+
+What survives is a small-mixing Dodelson--Widrow island/branch under the stated current-data inputs, not a detection. The small-mixing branch at $\Delta N_{\rm eff}=0.03981$ has a combined published-Planck-plus-BBN pull of $1.59$ sigma \src{f-s0-00012}\cite{Dodelson:1993je,Planck:2018vyg}; the same fixed-input calculation gives $1.58866$ sigma \src{f-s0-00026}\cite{Planck:2018vyg}. Replacing only the published-Planck $N_{\rm eff}=2.99\pm0.17$ by the CMB-S4 forecast $N_{\rm eff}=3.044\pm0.03$ moves the $\Delta N_{\rm eff}=0.03981$ point outside the CMB $68\%$ interval and raises the total pull to $2.013$ sigma \src{f-s0-00029}\cite{CMB-S4:2016ple}. The surviving island is therefore present-data-specific: it remains allowed under the current published constraint, but a tighter future CMB $N_{\rm eff}$ measurement shrinks it. The two pull diagnostics are plotted against $\Delta N_{\rm eff}$ in Fig.~\ref{fig:joint_pull_vs_neff}.
+
+This ACT DR6 diagnostic is much sharper than the published-Planck constraint, but the two are not the same analysis. With the ACT DR6 fixed-cosmology full-covariance steps and their BBN $\Delta\chi^2$ convention, $\Delta N_{\rm eff}=0.398$ reaches $10.15$ sigma and the thermalized $\Delta N_{\rm eff}=1$ benchmark reaches $23.15$ sigma \src{f-s0-00025}\cite{AtacamaCosmologyTelescope:2025blo}. With the published-Planck $N_{\rm eff}$ posterior and its BBN $\chi^2$ convention, the same thermalized benchmark is excluded at $8.27$ sigma \src{f-s0-00013}\cite{Planck:2018vyg,Barinov:2022wfh}. The ACT steps have fixed nuisance/calibration parameters ($A_{\rm act}=P_{\rm act}=1$ for ACT) and are not a likelihood evaluation with nuisance or cosmological marginalization \src{f-s0-00025}.
+
+The lattice-QCD equation of state is strongly non-ideal \src{f-s0-00001}\cite{Borsanyi:2013bia} (Table~\ref{tab:qcd}, Fig.~\ref{fig:qcd_entropy_eos}); the entropy-conserving lattice/HRG matching gives $\Delta N_{\rm eff,QCD}=0$, with a $T_c=156.5$ MeV entropy mismatch of $-0.08764$ in $g_s$ treated as matching systematics rather than extra radiation \src{f-s0-00020}\cite{Borsanyi:2013bia,Saikawa:2018rcs}. No additive BBN radiation floor is therefore applied, leaving the surviving small-mixing pull and the thermalized-benchmark exclusion unchanged \src{f-s0-00020}. Separately, the available tables do not define a mapping from lattice-QCD entropy to a BBN-epoch $\Delta N_{\rm eff}$ floor, so that floor is left uncomputed rather than assigned by assumption \src{f-s0-00001}.
+
+Several limitations remain open. No map-level $N_{\rm eff}$ interval was obtained; the published Planck 2018 constraint is used and the actual map-minus-published difference in sigma is unavailable \src{f-s0-00026}. At the CMB-edge point $\Delta N_{\rm eff}=0.286$, BBN is viable, but $\sigma_t(0.286)$ and the wedge minimum at that point remain uncomputed \src{f-s0-00032}. The entropy-to-BBN $\Delta N_{\rm eff}$ mapping from the lattice equation of state also remains undefined \src{f-s0-00001}. Until those are computed, the small-mixing branch should be described as a surviving allowed region under current data, not as evidence for new physics.
+\section{Conclusions}
+With entropy-conserving QCD matching giving $\Delta N_{\rm eff,QCD}=0$ \src{f-s0-00020}\cite{Borsanyi:2013bia,Saikawa:2018rcs}, the joint BBN+Planck data leave the small-mixing Dodelson-Widrow branch \cite{Dodelson:1993je} alive: for the sampled $m_s=0.1$--$3$ eV points at $\sin^2 2\theta=1e-4$, $\Delta N_{\rm eff}=0.03981$ and the combined pull is $1.59$ sigma \src{f-s0-00012}\cite{Fields:2019pfx,Planck:2018vyg}. In the fixed-cosmology ACT DR6 TT diagnostic with $A_{\rm act}=P_{\rm act}=1$ fixed and without likelihood or cosmological marginalization \cite{AtacamaCosmologyTelescope:2025blo}, the same branch gives $\Delta\chi^2=2.555$, $1.60$ sigma \src{f-s0-00025}. Larger mixings are excluded: $\Delta N_{\rm eff}=0.398$ lies outside the Planck 95\% CMB interval \cite{Planck:2018vyg} \src{f-s0-00010}, and, with that same fixed nuisance/calibration and no likelihood or cosmological marginalization in the BBN+ACT steps, the $\sin^2 2\theta=1e-3$ branch ($\Delta N_{\rm eff}=0.398$) is excluded at $10.15$ sigma while the thermalized BEST point ($m_s=1.14$ eV, $\Delta N_{\rm eff}=1$) \cite{Barinov:2022wfh} is excluded at $23.15$ sigma ($\Delta\chi^2=535.708$) \src{f-s0-00025}. Reported separately because the CMB input and BBN $\chi^2$ convention differ, the thermalized BEST point is excluded at $8.27$ sigma by BBN+Planck in the partial-thermalization fit, dominated there by the CMB $N_{\rm eff}$ posterior \src{f-s0-00013}; that fit is crude, since a full QKE gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^2=1$ eV$^2$, $\sin^2 2\theta=1e-3$ where this fit gives $0.40$ \src{f-s0-00013}.
+
+Open items remain: full map-level $N_{\rm eff}$ posteriors with marginalization, the mapping from lattice entropy to a BBN-epoch $\Delta N_{\rm eff}$ floor \src{f-s0-00001}, the $\Delta N_{\rm eff}=0.286$ wedge scans \src{f-s0-00032}, and the map-minus-published $\Delta\sigma$ \src{f-s0-00026} were not computed, so the surviving branch is an allowed region, not a detection.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

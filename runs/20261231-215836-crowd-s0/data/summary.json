@@ -1,0 +1,191 @@
+{
+  "wall_s": 4926.1,
+  "agents": 456,
+  "agent_status": {
+    "done": 400,
+    "no_final": 4,
+    "error": 50,
+    "quota": 2
+  },
+  "board": {
+    "tool_calls": 1776,
+    "tool_errors": 656,
+    "built_in_calls": 32,
+    "built_in_errors": 0,
+    "scripts_run": 149,
+    "script_errors": 94,
+    "scripts_that_called_tools": 15,
+    "findings": 263,
+    "findings_by_evidence": {
+      "tools_or_built_in_only": 249,
+      "with_own_code": 13,
+      "own_code_only": 1
+    },
+    "finding_status": {
+      "posted": 203,
+      "verified": 58,
+      "withdrawn": 1,
+      "contested": 1
+    },
+    "agents_with_calls": 101,
+    "top_tools": [
+      [
+        "sn__fetch_sn_sample",
+        453
+      ],
+      [
+        "galaxy__fetch_bao_measurements",
+        215
+      ],
+      [
+        "sn__list_sn_datasets",
+        209
+      ],
+      [
+        "galaxy__load_galaxy_skill",
+        155
+      ],
+      [
+        "sn__fit_sn_cosmology",
+        146
+      ],
+      [
+        "galaxy__list_galaxy_datasets",
+        108
+      ],
+      [
+        "sn__list_sn_skills",
+        94
+      ],
+      [
+        "galaxy__list_galaxy_skills",
+        83
+      ],
+      [
+        "sn__fetch_sn_salt2_params",
+        82
+      ],
+      [
+        "sn__load_sn_skill",
+        72
+      ],
+      [
+        "galaxy__fit_bao_cosmology",
+        58
+      ],
+      [
+        "sn__describe_sn_dataset",
+        52
+      ]
+    ],
+    "questions": 35,
+    "questions_answered": 12,
+    "conflicts": {}
+  },
+  "interaction": {
+    "findings": 263,
+    "findings_building_on_others": 107,
+    "build_on_rate": 0.407,
+    "board_reads": 400,
+    "agents_that_read_board": 100,
+    "questions_posted": 35,
+    "questions_answered": 12
+  },
+  "llm_total": {
+    "calls": 1633,
+    "prompt_tokens": 44631896,
+    "completion_tokens": 2437343,
+    "cached_tokens": 0,
+    "errors": 266,
+    "retries": 8,
+    "latency_s": 39327.8
+  },
+  "llm_by_role": {
+    "lens_writer": {
+      "calls": 1,
+      "prompt_tokens": 2855,
+      "completion_tokens": 3727,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 14.7
+    },
+    "member": {
+      "calls": 1555,
+      "prompt_tokens": 43819885,
+      "completion_tokens": 1873867,
+      "cached_tokens": 0,
+      "errors": 266,
+      "retries": 8,
+      "latency_s": 33787.7
+    },
+    "synthesizer": {
+      "calls": 29,
+      "prompt_tokens": 227387,
+      "completion_tokens": 176707,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 3347.7
+    },
+    "auditor": {
+      "calls": 45,
+      "prompt_tokens": 543546,
+      "completion_tokens": 374627,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 2138.3
+    },
+    "scout": {
+      "calls": 3,
+      "prompt_tokens": 38223,
+      "completion_tokens": 8415,
+      "cached_tokens": 0,
+      "errors": 0,
+      "retries": 0,
+      "latency_s": 39.3
+    }
+  },
+  "llm_by_model": {
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "calls": 587,
+      "prompt_tokens": 17034297,
+      "completion_tokens": 1371753,
+      "cached_tokens": 0,
+      "errors": 84,
+      "retries": 3,
+      "latency_s": 18607.1
+    },
+    "alcf-tara:muse-spark-bf16": {
+      "calls": 427,
+      "prompt_tokens": 11134627,
+      "completion_tokens": 484285,
+      "cached_tokens": 0,
+      "errors": 81,
+      "retries": 5,
+      "latency_s": 15452.3
+    },
+    "alcf-minerva:ergo": {
+      "calls": 619,
+      "prompt_tokens": 16462972,
+      "completion_tokens": 581305,
+      "cached_tokens": 0,
+      "errors": 101,
+      "retries": 0,
+      "latency_s": 5268.3
+    }
+  },
+  "llm_failures": {
+    "alcf-tara:muse-spark-bf16": {
+      "HTTP 429": 5
+    },
+    "alcf-minerva:mistral-large-4-nvfp4": {
+      "HTTP 429": 2,
+      "ConnectError": 1
+    }
+  },
+  "tool_calls_sharing_an_earlier_result": 774,
+  "llm_peak_in_flight": 104,
+  "providers_unavailable": {}
+}

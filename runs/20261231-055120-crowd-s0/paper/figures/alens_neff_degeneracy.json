@@ -1,0 +1,77 @@
+{
+ "caption": "Lensing-amplitude scaling factors are plotted for the three CMB lensing datasets and for CAMB fits at the reference effective neutrino number and at the raised value. Points show measured or fitted amplitudes with error bars where stated, and the SPT point is indicative.",
+ "panels": [
+  {
+   "xlabel": "Dataset / model",
+   "ylabel": "$A_{\\rm lens}$ [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Measured $A_{\\rm lens}$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck PR3",
+       "y": 1.009,
+       "yerr": 0.027,
+       "finding": "f-s0-00006"
+      },
+      {
+       "x": "ACT DR6",
+       "y": 1.018,
+       "yerr": 0.026,
+       "finding": "f-s0-00006"
+      },
+      {
+       "x": "SPT-3G D1 (indicative)",
+       "y": 0.925,
+       "yerr": 0.025,
+       "finding": "f-s0-00006"
+      }
+     ]
+    },
+    {
+     "label": "CAMB $n_{\\rm nu}=3.044$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck PR3",
+       "y": 1.008975,
+       "yerr": 0.027495,
+       "finding": "f-s0-00043"
+      },
+      {
+       "x": "ACT DR6",
+       "y": 1.018287,
+       "yerr": 0.02575,
+       "finding": "f-s0-00043"
+      }
+     ]
+    },
+    {
+     "label": "CAMB $n_{\\rm nu}=4.044$",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck PR3",
+       "y": 1.007204,
+       "yerr": 0.027447,
+       "finding": "f-s0-00043"
+      },
+      {
+       "x": "ACT DR6",
+       "y": 1.016099,
+       "yerr": 0.025694,
+       "finding": "f-s0-00043"
+      }
+     ]
+    }
+   ],
+   "references": []
+  }
+ ]
+}

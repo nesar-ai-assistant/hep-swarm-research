@@ -1,0 +1,1862 @@
+[
+  {
+    "hid": "h-r1-002",
+    "round": 1,
+    "move": "",
+    "title": "Existence and combined-sigma exclusion of a sterile-neutrino island inside the joint BBN+CMB dark-radiation window",
+    "statement": "Map a grid of one-sterile-neutrino points (m_s, sin^2 2theta) onto their induced Delta N_eff and test whether any point lands simultaneously inside the BBN Yp+D/H 68% region at the CMB baryon density and inside the Planck 68% N_eff interval; quantify the combined sigma at which the best short-baseline point is excluded and identify whether helium-4, deuterium, or the CMB N_eff posterior drives that exclusion.",
+    "kill_criterion": "The proposed claim that the joint window is empty is falsified if the scan finds any (m_s, sin^2 2theta) point whose induced Delta N_eff lies inside the Planck 68% N_eff interval and whose BBN Yp+D/H chi2 at the CMB baryon density is below the 2-sigma threshold (combined pull < 2 sigma); likewise falsified if the best short-baseline point is excluded at less than 3 sigma combined or if D/H rather than Yp dominates its chi2",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368",
+        "arXiv:1401.5488"
+      ]
+    },
+    "verdicts": [
+      "refuted",
+      "refuted",
+      "supported"
+    ],
+    "key_numbers": [
+      "Joint island survives at 1.59 sigma combined (Delta N_eff = 0.03981); BEST SBL point excluded at 8.27 sigma combined",
+      "The island survives current systematics: 1.59 sigma nominally, 1.63-1.76 sigma across the bottle-beam neutron-lifetime range, and about 1.48 sigma after a three-point Omega_b h^2 profile; BEST remains excluded at 8.02-8.65 sigma under the tested likelihood/lifetime variations.",
+      "BEST SBL exclusion remains 8.14 sigma after Omega_b h^2 profiling; the strict island spans sin^2 2theta = 8.64e-5 to 2.91e-4"
+    ],
+    "summaries": [
+      "The empty-window claim is falsified: a narrow partially thermalized island survives the joint cut. For m_s = 0.1-3 eV, sin^2 2theta = 1e-4 gives Delta N_eff = 0.03981 (N_eff = 3.084, inside the Planck 68% interval 2.82-3.16), BBN Yp+D/H chi^2 = 2.22 at Omega_b h^2 = 0.02237 (below the 2-dof 68% threshold 2.30), and combined pull 1.59 sigma. The Planck 68% upper edge Delta N_eff = 0.116 still has BBN chi^2 = 1.75 and combined pull 1.66 sigma, while Delta N_eff = 0.398 is excluded at 3.37 sigma. The BEST point (m_s = 1.14 eV, sin^2 2theta = 0.42, Delta N_eff = 1) has chi^2_BBN = 29.92 (Yp 17.39, D/H 12.53) plus chi^2_CMB = 38.44, i.e. 8.27 sigma combined; the CMB N_eff posterior contributes 56%, Yp 25% and D/H 18%, so the CMB, not helium-4 or deuterium, drives the exclusion. The alternative kill conditions are not met: the SBL exclusion exceeds 3 sigma and D/H does not dominate over Yp.",
+      "The exclusion hypothesis is refuted: a partially thermalized Delta N_eff island remains below 2 sigma when the neutron lifetime and baryon density are varied. Direct calculations close the earlier SM-baseline timeout caveat: Delta N_eff = 0 gives 1.67 sigma combined, compared with 1.59 sigma at Delta N_eff = 0.03981 and 1.67 sigma at 0.1, so the island improves the joint fit by only about 0.08 sigma and is not a meaningful tension-reduction mechanism. The BEST exclusion remains decisive, with the CMB N_eff term supplying the largest single contribution; alternate helium systematics give 8.02 sigma and the beam neutron lifetime gives about 8.65 sigma. A CMB-S4-like N_eff error would move the small-mixing island to about 2.01 sigma.",
+      "The core result survives nuisance-parameter tests, but the island is narrower and more assumption-dependent than the benchmark pull suggests. Direct PRyMordial calculations put the lower BBN-68% boundary at Delta N_eff=0.0344, where chi2_Yp+D/H=2.3042 and the combined pull is 1.606 sigma; the Planck 68% upper edge Delta N_eff=0.116 gives 1.66 sigma. The beam neutron lifetime gives 1.759 sigma, while shifting only the baryon density to the P-ACT central value gives 1.912 sigma. Replacing Planck N_eff by the supplied CMB-S4 forecast moves the benchmark point to 2.013 sigma. For BEST, profiling Omega_b h^2 with its Planck prior lowers the exclusion only from 8.27 to about 8.14 sigma; CMB N_eff still supplies 58% of chi^2, while the beam lifetime strengthens exclusion to 8.65 sigma. Independently, avoiding relic overclosure restricts the benchmark-mixing island to sampled masses through 5 eV"
+    ],
+    "surprise": [
+      "mild",
+      "mild",
+      "mild"
+    ],
+    "caveats": [
+      "Combined sigma is the quadrature of Gaussian pulls, sqrt(chi^2_Yp + chi^2_D/H + chi^2_N_eff), using Planck N_eff = 2.99 +/- 0.17 (Planck 2018 + BAO) as supplied by the sterile server, not a full joint likelihood or a fresh chain analysis.",
+      "BBN pulls use the BBN server's Yp = 0.2453 +/- 0.0034 (+0.0003 theory) and D/H = 2.547 +/- 0.025 (+0.06 theory) at fixed Omega_b h^2 = 0.02237 and tau_n = 878.4 s; using the sterile server's Yp = 0.2449 +/- 0.004 gives chi^2_BBN = 25.88 and a combined SBL exclusion near 8.0 sigma, same conclusion.",
+      "The DW partial-thermalization mapping is a crude fit (0.40 where a full QKE gives 0.93 at Delta m^2 = 1 eV^2, sin^2 2theta = 1e-3), so the island's mixing range (roughly sin^2 2theta ~ 6e-5 to 3e-4 for m_s = 0.1-3 eV) is fit-dependent even though its existence in Delta N_eff space is not.",
+      "The Delta N_eff = 0 and 0.1 direct BBN calls timed out; the SM baseline chi^2 ~ 2.66 and the lower island edge ~0.024 are interpolated from the computed points, while the quoted island points at 0.04 and 0.116 are direct tool results.",
+      "The BEST point also overcloses dark matter (Omega_s h^2 = 29.31 vs 0.120); that independent exclusion is not included in the quoted 8.27 sigma BBN+CMB figure.",
+      "Combined sigma means sqrt(chi2_Yp + chi2_D/H + chi2_Neff), not a full joint likelihood or a calibrated three-degree-of-freedom confidence interval.",
+      "Planck N_eff and Omega_b h^2 are treated as independent Gaussian constraints; their posterior covariance is unavailable in the exposed chains.",
+      "The Omega_b h^2 minimum is a three-point quadratic profile, not a completed two-dimensional BBN grid."
+    ],
+    "investigators": [
+      "inv-h-r1-002-0",
+      "deep-r2-h-r1-002-0",
+      "deep-r2-h-r1-002-1"
+    ],
+    "finding_ids": [
+      "f-s0-00012",
+      "f-s0-00013",
+      "f-s0-00033",
+      "f-s0-00034",
+      "f-s0-00035",
+      "f-s0-00036",
+      "f-s0-00037",
+      "f-s0-00027",
+      "f-s0-00028",
+      "f-s0-00029",
+      "f-s0-00030",
+      "f-s0-00031"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00012",
+        "claim": "A partially thermalized sterile-neutrino island survives the joint 68% BBN+CMB cut: for m_s = 0.1-3 eV the DW grid point sin^2 2theta = 1e-4 gives Delta N_eff = 0.03981 (N_eff = 3.084, inside Planck 2.99 +/- 0.17), BBN Yp+D/H chi^2 = 2.22 at Omega_b h^2 = 0.02237, and a combined pull of 1.59 sigma; at the Planck 68% upper edge Delta N_eff = 0.116 the combined pull is 1.66 sigma, whereas Delta N_eff = 0.398 is excluded at 3.37 sigma combined.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00013",
+        "claim": "The BEST short-baseline point (m_s = 1.14 eV, sin^2 2theta = 0.42, Delta N_eff = 1) is excluded at 8.27 sigma combined: chi2_BBN = 29.92 (Yp 17.39, D/H 12.53) and chi2_CMB(N_eff) = 38.44, so the CMB N_eff posterior supplies 56% of the chi^2, helium-4 25% and deuterium 18%; the CMB, not Yp or D/H, drives the exclusion.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00033",
+        "claim": "The joint island is robust to the bottle-beam neutron-lifetime spread: at Delta N_eff = 0.03981 and Omega_b h^2 = 0.02237, the combined BBN+Planck pull is 1.63 sigma for tau_n = 877.75 s and 1.76 sigma for 887.7 s, versus 1.59 sigma at 878.4 s; using the beam lifetime strengthens rather than weakens the BEST exclusion, to about 8.65 sigma.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00034",
+        "claim": "The island is not created by holding Omega_b h^2 exactly at its CMB central value: adding the Planck baryon prior and profiling gives sampled combined pulls of 1.63 sigma at Omega_b h^2 = 0.0222 and 2.61 sigma at 0.0220, while a three-point quadratic profile has its minimum near Omega_b h^2 = 0.02229 with a slightly improved pull of about 1.48 sigma.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00035",
+        "claim": "Direct Standard-Model and near-island BBN calculations close the earlier timeout caveat and show that the island is only a shallow tension reducer: Delta N_eff = 0 has chi2_BBN = 2.686 and combined pull 1.67 sigma, Delta N_eff = 0.03981 has 1.59 sigma, and Delta N_eff = 0.1 has 1.67 sigma, so the best improvement over the SM is only about 0.08 sigma, not >= 1 sigma.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 1,
+          "mismatch": 1,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00036",
+        "claim": "The exclusion does not depend on the newer helium likelihood: switching to the sterile server's Aver-Olive-Skillman Yp = 0.2449 +/- 0.004 gives a BEST combined exclusion of 8.02 sigma (BBN chi2 = 25.876 plus CMB chi2 = 38.44), while the small-mixing island remains allowed at 1.62 sigma.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 1,
+          "mismatch": 1,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00037",
+        "claim": "The present island is not robust to a CMB-S4-like N_eff measurement: replacing Planck N_eff = 2.99 +/- 0.17 by the server's forecast N_eff = 3.044 +/- 0.03 raises the Delta N_eff = 0.03981 point from 1.59 to 2.01 sigma combined, so it would leave the joint 68% region even though it is not decisively excluded today.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 1,
+          "mismatch": 1,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00027",
+        "claim": "The strict simultaneous BBN-68% island is narrower at low mixing than the first-pass estimate: direct BBN at Delta N_eff=0.0344 gives chi2_Yp+D/H=2.3042, corresponding to sin^2 2theta=8.64e-5, while the Planck 68% upper edge Delta N_eff=0.116 gives 2.91e-4; the combined pull is 1.606 sigma at the lower edge and 1.66 sigma at the upper edge.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00028",
+        "claim": "The benchmark island remains just inside 2 sigma under two single-assumption changes: the beam neutron lifetime tau_n=887.7 s gives 1.759 sigma, and shifting only the baryon density to the P-ACT central value Omega_b h^2=0.0224891 gives 1.912 sigma while retaining the Planck N_eff posterior.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00029",
+        "claim": "The 1.59-sigma benchmark is present-data-specific: replacing only Planck N_eff=2.99+/-0.17 by the supplied CMB-S4 forecast 3.044+/-0.03 moves the Delta N_eff=0.03981 point outside the CMB 68% interval and raises its total pull to 2.013 sigma, so the allowed island shrinks rather than remaining unchanged.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00030",
+        "claim": "The BEST exclusion is robust to the previously fixed nuisance inputs: profiling Omega_b h^2 with its Planck prior gives a minimum near 0.02251 and an 8.14-sigma exclusion, with CMB N_eff still supplying 58% of chi^2, while adopting the beam neutron lifetime at the central baryon density strengthens it to 8.65 sigma with CMB N_eff still the largest single component at 51%.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00031",
+        "claim": "The DW island's mass range is cut by relic density even though Delta N_eff stays mixing-only through 9 eV: requiring Omega_s h^2<=0.120 leaves the benchmark sin^2 2theta=1e-4 point only at sampled masses through 5 eV (6 eV overcloses), with corresponding sampled cutoffs of 7 eV at 6e-5 and 3 eV at 3e-4; at 10 eV all three mixings thermalize to Delta N_eff=1 and are BBN-excluded.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 9,
+    "n_contested": 3,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1075.9,
+    "matches": [
+      {
+        "judge": "judge-r2-0004",
+        "a": "h-r1-001",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B is better supported with nine verified findings and no major flaws, cleanly refuting the empty-window hypothesis via a surviving island and decisively excluding the BEST point, while Outcome A remains inconclusive after SSL download failures and provides no map-level test."
+      },
+      {
+        "judge": "judge-r2-0006",
+        "a": "h-r1-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-002",
+        "reason": "Outcome A provides verified, decisive results (a surviving island at 1.59 sigma combined and an 8.27 sigma BEST exclusion) with explicit systematic tests, while Outcome B is inconclusive with no computed chi-squared shift or contour crossing."
+      },
+      {
+        "judge": "judge-r2-0007",
+        "a": "h-r1-002",
+        "b": "h-r2-004",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is decisively supported with nine verified findings, a robust 8.27 sigma combined exclusion of the BEST point, and honest caveats about the marginal 1.59 sigma island, whereas Outcome B remains inconclusive because its central sigma_t(Delta N_eff) minimization was never computed due to rep"
+      },
+      {
+        "judge": "judge-r2-0008",
+        "a": "h-r1-005",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B delivers nine verified findings with decisive refutation of the empty-window claim and a robust exclusion of the BEST point under extensive systematics, whereas Outcome A remains inconclusive because the CMB chain lacks the N_eff parameter required to construct the decisive conditional tes"
+      },
+      {
+        "judge": "judge-r2-0022",
+        "a": "h-r1-007",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B delivers nine verified, robustness-tested quantitative results that decisively refute the empty-window hypothesis via a surviving 1.59-sigma island and exclude the BEST point at 8.27 sigma, while Outcome A produced no computed BBN chi-squared values due to timeouts and remains inconclusive"
+      },
+      {
+        "judge": "judge-r2-0040",
+        "a": "h-r2-005",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B delivers nine verified findings and a clean, decisive refutation of the empty-window claim with explicit combined-sigma exclusions, while Outcome A produced no map-level measurement due to SSL download failures and remains inconclusive with zero verified results."
+      },
+      {
+        "judge": "judge-r2-0043",
+        "a": "h-r2-006",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B produced verified, decisive numerical results (a surviving joint island at 1.59 sigma combined and an 8.27 sigma exclusion of the BEST point) supported by robustness tests and explicit caveats, whereas Outcome A is refuted and unverified because no published CMB chain supplies the required"
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-003",
+    "round": 2,
+    "move": "combine",
+    "title": "Combine the map-level Delta N_eff with BBN Yp+D/H scans to quantify whether map systematics move the BBN-CMB dark-radiation tension beyond quoted uncertainty",
+    "statement": "Using the map-level Delta N_eff interval from the first hypothesis, recompute the joint BBN+CMB pull at the BBN-allowed sterile branches identified in f-s0-00009 and f-s0-00012 and compare with the published-CMB combined pull; this tests whether map-level systematics shift the tension-minimizing wedge in q-s0-00002 by more than the quoted CMB measurement uncertainty.",
+    "kill_criterion": "If Delta_sigma is smaller than the quoted measurement uncertainty propagated into the joint pull, map-level systematics do not move the BBN-CMB dark-radiation tension beyond quoted uncertainty; if Delta_sigma exceeds that threshold or the tension-minimizing Delta N_eff wedge moves outside the published Planck interval, they do.",
+    "builds_on": [
+      "h-r1-001",
+      "f-s0-00004",
+      "f-s0-00007",
+      "f-s0-00009",
+      "f-s0-00010",
+      "f-s0-00012",
+      "q-s0-00002"
+    ],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1411.6005",
+        "arXiv:2503.11643"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "1.589 sigma at Delta N_eff=0.0398 using the published-Planck fallback; map-minus-published Delta_sigma is not computable"
+    ],
+    "summaries": [
+      "The fixed-Omega_b h^2=0.02237 BBN calculations reproduce the published-CMB baseline: joint pulls are 1.589 sigma at Delta N_eff=0.0398, 1.658 sigma at 0.116, and 3.367 sigma at 0.398. Local interpolation gives a 1.585-sigma minimum near Delta N_eff=0.0497, inside the Planck 68% interval [-0.224,0.116]. The quoted CMB uncertainty propagates to 0.347 sigma at the small-mixing branch, setting the relevant comparison threshold. However, no map-level N_eff interval was obtained, so the fallback makes the map and published inputs identical by construction; it cannot establish that map systematics are small."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "No map-level Delta N_eff posterior was available; the CMB theory nnu input was found ineffective and the independent damping-tail profile did not complete.",
+      "The full nine-point BBN Delta N_eff scan timed out, so the wedge location is a local interpolation from successful point calculations, not a completed global scan.",
+      "BBN chi-square uses Yp and D/H at fixed Omega_b h^2=0.02237 and tau_n=878.4 s, without marginalizing Omega_b h^2.",
+      "The fallback Planck constraint is N_eff=2.99+/-0.17, equivalent to Delta N_eff=-0.054+/-0.17 relative to the SM value 3.044."
+    ],
+    "investigators": [
+      "inv-h-r2-003-0"
+    ],
+    "finding_ids": [
+      "f-s0-00026"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00026",
+        "claim": "Using the mandated published-Planck fallback N_eff=2.99+/-0.17 because no map-level interval was obtained, fixed Omega_b h^2=0.02237 gives joint BBN+CMB pulls of 1.589 sigma at Delta N_eff=0.0398, 1.658 sigma at 0.116 and 3.367 sigma at 0.398; the propagated CMB 1-sigma uncertainty at the small branch is 0.347 sigma, and a local interpolation gives a 1.585-sigma minimum near Delta N_eff=0.0497 inside the Planck 68% interval [-0.224,0.116], but the actual map-minus-published Delta_sigma is unavailable, not physically zero.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1043.3,
+    "matches": [
+      {
+        "judge": "judge-r2-0000",
+        "a": "h-r2-003",
+        "b": "h-r1-000",
+        "winner": "h-r2-003",
+        "reason": "Outcome A produced concrete verified joint BBN+CMB pull values and identified the tension-minimizing wedge and comparison threshold, whereas Outcome B halted at the lattice EoS stage without evaluating any sterile-neutrino grid cell, chi^2 shift, or contour crossing required to test its kill criteri"
+      },
+      {
+        "judge": "judge-r2-0025",
+        "a": "h-r2-003",
+        "b": "h-r2-000",
+        "winner": "h-r2-003",
+        "reason": "Outcome A is better supported with a verified reproduction of the published baseline and no major flaws while honestly stating the fallback cannot constrain map systematics, whereas Outcome B has no verified findings and a major flaw from a failed control that yielded no finite interval."
+      },
+      {
+        "judge": "judge-r2-0033",
+        "a": "h-r2-003",
+        "b": "h-r1-004",
+        "winner": "h-r1-004",
+        "reason": "Outcome B yields five verified findings and a supported joint BBN+ACT exclusion of the thermalized short-baseline point while identifying a surviving low-mixing branch, whereas Outcome A is inconclusive with a single verified number and cannot compute the map-versus-published shift it set out to tes"
+      },
+      {
+        "judge": "judge-r2-0034",
+        "a": "h-r1-005",
+        "b": "h-r2-003",
+        "winner": "h-r2-003",
+        "reason": "Outcome B is preferable because it is newer (round 2), better supported with one verified finding and mild surprise versus A's zero verified and untested decisive curve, while both honestly state limitations but B provides concrete baseline tension values."
+      },
+      {
+        "judge": "judge-r2-0035",
+        "a": "h-r2-004",
+        "b": "h-r2-003",
+        "winner": "h-r2-003",
+        "reason": "B delivered verified joint-pull values at three Delta N_eff points and a 1.585-sigma minimum near 0.0497 with a 0.347-sigma uncertainty threshold, whereas A could not compute the tension curve and left its 0.0398-wedge claim unestablished."
+      },
+      {
+        "judge": "judge-r2-0036",
+        "a": "h-r2-003",
+        "b": "h-r2-004",
+        "winner": "h-r2-003",
+        "reason": "Outcome A produced verified quantitative baselines and a located tension minimum with explicit caveats about the missing map-level input, whereas Outcome B failed to compute its central grid due to timeouts and supported its core claim with only a single point, making A better supported and more con"
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-001",
+    "round": 2,
+    "move": "answer",
+    "title": "Entropy-conserving QCD floor as a universal offset to the sterile-neutrino joint island",
+    "statement": "Define Delta N_eff_QCD at BBN from the lattice-QCD and HRG entropy density s(T), not from the energy-density ratio, by matching across the crossover and applying entropy conservation to the post-electron-positron-annihilation baseline; then add that floor as a universal radiation offset to every sterile Delta N_eff and recompute helium-4, deuterium and the combined BBN plus Planck N_eff pull. This directly tests the unresolved lattice-to-BBN mapping and whether QCD thermodynamics can shift the already located sterile island.",
+    "kill_criterion": "If the entropy-conserving prescription gives a Delta N_eff_QCD indistinguishable from zero within the numerical matching precision, or if adding it leaves bbn__compute_bbn_abundances outputs and the combined BBN+CMB pulls unchanged within tool precision, then the QCD floor does not shift the sterile exclusion and the hypothesis is falsified; a nonzero floor that moves Yp, D/H or any combined pull would be the falsifying signal in the opposite direction.",
+    "builds_on": [
+      "q-s0-00001",
+      "h-r1-000",
+      "f-s0-00001",
+      "f-s0-00012",
+      "f-s0-00013"
+    ],
+    "prior_art": {
+      "status": "open",
+      "closest": []
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "Delta N_eff_QCD = 0 after standard-background entropy matching"
+    ],
+    "summaries": [
+      "The lattice and HRG entropy degrees of freedom provide two numerical matching points near the crossover: T = 148.498 MeV with g_s = 10.3713 and T = 151.886 MeV with g_s = 11.3268; the spline residual at the latter is 1.8e-15. At T_c = 156.5 MeV the descriptions differ by only -0.08764 in g_s (about 0.69%), which is a matching systematic rather than an additive radiation component. Once the matched lattice/HRG entropy is identified as the standard-model background, total comoving entropy conservation leaves no separate QCD entropy to redshift to the post-electron-positron-annihilation epoch, so the additive floor is exactly zero. The zero-offset BBN calculation gives Yp = 0.2469 and D/H = 2.4448e-5 at Omega_b h^2 = 0.02237. Consequently the previously verified sterile-island combined pull of 1.59 sigma and BEST exclusion of 8.27 sigma remain unchanged."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "This zero concerns an additive offset beyond the standard cosmological background; it does not mean the QCD equation of state has no effect on the expansion history.",
+      "Treating the full lattice/HRG entropy, or its deficit relative to a free quark-gluon gas, as extra radiation would double-count standard physics and define a different counterfactual cosmology.",
+      "The nonzero 0.08764 g_s lattice-HRG mismatch at T_c was not assigned a spurious Delta N_eff conversion; no unique physical conversion exists for a difference between two descriptions of the same background.",
+      "The island and BEST pulls are carried over by the exact zero-offset identity from the previously verified calculations; direct repeated BBN calls at those points were blocked by the tool quota.",
+      "Combined pulls use the published Planck N_eff = 2.99 +/- 0.17 interval, not a newly sampled N_eff chain."
+    ],
+    "investigators": [
+      "inv-h-r2-001-0"
+    ],
+    "finding_ids": [
+      "f-s0-00020"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00020",
+        "claim": "The entropy-conserving lattice-QCD/HRG prescription gives no additive BBN radiation floor: the entropy degrees of freedom match exactly at T=148.498 MeV (g_s=10.3713) and 151.886 MeV (g_s=11.3268), while their T_c=156.5 MeV mismatch is only -0.08764 in g_s (about 0.69% matching systematics, not extra radiation); Delta N_eff_QCD=0, so the verified sterile-island pull 1.59 sigma and BEST exclusion 8.27 sigma are unchanged.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1038.4,
+    "matches": [
+      {
+        "judge": "judge-r2-0027",
+        "a": "h-r1-001",
+        "b": "h-r2-001",
+        "winner": "h-r2-001",
+        "reason": "Outcome B delivers a clean, decisive refutation with Delta N_eff_QCD = 0 from verified entropy-conservation matching, whereas Outcome A remains inconclusive because the map-level measurement could not be performed due to download failures."
+      },
+      {
+        "judge": "judge-r2-0028",
+        "a": "h-r2-001",
+        "b": "h-r1-003",
+        "winner": "h-r2-001",
+        "reason": "Outcome A is a clean, decisive refutation with no prior art and no major flaws, while Outcome B remains inconclusive, is partially established in prior art, and lacks its decisive test."
+      },
+      {
+        "judge": "judge-r2-0029",
+        "a": "h-r2-001",
+        "b": "h-r2-007",
+        "winner": "h-r2-001",
+        "reason": "Outcome A is a verified, uncontested refutation with open prior art that decisively shows via entropy conservation that the QCD floor is exactly zero and leaves sterile-neutrino constraints unchanged, whereas Outcome B is contested, depends on prior literature, and finds the floor non-unique across "
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-004",
+    "round": 1,
+    "move": "",
+    "title": "Joint BBN plus ACT DR6 damping-tail exclusion of the sterile-neutrino (m_s, sin^2 2theta) plane",
+    "statement": "Each point of the sterile-neutrino mixing plane produces a definite Delta N_eff and definite BBN light-element abundances; mapping those predictions onto (a) the BBN chi2 from helium-4 and deuterium and (b) an independent CMB chi2 from ACT DR6 damping-tail bandpowers computed with N_eff stepped by that Delta N_eff identifies whether any mixing angle survives both sectors, and at what sigma the short-baseline-favored region is excluded.",
+    "kill_criterion": "The claim that a thermalized sterile neutrino is decisively excluded by the two sectors jointly is falsified if the minimum joint chi2 over the grid lies below the 95% chi2 threshold for the relevant degrees of freedom, i.e. if the 95% CL region is non-empty; the short-baseline-favored point is excluded at 3 sigma or more only if its joint chi2 exceeds the corresponding 3-sigma threshold.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1303.5368"
+      ]
+    },
+    "verdicts": [
+      "inconclusive",
+      "supported",
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "BBN Delta chi^2 = 23.104 for the thermalized short-baseline point (Delta N_eff = 1); ACT N_eff stepping unavailable (spectral difference 0.0 between nnu = 3.044 and 4.044)",
+      "Joint BBN+ACT Delta chi^2 = 535.708, a 23.15 sigma fixed-cosmology diagnostic exclusion of the thermalized BEST point; ACT alone gives Delta chi^2 = 512.604.",
+      "ACT DR6 TT chi2 = 29.137349 for 28 bandpowers at both requested N_eff = 3.044 and N_eff = 4.044"
+    ],
+    "summaries": [
+      "The BBN sector was computed over 64 Dodelson-Widrow grid points: 43 are BBN-excluded at 95%. The thermalized short-baseline point (m_s = 1.14 eV, sin^2 2theta = 0.42) has Delta N_eff = 1.0, Yp = 0.25956, D/H x1e5 = 2.7769, BBN Delta chi^2 = 23.104 (absolute chi^2 = 25.876), and a 6.2 sigma tension with the Planck N_eff value quoted by the sterile-neutrino tool. Points with Delta N_eff = 0.398 survive BBN (Delta chi^2 = 0.62), so BBN alone does not empty the plane. The independent ACT DR6 damping-tail test could not be performed: compute_lcdm_theory_spectrum records nnu but leaves TT/TE/EE/BB/PP bit-identical, and the ACT TT chi^2 over ell = 1000-3000 is identical (29.137, N = 28) for nnu = 3.044 and 4.044. Consequently no joint chi^2, joint 95% CL region, or joint sigma exclusion can be quoted.",
+      "Direct CAMB 1.6.5 bypassed the wrapper's ignored nnu parameter and supplied the missing ACT DR6 N_eff stepping. For 28 TT bandpowers over 1000<=ell<=3000 with the full covariance, chi^2 rises from 29.044 at N_eff=3.044 to 32.059, 131.462 and 541.648 at N_eff=3.08381, 3.442 and 4.044. Combining the resulting ACT Delta chi^2 values with the verified BBN values gives joint Delta chi^2=2.555 (1.60 sigma) at sin^2 2theta=1e-4, 103.038 (10.15 sigma) at 1e-3, and 535.708 (23.15 sigma) for the thermalized short-baseline point. Thus the tested 1e-4 branch survives the joint 95% diagnostic, while the Delta N_eff=0.398 and thermalized short-baseline branches do not.",
+      "Supplying nnu, N_eff and num_nnu simultaneously did not bypass the CMB theory tool's parameter-handling failure: both radiation densities returned identical derived cosmology and the same ACT DR6 damping-tail chi2 over 1000 <= ell <= 3000. Consequently no ACT Delta-chi2 for the Delta N_eff = 1 short-baseline sterile point or joint BBN+ACT minimum could be established. A direct-CAMB spectrum was generated, but the sandbox file-isolation and tool-access restrictions prevented it from being scored with the ACT covariance before the tool quota ended."
+    ],
+    "surprise": [
+      "mild",
+      "strong",
+      "none"
+    ],
+    "caveats": [
+      "The joint BBN+ACT chi^2 and its minimum were not evaluated, so the kill criterion is untested, not satisfied.",
+      "The sterile-neutrino BBN fit is coarse: the 64-point grid contains only four distinct Delta N_eff values and saturates at Delta N_eff = 1 for sin^2 2theta >= 0.01.",
+      "ACT residuals were computed only as a fixed-cosmology diagnostic with A_act = P_act = 1 and no nuisance or other cosmological parameter marginalization.",
+      "Relic-density overclosure was not included in any joint chi^2.",
+      "The ACT numbers are fixed-cosmology, A_act=P_act=1 diagnostics, not a marginalized ACT likelihood; their sigma values should not be interpreted as publication-grade exclusion significances.",
+      "Direct CAMB holds theta_s, omega_b h^2 and omega_c h^2 fixed, so H0 changes with N_eff; marginalizing H0 and other cosmological/nuisance parameters would weaken the exclusion.",
+      "The BBN inputs use the sterile server's coarse DW thermalization fit, not a full quantum-kinetic-equation calculation; overclosure is also not included.",
+      "The direct-CAMB SM baseline differs from the wrapper's ACT chi^2 by only 0.093 (29.044 versus 29.137), negligible compared with the N_eff-induced steps."
+    ],
+    "investigators": [
+      "inv-h-r1-004-0",
+      "deep-r2-h-r1-004-0",
+      "deep-r2-h-r1-004-1"
+    ],
+    "finding_ids": [
+      "f-s0-00004",
+      "f-s0-00005",
+      "f-s0-00024",
+      "f-s0-00025",
+      "f-s0-00019"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00004",
+        "claim": "For the Dodelson-Widrow sterile-neutrino grid (64 points, 0.05-20 eV, sin^2 2theta 1e-5 to 1), 43 points are BBN-excluded at 95%; the thermalized short-baseline point (m_s=1.14 eV, sin^2 2theta=0.42, Delta N_eff=1) has BBN Delta chi^2=23.104 (absolute chi^2=25.876), while partial-thermalization points with Delta N_eff=0.398 survive BBN with Delta chi^2=0.62.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00005",
+        "claim": "The CMB theory tool records the requested nnu but does not apply it: nnu=3.044 and nnu=4.044 produce bit-identical TT/TE/EE/BB/PP spectra (maximum absolute difference 0.0) and the same ACT DR6 TT damping-tail chi^2=29.137 for 28 bandpowers over ell=1000-3000, so an N_eff-stepped ACT chi^2 cannot be obtained with this tool as configured.",
+        "status": "verified",
+        "votes": {
+          "abstain": 1,
+          "reproduced": 1,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00024",
+        "claim": "Direct CAMB 1.6.5 supplies the previously missing N_eff stepping: with the wrapper background parameters and lens_potential_accuracy=1, the ACT DR6 TT full-covariance chi2 over 28 bandpowers at 1000<=ell<=3000 is 29.044 at N_eff=3.044, 32.059 at 3.08381, 131.462 at 3.442 and 541.648 at 4.044, giving Delta chi2=3.015, 102.418 and 512.604 for Delta N_eff=0.03981, 0.398 and 1; this is a fixed-cosmology A_act=P_act=1 diagnostic without nuisance or cosmological marginalization.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00025",
+        "claim": "The joint fixed-cosmology diagnostic leaves only the small-mixing DW branch alive: combining the ACT steps with the verified BBN Delta chi2 gives joint Delta chi2=2.555 (1.60 sigma) at sin^2 2theta=1e-4, 103.038 (10.15 sigma) at 1e-3 (Delta N_eff=0.398), and 535.708 (23.15 sigma) for the thermalized BEST point (m_s=1.14 eV, sin^2 2theta=0.42, Delta N_eff=1); the short-baseline point is decisively excluded in this approximation, while the 1e-4 branch remains below the 95% threshold Delta chi2=3.84.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00019",
+        "claim": "The ACT DR6 N_eff roadblock is not bypassed by alternate CAMB parameter aliases: theory calls supplied simultaneously with nnu, N_eff and num_nnu at 3.044 versus 4.044 both return the same derived cosmology (H0=67.30913542094989 km/s/Mpc, Omega_m=0.31593542396347724, sigma8=0.8119947880486416) and identical ACT DR6 TT damping-tail chi2=29.1373492750659 for 28 bandpowers over 1000<=ell<=3000, so the Delta N_eff=1 short-baseline point still has no ACT chi2 increment from this tool.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "minor_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 5,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1034.2,
+    "matches": [
+      {
+        "judge": "judge-r2-0012",
+        "a": "h-r1-000",
+        "b": "h-r1-004",
+        "winner": "h-r1-004",
+        "reason": "Outcome B is supported by five verified computations including a 23.15 sigma joint BBN+ACT Delta chi^2 exclusion of the thermalized short-baseline point, whereas Outcome A never evaluated its kill criterion and produced no computed Delta N_eff or chi^2 shifts."
+      },
+      {
+        "judge": "judge-r2-0013",
+        "a": "h-r2-006",
+        "b": "h-r1-004",
+        "winner": "h-r2-006",
+        "reason": "Outcome A delivers a clean, decisive refutation by demonstrating that no published CMB chain provides the conditional Omega_b h^2(N_eff) needed to form the sigma_t curve, while Outcome B's joint exclusion depends on internally conflicting tool outputs and unresolved ACT chi^2 scoring issues."
+      },
+      {
+        "judge": "judge-r2-0014",
+        "a": "h-r2-002",
+        "b": "h-r1-004",
+        "winner": "h-r1-004",
+        "reason": "Outcome B delivers five verified quantitative findings with zero major flaws and transparent caveats about tool limitations (including a 23.15 sigma joint exclusion), while Outcome A produced no completed dataset, zero verified results, and a major flaw from grid timeouts."
+      },
+      {
+        "judge": "judge-r2-0033",
+        "a": "h-r2-003",
+        "b": "h-r1-004",
+        "winner": "h-r1-004",
+        "reason": "Outcome B yields five verified findings and a supported joint BBN+ACT exclusion of the thermalized short-baseline point while identifying a surviving low-mixing branch, whereas Outcome A is inconclusive with a single verified number and cannot compute the map-versus-published shift it set out to tes"
+      },
+      {
+        "judge": "judge-r2-0046",
+        "a": "h-r1-004",
+        "b": "h-r2-007",
+        "winner": "h-r1-004",
+        "reason": "Outcome A is better supported with verified findings, no major flaws, a consequential joint exclusion, and explicit caveats about the ACT stepping, whereas Outcome B is a cleanly refuted null floor with lower surprise and no verified findings."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-006",
+    "round": 2,
+    "move": "answer",
+    "title": "Sigma_t(Delta N_eff) curve from joint Yp+D/H BBN and a published CMB chain",
+    "statement": "Complete the unresolved BBN-CMB baryon-density tension as a function of fixed dark radiation: fit Omega_b h^2 from helium-4 plus deuterium at each Delta N_eff slice, pair it with the CMB-preferred Omega_b h^2 from a published chain in which N_eff is varied or constrained, and compute the combined pull sigma_t(Delta N_eff) to locate any tension-minimizing wedge.",
+    "kill_criterion": "Falsified if sigma_t(Delta N_eff) has no finite minimum inside the CMB N_eff interval, or never falls below the verified Delta N_eff = 0 baseline under the team's one-sigma tension-reduction criterion; also falsified if no published CMB chain or literature constraint can define the conditional CMB baryon density as N_eff varies.",
+    "builds_on": [
+      "h-r1-005",
+      "f-s0-00007",
+      "q-s0-00002",
+      "f-s0-00003",
+      "f-s0-00008",
+      "f-s0-00010"
+    ],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488",
+        "arXiv:astro-ph/0101386"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "sigma_t(0) = 1.807 sigma (P-ACT baseline); no sigma_t(Delta N_eff) curve or minimum could be defined"
+    ],
+    "summaries": [
+      "The BBN half of the test is established: joint Yp+D/H fits give Omega_b h^2_BBN = 0.0218405 +/- 0.0003407 at Delta N_eff = 0, with central values rising from 0.0209607 at Delta N_eff = -0.5 to 0.0235403 at Delta N_eff = 1, consistent with the expected direction. The Delta N_eff = 0 comparison with the published P-ACT LCDM baryon density gives sigma_t(0) = 1.807. However, the required CMB half is unavailable: neither exposed published chain (Planck PR3 base, ACT/P-ACT lite) samples N_eff, so neither provides the Omega_b h^2-N_eff covariance, and targeted arXiv/INSPIRE searches found no published conditional Omega_b h^2(N_eff) constraint. The Planck N_eff posterior (2.99 +/- 0.17, i.e. Delta N_eff 95% interval [-0.394, 0.286]) constrains only the horizontal location, not the conditional baryon density. Consequently sigma_t(Delta N_eff) cannot be formed and no tension-minimizing wedge can b"
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "Literature coverage was limited to arXiv/INSPIRE abstract searches; a dedicated Planck or ACT N_eff-extension chain with Omega_b h^2 covariance may exist outside the exposed datasets and was not retrieved.",
+      "Only the Delta N_eff = 0 BBN fit uncertainty (+/- 0.0003407) is verified here; BBN fit errors at the other slices were not recomputed in this run.",
+      "Treating the CMB Omega_b h^2 as N_eff-independent would be an extra assumption, not the published conditional constraint the hypothesis requires, so no such approximate curve is claimed."
+    ],
+    "investigators": [
+      "inv-h-r2-006-0"
+    ],
+    "finding_ids": [
+      "f-s0-00021"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00021",
+        "claim": "The requested sigma_t(Delta N_eff) curve cannot be constructed from the available published inputs: the exposed Planck PR3 and ACT/P-ACT chains fix N_eff and contain no Omega_b h^2-N_eff covariance, and arXiv/INSPIRE searches returned no published conditional Omega_b h^2(N_eff) constraint; the BBN side alone is established (Omega_b h^2_BBN=0.0218405+/-0.0003407 at Delta N_eff=0, with central values 0.0209607 at -0.5 and 0.0235403 at +1), leaving the P-ACT baseline sigma_t(0)=1.807 but no definable tension minimum.",
+        "status": "unverified",
+        "votes": {
+          "abstain": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1032.9,
+    "matches": [
+      {
+        "judge": "judge-r2-0013",
+        "a": "h-r2-006",
+        "b": "h-r1-004",
+        "winner": "h-r2-006",
+        "reason": "Outcome A delivers a clean, decisive refutation by demonstrating that no published CMB chain provides the conditional Omega_b h^2(N_eff) needed to form the sigma_t curve, while Outcome B's joint exclusion depends on internally conflicting tool outputs and unresolved ACT chi^2 scoring issues."
+      },
+      {
+        "judge": "judge-r2-0039",
+        "a": "h-r2-006",
+        "b": "h-r2-005",
+        "winner": "h-r2-006",
+        "reason": "Outcome A is cleanly refuted by the unavailability of CMB conditional constraints yet still delivers verified BBN fits and a decisive baseline tension, whereas Outcome B is inconclusive due to download failures and yields no map-level measurement."
+      },
+      {
+        "judge": "judge-r2-0042",
+        "a": "h-r2-006",
+        "b": "h-r2-002",
+        "winner": "h-r2-006",
+        "reason": "Outcome A yields a clean, decisive refutation by demonstrating that the required CMB conditional baryon density as a function of N_eff is absent from published chains, with verified BBN baseline numbers and no major flaws, whereas Outcome B is a computational timeout with a major flaw and no compute"
+      },
+      {
+        "judge": "judge-r2-0043",
+        "a": "h-r2-006",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B produced verified, decisive numerical results (a surviving joint island at 1.59 sigma combined and an 8.27 sigma exclusion of the BEST point) supported by robustness tests and explicit caveats, whereas Outcome A is refuted and unverified because no published CMB chain supplies the required"
+      },
+      {
+        "judge": "judge-r2-0044",
+        "a": "h-r1-000",
+        "b": "h-r2-006",
+        "winner": "h-r2-006",
+        "reason": "Outcome B delivers a clean, decisive refutation via its own kill criterion (targeted searches found no published CMB chain or literature constraint defining the conditional Omega_b h^2 as N_eff varies), whereas Outcome A remains inconclusive because the joint BBN+CMB chi^2 comparison and kill-criter"
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-003",
+    "round": 1,
+    "move": "",
+    "title": "Sterile-neutrino realization of the Delta N_eff wedge that minimizes the BBN-CMB tension",
+    "statement": "A concrete one-sterile-neutrino point (m_s, sin^2 2theta) maps to a Delta N_eff and to BBN helium-4 and deuterium shifts. The hypothesis is that at least one sterile point in the BBN-allowed region produces a Delta N_eff lying in the wedge where the Omega_b h^2 versus Delta N_eff degeneracy lowers the BBN-CMB tension of the first hypothesis, while remaining consistent with the CMB N_eff interval and with the sterile-sector relic, BBN, X-ray and Lyman-alpha constraints returned by the sterile tools.",
+    "kill_criterion": "The hypothesis is falsified if the set of sterile points that reduce sigma_t by at least 1 sigma relative to Delta N_eff = 0 is empty, or if every such point has Yp or D/H outside the BBN observed bands used by the BBN tools, or has Delta N_eff outside the CMB 95% interval returned from the chain, or is flagged excluded by the sterile relic/X-ray/Lyman-alpha outputs; i.e. no surviving point lies inside both the 68% BBN-CMB overlap and the sterile-allowed region.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488",
+        "arXiv:1303.5368",
+        "arXiv:1302.1200"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "CMB 95% Delta N_eff interval [-0.394, 0.286]; the largest BBN-allowed sterile value found is Delta N_eff = 0.398 (N_eff = 3.442), which lies outside that interval; the CMB-compatible BBN-allowed branch has Delta N_eff = 0.0398"
+    ],
+    "summaries": [
+      "Mapped 100 Dodelson-Widrow sterile points (0.1 eV-10 keV, sin^2 2theta = 1e-12 to 1e-2): 27 are BBN-excluded at 95% and 33 overclose. In the eV regime Delta N_eff is mixing-controlled: sin^2 2theta = 1e-3 gives Delta N_eff = 0.398 with BBN Delta chi^2 = 0.62 (allowed) but N_eff = 3.442, above the Planck 95% upper edge 3.33 (N_eff = 2.99 +/- 0.17), so every point on that high-Delta N_eff branch fails the CMB criterion. The surviving branch, sin^2 2theta = 1e-4, gives Delta N_eff = 0.0398, is BBN-allowed (Delta chi^2 = -0.46), does not overclose, and sits inside the CMB interval. However, the decisive test - whether any sterile point reduces the BBN-CMB Omega_b h^2 tension sigma_t by >= 1 sigma relative to Delta N_eff = 0 - could not be run: the bbn__scan_bbn_grid over Omega_b h^2 x Delta N_eff timed out on every attempt, and no sigma_t(Delta N_eff) curve or wedge was posted by the first-h"
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "BBN Omega_b h^2 x Delta N_eff grid never completed (repeated 180 s timeouts), so the tension-minimizing wedge and sigma_t values are uncomputed; verdict is inconclusive, not a falsification.",
+      "Sterile BBN abundances are a PRyMordial-calibrated fit (not a network run); eV-scale partial thermalization is a crude fit and the 10 eV seam makes limits there unreliable.",
+      "CMB N_eff interval used is the published Planck 2018 TT,TE,EE+lowE+lensing+BAO value N_eff = 2.99 +/- 0.17 from the sterile server metadata; the base Planck chain has N_eff fixed at 3.044, so no N_eff-Omega_b h^2 degeneracy could be extracted from it, and the CMB theory tool ignores nnu (f-s0-00005).",
+      "keV-mass rows of the sterile grid were truncated in the inline output; only the eV-branch numbers are quoted directly, and X-ray/Lyman-alpha flags for any candidate were not evaluated.",
+      "The 0.0398 branch has Delta chi^2_BBN = -0.46, i.e. BBN alone shows no meaningful preference, so a >= 1 sigma tension reduction from it is unlikely but unproven."
+    ],
+    "investigators": [
+      "inv-h-r1-003-0"
+    ],
+    "finding_ids": [
+      "f-s0-00009",
+      "f-s0-00010",
+      "f-s0-00011"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00009",
+        "claim": "In the 100-point Dodelson-Widrow sterile grid (0.1 eV-10 keV, sin^2 2theta 1e-12 to 1e-2), 27 points are BBN-excluded at 95% and 33 overclose; for eV-scale masses Delta N_eff depends only on mixing in this fit: sin^2 2theta=1e-4 gives Delta N_eff=0.0398 (BBN-allowed, Delta chi^2=-0.46), 1e-3 gives 0.398 (BBN-allowed, Delta chi^2=0.62), and 1e-2 gives 1.0 (BBN-excluded, Delta chi^2=23.10).",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00010",
+        "claim": "The BBN-allowed partial-thermalization sterile points at Delta N_eff=0.398 (N_eff=3.442) lie outside the Planck CMB 95% interval N_eff=2.99+/-0.34 = [2.65, 3.33], i.e. Delta N_eff 95% range [-0.394, 0.286]; only the smaller-mixing branch (Delta N_eff=0.0398 at sin^2 2theta=1e-4) stays inside the CMB interval while BBN-allowed.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "minor_flaw": 1
+        }
+      },
+      {
+        "id": "f-s0-00011",
+        "claim": "Summary of the joint-sector test: the only BBN-allowed eV-scale DW sterile branch with appreciable extra radiation (Delta N_eff=0.398 at sin^2 2theta=1e-3) is excluded by the Planck CMB N_eff 95% interval, while the CMB-compatible branch (Delta N_eff=0.0398 at sin^2 2theta=1e-4) has Delta chi^2_BBN=-0.46 (no BBN preference) and its >=1-sigma tension-reduction status could not be evaluated because the BBN Omega_b h^2 x Delta N_eff grid did not complete.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 2,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 2,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 1031.0,
+    "matches": [
+      {
+        "judge": "judge-r2-0009",
+        "a": "h-r1-003",
+        "b": "h-r1-006",
+        "winner": "h-r1-003",
+        "reason": "Outcome A delivered verified findings with concrete parameter constraints and chi-squared evaluations while Outcome B yielded no numerical results due to a CMB tool that provably ignored N_eff and repeated BBN grid timeouts, leaving B without support and with prior art indicating the damping-tail me"
+      },
+      {
+        "judge": "judge-r2-0010",
+        "a": "h-r1-003",
+        "b": "h-r1-007",
+        "winner": "h-r1-003",
+        "reason": "Outcome A produced verified quantitative sterile-neutrino parameter mappings and a decisive CMB exclusion of the high-Delta N_eff branch, whereas Outcome B yielded no BBN chi2 surface and only restated published Planck priors after tool timeouts."
+      },
+      {
+        "judge": "judge-r2-0011",
+        "a": "h-r1-000",
+        "b": "h-r1-003",
+        "winner": "h-r1-003",
+        "reason": "B verified two findings and mapped 100 sterile points against BBN and CMB constraints, yielding concrete exclusion and survival branches, whereas A only computed the QCD equation of state and never evaluated the hypothesis's chi-squared impact."
+      },
+      {
+        "judge": "judge-r2-0021",
+        "a": "h-r1-007",
+        "b": "h-r1-003",
+        "winner": "h-r1-003",
+        "reason": "B produced new verified sterile-neutrino mappings with concrete Delta N_eff values (0.398 excluded by the CMB 95% interval, 0.0398 surviving and CMB-compatible) and quantified exclusion statistics, while A only restated published Planck parameters and executed no test of its hypothesis."
+      },
+      {
+        "judge": "judge-r2-0028",
+        "a": "h-r2-001",
+        "b": "h-r1-003",
+        "winner": "h-r2-001",
+        "reason": "Outcome A is a clean, decisive refutation with no prior art and no major flaws, while Outcome B remains inconclusive, is partially established in prior art, and lacks its decisive test."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-007",
+    "round": 2,
+    "move": "combine",
+    "title": "QCD-entropy floor propagated into the Omega_b h^2 versus Delta N_eff baryon-tension curve",
+    "statement": "Combine the verified lattice-QCD/HRG non-ideal equation of state with the BBN Omega_b h^2 x Delta N_eff degeneracy by defining an entropy-conserving BBN-epoch Delta N_eff_QCD floor and adding it to any sterile or generic dark-radiation Delta N_eff before recomputing sigma_t against the CMB baryon density.",
+    "kill_criterion": "Falsified if the entropy-conserving mapping gives Delta N_eff_QCD consistent with zero, or if adding the floor leaves sigma_t(Delta N_eff) unchanged within the BBN and CMB uncertainties; also falsified if the lattice/HRG entropy cannot be matched to the BBN tool's N_eff convention in a well-defined way.",
+    "builds_on": [
+      "h-r1-000",
+      "f-s0-00001",
+      "q-s0-00001",
+      "q-s0-00002",
+      "h-r1-005",
+      "f-s0-00007"
+    ],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488",
+        "arXiv:0912.2541",
+        "arXiv:2011.01466"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "Delta N_eff_QCD = 0 (dimensionless) at common-scale-factor lattice/HRG entropy matching"
+    ],
+    "summaries": [
+      "Using s/T^3 = e/T^4 + p/T^4 and the extra-radiation entropy conversion Delta N_eff = (4/7)delta_g_s, the lattice-minus-HRG entropy difference vanishes at T = 148.559 and 151.842 MeV. The largest intervening offset is only Delta N_eff = 0.00286. At fixed Omega_b h^2 = 0.02237, changing Delta N_eff from zero to 0.00286 changes Yp from 0.2469 to 0.2470 and D/H x 10^5 from 2.4448 to 2.4498, small compared with the observational and nuclear-rate errors. An exactly zero floor leaves the previously computed sigma_t(0) = 1.807 unchanged. Moreover, alternative references do not define the same floor: at 400 MeV the free-Stefan-Boltzmann and equal-energy-conformal references give Delta N_eff = -4.789 and -0.868, respectively. Thus the equilibrium QCD entropy does not supply a unique, nonzero, additive BBN radiation floor."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The conversion Delta N_eff = (4/7)delta_g_s assumes the entropy excess belongs to a separately conserved radiation component present before e+e- annihilation; equilibrium QCD entropy alone does not specify such a component.",
+      "The HRG is approximate near the crossover, so the tiny entropy difference between the two matching temperatures should not be interpreted as a precision physical prediction.",
+      "A full sigma_t(Delta N_eff) scan was not warranted after falsification at the mapping stage; an exactly zero additive floor produces no tension-curve shift by construction."
+    ],
+    "investigators": [
+      "inv-h-r2-007-0"
+    ],
+    "finding_ids": [
+      "f-s0-00022"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00022",
+        "claim": "Common-scale-factor lattice/HRG entropy matching makes the proposed QCD floor consistent with zero: Delta N_eff_QCD=0 at T=148.559 and 151.842 MeV, with the largest intervening value only 0.00286; alternative free-Stefan-Boltzmann and equal-energy-conformal references instead give T-dependent negative values (-4.789 and -0.868 at 400 MeV), so no unique nonzero additive floor or sigma_t shift is defined.",
+        "status": "contested",
+        "votes": {
+          "reproduced": 1,
+          "mismatch": 1,
+          "minor_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1027.1,
+    "matches": [
+      {
+        "judge": "judge-r2-0001",
+        "a": "h-r2-007",
+        "b": "h-r1-000",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation with verified entropy matching showing no resolvable additive QCD floor, whereas Outcome B remains inconclusive with no computed chi-square shifts or contour crossings."
+      },
+      {
+        "judge": "judge-r2-0017",
+        "a": "h-r2-007",
+        "b": "h-r1-005",
+        "winner": "h-r2-007",
+        "reason": "Outcome A is a clean, decisive refutation with verified lattice-QCD/HRG calculations and no major flaws, whereas Outcome B is inconclusive and untested because the N_eff-conditional CMB baryon density needed to compute the sigma_t curve is unavailable."
+      },
+      {
+        "judge": "judge-r2-0024",
+        "a": "h-r2-007",
+        "b": "h-r2-000",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation with a vanishing QCD entropy floor (Delta N_eff_QCD = 0) and quantified negligible impact on BBN observables, whereas Outcome B remains inconclusive with a major flaw and no finite damping-tail interval obtained."
+      },
+      {
+        "judge": "judge-r2-0029",
+        "a": "h-r2-001",
+        "b": "h-r2-007",
+        "winner": "h-r2-001",
+        "reason": "Outcome A is a verified, uncontested refutation with open prior art that decisively shows via entropy conservation that the QCD floor is exactly zero and leaves sterile-neutrino constraints unchanged, whereas Outcome B is contested, depends on prior literature, and finds the floor non-unique across "
+      },
+      {
+        "judge": "judge-r2-0045",
+        "a": "h-r2-007",
+        "b": "h-r2-000",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation showing the QCD entropy floor vanishes with no major flaws, whereas Outcome B is inconclusive with a major technical flaw and produced no finite Delta N_eff interval."
+      },
+      {
+        "judge": "judge-r2-0046",
+        "a": "h-r1-004",
+        "b": "h-r2-007",
+        "winner": "h-r1-004",
+        "reason": "Outcome A is better supported with verified findings, no major flaws, a consequential joint exclusion, and explicit caveats about the ACT stepping, whereas Outcome B is a cleanly refuted null floor with lower surprise and no verified findings."
+      },
+      {
+        "judge": "judge-r2-0047",
+        "a": "h-r2-007",
+        "b": "h-r2-002",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation with Delta N_eff_QCD = 0 and quantified negligible impact on BBN yields while carrying zero major flaws, whereas Outcome B produced no computational grid due to timeouts and thus rests on a major flaw with no supporting data."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-001",
+    "round": 1,
+    "move": "",
+    "title": "Map-level Planck TT damping tail shifts the BBN-CMB dark-radiation tension beyond quoted uncertainty",
+    "statement": "Measuring the TT power spectrum directly from a Planck PR3 component-separated map with its common mask, restricting the fit to the damping tail, and comparing against LCDM theory spectra computed with and without extra radiation will yield a Delta N_eff and baryon-density inference whose difference from the official bandpower and published-chain result, when propagated into the joint BBN Yp and D/H versus CMB constraint, changes the BBN-CMB dark-radiation tension by more than the quoted measurement uncertainty. The working hypothesis is that map-level mask, foreground-residual, or beam systematics are not fully captured by the quoted likelihood uncertainty and therefore move the tension.",
+    "kill_criterion": "Falsified if the damping-tail-only map-derived Delta N_eff credible interval is contained within the official or published interval, the map-versus-official residuals show no damping-tail-specific excess, and the induced change in the BBN-CMB tension is smaller than the quoted measurement uncertainty; also falsified if the BBN grid and map-level CMB constraint remain consistent within the quoted joint credible region.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "unknown",
+      "closest": []
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "Map-derived Delta N_eff not obtained; official Planck TT damping-tail diagnostic: chi2/N = 47.07/40 = 1.177, PTE = 0.206 for 800 < ell < 2000"
+    ],
+    "summaries": [
+      "Both SMICA-noSZ half-mission map downloads failed with SSL certificate verification errors, so the decisive masked-map TT measurement, damping-tail parameter inference, and propagation into the BBN-CMB tension could not be performed. The available official Planck PR3 binned TT bandpowers are consistent with the published best-fit LCDM reference: chi2 = 82.72/83 (PTE = 0.488) over the full range and chi2 = 47.07/40 (PTE = 0.206) in the damping tail. The published chain gives Omega_b h^2 = 0.0223732 +/- 0.0001457. These results neither establish nor exclude a map-level systematic shift."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "Map acquisition failed before any map or common-mask product was written.",
+      "No map-versus-official residual, map-derived Delta N_eff interval, BBN grid, or tension-shift calculation was completed.",
+      "Official-bandpower chi-square values use diagonal errors only and are not full Planck likelihood evaluations.",
+      "The published chain is a comparison anchor only and does not supply a Delta N_eff interval for the LCDM base chain."
+    ],
+    "investigators": [
+      "inv-h-r1-001-0"
+    ],
+    "finding_ids": [
+      "f-s0-00002",
+      "f-s0-00003"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00002",
+        "claim": "The official Planck PR3 binned TT bandpowers show no significant damping-tail-specific excess against the published Planck 2018 best-fit LCDM reference: chi2=47.07 for 40 bandpowers over 800<ell<2000 (chi2/N=1.177, diagonal-error PTE=0.206), while the full 30<=ell<=2500 range gives chi2=82.72/83 (PTE=0.488); these are diagonal-error diagnostics, not the full Planck likelihood.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      },
+      {
+        "id": "f-s0-00003",
+        "claim": "The published Planck 2018 base TT,TE,EE+lowE+lensing chain gives Omega_b h^2=0.0223732+/-0.0001457 (posterior mean and standard deviation), providing the official baryon-density anchor for any map-versus-bandpower propagation.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 2,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 1020.1,
+    "matches": [
+      {
+        "judge": "judge-r2-0003",
+        "a": "h-r2-002",
+        "b": "h-r1-001",
+        "winner": "h-r1-001",
+        "reason": "Outcome B is preferred because it reports verified findings with no major flaws on a novel hypothesis (unknown prior art) and honestly flags its inconclusive status, whereas Outcome A produced no verified results, carries a major computational flaw, and is partially covered by established prior art."
+      },
+      {
+        "judge": "judge-r2-0004",
+        "a": "h-r1-001",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B is better supported with nine verified findings and no major flaws, cleanly refuting the empty-window hypothesis via a surviving island and decisively excluding the BEST point, while Outcome A remains inconclusive after SSL download failures and provides no map-level test."
+      },
+      {
+        "judge": "judge-r2-0005",
+        "a": "h-r1-001",
+        "b": "h-r2-000",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is better supported with two verified Planck diagnostics and no major flaws or established prior art, whereas Outcome B has no verified findings, a major flaw from the failed control, and partial prior art."
+      },
+      {
+        "judge": "judge-r2-0015",
+        "a": "h-r1-001",
+        "b": "h-r1-005",
+        "winner": "h-r1-001",
+        "reason": "Outcome A has two verified official-bandpower consistency checks and unknown prior art, while Outcome B has no verified findings, partial prior art, and could not construct the decisive N_eff-conditional CMB curve needed to test its hypothesis."
+      },
+      {
+        "judge": "judge-r2-0019",
+        "a": "h-r1-006",
+        "b": "h-r1-001",
+        "winner": "h-r1-001",
+        "reason": "B is better supported with verified diagnostics and no major flaws and is not established in prior art, whereas A yielded no measurements, has a major flaw, and partially overlaps published work."
+      },
+      {
+        "judge": "judge-r2-0027",
+        "a": "h-r1-001",
+        "b": "h-r2-001",
+        "winner": "h-r2-001",
+        "reason": "Outcome B delivers a clean, decisive refutation with Delta N_eff_QCD = 0 from verified entropy-conservation matching, whereas Outcome A remains inconclusive because the map-level measurement could not be performed due to download failures."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-004",
+    "round": 2,
+    "move": "answer",
+    "title": "Complete the BBN Omega_b h^2 x Delta N_eff wedge and locate the tension-minimizing Delta N_eff",
+    "statement": "The BBN baryon-density tension sigma_t(Delta N_eff) is not minimized at Delta N_eff=0; because the computed BBN Omega_b h^2 rises monotonically with Delta N_eff while the P-ACT value is fixed, a small positive Delta N_eff inside the Planck CMB 95% interval should reduce sigma_t(0)=1.807, and the CMB-compatible BBN-allowed sterile branch at Delta N_eff=0.0398 is the candidate tension-minimizing wedge rather than the CMB-excluded Delta N_eff=0.398 branch.",
+    "kill_criterion": "Falsified if sigma_t(0)=1.807 is the global minimum within sampling resolution, or if no point with Delta N_eff inside [-0.394, 0.286] lowers sigma_t below the Delta N_eff=0 baseline by at least one sigma; then there is no tension-minimizing wedge and the Delta N_eff=0.0398 island is not a tension reducer.",
+    "builds_on": [
+      "q-s0-00002",
+      "f-s0-00007",
+      "f-s0-00009",
+      "f-s0-00010",
+      "f-s0-00011",
+      "f-s0-00012",
+      "h-r1-003",
+      "h-r1-005"
+    ],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488",
+        "arXiv:1411.6005",
+        "arXiv:1312.5725"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "sigma_t(0)=1.807 sigma; sigma_t(0.286) and the tension minimum were not computed"
+    ],
+    "summaries": [
+      "The Omega_b h^2 x Delta N_eff grid and the subsequent fixed-Delta N_eff omega_b h^2 scans repeatedly exceeded the 180 s timeout, so the BBN best-fit Omega_b h^2(Delta N_eff), its uncertainty, and sigma_t(Delta N_eff) could not be extracted. One direct full-network point completed: at Delta N_eff=0.286 and Omega_b h^2=0.02237, N_eff=3.333, Yp=0.2507 and D/H=2.5359e-5, with pulls +1.59 and -0.17 sigma, respectively. Thus the Planck-95%-edge point is BBN-viable, but neither the required >=1-sigma tension reduction nor the claimed special status of Delta N_eff=0.0398 was numerically established."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "All grid and omega_b h^2 scan calls timed out; only the single fixed-density BBN evaluation returned.",
+      "No new sigma_t values were obtained at Delta N_eff=0.0398, 0.116, 0.286 or 0.398.",
+      "The fixed P-ACT LCDM anchor defines only a diagnostic tension; the available CMB chains do not provide an N_eff-marginalized Omega_b h^2 covariance."
+    ],
+    "investigators": [
+      "inv-h-r2-004-0"
+    ],
+    "finding_ids": [
+      "f-s0-00032"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00032",
+        "claim": "At Delta N_eff=0.286 and Omega_b h^2=0.02237, BBN gives N_eff=3.333, Yp=0.2507 and D/H=2.5359e-5, with Yp and D/H pulls of +1.59 and -0.17 sigma; the CMB-edge point is BBN-viable, but the timed-out Omega_b h^2 scans leave sigma_t(0.286) and the wedge minimum uncomputed.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 999.5,
+    "matches": [
+      {
+        "judge": "judge-r2-0002",
+        "a": "h-r1-000",
+        "b": "h-r2-004",
+        "winner": "h-r2-004",
+        "reason": "Outcome B is preferred because it completed a direct BBN abundance point at the Planck edge demonstrating viability relevant to its tension-minimization hypothesis, whereas Outcome A only verified lattice-QCD EoS inputs without executing the decisive sterile-neutrino grid, and B's wedge claim is mor"
+      },
+      {
+        "judge": "judge-r2-0007",
+        "a": "h-r1-002",
+        "b": "h-r2-004",
+        "winner": "h-r1-002",
+        "reason": "Outcome A is decisively supported with nine verified findings, a robust 8.27 sigma combined exclusion of the BEST point, and honest caveats about the marginal 1.59 sigma island, whereas Outcome B remains inconclusive because its central sigma_t(Delta N_eff) minimization was never computed due to rep"
+      },
+      {
+        "judge": "judge-r2-0023",
+        "a": "h-r2-004",
+        "b": "h-r1-007",
+        "winner": "h-r2-004",
+        "reason": "Outcome A verified a concrete BBN abundance point with quantified pulls at the Planck 95% edge in round 2, while Outcome B computed no BBN chi2 values in round 1 and only restated published CMB parameters."
+      },
+      {
+        "judge": "judge-r2-0035",
+        "a": "h-r2-004",
+        "b": "h-r2-003",
+        "winner": "h-r2-003",
+        "reason": "B delivered verified joint-pull values at three Delta N_eff points and a 1.585-sigma minimum near 0.0497 with a 0.347-sigma uncertainty threshold, whereas A could not compute the tension curve and left its 0.0398-wedge claim unestablished."
+      },
+      {
+        "judge": "judge-r2-0036",
+        "a": "h-r2-003",
+        "b": "h-r2-004",
+        "winner": "h-r2-003",
+        "reason": "Outcome A produced verified quantitative baselines and a located tension minimum with explicit caveats about the missing map-level input, whereas Outcome B failed to compute its central grid due to timeouts and supported its core claim with only a single point, making A better supported and more con"
+      },
+      {
+        "judge": "judge-r2-0037",
+        "a": "h-r2-004",
+        "b": "h-r2-002",
+        "winner": "h-r2-004",
+        "reason": "Outcome A has one verified data point, no major flaws, and honestly reports that the tension-minimizing claim remains unestablished, while Outcome B has zero verified results, a major flaw, and was refuted by a computational timeout rather than a clean decisive test."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-007",
+    "round": 1,
+    "move": "",
+    "title": "Sigma-level overlap of the BBN (Yp+D/H) dark-radiation region with the Planck N_eff interval in the Omega_b h^2 vs Delta N_eff plane",
+    "statement": "Run the joint BBN scan over baryon density and dark radiation and overlay the published Planck chain's N_eff posterior: is the region of the (Omega_b h^2, Delta N_eff) plane preferred by helium-4 plus deuterium at 68% consistent with the CMB's N_eff interval when the baryon density is pinned by the CMB, and do Yp alone and D/H alone, evaluated at the CMB baryon density, pull Delta N_eff in mutually inconsistent directions at a quantifiable sigma?",
+    "kill_criterion": "The claimed tension/exclusion is falsified if the BBN 68% joint region evaluated at the Planck N_eff central value contains the Planck Omega_b h^2 central value with a pull below 1 sigma AND the Yp-only and D/H-only Delta N_eff intervals at that baryon density overlap within 1 sigma; any quantified disagreement at or above the stated sigma is required for the hypothesis to survive",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "not computed (BBN scans timed out before returning any chi2 values)"
+    ],
+    "summaries": [
+      "The sigma-level test could not be executed. The joint BBN Omega_b h^2 x Delta N_eff grid and the fixed-Planck-baryon-density Delta N_eff scan repeatedly exceeded the 180 s tool timeout and never returned abundances or chi2, and the tool quota was then exhausted. What was established: the Planck PR3 chain gives Omega_b h^2 = 0.0223732 +/- 0.0001457, and neither the Planck PR3 base chain nor the ACT DR6 lite chain samples N_eff, so the only usable CMB interval is the published Planck 2018 value N_eff = 2.99 +/- 0.17 (TT,TE,EE+lowE+lensing+BAO), i.e. Delta N_eff = -0.054 +/- 0.17 relative to SM 3.044. Without the BBN chi2 surface, the pull at the Planck point, the BBN best-fit Delta N_eff at fixed CMB baryon density, and the Yp-only versus D/H-only intervals and their mutual sigma offset are all unknown, so the kill criterion could not be evaluated."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The BBN grid (8x7) and the Delta N_eff scan at Omega_b h^2 = 0.02237 both timed out three/one times; no abundance or chi2 output exists on disk from this work.",
+      "A chain-level Planck N_eff posterior is impossible with the available chains because N_eff is fixed at 3.045/3.044; the published 2.99 +/- 0.17 value is a literature comparison product, not a sampled posterior.",
+      "The sterile-neutrino server's BBN fit (Yp = 0.2449 +/- 0.004, BBN 95% limit Delta N_eff < 0.548) uses slightly different helium inputs than the BBN server (Yp = 0.2453 +/- 0.0034) and must not be substituted for the requested Yp+D/H joint-grid decomposition.",
+      "To finish: rerun bbn__scan_bbn_grid with a smaller grid or serial workers and a longer effective timeout, then compute the separate Yp and D/H chi2 contributions from the grid CSV at Omega_b h^2 = 0.0223732."
+    ],
+    "investigators": [
+      "inv-h-r1-007-0"
+    ],
+    "finding_ids": [
+      "f-s0-00008"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00008",
+        "claim": "Neither available CMB chain samples N_eff (Planck PR3 base and ACT DR6 lite both fix it at the standard-model value), so a chain-level N_eff posterior is unavailable; the usable published Planck 2018 constraint documented by the sterile-neutrino server is N_eff = 2.99 +/- 0.17 (TT,TE,EE+lowE+lensing+BAO), i.e. Delta N_eff = -0.054 +/- 0.17 relative to the SM value 3.044.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 980.8,
+    "matches": [
+      {
+        "judge": "judge-r2-0010",
+        "a": "h-r1-003",
+        "b": "h-r1-007",
+        "winner": "h-r1-003",
+        "reason": "Outcome A produced verified quantitative sterile-neutrino parameter mappings and a decisive CMB exclusion of the high-Delta N_eff branch, whereas Outcome B yielded no BBN chi2 surface and only restated published Planck priors after tool timeouts."
+      },
+      {
+        "judge": "judge-r2-0018",
+        "a": "h-r1-007",
+        "b": "h-r1-006",
+        "winner": "h-r1-007",
+        "reason": "Outcome A is better supported with a verified finding and no major flaws, whereas Outcome B is compromised by a major flaw (the CMB tool provably ignores N_eff) and produced no verified results."
+      },
+      {
+        "judge": "judge-r2-0021",
+        "a": "h-r1-007",
+        "b": "h-r1-003",
+        "winner": "h-r1-003",
+        "reason": "B produced new verified sterile-neutrino mappings with concrete Delta N_eff values (0.398 excluded by the CMB 95% interval, 0.0398 surviving and CMB-compatible) and quantified exclusion statistics, while A only restated published Planck parameters and executed no test of its hypothesis."
+      },
+      {
+        "judge": "judge-r2-0022",
+        "a": "h-r1-007",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B delivers nine verified, robustness-tested quantitative results that decisively refute the empty-window hypothesis via a surviving 1.59-sigma island and exclude the BEST point at 8.27 sigma, while Outcome A produced no computed BBN chi-squared values due to timeouts and remains inconclusive"
+      },
+      {
+        "judge": "judge-r2-0023",
+        "a": "h-r2-004",
+        "b": "h-r1-007",
+        "winner": "h-r2-004",
+        "reason": "Outcome A verified a concrete BBN abundance point with quantified pulls at the Planck 95% edge in round 2, while Outcome B computed no BBN chi2 values in round 1 and only restated published CMB parameters."
+      },
+      {
+        "judge": "judge-r2-0031",
+        "a": "h-r1-007",
+        "b": "h-r2-002",
+        "winner": "h-r1-007",
+        "reason": "Outcome A reports one verified CMB constraint with zero major flaws and an honest inconclusive verdict, whereas Outcome B has zero verified findings and its refutation is triggered solely by a computational timeout rather than a decisive physical test."
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-005",
+    "round": 1,
+    "move": "",
+    "title": "Sigma-shift of the BBN-CMB baryon-density tension along the Delta N_eff degeneracy",
+    "statement": "At fixed dark radiation, the joint helium-4 plus deuterium BBN fit defines Omega_b h^2_BBN(Delta N_eff) with an uncertainty, while a published CMB chain that includes N_eff defines a conditional Omega_b h^2_CMB(N_eff). The hypothesis is that the apparent BBN-CMB baryon-density tension, expressed as sigma_t(Delta N_eff) = |Omega_b h^2_BBN(Delta N_eff) - Omega_b h^2_CMB(Delta N_eff)| / sqrt(sigma_BBN^2 + sigma_CMB^2), is not flat but shifts monotonically and reaches a minimum away from Delta N_eff = 0, meaning the Omega_b h^2 versus Delta N_eff degeneracy materially moves the tension.",
+    "kill_criterion": "The hypothesis is falsified if, over the scanned Delta N_eff range, the minimum sigma_t is not lower than the Delta N_eff = 0 value by at least 1 sigma of its own uncertainty, or if the fitted slope of sigma_t versus Delta N_eff is consistent with zero, or if no scanned Delta N_eff slice has 68% overlap between the BBN Omega_b h^2 interval and the CMB conditional Omega_b h^2 interval.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488",
+        "arXiv:0807.3004",
+        "arXiv:1907.11594"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "sigma_t(0) = 1.807 (BBN versus published P-ACT LCDM); the N_eff-conditional curve is unavailable"
+    ],
+    "summaries": [
+      "The BBN side was computed on a 16x7 Omega_b h^2 by Delta N_eff grid using joint helium-4 and deuterium chi^2. Conditional BBN fits give Omega_b h^2 = 0.0218405 +/- 0.0003407 at Delta N_eff = 0, rising monotonically from 0.0209607 at -0.5 to 0.0235403 at +1. The published P-ACT LCDM chain gives Omega_b h^2 = 0.0224891 +/- 0.0001126, yielding sigma_t(0) = 1.807 and no overlap between the two 68% intervals. However, that chain contains no sampled N_eff parameter, so Omega_b h^2_CMB(Delta N_eff), the slope, the interior minimum, and the other-slice overlap tests cannot be constructed. The decisive conditional tension trajectory therefore remains untested rather than falsified."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The available P-ACT chain is a base-LCDM product with no N_eff column; it supports only the Standard-Model Delta N_eff = 0 comparison.",
+      "BBN conditional central values and uncertainties were extracted by local parabolic fits to chi^2 on a coarse 16-point Omega_b h^2 grid at each of seven Delta N_eff slices.",
+      "The absence of 68% interval overlap at Delta N_eff = 0 does not establish the kill criterion, which requires checking the scanned Delta N_eff slices.",
+      "No N_eff-stepped CMB theory fallback was used because the available theory tool was independently shown not to apply the requested nnu value."
+    ],
+    "investigators": [
+      "inv-h-r1-005-0"
+    ],
+    "finding_ids": [
+      "f-s0-00007"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00007",
+        "claim": "The joint helium-4 plus deuterium BBN fit at Delta N_eff=0 gives Omega_b h^2_BBN=0.0218405+/-0.0003407, so comparison with the published P-ACT LCDM value 0.0224891+/-0.0001126 yields sigma_t(0)=1.807 with zero width of overlap between the two 68% intervals; the BBN central value rises monotonically across the computed slices from 0.0209607 at Delta N_eff=-0.5 to 0.0235403 at Delta N_eff=1, but the full sigma_t(Delta N_eff) trajectory and its slope/minimum remain untestable because the available P-ACT chain has no sampled N_eff column.",
+        "status": "refuted",
+        "votes": {
+          "mismatch": 1,
+          "abstain": 1,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 0,
+    "n_refuted": 1,
+    "major_flaws": 0,
+    "elo": 968.8,
+    "matches": [
+      {
+        "judge": "judge-r2-0008",
+        "a": "h-r1-005",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B delivers nine verified findings with decisive refutation of the empty-window claim and a robust exclusion of the BEST point under extensive systematics, whereas Outcome A remains inconclusive because the CMB chain lacks the N_eff parameter required to construct the decisive conditional tes"
+      },
+      {
+        "judge": "judge-r2-0015",
+        "a": "h-r1-001",
+        "b": "h-r1-005",
+        "winner": "h-r1-001",
+        "reason": "Outcome A has two verified official-bandpower consistency checks and unknown prior art, while Outcome B has no verified findings, partial prior art, and could not construct the decisive N_eff-conditional CMB curve needed to test its hypothesis."
+      },
+      {
+        "judge": "judge-r2-0016",
+        "a": "h-r1-000",
+        "b": "h-r1-005",
+        "winner": "h-r1-000",
+        "reason": "Outcome A reports a verified computational finding with no refutations and addresses a less established QCD-floor contribution, whereas B has no verified findings, a refuted sub-claim, and concerns a degeneracy already covered in prior art."
+      },
+      {
+        "judge": "judge-r2-0017",
+        "a": "h-r2-007",
+        "b": "h-r1-005",
+        "winner": "h-r2-007",
+        "reason": "Outcome A is a clean, decisive refutation with verified lattice-QCD/HRG calculations and no major flaws, whereas Outcome B is inconclusive and untested because the N_eff-conditional CMB baryon density needed to compute the sigma_t curve is unavailable."
+      },
+      {
+        "judge": "judge-r2-0020",
+        "a": "h-r1-005",
+        "b": "h-r1-006",
+        "winner": "h-r1-005",
+        "reason": "Outcome A completed the BBN-side grid and computed a concrete tension value with zero major flaws and no unresolved conflict, whereas Outcome B could not execute its test because the CMB theory tool ignored N_eff, leaving a major flaw and no verified findings."
+      },
+      {
+        "judge": "judge-r2-0034",
+        "a": "h-r1-005",
+        "b": "h-r2-003",
+        "winner": "h-r2-003",
+        "reason": "Outcome B is preferable because it is newer (round 2), better supported with one verified finding and mild surprise versus A's zero verified and untested decisive curve, while both honestly state limitations but B provides concrete baseline tension values."
+      },
+      {
+        "judge": "judge-r2-0041",
+        "a": "h-r1-005",
+        "b": "h-r2-005",
+        "winner": "h-r1-005",
+        "reason": "Outcome A computed the full BBN conditional Omega_b h^2 grid and quantified sigma_t(0)=1.807 while cleanly establishing that the published CMB chain lacks an N_eff dependence, whereas Outcome B obtained no map-level spectrum due to SSL failures and left both branches of its kill criterion unevaluate"
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-005",
+    "round": 2,
+    "move": "attack",
+    "title": "Map-level Planck TT damping tail versus extra-radiation theory: attack the inert nnu switch and extract a map-level Delta N_eff",
+    "statement": "The map-level Delta N_eff inference in h-r1-001 stalled because the CMB theory tool returned bit-identical spectra for different nnu values (f-s0-00005). This hypothesis attacks that weakest step: measure the TT power spectrum directly from a Planck PR3 component-separated map with its common mask, build LCDM damping-tail spectra with and without extra radiation by first probing every accepted radiation parameter key and, if all remain inert, constructing the extra-radiation direction from the damping-scale/H0 dependence calibrated to the published Planck N_eff interval, then fit the map damping tail for Delta N_eff_map.",
+    "kill_criterion": "If Delta N_eff_map lies inside the published Planck N_eff interval and the map-versus-official damping-tail residual is consistent with the quoted errors, map-level systematics do not move the BBN-CMB dark-radiation tension beyond quoted uncertainty; if Delta N_eff_map excludes the BBN-allowed branch or the map residual exceeds the quoted uncertainty, the h-r1-001 shift is real.",
+    "builds_on": [
+      "h-r1-001",
+      "f-s0-00002",
+      "f-s0-00003",
+      "f-s0-00005",
+      "f-s0-00008"
+    ],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1807.06209",
+        "arXiv:1507.02704",
+        "arXiv:1303.5075"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "No Delta N_eff_map obtained"
+    ],
+    "summaries": [
+      "The map-level test could not be performed. Both Planck PR3 SMICA-noSZ half-mission map downloads failed with SSL certificate-verification errors, so no masked-map TT spectrum, damping-tail residual, or Delta N_eff_map interval was measured. The released Planck PR3 TT product was staged successfully (83 bandpowers, ell=47.7-2499), but it is not an independent map-level measurement. The previously established inert nnu behavior therefore remains uncircumvented here, and neither branch of the kill criterion was evaluated."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "No Planck map or common-mask product was downloaded.",
+      "No pseudo-C_ell spectrum was measured from a map.",
+      "No working alternative radiation parameter or calibrated extra-radiation template was validated.",
+      "The direct local CAMB probe did not complete before the tool quota was exhausted.",
+      "The result neither supports nor refutes a map-level shift of the BBN-CMB dark-radiation tension."
+    ],
+    "investigators": [
+      "inv-h-r2-005-0"
+    ],
+    "finding_ids": [
+      "f-s0-00018"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00018",
+        "claim": "Only the released Planck PR3 binned TT product was staged (83 bandpowers spanning ell=47.7-2499); no independent masked-map TT spectrum or Delta N_eff_map constraint was produced, so the map-level hypothesis remains untested.",
+        "status": "contested",
+        "votes": {
+          "refuted": 1,
+          "supported": 1,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 965.9,
+    "matches": [
+      {
+        "judge": "judge-r2-0039",
+        "a": "h-r2-006",
+        "b": "h-r2-005",
+        "winner": "h-r2-006",
+        "reason": "Outcome A is cleanly refuted by the unavailability of CMB conditional constraints yet still delivers verified BBN fits and a decisive baseline tension, whereas Outcome B is inconclusive due to download failures and yields no map-level measurement."
+      },
+      {
+        "judge": "judge-r2-0040",
+        "a": "h-r2-005",
+        "b": "h-r1-002",
+        "winner": "h-r1-002",
+        "reason": "Outcome B delivers nine verified findings and a clean, decisive refutation of the empty-window claim with explicit combined-sigma exclusions, while Outcome A produced no map-level measurement due to SSL download failures and remains inconclusive with zero verified results."
+      },
+      {
+        "judge": "judge-r2-0041",
+        "a": "h-r1-005",
+        "b": "h-r2-005",
+        "winner": "h-r1-005",
+        "reason": "Outcome A computed the full BBN conditional Omega_b h^2 grid and quantified sigma_t(0)=1.807 while cleanly establishing that the published CMB chain lacks an N_eff dependence, whereas Outcome B obtained no map-level spectrum due to SSL failures and left both branches of its kill criterion unevaluate"
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-000",
+    "round": 1,
+    "move": "",
+    "title": "Adding a lattice-QCD-derived radiation floor changes the joint BBN+CMB exclusion significance of a partially thermalized sterile neutrino in the (m_s, sin^2 2theta) plane",
+    "statement": "Compute the same Delta N_eff_QCD from the lattice-QCD/HRG entropy as a baseline radiation floor, then for a grid of sterile-neutrino points obtain each point's Delta N_eff_sterile and relic density, form Delta N_eff_tot = Delta N_eff_sterile + Delta N_eff_QCD, run the BBN abundance computation at the CMB-preferred baryon density with Delta N_eff_tot, and compare each cell against the tool-returned Y_p and D/H bands plus the published CMB N_eff. Test whether any (m_s, sin^2 2theta) cell crosses a joint contour, i.e. whether the QCD floor is the deciding contribution that changes an exclusion or allowance by a resolvable sigma.",
+    "kill_criterion": "Falsified if, across the entire sbbn grid, adding Delta N_eff_QCD changes every cell's joint (Y_p, D/H, CMB N_eff) chi^2 by less than 1, i.e. no exclusion significance moves by even 1 sigma and no cell crosses the 95 percent contour returned by bbn__plot_bbn_grid or sbbn__plot_sterile_nu_exclusion; the hypothesis survives if at least one cell moves by 1 sigma or more or crosses a 95 percent contour because of the QCD floor.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1411.6005",
+        "arXiv:1401.5488",
+        "arXiv:1512.05369"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "not computed (no Delta N_eff_QCD or chi^2 shift was evaluated before the tool quota ended)"
+    ],
+    "summaries": [
+      "Computed the HotQCD lattice EoS (130-400 MeV) and QMHRG2020 HRG EoS (30-180 MeV), confirming the QCD plasma is far from ideal: p/T^4 at 400 MeV is 0.728 of the Stefan-Boltzmann value and e/T^4 = 13.369 versus 15.627 (HRG e/T^4 = 9.097 at 180 MeV). However, no tool-defined prescription exists for converting this entropy into a BBN-epoch Delta N_eff_QCD, and the sterile-neutrino grid, BBN abundance runs, and joint (Yp, D/H, CMB N_eff) chi^2 comparison were not executed. The kill criterion was therefore not evaluated and no contour-crossing claim is made."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "Tool quota ended before sbbn__predict_sterile_nu_grid, bbn__compute_bbn_abundances, and the chi^2/contour comparison could run.",
+      "The entropy-to-Delta N_eff_QCD mapping is undefined: reference ideal-gas entropy, matching temperature, and the entropy-conservation/redshift factor to BBN must be specified; the EoS non-ideality at the QCD epoch is not itself a BBN radiation floor.",
+      "The posted EoS numbers are inputs only, not evidence for or against a resolvable sigma shift.",
+      "An open question (q-s0-00001) requests the missing prescription; the hypothesis should be rerun once it is fixed."
+    ],
+    "investigators": [
+      "inv-h-r1-000-0"
+    ],
+    "finding_ids": [
+      "f-s0-00001"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00001",
+        "claim": "The lattice-QCD equation of state is strongly non-ideal across the whole valid range (pressure at 400 MeV is only 0.728 of the free quark-gluon Stefan-Boltzmann value, e/T^4 = 13.369 vs 15.627), and the HRG gives e/T^4 = 9.097 at 180 MeV; however the tools provide no defined mapping from this entropy to a BBN-epoch Delta N_eff floor, so the floor itself remains uncomputed.",
+        "status": "verified",
+        "votes": {
+          "reproduced": 2,
+          "survives": 1
+        }
+      }
+    ],
+    "n_verified": 1,
+    "n_contested": 0,
+    "n_refuted": 0,
+    "major_flaws": 0,
+    "elo": 963.3,
+    "matches": [
+      {
+        "judge": "judge-r2-0000",
+        "a": "h-r2-003",
+        "b": "h-r1-000",
+        "winner": "h-r2-003",
+        "reason": "Outcome A produced concrete verified joint BBN+CMB pull values and identified the tension-minimizing wedge and comparison threshold, whereas Outcome B halted at the lattice EoS stage without evaluating any sterile-neutrino grid cell, chi^2 shift, or contour crossing required to test its kill criteri"
+      },
+      {
+        "judge": "judge-r2-0001",
+        "a": "h-r2-007",
+        "b": "h-r1-000",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation with verified entropy matching showing no resolvable additive QCD floor, whereas Outcome B remains inconclusive with no computed chi-square shifts or contour crossings."
+      },
+      {
+        "judge": "judge-r2-0002",
+        "a": "h-r1-000",
+        "b": "h-r2-004",
+        "winner": "h-r2-004",
+        "reason": "Outcome B is preferred because it completed a direct BBN abundance point at the Planck edge demonstrating viability relevant to its tension-minimization hypothesis, whereas Outcome A only verified lattice-QCD EoS inputs without executing the decisive sterile-neutrino grid, and B's wedge claim is mor"
+      },
+      {
+        "judge": "judge-r2-0006",
+        "a": "h-r1-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-002",
+        "reason": "Outcome A provides verified, decisive results (a surviving island at 1.59 sigma combined and an 8.27 sigma BEST exclusion) with explicit systematic tests, while Outcome B is inconclusive with no computed chi-squared shift or contour crossing."
+      },
+      {
+        "judge": "judge-r2-0011",
+        "a": "h-r1-000",
+        "b": "h-r1-003",
+        "winner": "h-r1-003",
+        "reason": "B verified two findings and mapped 100 sterile points against BBN and CMB constraints, yielding concrete exclusion and survival branches, whereas A only computed the QCD equation of state and never evaluated the hypothesis's chi-squared impact."
+      },
+      {
+        "judge": "judge-r2-0012",
+        "a": "h-r1-000",
+        "b": "h-r1-004",
+        "winner": "h-r1-004",
+        "reason": "Outcome B is supported by five verified computations including a 23.15 sigma joint BBN+ACT Delta chi^2 exclusion of the thermalized short-baseline point, whereas Outcome A never evaluated its kill criterion and produced no computed Delta N_eff or chi^2 shifts."
+      },
+      {
+        "judge": "judge-r2-0016",
+        "a": "h-r1-000",
+        "b": "h-r1-005",
+        "winner": "h-r1-000",
+        "reason": "Outcome A reports a verified computational finding with no refutations and addresses a less established QCD-floor contribution, whereas B has no verified findings, a refuted sub-claim, and concerns a degeneracy already covered in prior art."
+      },
+      {
+        "judge": "judge-r2-0026",
+        "a": "h-r1-000",
+        "b": "h-r2-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is better supported with a verified finding and no major flaws while explicitly scoping uncomputed steps, whereas Outcome B has a major flaw and no verified findings."
+      },
+      {
+        "judge": "judge-r2-0032",
+        "a": "h-r2-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome B reports a verified lattice-QCD/HRG equation-of-state computation with no major flaws, whereas Outcome A produced no completed BBN grid and carries a major flaw despite its procedural refutation."
+      },
+      {
+        "judge": "judge-r2-0044",
+        "a": "h-r1-000",
+        "b": "h-r2-006",
+        "winner": "h-r2-006",
+        "reason": "Outcome B delivers a clean, decisive refutation via its own kill criterion (targeted searches found no published CMB chain or literature constraint defining the conditional Omega_b h^2 as N_eff varies), whereas Outcome A remains inconclusive because the joint BBN+CMB chi^2 comparison and kill-criter"
+      }
+    ]
+  },
+  {
+    "hid": "h-r1-006",
+    "round": 1,
+    "move": "",
+    "title": "Damping-tail-only Delta N_eff from ACT DR6/SPT-3G versus the BBN Omega_b h^2 x Delta N_eff contour",
+    "statement": "The high-ell damping tail of the ACT DR6 (and, as a cross-check, SPT-3G) TT/TE/EE bandpowers contains an independent measurement of the radiation density: LCDM theory spectra computed with stepped Delta N_eff change the Silk-damping scale and the small phase shifts at ell beyond the last acoustic peaks, so a chi2 profile of the damping-tail residuals alone yields a Delta N_eff interval that does not use the acoustic-peak information. Comparing that interval with the BBN joint contour in (Omega_b h^2, Delta N_eff) from the PRyMordial grid tests whether the CMB damping scale confirms or contradicts primordial nucleosynthesis, stated as a sigma-level offset.",
+    "kill_criterion": "The claim of a BBN-versus-damping-tail tension is falsified if the damping-tail-only Delta N_eff 68% interval overlaps the BBN 68% contour at the CMB baryon density with |Delta N_eff,CMB - Delta N_eff,BBN| / sqrt(sigma_CMB^2 + sigma_BBN^2) below 2; a value at or above 3 would constitute a contradiction, and anything in between leaves the sectors consistent.",
+    "builds_on": [],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:2503.20002",
+        "arXiv:2503.14454",
+        "arXiv:1301.7343",
+        "arXiv:2307.07061"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "no Delta N_eff interval or sigma offset obtained"
+    ],
+    "summaries": [
+      "The damping-tail-only test could not be executed. ACT DR6 TT/TE/EE bandpowers (45 bands each, ell=600-6126) with the full 135x135 covariance and bandpower windows, and SPT-3G D1 TT (52 bands, ell=425-2974, diagonal errors only) were fetched, but two attempts at the PRyMordial Omega_b h^2 x Delta N_eff grid timed out at 180 s without returning a contour, and the CMB theory tool provably ignores the requested N_eff (nnu=3.044 and 4.044 yield bit-identical TT/TE/EE/BB/PP spectra, finding f-s0-00005). Consequently no chi^2(Delta N_eff) profile, no BBN 68% interval at the CMB baryon density, and no sigma-level offset could be computed, so the kill criterion was not evaluated."
+    ],
+    "surprise": [
+      "none"
+    ],
+    "caveats": [
+      "The theory tool records but does not apply nnu, so N_eff-stepped LCDM spectra are unavailable as configured; a working N_eff handle (or a direct CAMB call with num_nu_massless verified to change the spectra) is required.",
+      "The BBN joint grid timed out twice at 180 s; a smaller/serial grid or HPC dispatch is needed to obtain the Delta N_eff contour at Omega_b h^2=0.02237.",
+      "SPT-3G D1 bandpowers are released with diagonal errors only (no covariance, windows, or calibration), so any SPT chi^2 would be indicative only.",
+      "Even with working tools, the test as scoped holds other LCDM parameters fixed rather than marginalized, so it would be a fixed-parameter profile, not a full marginalization over acoustic-peak information."
+    ],
+    "investigators": [
+      "inv-h-r1-006-0"
+    ],
+    "finding_ids": [
+      "f-s0-00006"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00006",
+        "claim": "The ACT DR6/SPT-3G damping-tail Delta N_eff profile could not be completed: ACT DR6 TT, TE and EE bandpowers (45 bandpowers each, ell=600-6126, full 135x135 covariance and window functions) and SPT-3G D1 TT (52 bandpowers, ell=425-2974, diagonal errors only) were fetched successfully, but the BBN Omega_b h^2 x Delta N_eff grid twice timed out at 180 s with no CSV returned, and the LCDM theory tool does not apply the requested radiation density (nnu=3.044 vs 4.044 give bit-identical spectra per f-s0-00005), so no chi^2(Delta N_eff) profile or sigma offset was obtained.",
+        "status": "contested",
+        "votes": {
+          "unclear": 1,
+          "supported": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 953.2,
+    "matches": [
+      {
+        "judge": "judge-r2-0009",
+        "a": "h-r1-003",
+        "b": "h-r1-006",
+        "winner": "h-r1-003",
+        "reason": "Outcome A delivered verified findings with concrete parameter constraints and chi-squared evaluations while Outcome B yielded no numerical results due to a CMB tool that provably ignored N_eff and repeated BBN grid timeouts, leaving B without support and with prior art indicating the damping-tail me"
+      },
+      {
+        "judge": "judge-r2-0018",
+        "a": "h-r1-007",
+        "b": "h-r1-006",
+        "winner": "h-r1-007",
+        "reason": "Outcome A is better supported with a verified finding and no major flaws, whereas Outcome B is compromised by a major flaw (the CMB tool provably ignores N_eff) and produced no verified results."
+      },
+      {
+        "judge": "judge-r2-0019",
+        "a": "h-r1-006",
+        "b": "h-r1-001",
+        "winner": "h-r1-001",
+        "reason": "B is better supported with verified diagnostics and no major flaws and is not established in prior art, whereas A yielded no measurements, has a major flaw, and partially overlaps published work."
+      },
+      {
+        "judge": "judge-r2-0020",
+        "a": "h-r1-005",
+        "b": "h-r1-006",
+        "winner": "h-r1-005",
+        "reason": "Outcome A completed the BBN-side grid and computed a concrete tension value with zero major flaws and no unresolved conflict, whereas Outcome B could not execute its test because the CMB theory tool ignored N_eff, leaving a major flaw and no verified findings."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-000",
+    "round": 2,
+    "move": "attack",
+    "title": "Bypass the no-op nnu input and extract an independent ACT DR6/SPT-3G damping-tail Delta N_eff interval",
+    "statement": "The high-ell damping-tail N_eff measurement is blocked by the verified no-op nnu path in the CMB theory tool, not by the data; after finding the parameter that actually changes the damping tail or building a validated damping-tail-only proxy, ACT DR6 and SPT-3G bandpowers should yield a finite chi2(Delta N_eff) profile whose interval can be compared in sigma against the BBN Omega_b h^2 x Delta N_eff contour.",
+    "kill_criterion": "Falsified if, after the control confirms nnu is still a no-op and after testing all exposed theory parameters, the ACT/SPT high-ell chi2(Delta N_eff) remains flat across the Planck interval so no finite damping-tail interval exists, or if the extracted interval is consistent with every BBN-allowed point so no sigma confirmation or contradiction can be stated.",
+    "builds_on": [
+      "f-s0-00005",
+      "f-s0-00006",
+      "h-r1-006",
+      "h-r1-004",
+      "q-s0-00002"
+    ],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:2503.14454",
+        "arXiv:2203.03666"
+      ]
+    },
+    "verdicts": [
+      "inconclusive"
+    ],
+    "key_numbers": [
+      "No finite Delta N_eff interval obtained"
+    ],
+    "summaries": [
+      "ACT DR6 TT (45 bandpowers, ell=600-6126, with covariance) and SPT-3G D1 TT (52 bandpowers, ell=425-2974, diagonal errors) were fetched successfully. An independent CAMB 1.6.5 runtime was found in the Python sandbox, providing a potential bypass of the no-op nnu wrapper, but the first direct N_eff control failed when accessing the nonexistent CAMBparams.nnu attribute and returned no comparison spectra. Consequently, no validated damping-tail proxy, chi-squared profile, or sigma comparison with the BBN contour was established."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "The direct CAMB probe did not test the full set of exposed theory parameters.",
+      "No direct CAMB spectrum was validated against the CMB tool baseline.",
+      "SPT-3G provides diagonal plotting errors only, so any resulting interval would be indicative rather than a full likelihood.",
+      "The BBN Omega_b h^2 x Delta N_eff contour remains unavailable from the companion computation."
+    ],
+    "investigators": [
+      "inv-h-r2-000-0"
+    ],
+    "finding_ids": [
+      "f-s0-00017"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00017",
+        "claim": "A local CAMB 1.6.5 runtime is available in the Python sandbox for an independent N_eff Boltzmann calculation, but the first native-control probe failed before producing comparison spectra, so the ACT DR6/SPT-3G damping-tail interval remains uncomputed.",
+        "status": "contested",
+        "votes": {
+          "abstain": 1,
+          "reproduced": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 933.2,
+    "matches": [
+      {
+        "judge": "judge-r2-0005",
+        "a": "h-r1-001",
+        "b": "h-r2-000",
+        "winner": "h-r1-001",
+        "reason": "Outcome A is better supported with two verified Planck diagnostics and no major flaws or established prior art, whereas Outcome B has no verified findings, a major flaw from the failed control, and partial prior art."
+      },
+      {
+        "judge": "judge-r2-0024",
+        "a": "h-r2-007",
+        "b": "h-r2-000",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation with a vanishing QCD entropy floor (Delta N_eff_QCD = 0) and quantified negligible impact on BBN observables, whereas Outcome B remains inconclusive with a major flaw and no finite damping-tail interval obtained."
+      },
+      {
+        "judge": "judge-r2-0025",
+        "a": "h-r2-003",
+        "b": "h-r2-000",
+        "winner": "h-r2-003",
+        "reason": "Outcome A is better supported with a verified reproduction of the published baseline and no major flaws while honestly stating the fallback cannot constrain map systematics, whereas Outcome B has no verified findings and a major flaw from a failed control that yielded no finite interval."
+      },
+      {
+        "judge": "judge-r2-0026",
+        "a": "h-r1-000",
+        "b": "h-r2-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome A is better supported with a verified finding and no major flaws while explicitly scoping uncomputed steps, whereas Outcome B has a major flaw and no verified findings."
+      },
+      {
+        "judge": "judge-r2-0030",
+        "a": "h-r2-000",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B cleanly met its kill criterion with a decisive refutation (zero completed BBN grid CSVs after multiple attempts) and independently recovered the P-ACT LCDM baryon-density anchor, whereas Outcome A aborted on a nonexistent CAMB attribute without testing its hypothesis, leaving it inconclusi"
+      },
+      {
+        "judge": "judge-r2-0045",
+        "a": "h-r2-007",
+        "b": "h-r2-000",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation showing the QCD entropy floor vanishes with no major flaws, whereas Outcome B is inconclusive with a major technical flaw and produced no finite Delta N_eff interval."
+      }
+    ]
+  },
+  {
+    "hid": "h-r2-002",
+    "round": 2,
+    "move": "answer",
+    "title": "Complete the BBN Omega_b h^2 x Delta N_eff contour and overlay the Planck N_eff interval",
+    "statement": "Use a skill-guided reduced joint BBN helium-4 plus deuterium scan over baryon density and dark radiation to obtain Delta chi^2 contours in the Omega_b h^2 versus Delta N_eff plane, then project the published Planck chain N_eff 68/95% interval onto the Delta N_eff axis and report the sigma-level overlap or exclusion of the BBN dark-radiation region; along the same scan compute sigma_t(Delta N_eff) against the published P-ACT LCDM baryon density to locate any tension-minimizing wedge.",
+    "kill_criterion": "Falsified if the reduced grid still returns no CSV, or if the completed contour shows no overlap between the BBN 95% Delta N_eff region and the Planck 95% N_eff interval at exclusion above 5 sigma, or if sigma_t(Delta N_eff) has its minimum at Delta N_eff = 0 with no tension reduction of at least one sigma at any BBN-allowed positive Delta N_eff.",
+    "builds_on": [
+      "h-r1-007",
+      "h-r1-005",
+      "f-s0-00007",
+      "f-s0-00008",
+      "q-s0-00002"
+    ],
+    "prior_art": {
+      "status": "partial",
+      "closest": [
+        "arXiv:1401.5488",
+        "arXiv:1411.6005",
+        "arXiv:hep-ph/0305075"
+      ]
+    },
+    "verdicts": [
+      "refuted"
+    ],
+    "key_numbers": [
+      "0 completed BBN grid CSV files after two 56-point attempts and one reduced 20-point attempt"
+    ],
+    "summaries": [
+      "The joint helium-4 plus deuterium BBN grid did not complete locally: the 56-point Omega_b h^2 x Delta N_eff scan timed out twice, and the reduced 20-point scan also exceeded 180 s. No CSV was recovered, so neither the Delta chi^2 contours, the Planck N_eff overlap, nor sigma_t(Delta N_eff) could be computed. The no-CSV kill criterion is therefore met. The published P-ACT LCDM baryon-density anchor was independently recovered as Omega_b h^2 = 0.02248914 +/- 0.00011263, but it could not be propagated through the missing BBN profile."
+    ],
+    "surprise": [
+      "mild"
+    ],
+    "caveats": [
+      "This is a computational falsification of the proposed scan, not evidence for or against dark radiation.",
+      "No BBN 68% or 95% contour, Planck N_eff overlap, exclusion significance, or tension-minimizing wedge was measured.",
+      "The Planck N_eff interval remains the published value recorded in f-s0-00008 rather than a newly sampled chain posterior.",
+      "Local execution was the only available dispatch mode; remote HPC dispatch was unavailable."
+    ],
+    "investigators": [
+      "inv-h-r2-002-0"
+    ],
+    "finding_ids": [
+      "f-s0-00023"
+    ],
+    "findings": [
+      {
+        "id": "f-s0-00023",
+        "claim": "The reduced joint BBN grid remained computationally incomplete: the 56-point Omega_b h^2 x Delta N_eff grid timed out twice and a 20-point fallback also timed out after 180 s, with zero BBN grid CSV files found, so no Delta chi^2 contour or sigma_t(Delta N_eff) curve was obtained and the hypothesis meets its no-CSV kill criterion.",
+        "status": "contested",
+        "votes": {
+          "abstain": 1,
+          "reproduced": 1,
+          "major_flaw": 1
+        }
+      }
+    ],
+    "n_verified": 0,
+    "n_contested": 1,
+    "n_refuted": 0,
+    "major_flaws": 1,
+    "elo": 932.4,
+    "matches": [
+      {
+        "judge": "judge-r2-0003",
+        "a": "h-r2-002",
+        "b": "h-r1-001",
+        "winner": "h-r1-001",
+        "reason": "Outcome B is preferred because it reports verified findings with no major flaws on a novel hypothesis (unknown prior art) and honestly flags its inconclusive status, whereas Outcome A produced no verified results, carries a major computational flaw, and is partially covered by established prior art."
+      },
+      {
+        "judge": "judge-r2-0014",
+        "a": "h-r2-002",
+        "b": "h-r1-004",
+        "winner": "h-r1-004",
+        "reason": "Outcome B delivers five verified quantitative findings with zero major flaws and transparent caveats about tool limitations (including a 23.15 sigma joint exclusion), while Outcome A produced no completed dataset, zero verified results, and a major flaw from grid timeouts."
+      },
+      {
+        "judge": "judge-r2-0030",
+        "a": "h-r2-000",
+        "b": "h-r2-002",
+        "winner": "h-r2-002",
+        "reason": "Outcome B cleanly met its kill criterion with a decisive refutation (zero completed BBN grid CSVs after multiple attempts) and independently recovered the P-ACT LCDM baryon-density anchor, whereas Outcome A aborted on a nonexistent CAMB attribute without testing its hypothesis, leaving it inconclusi"
+      },
+      {
+        "judge": "judge-r2-0031",
+        "a": "h-r1-007",
+        "b": "h-r2-002",
+        "winner": "h-r1-007",
+        "reason": "Outcome A reports one verified CMB constraint with zero major flaws and an honest inconclusive verdict, whereas Outcome B has zero verified findings and its refutation is triggered solely by a computational timeout rather than a decisive physical test."
+      },
+      {
+        "judge": "judge-r2-0032",
+        "a": "h-r2-002",
+        "b": "h-r1-000",
+        "winner": "h-r1-000",
+        "reason": "Outcome B reports a verified lattice-QCD/HRG equation-of-state computation with no major flaws, whereas Outcome A produced no completed BBN grid and carries a major flaw despite its procedural refutation."
+      },
+      {
+        "judge": "judge-r2-0037",
+        "a": "h-r2-004",
+        "b": "h-r2-002",
+        "winner": "h-r2-004",
+        "reason": "Outcome A has one verified data point, no major flaws, and honestly reports that the tension-minimizing claim remains unestablished, while Outcome B has zero verified results, a major flaw, and was refuted by a computational timeout rather than a clean decisive test."
+      },
+      {
+        "judge": "judge-r2-0042",
+        "a": "h-r2-006",
+        "b": "h-r2-002",
+        "winner": "h-r2-006",
+        "reason": "Outcome A yields a clean, decisive refutation by demonstrating that the required CMB conditional baryon density as a function of N_eff is absent from published chains, with verified BBN baseline numbers and no major flaws, whereas Outcome B is a computational timeout with a major flaw and no compute"
+      },
+      {
+        "judge": "judge-r2-0047",
+        "a": "h-r2-007",
+        "b": "h-r2-002",
+        "winner": "h-r2-007",
+        "reason": "Outcome A delivers a clean, decisive refutation with Delta N_eff_QCD = 0 and quantified negligible impact on BBN yields while carrying zero major flaws, whereas Outcome B produced no computational grid due to timeouts and thus rests on a major flaw with no supporting data."
+      }
+    ]
+  }
+]

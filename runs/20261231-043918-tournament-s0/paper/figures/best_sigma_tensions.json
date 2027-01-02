@@ -1,0 +1,36 @@
+{
+ "caption": "Tension in standard deviations for the fixed BEST point from the CMB N_eff measurement and from the BBN Yp and D/H pulls. Bars show the reported pull for each probe.",
+ "panels": [
+  {
+   "xlabel": "Probe",
+   "ylabel": "Tension [$\\sigma$]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Fixed BEST point",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "CMB $N_{\\rm eff}$",
+       "y": 6.2,
+       "finding": "f-s0-00001"
+      },
+      {
+       "x": "BBN $Y_p$",
+       "y": 4.17,
+       "finding": "f-s0-00002"
+      },
+      {
+       "x": "BBN D/H",
+       "y": 3.54,
+       "finding": "f-s0-00002"
+      }
+     ]
+    }
+   ],
+   "references": []
+  }
+ ]
+}

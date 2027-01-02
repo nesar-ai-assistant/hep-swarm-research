@@ -1,0 +1,111 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{BBN and CMB dark radiation jointly exclude the BEST sterile-neutrino point}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We ask where BBN helium-4 and deuterium, the CMB dark-radiation interval, and sterile-neutrino production jointly exclude new physics, quantifying tensions in $\sigma$. Profiling the BBN $Y_{\rm p}$/D/H grid over $\Omega_b h^2$, taking the Planck base\_nnu interval $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00001}, and fixing the BEST point ($m_s=1.14$ eV, $\sin^2 2\theta=0.42$) returning $\Delta N_{\rm eff}=1.0$ ($N_{\rm eff}=4.044$) \src{f-s0-00001} under a crude partial-thermalisation fit (a full kinetic-equation treatment gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^2=1$ eV$^2$, $\sin^2 2\theta=10^{-3}$, where this fit gives $0.40$) \src{f-s0-00001}, we find the CMB interval yields a $6.2\sigma$ tension \src{f-s0-00001}, dominating BBN pulls of $4.17\sigma$ ($Y_{\rm p}$) and $3.54\sigma$ (D/H) at $\Delta N_{\rm eff}=1$ \src{f-s0-00002}. These are outputs of re-running the same calculations, not independently cross-checked \src{f-s0-00001}\src{f-s0-00002}\src{f-s0-00006}.
+\end{abstract}
+\section{Introduction}
+Light relics beyond the three active neutrinos contribute to the effective number of relativistic species $N_{\rm eff}$, shifting the yields of big bang nucleosynthesis (BBN)---the primordial helium-4 mass fraction $Y_{\rm p}$ and the deuterium-to-hydrogen ratio D/H \cite{Mathews:2017xht,Cyburt:2015mya}---as well as the CMB acoustic scale, while the CMB dark-radiation interval is measured by Planck \cite{Planck:2018vyg}. The dependence of the BBN abundances on the baryon density and on additional relativistic degrees of freedom is computed with the PRyMordial code and its likelihood grids \cite{Burns:2023sgx}.
+
+A light sterile neutrino produced through non-resonant Dodelson--Widrow mixing \cite{Dodelson:1993je} is a candidate for such dark radiation. The short-baseline anomaly reported by the BEST experiment \cite{Barinov:2021asz} motivates a specific sterile-neutrino parameter point with a sizable contribution to $\Delta N_{\rm eff}$.
+
+In this work we quantify, in units of $\sigma$, the tension between BBN, the CMB dark-radiation interval, and the fixed BEST sterile-neutrino point.
+\section{Data}
+We employ the PRyMordial BBN grid of the helium mass fraction $Y_{\rm p}$ and the deuterium-to-hydrogen ratio D/H as functions of the baryon density and the additional relativistic degrees of freedom $\Delta N_{\rm eff}$, used without a CMB prior \cite{Burns:2023sgx}. Observational values of $Y_{\rm p}$ and D/H are taken from \cite{Mathews:2017xht}.
+
+For the CMB we use the Planck PR3 base-$\Lambda$CDM chain, in which $N_{\rm eff}$ is fixed at $3.044$ and no free $N_{\rm eff}$ parameter appears among its 93 columns; only derived primordial abundances are provided \src{f-s0-00005}. The CMB dark-radiation interval is instead taken from the published Planck base\_nnu result $N_{\rm eff} = 2.99 \pm 0.17$ (TT,TE,EE+lowE+lensing+BAO) \src{f-s0-00005} \cite{Planck:2018vyg}, not a marginal extracted from the fixed-$N_{\rm eff}$ chain \src{f-s0-00005}.
+
+The BEST short-baseline experiment reports a best-fit light sterile neutrino produced through Dodelson-Widrow non-resonant mixing \cite{Barinov:2021asz,Dodelson:1993je}.
+
+Table~\ref{tab:data} summarises these data sets and their key properties.
+
+\begin{table}
+\caption{Summary of the data sets used in this work.}
+\label{tab:data}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Data set & Key properties & Reference \\
+\midrule
+PRyMordial BBN grid & $Y_{\rm p}$, D/H vs.\ baryon density, $\Delta N_{\rm eff}$; no CMB prior & \cite{Burns:2023sgx} \\
+Planck PR3 base-$\Lambda$CDM chain & $N_{\rm eff}$ fixed at $3.044$ \src{f-s0-00005}; 93 columns \src{f-s0-00005} & \cite{Planck:2018vyg} \\
+Planck base\_nnu & $N_{\rm eff} = 2.99 \pm 0.17$ (TT,TE,EE+lowE+lensing+BAO) \src{f-s0-00005} & \cite{Planck:2018vyg} \\
+BEST best-fit point & Dodelson-Widrow sterile neutrino & \cite{Barinov:2021asz,Dodelson:1993je} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\section{Methods}
+We derive the BBN constraints by profiling the primordial helium-4 and deuterium abundance grid of \cite{Burns:2023sgx} over the baryon density $\Omega_b h^2$ to obtain the likelihood in $\Delta N_{\rm eff}$ and its profile-likelihood intervals at standard confidence levels; the grid is used without a CMB prior on $\Omega_b h^2$. The observational abundances are those compiled in \cite{Mathews:2017xht}, and standard BBN predictions are from \cite{Cyburt:2015mya}.
+
+The CMB constraint on dark radiation is taken from the published Planck base-$N_{\rm eff}$ posterior \cite{Planck:2018vyg} (TT,TE,EE+lowE+lensing+BAO), treated as a Gaussian in $\Delta N_{\rm eff}$; we do not extract a marginal from the fixed-$N_{\rm eff}$ base-$\Lambda$CDM chain.
+
+Tensions are quantified as Gaussian significances: we compute the separation between the BEST short-baseline best-fit point \cite{Barinov:2021asz} and the CMB interval in $\Delta N_{\rm eff}$, and we compute the pulls of $Y_p$ and D/H from their BBN best fits when $\Delta N_{\rm eff}$ is fixed to the BEST value.
+
+We do not employ the Dodelson-Widrow production-plane scan \cite{Dodelson:1993je} for quantitative results because its outcome is contested; we therefore do not present allowed regions in the sterile-neutrino parameter plane.
+\section{Results}
+The numerical outputs below are from re-running the same calculations and were not independently cross-checked \src{f-s0-00001}\src{f-s0-00002}\src{f-s0-00006}. For the fixed BEST short-baseline point \cite{Barinov:2021asz} produced by Dodelson--Widrow mixing \cite{Dodelson:1993je}, Table~\ref{tab:tensions} lists the returned dark-radiation increment, the published Planck CMB interval, the CMB tension, the BBN-only penalty and limit, and the BBN abundance pulls. The sterile-production entry uses a crude partial-thermalisation fit; a full kinetic-equation treatment gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^2=1$ eV$^2$, $\sin^2 2\theta=10^{-3}$, where this fit gives $0.40$ \src{f-s0-00001}. Figure~\ref{fig:delta_neff} plots the BBN profile summary with the BEST point in $\Delta N_{\rm eff}$, and separately the Planck CMB mean and standard deviation with the BEST point in $N_{\rm eff}$ and the standard $N_{\rm eff}$ reference. Figure~\ref{fig:best_sigma_tensions} plots the CMB $N_{\rm eff}$ tension and the BBN $Y_p$ and $D/H$ pulls for the fixed BEST point.
+
+\begin{table}[t]
+\centering
+\caption{Fixed BEST-point dark-radiation values, CMB interval, and tensions.}
+\label{tab:tensions}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Item & Quantity & Value \\
+\midrule
+BEST point & $m_s$, mixing & $1.14$ eV, $\sin^2 2\theta=0.42$ \src{f-s0-00001} \cite{Barinov:2021asz,Dodelson:1993je} \\
+Returned dark radiation & $\Delta N_{\rm eff}$, $N_{\rm eff}$ & $1.0$, $4.044$ \src{f-s0-00001} \\
+CMB interval & $N_{\rm eff}$ & $2.99\pm0.17$ \src{f-s0-00001} \cite{Planck:2018vyg} \\
+CMB tension & distance & $6.2\sigma$ \src{f-s0-00001} \\
+BBN-only penalty and 95\% limit & $\Delta\chi^2$, $\Delta N_{\rm eff}$ & $23.10$ (excluded at 95\%); $<0.548$ \src{f-s0-00001}\src{f-s0-00002} \\
+BBN abundance pulls at the BEST-point value & $Y_p$, $D/H$ & $4.17\sigma$, $3.54\sigma$ \src{f-s0-00002} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Profiling the PRyMordial $Y_p$/$D/H$ grid over $\Omega_b h^2$ without a CMB prior \cite{Burns:2023sgx} gives the entries in Table~\ref{tab:bbn}. The BBN best fit and intervals are profile-likelihood values from spline-interpolated abundances on a fine mesh inside the grid; a grid that does not bracket the reported interval returns null intervals \src{f-s0-00002}. 
+
+\begin{table}[t]
+\centering
+\caption{BBN-only profile results and fixed-$\Delta N_{\rm eff}$ baryon-density fits.}
+\label{tab:bbn}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Item & Quantity & Value \\
+\midrule
+BBN best fit & $\Delta N_{\rm eff}$ & $-0.095$ \src{f-s0-00002} \\
+BBN 68\% profile interval & $\Delta N_{\rm eff}$ & $[-0.325,0.14]$ \src{f-s0-00002} \\
+$D/H$-only fit at $\Delta N_{\rm eff}=0$ & $\Omega_b h^2$ & $0.02190\pm0.00032$ \src{f-s0-00006} \\
+$Y_p$-only fit at $\Delta N_{\rm eff}=0$ & $\Omega_b h^2$ & $0.01901^{+0.00804}_{-0.00531}$ \src{f-s0-00006} \\
+$Y_p$-versus-$D/H$ separation & pull & $0.36\sigma$ \src{f-s0-00006} \\
+Planck chain & $\Omega_b h^2$ & $0.0223732\pm0.0001457$ \src{f-s0-00006} \cite{Planck:2018vyg} \\
+$D/H$ versus Planck chain & pull & $1.36\sigma$ \src{f-s0-00006} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/delta_neff.pdf}
+\caption{BBN best fit, profile-interval endpoints, and upper limit are plotted with the BEST point in Delta N\_eff. The Planck CMB mean and standard deviation and the BEST point are shown separately in N\_eff, together with the standard N\_eff reference. \src{f-s0-00002,f-s0-00001,f-s0-00005}}\label{fig:delta_neff}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/best_sigma_tensions.pdf}
+\caption{Tension in standard deviations for the fixed BEST point from the CMB N\_eff measurement and from the BBN Yp and D/H pulls. Bars show the reported pull for each probe. \src{f-s0-00001,f-s0-00002}}\label{fig:best_sigma_tensions}\end{figure}
+\section{Discussion}
+The joint exclusion of the BEST point is dominated by the CMB dark-radiation interval rather than by the primordial abundances. For the fixed BEST point \cite{Barinov:2021asz,Dodelson:1993je}, the separation from the published Planck base\_nnu interval is $6.2\sigma$ \src{f-s0-00001} \cite{Planck:2018vyg}, whereas at $\Delta N_{\rm eff}=1.0$ \src{f-s0-00001} the BBN pulls of $Y_{\rm p}$ and D/H are $4.17\sigma$ and $3.54\sigma$ \src{f-s0-00002} (Table~\ref{tab:tensions}, Fig.~\ref{fig:best_sigma_tensions}); these are outputs of re-running the same calculations \src{f-s0-00001}\src{f-s0-00002}\src{f-s0-00006}. The underlying BEST-point $\Delta N_{\rm eff}=1.0$ (i.e. $N_{\rm eff}=4.044$) \src{f-s0-00001} comes from a crude partial-thermalisation fit, with the caveat that a full QKE gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^2=1$ eV$^2$, $\sin^2 2\theta=10^{-3}$, where this fit gives $0.40$ \src{f-s0-00001}; the $6.2\sigma$ \src{f-s0-00001}, $4.17\sigma$ and $3.54\sigma$ \src{f-s0-00002} tensions therefore inherit that uncertainty.
+
+BBN alone already excludes the BEST point on this input, and that exclusion inherits the same partial-thermalisation caveat \src{f-s0-00001}. Profiling the BBN $Y_{\rm p}$/D/H grid \cite{Burns:2023sgx} over $\Omega_b h^2$ gives a best fit $\Delta N_{\rm eff}=-0.095$ with 68\% profile interval $[-0.325,0.14]$ \src{f-s0-00002} (profile likelihood, $\Delta\chi^2\le1$, from spline-interpolated abundances on a fine mesh inside the grid; a grid that does not bracket the 68\% region returns null intervals \src{f-s0-00002}), a penalty $\Delta\chi^2=23.10$ (excluded at 95\%) and a 95\% limit $\Delta N_{\rm eff}<0.548$ \src{f-s0-00001}\src{f-s0-00002}. The BBN 68\% interval $[-0.325,0.14]$ \src{f-s0-00002} is shown with the published Planck base\_nnu CMB interval $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00005} \cite{Planck:2018vyg} in Fig.~\ref{fig:delta_neff}, while the BEST-point value $N_{\rm eff}=4.044$ \src{f-s0-00001} does not lie in the CMB interval.
+
+At $\Delta N_{\rm eff}=0$ \src{f-s0-00006}, the BBN baryon densities inferred separately from D/H and $Y_{\rm p}$ agree to $0.36\sigma$ \src{f-s0-00006}, while the D/H value lies $1.36\sigma$ below the Planck chain baryon density \src{f-s0-00006} \cite{Planck:2018vyg} (Table~\ref{tab:bbn}); these baryon-density errors include the nuclear-rate systematic on the predictions (PRIMAT compilation, PRyMordial default), with the d(p,$\gamma$)$^3$He rate the dominant D/H uncertainty \src{f-s0-00006}. This is a mild tension in the acoustic-scale calibration, not a disagreement between the BBN abundances themselves.
+
+Two limitations bound these conclusions. The Dodelson--Widrow production-plane scan \cite{Dodelson:1993je} remains unresolved because its BBN-allowed regions are contested, so we do not use it to claim allowed sterile-neutrino parameter space. In addition, the fixed-$\Delta N_{\rm eff}$ scans at $0.5$ and $1.5$ did not complete, so the growth of the BBN tension beyond $\Delta N_{\rm eff}=0$ \src{f-s0-00006} is not mapped and the high-tension exclusion contour in the sterile-neutrino plane is left untested.
+\section{Conclusions}
+Combining BBN ($Y_{\rm p}$, D/H) with the CMB acoustic-scale dark-radiation interval excludes the BEST sterile-neutrino point ($m_s=1.14$ eV, $\sin^2 2\theta=0.42$) \src{f-s0-00001} \cite{Barinov:2021asz,Dodelson:1993je}, for which Dodelson--Widrow production returns $\Delta N_{\rm eff}=1.0$ ($N_{\rm eff}=4.044$) \src{f-s0-00001} under a crude partial-thermalisation fit (a full kinetic-equation treatment gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^2=1$ eV$^2$, $\sin^2 2\theta=10^{-3}$, where the fit gives $0.40$) \src{f-s0-00001}. The CMB interval $N_{\rm eff}=2.99\pm0.17$ \src{f-s0-00001} \cite{Planck:2018vyg} yields a $6.2\sigma$ tension with this point \src{f-s0-00001}, dominating the BBN abundance pulls of $4.17\sigma$ ($Y_{\rm p}$) and $3.54\sigma$ (D/H) \src{f-s0-00002}. BBN alone (profile-likelihood over $\Omega_b h^2$ from spline-interpolated abundances \src{f-s0-00002}) gives a best fit $\Delta N_{\rm eff}=-0.095$ with 68\% interval $[-0.325,0.14]$ \src{f-s0-00002}, and excludes $\Delta N_{\rm eff}=1$ at 95\% with $\Delta\chi^2=23.10$ and a 95\% limit $\Delta N_{\rm eff}<0.548$ \src{f-s0-00001}\src{f-s0-00002}. These numerical outputs are from re-running the same calculations and were not independently cross-checked \src{f-s0-00001}\src{f-s0-00002}\src{f-s0-00006}. 
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

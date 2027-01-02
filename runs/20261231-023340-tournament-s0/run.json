@@ -1,0 +1,49 @@
+{
+ "id": "20261231-023340-tournament-s0",
+ "date": "2026-12-31 02:33",
+ "strategy": "tournament",
+ "title": "Is the sterile neutrino \u0394N_eff=1 value excluded by BBN and CMB?",
+ "note": "Pinning \u0394N_eff=1.0 is excluded with BBN \u0394\u03c7\u00b2=23.10 and CMB tension 6.2\u03c3. One point at \u0394N_eff=0.323831 lies 0.064\u03c3 from the CMB baryon density, but the full ridge and Lyman-alpha limits remain unmeasured.",
+ "task": "Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Prefer tests that combine at least two independent sectors (nuclear/BBN, CMB background, neutrino mixing, QCD equation of state) and that quantify a degeneracy or a tension in sigma.",
+ "size": "298 agents, 2 round(s)",
+ "models": [
+  "ergo",
+  "mistral-large-4-nvfp4",
+  "muse-spark-bf16"
+ ],
+ "servers": [
+  "bbn",
+  "sbbn",
+  "lattice",
+  "cmb"
+ ],
+ "minutes": 125.5,
+ "tokens": 22519724,
+ "tool_calls": 538,
+ "tool_errors": 70,
+ "built_in_calls": 101,
+ "built_in_errors": 0,
+ "scripts_run": 144,
+ "script_errors": 75,
+ "scripts_that_called_tools": 19,
+ "findings": 33,
+ "status": {
+  "verified": 23,
+  "unverified": 2,
+  "refuted": 5,
+  "contested": 3
+ },
+ "build_on_rate": 0.667,
+ "planted": {
+  "planted": 6,
+  "caught": 6,
+  "accepted": 0
+ },
+ "herding": [],
+ "outcome": "33 findings, 23 verified, 5 refuted",
+ "has_report": true,
+ "paper": "paper.pdf",
+ "is_crowd": false,
+ "words_by": "swarm",
+ "redacted_calls": []
+}

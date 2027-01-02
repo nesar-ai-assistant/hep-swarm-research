@@ -1,0 +1,572 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We address this question by combining multiple independent sectors in each test: nuclear abundances from Big Bang nucleosynthesis \\cite{Burns:2023sgx}, CMB background, lensing and damping-tail observables \\cite{Planck:2018vyg,Lewis:1999bs,ACT:2023dou,SPT-3G:2026uol}, sterile-neutrino mixing and production \\cite{Hannestad:2012ky,Barinov:2021asz,Mirizzi:2013kva}, and, where the equation of state enters the expansion history, the QCD crossover from lattice calculations \\cite{Cheng:2009mg}.",
+       "problem": "invented",
+       "fix": "We address this question by combining multiple independent sectors in each test: nuclear abundances from Big Bang nucleosynthesis \\cite{Burns:2023sgx}, CMB background, lensing and damping-tail observables \\cite{Planck:2018vyg,Lewis:1999bs,ACT:2023dou,SPT-3G:2026uol}, and sterile-neutrino mixing and production \\cite{Hannestad:2012ky,Barinov:2021asz,Mirizzi:2013kva}; the lattice-QCD equation of state across the QCD crossover \\cite{Cheng:2009mg} is generated, but no H(T) production integral is exposed, so the equation-of-state-induced shift in $\\Delta N_{\\rm eff}$ is treated as unmeasured, not combined in the tests."
+      }
+     ],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "and, where the equation of state enters the expansion history, the QCD crossover from lattice calculations \\cite{Cheng:2009mg}.",
+       "problem": "inconsistent",
+       "fix": "remove this clause, or state explicitly that the EOS-induced shift in $\\Delta N_{\\rm eff}$ is not computed and is treated as unmeasured (as the Results state)"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Primordial nucleosynthesis is evaluated with a full nuclear reaction network \\cite{Burns:2023sgx} and cross-checked with an independent BBN likelihood.",
+       "problem": "invented",
+       "fix": "Primordial nucleosynthesis is evaluated with a full nuclear reaction network \\cite{Burns:2023sgx}."
+      },
+      {
+       "quote": "We verified that equivalent spellings of the effective-neutrino-number parameter left the TT, TE, EE, BB and PP spectra unchanged, and therefore computed all $N_{\\rm eff}$-dependent CMB spectra directly with the Boltzmann-solver framework whose $N_{\\rm eff}$ dependence of the lensing potential and damping tail is described by \\cite{Lewis:1999bs}.",
+       "problem": "invented",
+       "fix": "We computed all $N_{\\rm eff}$-dependent CMB spectra directly with the Boltzmann-solver framework whose $N_{\\rm eff}$ dependence of the lensing potential and damping tail is described by \\cite{Lewis:1999bs}."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "The thermalization treatment carries the caveat that a full kinetic-equation calculation gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$ eV$^2$ and $\\sin^2 2\\theta=10^{-3}$, where the cruder fit gives $0.40$ \\src{f-s0-00004}.",
+       "problem": "inconsistent",
+       "fix": "remove from Methods; the identical caveat is repeated in Results and Discussion"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "We evaluate this point with {\\tt sbbn\\_check\\_sterile\\_nu\\_sbl\\_anomaly} and {\\tt sbbn\\_predict\\_sterile\\_nu} at $m_s=1.140175425099138$~eV \\src{f-s0-00001}, $\\sin^2 2\\theta=0.42$ \\src{f-s0-00001}, $\\omega_b h^2=0.02237$ \\src{f-s0-00001} and $\\tau_n=878.4$~s \\src{f-s0-00001} \\cite{Hannestad:2012ky}, and with {\\tt bbn\\_compute\\_bbn\\_abundances} at $\\Delta N_{\\rm eff}=1$ \\src{f-s0-00001} and $\\omega",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "At pinned $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00012} and the CMB baryon density, the BBN assessment is $\\Delta \\chi^2=23.1042$ \\src{f-s0-00001} relative to the Standard Model, already about $4.8\\sigma$ before lensing, with absolute $\\chi^2=25.8756$ \\src{f-s0-00012} from the sterile tool, and $\\Delta \\chi^2=23.1042$ \\src{f-s0-00005} in the {\\tt sbbn\\_predict\\_sterile\\_nu\\_grid} check at $m_s=1.14$~e",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "At pinned $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00012} and the CMB baryon density, the BBN assessment is $\\Delta \\chi^2=23.1042$ \\src{f-s0-00001} relative to the Standard Model, already about $4.8\\sigma$ before lensing, with absolute $\\chi^2=25.8756$ \\src{f-s0-00012} from the sterile tool, and $\\Delta \\chi^2=23.1042$ \\src{f-s0-00005} in the {\\tt sbbn\\_predict\\_sterile\\_nu\\_grid} check at $m_s=1.14$~e",
+       "problem": "unsupported",
+       "fix": "4.8: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "At fixed $\\omega_b h^2=0.02237$ \\src{f-s0-00010} the BBN $95\\%$ limit is $\\Delta N_{\\rm eff}<0.548$ \\src{f-s0-00010}.",
+       "problem": "unsupported",
+       "fix": "0.02237: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "Along the Dodelson-Widrow \\cite{Hannestad:2012ky} BBN $95\\%$ boundary defined by $\\Delta \\chi^2=3.84$ \\src{f-s0-00010} at fixed $\\omega_b h^2=0.02237$ \\src{f-s0-00010}, sampled at $8$ masses from $10$ to $100000$~eV \\src{f-s0-00010}, the sterile-induced extra radiation is $\\Delta N_{\\rm eff}=0.395$ \\src{f-s0-00010} to $0.531$ \\src{f-s0-00010}, but $7$ of $8$ sampled boundary masses overclose with ",
+       "problem": "unsupported",
+       "fix": "0.02237: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The baryon-density degeneracy was quantified by profiling the pinned $\\Delta N_{\\rm eff}=1$ \\src{f-s0-00031} BBN likelihood over $\\omega_b h^2$ from $0.022$ to $0.026$ \\src{f-s0-00031} with $9$ points \\src{f-s0-00031} at $\\tau_n=878.4$~s \\src{f-s0-00031} using {\\tt bbn\\_scan\\_bbn\\_parameter} and {\\tt bbn\\_fit\\_bbn\\_baryon\\_density} \\cite{Burns:2023sgx}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "Replacing $\\tau_n=878.4$~s \\src{f-s0-00001} by the beam value $887.7$~s \\src{f-s0-00033} at $\\omega_b h^2=0.02237$ \\src{f-s0-00033} and $\\Delta N_{\\rm eff}=1$ \\src{f-s0-00033} in {\\tt bbn\\_compute\\_bbn\\_abundances} raises the $Y_p$ pull to $4.74\\sigma$ \\src{f-s0-00033}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "Measured lensing amplitudes relative to the standard Planck LCDM curve are $A_{\\rm lens}=1.009\\pm0.027$ \\src{f-s0-00008} (Planck PR3) \\cite{Planck:2018vyg}, $A_{\\rm lens}=1.018\\pm0.026$ \\src{f-s0-00008} (ACT DR6) \\cite{ACT:2023dou} and $A_{\\rm lens}=0.925\\pm0.025$ \\src{f-s0-00008} (SPT-3G D1, indicative) \\cite{SPT-3G:2026uol}, so Planck and ACT sit slightly above, not below, the $N_{\\rm eff}=3.044",
+       "problem": "unsupported",
+       "fix": "3.044: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "A surviving nonthermal/low-mixing example is the Dodelson-Widrow point $m_s=10$~eV \\src{f-s0-00026}, $\\sin^2 2\\theta=1\\times10^{-5}$ \\src{f-s0-00026} \\cite{Merle:2017jfn}: $\\Delta N_{\\rm eff}=0.323831$ \\src{f-s0-00026} and $\\Omega_s h^2=0.0347682$ \\src{f-s0-00026} (not overclosed), with a three-point parabolic BBN profile giving minimum $\\chi^2$ about $2.399$ only $0.064\\sigma$ \\src{f-s0-00026} fr",
+       "problem": "unsupported",
+       "fix": "2.399: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "\\caption{Sterile production dependence of BBN exclusion at $m_s=1.14$~eV}",
+       "problem": "unsupported",
+       "fix": "1.14: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\caption{Measured CMB lensing amplitudes vs $N_{\\rm eff}=3.044$ reference}",
+       "problem": "unsupported",
+       "fix": "3.044: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "\\midrule\nPlanck PR3 & $1.009\\pm0.027$ \\src{f-s0-00008} & $3.044$ \\src{f-s0-00008} \\\\",
+       "problem": "unsupported",
+       "fix": "3.044: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "ACT DR6 & $1.018\\pm0.026$ \\src{f-s0-00008} & $3.044$ \\src{f-s0-00008} \\\\",
+       "problem": "unsupported",
+       "fix": "3.044: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "SPT-3G D1 (indicative) & $0.925\\pm0.025$ \\src{f-s0-00008} & $3.044$ \\src{f-s0-00008} \\\\",
+       "problem": "unsupported",
+       "fix": "3.044: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "Joint significance without double-counting the damping tail was quantified by profiling $\\omega_b h^2$ at fixed $\\Delta N_{\\rm eff}=1$ \\src{f-s0-00032} with {\\tt bbn\\_fit\\_bbn\\_baryon\\_density} \\cite{Burns:2023sgx}.",
+       "problem": "process",
+       "fix": "describe the physics, not who did the work or how it was organised; name a calculation in words, not by the internal name of a function or file"
+      },
+      {
+       "quote": "The pinned-point BBN minimum is $\\chi^2=18.639$ \\src{f-s0-00032} for $1$~dof \\src{f-s0-00032} ($p=1.58\\times10^{-5}$ \\src{f-s0-00032}, $4.32\\sigma$ \\src{f-s0-00032}); adding only the independent Gaussian Planck $N_{\\rm eff}=2.99\\pm0.17$ \\src{f-s0-00032} term for $N_{\\rm eff}=4.044$ \\src{f-s0-00032} gives joint $\\chi^2=57.079$ \\src{f-s0-00032} for $2$~dof \\src{f-s0-00032} ($p=4.03\\times10^{-13}$ \\s",
+       "problem": "unsupported",
+       "fix": "2.99, 0.17, 4.044: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "At pinned $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00012} and the CMB baryon density, the BBN assessment is $\\Delta \\chi^2=23.1042$ \\src{f-s0-00001} relative to the Standard Model, already about $4.8\\sigma$ before lensing, with absolute $\\chi^2=25.8756$ \\src{f-s0-00012} from the sterile tool, and $\\Delta \\chi^2=23.1042$ \\src{f-s0-00005} in the {\\tt sbbn\\_predict\\_sterile\\_nu\\_grid} check at $m_s=1.14$~eV \\src{f-s0-00011} and $\\sin^2 2\\theta=0.42$ \\src{f-s0-00011} with combine product \\src{f-s0-00005}.",
+       "problem": "unsupported",
+       "fix": "Remove \u201calready about $4.8\\sigma$ before lensing\u201d; f-s0-00005 lists 4.8 under numbers_in_the_claim_no_calculation_printed and no finding computes it."
+      },
+      {
+       "quote": "$\\Delta \\chi^2$ BBN vs SM & $23.1042$ \\src{f-s0-00001} & $23.1042$ \\src{f-s0-00005}",
+       "problem": "misstated",
+       "fix": "The Significance column must not repeat 23.1042: f-s0-00005's checked value is $\\Delta\\chi^2$, not a sigma; put \u201c---\u201d or a supported significance."
+      },
+      {
+       "quote": "Fig.~\\ref{fig:bbn_dchi2_production} plots $\\Delta N_{\\rm eff}$ and BBN $\\Delta \\chi^2$ against sterile mixing angle for this grid.",
+       "problem": "invented",
+       "fix": "Reword: fig:bbn_dchi2_production plots the $m_s=1.14$ eV DW grid and BEST/SBL check against mixing angle, not the 8-mass 10--100000 eV BBN-boundary sample."
+      },
+      {
+       "quote": "A surviving nonthermal/low-mixing example is the Dodelson-Widrow point $m_s=10$~eV \\src{f-s0-00026}, $\\sin^2 2\\theta=1\\times10^{-5}$ \\src{f-s0-00026} \\cite{Merle:2017jfn}: $\\Delta N_{\\rm eff}=0.323831$ \\src{f-s0-00026} and $\\Omega_s h^2=0.0347682$ \\src{f-s0-00026} (not overclosed), with a three-point parabolic BBN profile giving minimum $\\chi^2$ about $2.399$ only $0.064\\sigma$ \\src{f-s0-00026} from the Planck-chain reference.",
+       "problem": "unsupported",
+       "fix": "Remove \u201cminimum $\\chi^2$ about $2.399$\u201d or mark it as not printed by the calculation; f-s0-00026 lists 2.399 in numbers_in_the_claim_no_calculation_printed and no \\src is attached to it."
+      },
+      {
+       "quote": "Direct check at $0.023$ & $20.6869$ \\src{f-s0-00035} & $\\chi^2$ & ---",
+       "problem": "misstated",
+       "fix": "20.6869 is a $\\chi^2$, not $\\omega_b h^2$; move it out of the $\\omega_b h^2$ column, e.g. \u201cDirect check at $0.023$ & --- & $\\chi^2=20.6869$ \\src{f-s0-00035} & ---\u201d."
+      },
+      {
+       "quote": "Low-mixing survivor $m_s=10$~eV, $1\\times10^{-5}$ & $0.323831$ \\src{f-s0-00026} & $0.064\\sigma$ from CMB \\src{f-s0-00026}",
+       "problem": "misstated",
+       "fix": "The BBN $\\Delta\\chi^2$ column should be \u201c---\u201d; 0.064\u03c3 is the separation of the parabolic minimum from the Planck-chain reference, not a BBN $\\Delta\\chi^2$."
+      },
+      {
+       "quote": "CAMB suppression at $L=4$, $\\Delta N_{\\rm eff}=1$ & $2.45\\%$ \\src{f-s0-00007} & $[L(L+1)]^2 C_L^{\\phi\\phi}/2\\pi$ \\src{f-s0-00007}",
+       "problem": "misstated",
+       "fix": "2.45% is a lensing-bandpower suppression, not $A_{\\rm lens}$; remove this row from the $A_{\\rm lens}$ table or relabel the column as bandpower suppression at $L=4$."
+      },
+      {
+       "quote": "Planck $N_{\\rm eff}$ tension alone & $6.20\\sigma$ \\src{f-s0-00002} & $6.20\\sigma$ \\src{f-s0-00002}",
+       "problem": "misstated",
+       "fix": "The $\\chi^2/\\Delta\\chi^2$ cell should be \u201c---\u201d (or the Planck Gaussian $\\chi^2$ if separately sourced); 6.20\u03c3 belongs only in the significance column."
+      },
+      {
+       "quote": "Fixed-$\\theta_s$ lensing $\\Delta \\chi^2$ & $84.896$ \\src{f-s0-00028} & $1.18\\sigma$ above lensing-only \\src{f-s0-00028}",
+       "problem": "misstated",
+       "fix": "\u201c1.18\u03c3 above lensing-only\u201d is not the significance of the $84.896$ lensing $\\Delta\\chi^2$; put \u201c---\u201d there and state the 1.18\u03c3 comparison on the joint row."
+      },
+      {
+       "quote": "the full $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge beyond the pinned $\\Delta N_{\\rm eff}=1$ one-dimensional baryon profile was not returned.",
+       "problem": "inconsistent",
+       "fix": "Remove or correct it: f-s0-00006 and the earlier text report an $8\\times4$ $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ profile with best fit and 68% interval, so the full ridge was returned."
+      }
+     ],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "$\\Delta \\chi^2$ BBN vs SM & $23.1042$ \\src{f-s0-00001} & $23.1042$ \\src{f-s0-00005} \\\\",
+       "problem": "inconsistent",
+       "fix": "replace the Significance-column entry $23.1042$ with the text-stated significance $\\approx 4.8\\sigma$ (or leave the Significance cell blank/--- if it is not a $\\sigma$ value)"
+      },
+      {
+       "section": "results",
+       "quote": "Direct check at $0.023$ & $20.6869$ \\src{f-s0-00035} & $\\chi^2$ & --- \\\\",
+       "problem": "inconsistent",
+       "fix": "move $20.6869$ out of the $\\omega_b h^2$ column (e.g., put $0.023$ in the $\\omega_b h^2$ column and $20.6869$ in a dedicated $\\chi^2$ column, or relabel the row)"
+      },
+      {
+       "section": "results",
+       "quote": "Low-mixing survivor $m_s=10$~eV, $1\\times10^{-5}$ & $0.323831$ \\src{f-s0-00026} & $0.064\\sigma$ from CMB \\src{f-s0-00026} \\\\",
+       "problem": "inconsistent",
+       "fix": "replace the BBN $\\Delta\\chi^2$-column entry $0.064\\sigma$ with the actual $\\chi^2\\approx 2.399$ (or change the column header for this row)"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Against the Planck PR3 $N_{\\rm eff}$ posterior \\cite{Planck:2018vyg} this point carries a $6.20\\sigma$ tension \\src{f-s0-00001};",
+       "problem": "misstated",
+       "fix": "Against the Planck PR3 $N_{\\rm eff}$ posterior \\cite{Planck:2018vyg} this point carries a $6.20\\sigma$ tension \\src{f-s0-00002} (equivalently \\src{f-s0-00017});"
+      },
+      {
+       "quote": "Likewise, the full two-dimensional $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge was not computed in this analysis; only the pinned-$\\Delta N_{\\rm eff}$ one-dimensional baryon profile is measured \\src{f-s0-00025}, so any additional exclusion from the full ridge is not claimed.",
+       "problem": "misstated",
+       "fix": "Likewise, the full two-dimensional $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge did not return before the tool timeout and remains unmeasured \\src{f-s0-00025}, so any additional exclusion from the full ridge is not claimed."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "Lensing amplitudes from Planck and ACT sit above the $N_{\\rm eff}=3.044$ reference \\src{f-s0-00008} \\cite{Planck:2018vyg,ACT:2023dou}.",
+       "problem": "unsupported",
+       "fix": "3.044: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      },
+      {
+       "quote": "The exclusion is production-dependent \\cite{Hannestad:2012ky}: at fixed $\\omega_b h^2=0.02237$ \\src{f-s0-00010} the BBN 95\\% ceiling is $\\Delta N_{\\rm eff}<0.548$ \\src{f-s0-00010}, and low-mixing points such as $m_s=10$~eV, $\\sin^2 2\\theta=1\\times10^{-5}$ with $\\Delta N_{\\rm eff}=0.323831$ \\src{f-s0-00026} avoid overclosure ($\\Omega_s h^2=0.0347682$ \\src{f-s0-00026}) \\cite{Merle:2017jfn}.",
+       "problem": "unsupported",
+       "fix": "0.02237: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We conclude that a fully thermalized light sterile neutrino with $\\Delta N_{\\rm eff}=1$ \\src{f-s0-00001} at the short-baseline BEST corner \\cite{Barinov:2021asz} is decisively excluded in the available production tool \\cite{Mirizzi:2013kva}.",
+       "problem": "overstated",
+       "fix": "We conclude that a fully thermalized light sterile neutrino with $\\Delta N_{\\rm eff}=1$ \\src{f-s0-00001} at the short-baseline BEST corner \\cite{Barinov:2021asz} is excluded in the available production tool at BBN $\\Delta\\chi^2=23.1042$ \\src{f-s0-00001} and Planck $N_{\\rm eff}$ tension $6.20\\sigma$ \\src{f-s0-00002}, subject to the tool's crude partial-thermalisation fit \\src{f-s0-00001}."
+      },
+      {
+       "quote": "BBN alone \\cite{Burns:2023sgx} gives $\\Delta\\chi^2=23.1042$ \\src{f-s0-00001}, with $Y_p$ at $4.17\\sigma$ \\src{f-s0-00001} and D/H at $3.54\\sigma$ \\src{f-s0-00012}, while Planck $N_{\\rm eff}$ tensions the point at $6.20\\sigma$ \\src{f-s0-00002} \\cite{Planck:2018vyg}; the joint significance is $7.25\\sigma$ \\src{f-s0-00032}, rising to $10.39\\sigma$ under the fixed-$\\theta_s$ projection \\src{f-s0-00028} \\cite{Lewis:1999bs}.",
+       "problem": "mixed",
+       "fix": "BBN alone \\cite{Burns:2023sgx} gives $\\Delta\\chi^2=23.1042$ \\src{f-s0-00001}, with $Y_p$ at $4.17\\sigma$ \\src{f-s0-00001} and D/H at $3.54\\sigma$ \\src{f-s0-00012}, while Planck $N_{\\rm eff}$ tensions the point at $6.20\\sigma$ \\src{f-s0-00002} \\cite{Planck:2018vyg}; the BBN+Planck $N_{\\rm eff}$ joint is $7.25\\sigma$ \\src{f-s0-00032}, whereas a separate fixed-$\\theta_s$ BBN+lensing projection gives $10.39\\sigma$ \\src{f-s0-00028} \\cite{Lewis:1999bs}."
+      },
+      {
+       "quote": "Open is the QCD equation-of-state correction to the production integral and hence to $\\Delta N_{\\rm eff}$ and the exact exclusion significance; the full EOS-marginalized two-dimensional ridge was not computed \\cite{Cheng:2009mg}.",
+       "problem": "unsupported",
+       "fix": "Open is the QCD equation-of-state correction to the production integral and hence to $\\Delta N_{\\rm eff}$ and the exact exclusion significance; the EOS-induced shift remains unmeasured \\src{f-s0-00002} \\cite{Cheng:2009mg} (remove the EOS-marginalized two-dimensional ridge clause)."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "the full EOS-marginalized two-dimensional ridge was not computed \\cite{Cheng:2009mg}.",
+       "problem": "inconsistent",
+       "fix": "change to 'the full $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge was not computed' to match the Results section"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Equation-of-state grids across the QCD crossover, including lattice QCD results, are available as input \\cite{Cheng:2009mg}; however, the production-integral shift induced by a custom $H(T)$ is not computed in this analysis and is treated as unmeasured.",
+       "problem": "unsupported",
+       "fix": "remove the clause 'however, the production-integral shift induced by a custom $H(T)$ is not computed in this analysis and is treated as unmeasured' or attach a \\src establishing that this shift is unmeasured"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The ACT DR6 and SPT-3G D1 lensing-amplitude measurements are used as independent checks of the lensing power normalization \\cite{ACT:2023dou,SPT-3G:2026uol}; the SPT-3G point is treated as indicative because of its unmodelled low bias \\cite{SPT-3G:2026uol}.",
+       "problem": "invented",
+       "fix": "Remove the claim that the ACT DR6 and SPT-3G D1 measurements 'are used as independent checks of the lensing power normalization'; no audited finding's how_computed shows this comparison. At most state that these lensing-amplitude measurements exist \\cite{ACT:2023dou,SPT-3G:2026uol} and that the SPT-3G D1 point carries an unmodelled low-bias caveat \\cite{SPT-3G:2026uol}."
+      },
+      {
+       "quote": "We computed all $N_{\\rm eff}$-dependent CMB spectra directly with the Boltzmann-solver framework whose $N_{\\rm eff}$ dependence of the lensing potential and damping tail is described by \\cite{Lewis:1999bs}.",
+       "problem": "invented",
+       "fix": "Remove 'We computed all $N_{\\rm eff}$-dependent CMB spectra directly'; the audited finding f-s0-00004 computes only a Gaussian Planck $N_{\\rm eff}$ tension, |4.044 - 2.99| / 0.17 = 6.2 sigma, not $N_{\\rm eff}$-dependent CMB spectra."
+      },
+      {
+       "quote": "Overclosure is imposed through the sterile density parameter $\\Omega_s h^2$, following the sterile-dark-matter overclosure and radiative-decay considerations of \\cite{Merle:2017jfn}.",
+       "problem": "invented",
+       "fix": "Remove; no audited finding's how_computed shows an overclosure constraint on $\\Omega_s h^2$ being imposed. At most cite \\cite{Merle:2017jfn} for the general overclosure and radiative-decay considerations."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "We profiled the BBN $D/H+Y_p$ likelihood over $\\omega_b h^2$ on an $8\\times4$ grid in $\\omega_b h^2\\times\\Delta N_{\\rm eff}$, with $\\omega_b h^2$ from $0.019$ to $0.026$ \\src{f-s0-00006} and $\\Delta N_{\\rm eff}$ from $-0.5$ to $1$ \\src{f-s0-00006}, with no CMB prior \\src{f-s0-00006} \\cite{Burns:2023sgx}.",
+       "problem": "inconsistent",
+       "fix": "Discussion states 'the full two-dimensional $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge remains unmeasured in this analysis' and Conclusions state 'the full $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge was not computed'; reconcile by clarifying that only a coarse $8\\times4$ grid was evaluated while the full continuous ridge remains unmeasured, or remove the claim that a 2D profile was computed."
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Open is the QCD equation-of-state correction to the production integral and hence to $\\Delta N_{\\rm eff}$ and the exact exclusion significance; the EOS-induced shift remains unmeasured \\src{f-s0-00002} \\cite{Cheng:2009mg}, and the full $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge was not computed.",
+       "problem": "inconsistent",
+       "fix": "Remove the final clause; the FOR REFERENCE section states that the BBN D/H+Y_p likelihood was profiled over an 8x4 grid in omega_b h^2 x Delta N_eff with spline-interpolated abundances \\src{f-s0-00006}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Independent lensing reconstructions provide additional checks of this normalization \\cite{ACT:2023dou,SPT-3G:2026uol}.",
+       "problem": "miscited",
+       "fix": "Independent lensing reconstructions provide checks of the CMB lensing amplitude \\cite{ACT:2023dou,SPT-3G:2026uol}; the SPT-3G D1 amplitude is indicative only because the relevant systematics-emulator and response corrections are not applied."
+      },
+      {
+       "quote": "the lattice-QCD equation of state across the QCD crossover \\cite{Cheng:2009mg} is generated, but no $H(T)$ production integral is exposed, so the equation-of-state-induced shift in $\\Delta N_{\\rm eff}$ is treated as unmeasured, not combined in the tests.",
+       "problem": "invented",
+       "fix": "a controlled production-integral comparison between the lattice-QCD and hadron-resonance-gas equations of state across the QCD crossover is not available, so the equation-of-state-induced shift in $\\Delta N_{\\rm eff}$ is treated as unmeasured, not combined in the tests."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Helium-4, $Y_p$, and deuterium, D/H, are treated as separate abundance pulls and as one joint $\\chi^2$, as functions of the baryon density and $\\Delta N_{\\rm eff}$.",
+       "problem": "invented",
+       "fix": "State only that the SBL-point BBN check gives $\\Delta\\chi^2=23.10$ vs the SM (absolute $\\chi^2=25.88$) \\src{f-s0-00004}, and that the joint BBN grid over baryon density and $\\Delta N_{\\rm eff}$ could not be completed; remove the claim of a joint $\\chi^2$ evaluated as a function of both."
+      },
+      {
+       "quote": "We computed all $N_{\\rm eff}$-dependent CMB spectra directly with the Boltzmann-solver framework whose $N_{\\rm eff}$ dependence of the lensing potential and damping tail is described by \\cite{Lewis:1999bs}.",
+       "problem": "invented",
+       "fix": "Remove the claim that all $N_{\\rm eff}$-dependent CMB spectra were computed; report only the Gaussian Planck $N_{\\rm eff}$ tension $|4.044-2.99|/0.17=6.2\\sigma$ \\src{f-s0-00004}, or add a finding showing the spectra computation."
+      },
+      {
+       "quote": "Because no modified expansion history was inserted into the sterile-production integral, any equation-of-state-induced shift in $\\Delta N_{\\rm eff}$ is treated as unmeasured, not as zero.",
+       "problem": "invented",
+       "fix": "Because the EOS-to-$\\Delta N_{\\rm eff}$ nuisance conversion could not be completed, any equation-of-state-induced shift in $\\Delta N_{\\rm eff}$ is treated as unmeasured, not as zero \\src{f-s0-00004}."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "Across the QCD crossover we tabulated a lattice equation of state from $130$ to $400$ MeV in $100$ points and a hadron-resonance-gas equation of state from $30$ to $180$ MeV in $100$ points \\src{f-s0-00004}; the tabulated values give HRG $e/T^4=9.097$ at $180$ MeV, lattice $e/T^4=13.369$ at $400$ MeV, and a minimum squared sound speed $c_s^2=0.1445$ at $146.4$ MeV \\src{f-s0-00004}, with the lattice equation of state taken from \\cite{Cheng:2009mg}.",
+       "problem": "inconsistent",
+       "fix": "Remove the specific tabulated EOS values (e/T^4 and c_s^2) since the Results never use them\u2014Results only state that a controlled production-integral comparison is 'not available' and the EOS-induced shift is 'unmeasured'; or explicitly state in Methods that these tabulated values are not used in any Results computation."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The fully thermalized short-baseline corner is excluded rather than merely disfavored.",
+       "problem": "overstated",
+       "fix": "The fully thermalized short-baseline corner is strongly disfavored within the stated thermalization treatment (BBN $\\Delta\\chi^2=23.1042$; Planck $N_{\\rm eff}$ tension $6.20\\sigma$), not established as excluded."
+      },
+      {
+       "quote": "Fig.~\\ref{fig:bbn_dchi2_production} shows, for fixed sterile mass, $\\Delta N_{\\rm eff}$ and BBN $\\Delta\\chi^2$ against the sterile mixing angle, with the low-mixing, fully thermalized and best-fit production cases marked; the overclosure requirement is imposed through $\\Omega_s h^2$ following \\cite{Merle:2017jfn}.",
+       "problem": "invented",
+       "fix": "Remove the overclosure clause, or add a \\src showing the $\\Omega_s h^2$ overclosure calculation; the cited figure plots only $\\Delta N_{\\rm eff}$ and BBN $\\Delta\\chi^2$ versus mixing."
+      },
+      {
+       "quote": "Low-mixing points can therefore remain allowed while the fully thermalized short-baseline corner is not.",
+       "problem": "unsupported",
+       "fix": "Remove the low-mixing-allowed claim, or add a \\src for a low-mixing point with its $\\Delta N_{\\rm eff}$ and BBN $\\Delta\\chi^2$ showing it remains allowed."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "A low-mixing $10$~eV Dodelson-Widrow example survives with $\\Delta N_{\\rm eff}=0.323831$, $\\Omega_s h^2=0.0347682$, and a parabolic BBN profile only $0.064\\sigma$ from the Planck baryon reference; it is relativistic at BBN, and its Lyman-alpha allowance is unestablished \\src{f-s0-00026}.",
+       "problem": "overstated",
+       "fix": "A low-mixing $10$~eV Dodelson-Widrow example is not excluded by the computed BBN/overclosure/X-ray mask, with $\\Delta N_{\\rm eff}=0.323831$, $\\Omega_s h^2=0.0347682$, and a parabolic BBN profile only $0.064\\sigma$ from the Planck baryon reference; it is relativistic at BBN, and its Lyman-alpha allowance is unestablished \\src{f-s0-00026}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  }
+ ],
+ "removed": [
+  {
+   "section": "methods",
+   "text": "Primordial nucleosynthesis is evaluated with a full nuclear reaction network \\cite{Burns:2023sgx} and cross-checked with an independent BBN likelihood."
+  },
+  {
+   "section": "methods",
+   "text": "We verified that equivalent spellings of the effective-neutrino-number parameter left the TT, TE, EE, BB and PP spectra unchanged, and therefore computed all $N_{\\rm eff}$-dependent CMB spectra directly with the Boltzmann-solver framework whose $N_{\\rm eff}$ dependence of the lensing potential and damping tail is described by \\cite{Lewis:1999bs}."
+  },
+  {
+   "section": "discussion",
+   "text": "Against the Planck PR3 $N_{\\rm eff}$ posterior \\cite{Planck:2018vyg} this point carries a $6.20\\sigma$ tension \\src{f-s0-00001}; the same thermalization treatment carries the caveat that a full kinetic-equation calculation gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$~eV$^2$ and $\\sin^2 2\\theta=10^{-3}$, where the cruder fit gives $0.40$ \\src{f-s0-00001}."
+  },
+  {
+   "section": "discussion",
+   "text": "Likewise, the full two-dimensional $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge was not computed in this analysis; only the pinned-$\\Delta N_{\\rm eff}$ one-dimensional baryon profile is measured \\src{f-s0-00025}, so any additional exclusion from the full ridge is not claimed."
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "methods",
+   "quote": "The thermalization treatment carries the caveat that a full kinetic-equation calculation gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$ eV$^2$ and $\\sin^2 2\\theta=10^{-3}$, where the cruder fit gives $0.40$ \\src{f-s0-00004}.",
+   "problem": "inconsistent",
+   "fix": "remove from Methods; the identical caveat is repeated in Results and Discussion"
+  },
+  {
+   "section": "conclusions",
+   "quote": "Open is the QCD equation-of-state correction to the production integral and hence to $\\Delta N_{\\rm eff}$ and the exact exclusion significance; the EOS-induced shift remains unmeasured \\src{f-s0-00002} \\cite{Cheng:2009mg}, and the full $\\omega_b h^2\\times\\Delta N_{\\rm eff}$ BBN ridge was not computed.",
+   "problem": "inconsistent",
+   "fix": "Remove the final clause; the FOR REFERENCE section states that the BBN D/H+Y_p likelihood was profiled over an 8x4 grid in omega_b h^2 x Delta N_eff with spline-interpolated abundances \\src{f-s0-00006}."
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:bbn_dchi2_production",
+   "findings": [
+    "f-s0-00034",
+    "f-s0-00005"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:joint_significance",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00032",
+    "f-s0-00028"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:baryon_density_ridge",
+   "findings": [
+    "f-s0-00009",
+    "f-s0-00031",
+    "f-s0-00026"
+   ],
+   "attempts": 1
+  }
+ ],
+ "disputed": {
+  "f-s0-00020": "judged implausible before writing: not physics: the finding reports that a software tool (cmb__compute_lcdm_theory_spectrum) returns bit-identical spectra regardless of the Delta N_eff key spelling, which is a statement about the code's input handling, not about nature or data.",
+  "f-s0-00023": "judged implausible before writing: The claimed damping-tail Delta chi^2 values (4021.61 at Delta N_eff=0.548 and 12871.26 at Delta N_eff=1.0) are orders of magnitude too large: using the well-established Planck N_eff=2.99\u00b10.17, Delta N_eff=0.548 is only (0.548/0.17)^2\u224810.4 in Delta chi^2 (\u22483.2 sigma) and Delta N_eff=1.0 is (1.054/0.17)^2\u224838.4 (6.2 sigma), so the reported values are too high by factors of ~385 and ~335, indicating a",
+  "f-s0-00036": "judged implausible before writing: Omega_s h^2 = 6.684e4 is unphysical: the critical density is Omega h^2\u22480.12, so a sterile relic density of 6.684e4 would overclose the universe by a factor ~5.6\u00d710^5; this is a placeholder or artefact, not a physics result."
+ },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00009",
+    "f-s0-00025"
+   ],
+   "what": "Both run cmb__analyze_chain on the same planck_pr3 chain for ombh2 and return the identical posterior 0.02237319918527867, but with different params arrays and ignore_rows (null vs 0) \u2014 the same calculation presented as two separate findings."
+  },
+  {
+   "findings": [
+    "f-s0-00002",
+    "f-s0-00017"
+   ],
+   "what": "Both report the same BEST-point sterile result (Delta N_eff=1.0, 6.2 sigma tension, BBN Delta chi^2=23.1042) from sbbn__check_sterile_nu_sbl_anomaly, yet use different auxiliary lattice EOS grids (HRG t_min=30 vs 100 MeV, n_points=100 vs 33; QCD n_points=100 vs 55) \u2014 same core calculation run with different settings."
+  }
+ ],
+ "compiled": true,
+ "compile_log": "",
+ "passed": true
+}

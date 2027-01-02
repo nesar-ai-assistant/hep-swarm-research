@@ -1,0 +1,65 @@
+{
+ "caption": "Bars show exclusion significances in sigma for independent and joint tests of the fully thermalized sterile-neutrino corner. Categories distinguish the BBN abundance pulls, profiled BBN and Planck tests, their joint constraint, and the fixed-acoustic-scale projection.",
+ "panels": [
+  {
+   "xlabel": "Test",
+   "ylabel": "Exclusion significance [$\\sigma$]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Reference-point BBN and Planck tests",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "BBN $Y_p$ pull",
+       "y": 4.17,
+       "finding": "f-s0-00001"
+      },
+      {
+       "x": "BBN D/H pull",
+       "y": 3.54,
+       "finding": "f-s0-00001"
+      },
+      {
+       "x": "Planck $N_{\\mathrm{eff}}$",
+       "y": 6.2,
+       "finding": "f-s0-00001"
+      }
+     ]
+    },
+    {
+     "label": "Baryon-profiled BBN and joint tests",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Profiled BBN",
+       "y": 4.32,
+       "finding": "f-s0-00032"
+      },
+      {
+       "x": "Joint BBN + Planck $N_{\\mathrm{eff}}$",
+       "y": 7.25,
+       "finding": "f-s0-00032"
+      }
+     ]
+    },
+    {
+     "label": "Fixed-$\\theta_s$ joint projection",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Fixed-$\\theta_s$ joint",
+       "y": 10.39,
+       "finding": "f-s0-00028"
+      }
+     ]
+    }
+   ],
+   "references": []
+  }
+ ]
+}

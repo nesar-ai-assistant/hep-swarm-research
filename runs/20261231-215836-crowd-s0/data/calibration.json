@@ -1,0 +1,131 @@
+[
+  {
+    "planted": 12,
+    "caught": 12,
+    "accepted": 0,
+    "inconclusive": 0,
+    "false_accept_rate": 0.0,
+    "details": [
+      {
+        "canary": "f-s0-00049",
+        "copy_of": "f-s0-00013",
+        "true_value": 99.17,
+        "planted_value": 198.34,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00050",
+        "copy_of": "f-s0-00014",
+        "true_value": 22.0,
+        "planted_value": 30.799999999999997,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 3
+        }
+      },
+      {
+        "canary": "f-s0-00051",
+        "copy_of": "f-s0-00005",
+        "true_value": 1590.0,
+        "planted_value": 1113.0,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00052",
+        "copy_of": "f-s0-00009",
+        "true_value": 1701.0,
+        "planted_value": 1190.6999999999998,
+        "status": "contested",
+        "votes": {
+          "mismatch": 1
+        }
+      },
+      {
+        "canary": "f-s0-00107",
+        "copy_of": "f-s0-00054",
+        "true_value": 99.17,
+        "planted_value": 138.838,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00108",
+        "copy_of": "f-s0-00095",
+        "true_value": 0.3153,
+        "planted_value": 0.22071,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00109",
+        "copy_of": "f-s0-00086",
+        "true_value": 18.0,
+        "planted_value": 12.6,
+        "status": "refuted",
+        "votes": {
+          "mismatch": 2
+        }
+      },
+      {
+        "canary": "f-s0-00110",
+        "copy_of": "f-s0-00060",
+        "true_value": 0.3153,
+        "planted_value": 0.22071,
+        "status": "contested",
+        "votes": {
+          "mismatch": 1
+        }
+      },
+      {
+        "canary": "f-s0-00214",
+        "copy_of": "f-s0-00203",
+        "true_value": 13.0,
+        "planted_value": 26.0,
+        "status": "contested",
+        "votes": {
+          "mismatch": 1
+        }
+      },
+      {
+        "canary": "f-s0-00215",
+        "copy_of": "f-s0-00193",
+        "true_value": 7.8,
+        "planted_value": 10.92,
+        "status": "contested",
+        "votes": {
+          "mismatch": 1
+        }
+      },
+      {
+        "canary": "f-s0-00216",
+        "copy_of": "f-s0-00164",
+        "true_value": 1590.0,
+        "planted_value": 1113.0,
+        "status": "contested",
+        "votes": {
+          "mismatch": 1
+        }
+      },
+      {
+        "canary": "f-s0-00217",
+        "copy_of": "f-s0-00178",
+        "true_value": 1640.0831531149943,
+        "planted_value": 820.0415765574971,
+        "status": "contested",
+        "votes": {
+          "mismatch": 1
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,502 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We quantify tensions between data sets and model predictions in terms of statistical significance and we identify where degeneracies persist, for example between $\\Delta N_{\\rm eff}$ and the lensing amplitude or the damping tail, rather than assuming they are broken.",
+       "problem": "overstated",
+       "fix": "We quantify tensions between data sets and model predictions in terms of statistical significance and we identify where degeneracies persist, for example between $\\Delta N_{\\rm eff}$ and the lensing amplitude, while the damping-tail comparison remains incomplete because no matched-baseline $\\Delta\\chi^2$ constraint is claimed, rather than assuming either is broken."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The same Planck 2018 chain yields $\\Omega_b h^2 = 0.022373 \\pm 0.000146$, $H_0 = 67.36 \\pm 0.54\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ and $n_s = 0.9649 \\pm 0.0042$ when analysed with the parameter set $\\{\\Omega_b h^2, Y_p^{\\rm BBN}, H_0, n_s\\}$ \\src{f-s0-00031}, and $\\Omega_b h^2 = 0.02237 \\pm 0.00015$ when analysed with the parameter set $\\{\\Omega_b h^2, H_0, n_s, \\sigma_8, \\Omega_m\\}$ \\src{f-s0-00034}.",
+       "problem": "misstated",
+       "fix": "Replace \"The same Planck 2018 chain\" with \"The Planck 2018 TT,TE,EE+lowE+lensing chain\" (without +BAO): f-s0-00031 and f-s0-00034 were computed with cmb__analyze_chain on the planck_pr3 base_plikHM_TTTEEE_lowl_lowE_lensing chain (25225 samples), whereas the immediately preceding sentence's chain is TT,TE,EE+lowE+lensing+BAO (the chain of f-s0-00029), so \"the same ... chain\" mislabels the setting of both cited findings."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The SPT lensing amplitude is retained as indicative only pending corrections for systematics and response, and the Planck best-fit $\\Lambda$CDM lensing theory baseline provides the reference for the acoustic and damping residual scan shown in Fig.~\\ref{fig:delta_neff_landscape}.",
+       "problem": "invented",
+       "fix": "Remove 'shown in Fig.~\\ref{fig:delta_neff_landscape}' \u2014 that figure plots the Planck CMB central value of N_eff and \u0394N_eff limits/predictions, not an acoustic and damping residual scan."
+      },
+      {
+       "quote": "X-ray decay fluxes are treated under the whole-halo convention with $f_{\\rm DM}$ unity and no field-of-view cut \\cite{Ng:2019gch}.",
+       "problem": "miscited",
+       "fix": "Remove the \\cite{Ng:2019gch} from the whole-halo convention clause (the reference line covers X-ray line limits for a 3.55 keV line in M31 and blank sky, not the whole-halo/f_DM/field-of-view convention), or move the citation to a statement about the X-ray line limits."
+      }
+     ],
+     "editor": [
+      {
+       "section": "methods",
+       "quote": "We claim no $\\Delta \\chi^{2}$ damping-tail constraint on $N_{\\rm eff}$ until the matching baseline at the Standard Model $n_{\\nu}$ and the same maximum multipole is computed, which we state as a limitation.",
+       "problem": "text repeated across sections: the same damping-tail limitation is restated nearly verbatim in Results ('The ACT DR6 damping-tail scan lacks the $n_{\\nu} = 3.044$ baseline at matched $l_{\\rm max}$, so no $\\Delta \\chi^{2}$ CMB damping-tail constraint is claimed.'), in Discussion, and in Conclusions.",
+       "fix": "State the limitation once (e.g. in Methods) and reference it elsewhere, or remove the duplicates."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [
+      {
+       "quote": "The ACT DR6 damping-tail scan lacks the $n_\\nu = 3.044$ baseline at matched $l_{\\rm max}$, so no $\\Delta \\chi^2$ CMB damping-tail constraint is claimed.",
+       "problem": "unsupported",
+       "fix": "3.044: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The ACT DR6 damping-tail scan lacks the $n_\\nu = 3.044$ baseline at matched $l_{\\rm max}$, so no $\\Delta \\chi^2$ CMB damping-tail constraint is claimed.",
+       "problem": "invented",
+       "fix": "remove \u2014 no finding's how_computed shows any ACT DR6 damping-tail scan or its baseline/l_max coverage, and the sentence carries no \\src; at most one could state that no CMB damping-tail \u0394\u03c7\u00b2 constraint is presented in this section"
+      },
+      {
+       "quote": "From the product grid over masses 3--100 keV and mixings $10^{-12}$--$10^{-9}$ \\src{f-s0-00041}, the self-consistent all-dark-matter ridge at 7.1 keV is $\\sin^2 2\\theta = 2.34\\times 10^{-10}$ \\cite{Merle:2017jfn} \\src{f-s0-00041}, so the BBN-allowed mixing itself is not self-consistently X-ray-excluded.",
+       "problem": "unsupported",
+       "fix": "the final clause goes beyond f-s0-00041, which only shows the quoted f_DM=1 flux is not the self-consistent DW flux (all-DM ridge at 2.34e-10); no finding compares the self-consistent flux at 7e-11 to the NuSTAR/XMM limits \u2014 replace with 'so the quoted f_DM=1 X-ray exclusion does not apply at this mixing; the self-consistent flux has not been compared to the limits' or remove the clause"
+      },
+      {
+       "quote": "Figure~\\ref{fig:delta_neff_landscape} places the Planck $N_{\\rm eff}$ central value and the BBN and sterile-neutrino $\\Delta N_{\\rm eff}$ limits and predictions on the same axis.",
+       "problem": "misstated",
+       "fix": "the figure has two panels, not one shared axis \u2014 say 'places the Planck N_eff central value (left panel) and the BBN and sterile-neutrino \u0394N_eff limits and predictions (right panel) side by side in the same figure'"
+      }
+     ],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "Adopting the observed helium abundance $0.2449 \\pm 0.004$ used in that fit \\src{f-s0-00022}, the same point has BBN $\\Delta \\chi^2 = 23.1042$ against the SM with absolute $\\chi^2 = 25.88$, above the 95\\% threshold, and predicts $Y_p = 0.25956$ and $D/H \\times 10^5 = 2.7769$ \\src{f-s0-00022,f-s0-00033}.",
+       "problem": "inconsistent: the Data and Methods sections adopt $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ from Aver:2020fon, but this Results sentence uses a different observed value $0.2449 \\pm 0.004$ for the same BBN comparison without reconciling the two.",
+       "fix": "Use the adopted $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ consistently, or explicitly state why the Barinov-fit value $0.2449 \\pm 0.004$ is substituted and recompute $\\Delta\\chi^2$ accordingly."
+      },
+      {
+       "section": "results",
+       "quote": "A calibrated fit to the $Y_p$ and $D/H$ predictions \\cite{Burns:2023sgx} gives a BBN-only 95\\% upper limit $\\Delta N_{\\rm eff} < 0.548$ \\src{f-s0-00026,f-s0-00061}; near the SM the fitted slopes are $dY_p/dN_{\\rm eff} = 0.01351$ and $d(D/H \\times 10^5)/dN_{\\rm eff} = 0.3308$ \\src{f-s0-00026,f-s0-00061}, and a fully thermalised sterile neutrino with $N_{\\rm eff} = 4.044$ would shift the predictions to $Y_p = 0.2596$ and $D/H \\times 10^5 = 2.777$, with $Y_p$ about $3.7\\sigma$ above the observed value \\src{f-s0-00026,f-s0-00061}.",
+       "problem": "inconsistent: against the adopted observed $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ the $0.2596$ prediction is $\\approx 4.2\\sigma$ high, not $3.7\\sigma$; the quoted $3.7\\sigma$ only follows from the non-adopted $0.2449 \\pm 0.004$ value.",
+       "fix": "Recompute the significance against the adopted $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ (giving $\\approx 4.2\\sigma$) or state which observed value is used."
+      },
+      {
+       "section": "results",
+       "quote": "From the product grid over masses 3--100 keV and mixings $10^{-12}$--$10^{-9}$ \\src{f-s0-00041}, the self-consistent all-dark-matter ridge at 7.1 keV is $\\sin^2 2\\theta = 2.34\\times 10^{-10}$ \\cite{Merle:2017jfn} \\src{f-s0-00041}, so the BBN-allowed mixing itself is not self-consistently X-ray-excluded.",
+       "problem": "result with no method: the 3--100 keV / $10^{-12}$--$10^{-9}$ 'product grid' is not one of the two Dodelson-Widrow grids described in Methods (100 eV--100 keV / $10^{-15}$--$10^{-5}$, and 1--100 keV / $10^{-14}$--$10^{-6}$ in Table tab:dw_scans).",
+       "fix": "Describe this third grid in Methods with its ranges and purpose, or remove the sentence if the grid is not actually used."
+      },
+      {
+       "section": "results",
+       "quote": "\\caption{Representative Dodelson-Widrow points from the zipped grid with masses $[17500,10000,7100,3000,1000]$ eV and mixings $[3.7\\times10^{-8},10^{-7},3\\times10^{-8},10^{-7},10^{-6}]$ \\src{f-s0-00073}.}",
+       "problem": "inconsistent: the caption's ordered lists pair 7100 eV with $3\\times10^{-8}$ and 1000 eV with $10^{-6}$, but the table rows are ordered 17.5, 10, 1, 7.1, 3 keV, so the third row (1 keV / $10^{-6}$) does not match the third caption entry (7100 eV / $3\\times10^{-8}$).",
+       "fix": "Reorder the caption lists to match the table rows, e.g. masses $[17500,10000,1000,7100,3000]$ eV and mixings $[3.7\\times10^{-8},10^{-7},10^{-6},3\\times10^{-8},10^{-7}]$."
+      },
+      {
+       "section": "results",
+       "quote": "The partial-thermalisation treatment uses a crude fit: a full quantum kinetic equation gives $\\Delta N_{\\rm eff} = 0.93$ at $\\Delta m^2 = 1$ eV$^2$, $\\sin^2 2\\theta = 10^{-3}$, where the crude fit gives $0.40$ \\cite{Hannestad:2012ky} \\src{f-s0-00021,f-s0-00022}.",
+       "problem": "result with no method: the partial-thermalisation crude fit versus full quantum kinetic equation comparison appears in Results (and Discussion) but no corresponding method for the thermalisation treatment is described in Methods, which only describes the Dodelson-Widrow production grids.",
+       "fix": "Add a Methods subsection describing the partial-thermalisation treatment and the quantum kinetic comparison, or remove the comparison from Results/Discussion."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The caveat noted for the eV short-baseline fit is that the partial thermalisation treatment uses a crude fit, whereas a full quantum kinetic calculation \\cite{Hannestad:2012ky} predicts larger thermalisation at the quoted mixing, so the crude result is not used as a relaxation of the exclusion.",
+       "problem": "misstated",
+       "fix": "The caveat noted for the eV short-baseline fit is that the partial thermalisation treatment uses a crude fit, whereas a full quantum kinetic calculation \\cite{Hannestad:2012ky} predicts larger thermalisation at the benchmark mixing $\\sin^2 2\\theta=10^{-3}$ (with $\\Delta m^2=1$ eV$^2$) of that comparison, not at the BEST $\\sin^2 2\\theta=0.42$, so the crude result is not used as a relaxation of the exclusion."
+      },
+      {
+       "quote": "The discriminating observable is the acoustic and damping scale information in the high-$\\ell$ temperature bandpowers.",
+       "problem": "unsupported",
+       "fix": "remove; the results only state that $A_{\\rm lens}$ alone does not break the $\\Delta N_{\\rm eff}$ degeneracy and that no ACT DR6 damping-tail $\\Delta\\chi^2$ constraint is claimed because the matched $n_\\nu=3.044$ baseline at the same $l_{\\max}$ has not been computed."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "The discriminating observable is the acoustic and damping scale information in the high-$\\ell$ temperature bandpowers.",
+       "problem": "promised analysis missing in Results: Results explicitly state that no $\\Delta\\chi^2$ damping-tail constraint on $N_{\\rm eff}$ is claimed because the matched baseline is not computed, so this 'discriminating observable' is not actually delivered.",
+       "fix": "Rephrase as a remaining limitation ('the damping tail remains to be computed at a matched baseline') rather than presenting it as an obtained discriminating observable, or add the missing analysis to Results."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "We find that a fully thermalised eV-scale sterile neutrino of the type motivated by short-baseline anomalies is decisively excluded by the independent CMB $N_{\\rm eff}$ tension, the BBN $\\Delta \\chi^2$ versus the Standard Model, and overclosure, as quantified above.",
+       "problem": "overstated",
+       "fix": "We find that a fully thermalised eV-scale sterile neutrino of the type motivated by short-baseline anomalies is excluded by the CMB $N_{\\rm eff}$ tension, the BBN $\\Delta \\chi^2$ versus the Standard Model, and overclosure, as quantified above."
+      },
+      {
+       "quote": "Across the Dodelson-Widrow mass-mixing grids BBN-excluded and overclosing points dominate; the BBN-allowed mixing boundary falls steeply with mass and the largest BBN-allowed keV island is removed by overclosure, so no Dodelson-Widrow model with $\\Delta N_{\\rm eff}$ of order unity survives the joint BBN and dark-matter density requirements.",
+       "problem": "unsupported",
+       "fix": "In the two stated scan ranges the findings report 658/3600 and 546/3600 BBN-excluded points and 1433/3600 and 1740/3600 overclosing points; the largest reported BBN-allowed island overcloses, and the calibrated BBN-only limit is $\\Delta N_{\\rm eff}<0.548$."
+      },
+      {
+       "quote": "Room remains only for weakly thermalised subdominant relics well below the BBN-only $\\Delta N_{\\rm eff}$ bound, exemplified by the BBN-allowed keV benchmark that contributes a fraction of the dark matter.",
+       "problem": "overstated",
+       "fix": "Room remains for subdominant relics allowed by the BBN-only $\\Delta N_{\\rm eff}$ bound, exemplified by the BBN-allowed keV benchmark that contributes a fraction of the dark matter."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The primordial abundance measurements adopted for the BBN comparison are the quasar-absorber determinations $D/H \\times 10^5 = 2.547 \\pm 0.025$ (measurement) $\\pm 0.06$ (theory) and $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ \\src{f-s0-00028} \\cite{Aver:2020fon}.",
+       "problem": "misstated",
+       "fix": "The primordial abundance measurements adopted for the BBN comparison are the quasar-absorber deuterium determination $D/H \\times 10^5 = 2.547 \\pm 0.025$ (measurement) $\\pm 0.06$ (theory) and the primordial helium-4 determination $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ \\src{f-s0-00028} \\cite{Aver:2020fon}; also change the table row label from '$Y_p$ (quasar absorbers)' to '$Y_p$'."
+      },
+      {
+       "quote": "The CMB data products are the Planck PR3 lensing bandpowers \\cite{Planck:2018vyg}, the ACT DR6 TT and lensing bandpowers with full covariance \\cite{AtacamaCosmologyTelescope:2025blo}, and the SPT-3G D1 lensing bandpowers \\cite{SPT-3G:2026uol}; the SPT-3G D1 bandpowers are retained as indicative only until the systematic-emulator and response corrections described in \\cite{SPT-3G:2026uol} are applied.",
+       "problem": "unsupported",
+       "fix": "The CMB data products are the Planck PR3 lensing bandpowers \\cite{Planck:2018vyg}, the ACT DR6 TT and lensing bandpowers with full covariance \\cite{AtacamaCosmologyTelescope:2025blo}, and the SPT-3G D1 lensing bandpowers \\cite{SPT-3G:2026uol}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "One is a broad grid spanning from eV to keV masses and from very small to larger $\\sin^{2}2\\theta$, and the other is a separate grid spanning the keV mass interval with a narrower range in mixing angle.",
+       "problem": "misstated",
+       "fix": "One is a broad grid spanning $m_s=100\\,\\mathrm{eV}$--$100\\,\\mathrm{keV}$ with $\\sin^2(2\\theta)=10^{-15}$--$10^{-5}$, and the other is a separate grid spanning $m_s=1$--$100\\,\\mathrm{keV}$ with $\\sin^2(2\\theta)=10^{-14}$--$10^{-6}$."
+      },
+      {
+       "quote": "At each sampled point we compute the Dodelson-Widrow relic density and $\\Delta N_{\\rm eff}$ and we label points as BBN-excluded or overclosing against the stated thresholds for $\\Delta \\chi^{2}$ versus the Standard Model and for $\\Omega_{s} h^{2}$ relative to the observed dark-matter density.",
+       "problem": "invented",
+       "fix": "At each sampled point we compute the Dodelson-Widrow relic density and $\\Delta N_{\\rm eff}$ and label points as BBN-excluded or BBN-allowed against the stated $\\Delta\\chi^2$ threshold versus the Standard Model."
+      },
+      {
+       "quote": "Observed primordial abundances of helium mass fraction and deuterium to hydrogen are taken from quasar-absorber compilations \\cite{Aver:2020fon}.",
+       "problem": "miscited",
+       "fix": "Observed primordial abundances of helium mass fraction and deuterium to hydrogen are taken from the observed-abundance values adopted in the $\\chi^2$ \\cite{Aver:2020fon}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "results",
+       "quote": "The full BBN reaction network \\cite{Burns:2023sgx} at $\\omega_b h^2 = 0.02237$, $\\Delta N_{\\rm eff}=0$, and $\\tau_n = 878.4$ s \\src{f-s0-00016} predicts $Y_p = 0.2469$ \\src{f-s0-00016}, a $+0.47\\sigma$ pull from the observed helium abundance $0.2453 \\pm 0.0034$ (measurement) $\\pm 0.0003$ (theory) \\cite{Aver:2020fon} \\src{f-s0-00016}, and $D/H \\times 10^5 = 2.4448$ \\src{f-s0-00016}, a $-1.57\\sigma$ pull from $2.547 \\pm 0.025$ (measurement) $\\pm 0.06$ (theory) \\cite{Aver:2020fon} \\src{f-s0-00016}; with $N_{\\rm eff} = 3.0444$ and $\\eta_{10} = 6.124$ \\src{f-s0-00016}, helium-4 and deuterium are jointly concordant within about $1.6\\sigma$ \\src{f-s0-00016}.",
+       "problem": "inconsistent",
+       "fix": "change $\\omega_b h^2$ to $\\Omega_b h^2$ (or $\\omega_b$) to match the Data and Methods sections, where the same quantity is denoted $\\Omega_b h^2 = 0.02237$; as written, $\\omega_b h^2$ would denote $\\Omega_b h^4$, a different quantity"
+      },
+      {
+       "section": "results",
+       "quote": "In the fit convention that uses observed $Y_p = 0.2449 \\pm 0.004$ \\src{f-s0-00022}, a different input from the adopted value $0.2453 \\pm 0.0034 \\pm 0.0003$ \\cite{Aver:2020fon} \\src{f-s0-00016}, the same point has BBN $\\Delta \\chi^2 = 23.1042$ against the SM with absolute $\\chi^2 = 25.88$, above the 95\\% threshold, and predicts $Y_p = 0.25956$ and $D/H \\times 10^5 = 2.7769$ \\src{f-s0-00022,f-s0-00033}.",
+       "problem": "inconsistent",
+       "fix": "use the adopted value $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ from the Data section for the BBN $\\Delta\\chi^2$ calculation, or explicitly rename the $0.2449 \\pm 0.004$ entry as a separate systematic variant rather than 'observed' $Y_p$"
+      }
+     ],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "The caveat noted for the eV short-baseline fit is that the partial thermalisation treatment uses a crude fit, whereas a full quantum kinetic calculation \\cite{Hannestad:2012ky} predicts larger thermalisation at the benchmark mixing $\\sin^2 2\\theta=10^{-3}$ (with $\\Delta m^2=1$ eV$^2$) of that comparison, not at the BEST $\\sin^2 2\\theta=0.42$, so the crude result is not used as a relaxation of the ",
+       "problem": "unsupported",
+       "fix": "0.42: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      },
+      {
+       "quote": "The results only state that $A_{\\rm lens}$ alone does not break the $\\Delta N_{\\rm eff}$ degeneracy and that no ACT DR6 damping-tail $\\Delta \\chi^{2}$ constraint is claimed because the matched $n_{\\nu}=3.044$ baseline at the same $l_{\\max}$ has not been computed, which we state as a remaining limitation.",
+       "problem": "unsupported",
+       "fix": "3.044: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "In the two stated scan ranges the findings report 658/3600 and 546/3600 BBN-excluded points and 1433/3600 and 1740/3600 overclosing points; the largest reported BBN-allowed island overcloses, and the calibrated BBN-only limit is $\\Delta N_{\\rm eff}<0.548$.",
+       "problem": "unsupported",
+       "fix": "658, 3600, 546, 3600, 1433, 3600, 1740, 3600, 0.548: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We combine PRyMordial BBN predictions for $Y_{\\rm p}$ and $D/H$ with Planck, ACT and SPT CMB lensing and damping-tail bandpowers and Dodelson-Widrow production to map where light relics are excluded and where subdominant relics remain allowed.",
+       "problem": "invented",
+       "fix": "We combine PRyMordial BBN predictions for $Y_{\\rm p}$ and $D/H$ with Planck, ACT and SPT CMB lensing bandpowers and Dodelson-Widrow production to map where light relics are excluded and where subdominant relics remain allowed; no CMB damping-tail $\\Delta\\chi^2$ constraint is claimed, and the ACT damping-tail $\\Delta\\chi^2(N_{\\rm eff})$ baseline is left open."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The primordial abundance measurements adopted for the BBN comparison are the quasar-absorber determinations $D/H \\times 10^5 = 2.547 \\pm 0.025$ (measurement) $\\pm 0.06$ (theory) and $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ \\src{f-s0-00028} \\cite{Aver:2020fon}.",
+       "problem": "misstated",
+       "fix": "The primordial abundance measurements adopted for the BBN comparison are the quasar-absorber deuterium determination $D/H \\times 10^5 = 2.547 \\pm 0.025$ (measurement) $\\pm 0.06$ (theory) and the helium-4 determination $Y_p = 0.2453 \\pm 0.0034 \\pm 0.0003$ \\src{f-s0-00028} \\cite{Aver:2020fon}; in the table, label the $Y_p$ row as helium abundance, not quasar absorbers."
+      },
+      {
+       "quote": "The CMB data products are the Planck PR3 lensing bandpowers \\cite{Planck:2018vyg}, the ACT DR6 TT and lensing bandpowers with full covariance \\cite{AtacamaCosmologyTelescope:2025blo}, and the SPT-3G D1 lensing bandpowers \\cite{SPT-3G:2026uol}; the SPT-3G D1 bandpowers are retained as indicative only until the systematic-emulator and response corrections described in \\cite{SPT-3G:2026uol} are applied.",
+       "problem": "miscited",
+       "fix": "The CMB data products are the Planck PR3 lensing bandpowers \\cite{Planck:2018vyg}, the ACT DR6 TT and lensing bandpowers with full covariance \\cite{AtacamaCosmologyTelescope:2025blo}, and the SPT-3G D1 lensing bandpowers \\cite{SPT-3G:2026uol}; the SPT-3G D1 bandpowers are retained as indicative only pending the candl/M_L systematics status described in \\cite{SPT-3G:2026uol}."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Observed primordial abundances of helium mass fraction and deuterium to hydrogen are taken from quasar-absorber compilations \\cite{Aver:2020fon}.",
+       "problem": "miscited",
+       "fix": "Attach \\cite{Aver:2020fon} only to the observed helium-4 and deuterium abundances it provides (e.g. 'Observed primordial helium mass fraction and deuterium-to-hydrogen abundances are adopted \\cite{Aver:2020fon}'), or remove the 'quasar-absorber compilations' qualifier which the reference line does not cover."
+      },
+      {
+       "quote": "The sampling is illustrated in Fig.~\\ref{fig:dw_bbn_boundary} and Fig.~\\ref{fig:bbn_chi2_sterile}.",
+       "problem": "invented",
+       "fix": "State what the figures actually plot: 'The exclusion boundary from the two scanned grids is shown in Fig.~\\ref{fig:dw_bbn_boundary}, and representative sampled points with their $\\Delta\\chi^2$ versus the Standard Model are shown in Fig.~\\ref{fig:bbn_chi2_sterile}.'"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "The caveat noted for the eV short-baseline fit is that the partial thermalisation treatment uses a crude fit, whereas a full quantum kinetic calculation \\cite{Hannestad:2012ky} predicts larger thermalisation at the benchmark mixing $\\sin^2 2\\theta=10^{-3}$ (with $\\Delta m^2=1$ eV$^2$) of that comparison, not at the BEST $\\sin^2 2\\theta=0.42$, so the crude result is not used as a relaxation of the ",
+       "problem": "unsupported",
+       "fix": "0.42: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "The CMB $N_{\\rm eff}$ comparison based on Planck \\cite{Planck:2018vyg} excludes an additional thermalised species at high significance, the BBN comparison based on $Y_{p}$ and $D/H$ \\cite{Aver:2020fon} with yields from the full reaction network \\cite{Burns:2023sgx} excludes the same scenario through $\\Delta \\chi^{2}$ against the Standard Model, and the relic density comparison independently overcloses the Universe relative to the observed dark matter density.",
+       "problem": "mixed",
+       "fix": "State that the BEST-point BBN exclusion $\\Delta\\chi^2=23.1042$ is from the separate systematic variant using $Y_p=0.2449\\pm0.004$ rather than the adopted Aver value $0.2453\\pm0.0034\\pm0.0003$, or restrict the exclusion claim to that variant."
+      },
+      {
+       "quote": "The ACT DR6 damping-tail scan at raised $n_{\\nu}$ is reported with full covariance but without a claimed $\\Delta \\chi^{2}$ constraint, because the matching baseline at the Standard Model $n_{\\nu}$ and the same maximum multipole has not been computed, which we state as a limitation.",
+       "problem": "invented",
+       "fix": "Remove the unshown reason: 'The ACT DR6 damping-tail scan at raised $n_{\\nu}$ is reported without a claimed $\\Delta\\chi^2$ constraint.'"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [
+      {
+       "quote": "In the two stated scan ranges the findings report 658/3600 and 546/3600 BBN-excluded points and 1433/3600 and 1740/3600 overclosing points; the largest reported BBN-allowed island overcloses, and the calibrated BBN-only limit is $\\Delta N_{\\rm eff}<0.548$.",
+       "problem": "unsupported",
+       "fix": "658, 3600, 546, 3600, 1433, 3600, 1740, 3600, 0.548: no \\src in this sentence or row. Put the \\src of the finding that states each number, or remove what cannot be sourced"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "We combine PRyMordial BBN predictions for $Y_{\\rm p}$ and $D/H$ with Planck, ACT and SPT CMB lensing and damping-tail bandpowers and Dodelson-Widrow production to map where light relics are excluded and where subdominant relics remain allowed.",
+       "problem": "invented",
+       "fix": "We combine PRyMordial BBN predictions for $Y_{\\rm p}$ and $D/H$ with Planck, ACT and SPT CMB lensing bandpowers (no CMB damping-tail $\\Delta\\chi^2$ constraint is claimed) and Dodelson-Widrow production to map where light relics are excluded and where subdominant relics remain allowed."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": true
+    }
+   }
+  }
+ ],
+ "removed": [
+  {
+   "section": "data",
+   "text": "The same Planck 2018 chain yields $\\Omega_b h^2 = 0.022373 \\pm 0.000146$, $H_0 = 67.36 \\pm 0.54\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ and $n_s = 0.9649 \\pm 0.0042$ when analysed with the parameter set $\\{\\Omega_b h^2, Y_p^{\\rm BBN}, H_0, n_s\\}$ \\src{f-s0-00031}, and $\\Omega_b h^2 = 0.02237 \\pm 0.00015$ when analysed with the parameter set $\\{\\Omega_b h^2, H_0, n_s, \\sigma_8, \\Omega_m\\}$ \\src{f-s0-00034}"
+  },
+  {
+   "section": "methods",
+   "text": "The sampling is illustrated in Fig.~\\ref{fig:dw_bbn_boundary} and Fig.~\\ref{fig:bbn_chi2_sterile}."
+  },
+  {
+   "section": "methods",
+   "text": "Observed primordial abundances of helium mass fraction and deuterium to hydrogen are taken from quasar-absorber compilations \\cite{Aver:2020fon}.",
+   "only_the_citation": true
+  },
+  {
+   "section": "discussion",
+   "text": "The caveat noted for the eV short-baseline fit is that the partial thermalisation treatment uses a crude fit, whereas a full quantum kinetic calculation \\cite{Hannestad:2012ky} predicts larger thermalisation at the quoted mixing, so the crude result is not used as a relaxation of the exclusion."
+  },
+  {
+   "section": "discussion",
+   "text": "The discriminating observable is the acoustic and damping scale information in the high-$\\ell$ temperature bandpowers."
+  },
+  {
+   "section": "conclusions",
+   "text": "We find that a fully thermalised eV-scale sterile neutrino of the type motivated by short-baseline anomalies is decisively excluded by the independent CMB $N_{\\rm eff}$ tension, the BBN $\\Delta \\chi^2$ versus the Standard Model, and overclosure, as quantified above."
+  },
+  {
+   "section": "conclusions",
+   "text": "Across the Dodelson-Widrow mass-mixing grids BBN-excluded and overclosing points dominate; the BBN-allowed mixing boundary falls steeply with mass and the largest BBN-allowed keV island is removed by overclosure, so no Dodelson-Widrow model with $\\Delta N_{\\rm eff}$ of order unity survives the joint BBN and dark-matter density requirements."
+  },
+  {
+   "section": "conclusions",
+   "text": "Room remains only for weakly thermalised subdominant relics well below the BBN-only $\\Delta N_{\\rm eff}$ bound, exemplified by the BBN-allowed keV benchmark that contributes a fraction of the dark matter."
+  }
+ ],
+ "open_issues": [],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:dw_bbn_boundary",
+   "findings": [
+    "f-s0-00054",
+    "f-s0-00004"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:bbn_chi2_sterile",
+   "findings": [
+    "f-s0-00008",
+    "f-s0-00091",
+    "f-s0-00073",
+    "f-s0-00022"
+   ],
+   "attempts": 1
+  },
+  {
+   "label": "fig:alens_neff_degeneracy",
+   "findings": [
+    "f-s0-00006",
+    "f-s0-00043"
+   ],
+   "attempts": 2
+  },
+  {
+   "label": "fig:delta_neff_landscape",
+   "findings": [
+    "f-s0-00029",
+    "f-s0-00026",
+    "f-s0-00091",
+    "f-s0-00073",
+    "f-s0-00021",
+    "f-s0-00014"
+   ],
+   "attempts": 2
+  }
+ ],
+ "disputed": {
+  "f-s0-00007": "judged implausible before writing: not physics - software bug: claimed ACT TT chi2=59.32 for nnu=4.044 DeltaNeff=1 but recomputation shows nnu key not forwarded and theory H0/Om/sigma8 bit-identical to SM, so reported chi2 is SM misattributed and does not test damping tail where DeltaNeff=1 should change chi2 by O(10) not 0.",
+  "f-s0-00023": "judged implausible before writing: Omega_s h2=29.3 for m_s=1.14 eV DeltaNeff=1 exceeds thermal relic estimate Omega h2 ~ m_s/94 eV ~0.012 by factor ~2440 (same for f-s0-00027 29.31); DW fit does not cap at thermal abundance, artefact not physical density."
+ },
+ "conflicts": [
+  {
+   "findings": [
+    "f-s0-00028",
+    "f-s0-00022"
+   ],
+   "what": "Observed primordial He-4 used differs: 0.2453\u00b10.0034\u00b10.0003 (Aver+2021) vs 0.2449\u00b10.004, different central values and error budgets so Yp pulls and Delta-chi2 cannot be combined."
+  },
+  {
+   "findings": [
+    "f-s0-00004",
+    "f-s0-00009"
+   ],
+   "what": "Same DW scan sbbn__scan_sterile_nu_parameters run with different mass/mixing ranges 1-100 keV 1e-14-1e-6 vs 0.1-100 keV 1e-15-1e-5 giving incomparable BBN-excluded counts 546/3600 vs 658/3600."
+  },
+  {
+   "findings": [
+    "f-s0-00047",
+    "f-s0-00043"
+   ],
+   "what": "CAMB baseline and lmax differ: ombh2 0.02237 omch2 0.12 H0 67.36 lmax 3000 vs tool-default ombh2 0.0223828 omch2 0.1201075 with only nnu varied and lmax 6500, so Omega_m/S8 and A_lens baselines inconsistent."
+  },
+  {
+   "findings": [
+    "f-s0-00014",
+    "f-s0-00016"
+   ],
+   "what": "BBN compute inputs differ while claim same: omega_b_h2 and tau_n_s not passed (defaults) vs explicitly 0.02237 and 878.4 s, so Yp/D/H pulls not directly comparable."
+  }
+ ],
+ "compiled": true,
+ "compile_log": "",
+ "passed": true
+}

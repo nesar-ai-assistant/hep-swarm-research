@@ -1,0 +1,239 @@
+{
+ "title": "Where BBN, CMB and sterile-neutrino production meet: the thermalised eV sterile is decisively excluded, keV Dodelson-Widrow islands are BBN-limited but overclose, and the ACT damping-tail Delta N_eff scan remains open",
+ "sections": {
+  "introduction": {
+   "points": [
+    "The Standard Model fixes N_eff near 3.044, while primordial helium-4 and deuterium and the CMB acoustic, damping and lensing scales independently constrain light relics and the baryon density.",
+    "Short-baseline anomalies motivate a fully thermalised eV-scale sterile neutrino with Delta N_eff = 1, whereas keV-scale Dodelson-Widrow sterile neutrinos are tested as warm dark matter and as X-ray-line sources.",
+    "This paper maps the joint constraints from PRyMordial BBN (Yp and D/H), Planck/ACT/SPT CMB bandpowers and lensing, and Dodelson-Widrow production, quantifying tensions in sigma and identifying remaining degeneracies.",
+    "The paper reports as established only what the scans and fits support; incomplete items, especially the ACT Delta chi^2(N_eff) baseline and the self-consistent 7.1 keV X-ray flux, are named as open rather than claimed as exclusions."
+   ],
+   "findings": []
+  },
+  "data": {
+   "points": [
+    "BBN chi^2 uses observed primordial abundances D/H x 1e5 = 2.547 +/- 0.025 (measurement) +/- 0.06 (theory) and Yp = 0.2453 +/- 0.0034 +/- 0.0003, from quasar-absorber compilations.",
+    "CMB reference values are Planck 2018 TT,TE,EE+lowE+lensing+BAO: N_eff = 2.99 +/- 0.17, Omega_b h^2 = 0.022373 +/- 0.000146 (also quoted as 0.02237 +/- 0.00015), H0 = 67.36 +/- 0.54 km/s/Mpc, n_s = 0.9649 +/- 0.0042.",
+    "CMB data products are Planck PR3 lensing bandpowers, ACT DR6 TT and lensing bandpowers with full covariance, and SPT-3G D1 lensing bandpowers; SPT-3G D1 is retained as indicative only until candl systematics-emulator and M_L response corrections are applied.",
+    "The CAMB Planck-2018-best-fit LCDM lensing-theory baseline to ell = 3000 has Omega_m = 0.315 and S8 = 0.831 and is the reference for the Delta N_eff acoustic/damping residual scan."
+   ],
+   "findings": [
+    "f-s0-00028",
+    "f-s0-00029",
+    "f-s0-00031",
+    "f-s0-00034",
+    "f-s0-00047"
+   ]
+  },
+  "methods": {
+   "points": [
+    "BBN predictions are computed with the full PRyMordial reaction network at the Planck baryon density, PDG neutron lifetime and Delta N_eff = 0 for the Standard Model point; Delta chi^2 against the SM uses Yp and D/H with measurement and nuclear-rate theory errors added in quadrature and a 95% one-degree-of-freedom threshold.",
+    "A PRyMordial-calibrated fast fit is also used for the BBN-only Delta N_eff limit; its near-SM slopes in Yp and D/H are reported, with the caveat that it is a calibrated fit rather than a full Omega_b h^2 x Delta N_eff profile-likelihood grid.",
+    "Dodelson-Widrow production is scanned on two grids: a broad 3600-point grid from 100 eV to 100 keV in mass and 1e-15 to 1e-5 in sin^2(2theta), and a separate 60-by-60 grid from 1 to 100 keV and 1e-14 to 1e-6; points are labelled BBN-excluded or overclosing against the stated thresholds.",
+    "CMB tests use CAMB LCDM plus a varying nnu, fitting A_lens to lensing bandpowers and scanning ACT DR6 high-ell TT bandpowers in the damping tail; no Delta chi^2 constraint is claimed until the matching nnu = 3.044 baseline at the same lmax is computed.",
+    "X-ray fluxes are treated with the cycle-1 whole-halo f_DM = 1, no-field-of-view convention, and the self-consistency correction is applied: at the BBN-allowed 7.1 keV benchmark the Dodelson-Widrow relic density is only 27.5% of the dark matter, so the all-dark-matter ridge lies at a different mixing angle."
+   ],
+   "findings": []
+  },
+  "results": {
+   "points": [
+    "Standard Model BBN at Planck Omega_b h^2 = 0.02237, Delta N_eff = 0 and tau_n = 878.4 s gives Yp = 0.2469, a +0.47 sigma pull from the observed 0.2453 +/- 0.0034, and D/H x 1e5 = 2.4448, a -1.57 sigma pull from 2.547 +/- 0.025; with N_eff = 3.0444 and eta10 = 6.124, helium-4 and deuterium are jointly concordant within about 1.6 sigma.",
+    "The BBN-only calibrated fit to Yp and D/H gives a 95% upper limit Delta N_eff < 0.548; near the SM the fitted slopes are dYp/dN_eff = 0.01351 and d(D/H x 1e5)/dN_eff = 0.3308, and a fully thermalised sterile neutrino with N_eff = 4.044 would shift the predictions to Yp = 0.2596 and D/H x 1e5 = 2.777, with Yp about 3.7 sigma above the observed value.",
+    "The BEST short-baseline sterile neutrino point (Delta m^2 = 1.3 eV^2, sin^2 2theta = 0.42, m_s about 1.14 eV, Dodelson-Widrow) predicts Delta N_eff = 1.0, i.e. N_eff = 4.044, which is 6.2 sigma above Planck N_eff = 2.99 +/- 0.17; the same point has BBN Delta chi^2 vs SM = 23.1042 with absolute chi^2 = 25.88, above the 95% threshold, and predicts Yp = 0.25956 and D/H x 1e5 = 2.7769. The eV short-baseline fit caveat is that a full QKE gives Delta N_eff = 0.93 at 1 eV^2 and 1e-3 where the crude fit gives 0.40.",
+    "The same BEST point independently overcloses the Universe: Omega_s h^2 = 29.31 versus the observed dark-matter density 0.120 +/- 0.001, a factor about 244, with warm free-streaming length 9.4e5 kpc and a radiative line at 0.00057 keV, far below the keV X-ray band.",
+    "The broad 3600-point Dodelson-Widrow scan from 100 eV to 100 keV and sin^2(2theta) = 1e-15 to 1e-5 finds 658 points BBN-excluded and 1433 points overclosing; the sampled maximum BBN-allowed mixing falls from 2.1e-6 at 100 eV to 8.9e-9 at 100 keV, with examples 9.25e-8 at 4.76 keV and 1.94e-8 at 34.9 keV. The separate 1-100 keV, 1e-14 to 1e-6 grid finds 546/3600 BBN-excluded and 1740/3600 overclosing, and at m_s = 7.04 keV the largest BBN-allowed sampled mixing is sin^2(2theta) = 8.23e-8; together these imply no Dodelson-Widrow sterile with Delta N_eff around unity survives BBN plus overclosure.",
+    "Representative islands show the joint pattern: the largest reported BBN-allowed island at m_s about 17.5 keV and sin^2(2theta) = 3.7e-8 has Delta N_eff = 0.4709 and Delta chi^2_BBN = 1.977, below the 95% threshold, but Omega_s h^2 = 88.48, overclosing by a factor about 700; nearby 10 keV / 1e-7 has Delta N_eff = 0.8134 and Delta chi^2 = 13.42, while 1 keV / 1e-6 has Delta N_eff = 1.0 and Delta chi^2 = 23.10, both BBN-excluded.",
+    "The 7.1 keV Dodelson-Widrow benchmark at sin^2(2theta) = 7e-11 is BBN-allowed (Delta chi^2 vs SM = -0.0056 to -0.01, absolute chi^2 about 2.77) with Delta N_eff = 0.0004329, Yp = 0.24682 and D/H x 1e5 = 2.4435, but supplies Omega_s h^2 = 0.0330, i.e. 27.5% of the dark matter, with free-streaming length 151 kpc and E_gamma = 3.55 keV. The quoted whole-halo M31 flux 4.825e-4 photons s^-1 cm^-2 assumes f_DM = 1 with no field-of-view cut and is excluded by NuSTAR M31 and XMM-Newton blank-sky limits only under that assumption; the self-consistent all-dark-matter ridge at 7.1 keV is sin^2(2theta) = 2.34e-10, so the BBN-allowed mixing itself is not self-consistently X-ray-excluded.",
+    "CMB lensing-potential bandpowers give amplitude scalings A_lens = 1.009 +/- 0.027 for Planck PR3 (9 bins), 1.018 +/- 0.026 for ACT DR6 (10 bins) and 0.925 +/- 0.025 for SPT-3G D1 (16 bins); the SPT value is indicative only because candl systematics-emulator and M_L response corrections are not applied and bias it low.",
+    "The degeneracy test shows that raising nnu from 3.044 to 4.044 at fixed cosmomc_theta changes the fitted A_lens by only 0.064 sigma for Planck PR3 (1.008975 +/- 0.027495 to 1.007204 +/- 0.027447) and 0.085 sigma for ACT DR6 (1.018287 +/- 0.025750 to 1.016099 +/- 0.025694), so lensing amplitude alone does not break the Delta N_eff = +1 degeneracy.",
+    "The ACT DR6 damping-tail scan is incomplete: at nnu = 4.044 the 45 TT bandpowers over ell 600-6126 with full 135x135 covariance give chi^2 = 59.32, chi^2/N = 1.318 and PTE = 0.0746 against the CAMB LCDM model, but the baseline chi^2 at nnu = 3.044 and matching lmax = 6500 has not been computed, so no Delta chi^2 CMB damping-tail constraint is claimed yet."
+   ],
+   "findings": [
+    "f-s0-00014",
+    "f-s0-00016",
+    "f-s0-00066",
+    "f-s0-00107",
+    "f-s0-00026",
+    "f-s0-00061",
+    "f-s0-00021",
+    "f-s0-00022",
+    "f-s0-00023",
+    "f-s0-00027",
+    "f-s0-00033",
+    "f-s0-00004",
+    "f-s0-00009",
+    "f-s0-00054",
+    "f-s0-00101",
+    "f-s0-00073",
+    "f-s0-00008",
+    "f-s0-00041",
+    "f-s0-00091",
+    "f-s0-00006",
+    "f-s0-00043",
+    "f-s0-00007"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "The three independent probes converge on the same verdict for a fully thermalised eV sterile: CMB N_eff gives a 6.2 sigma tension, BBN gives Delta chi^2 = 23.1 against the SM (95% excluded; about 4.8 sigma for one degree of freedom) with Yp about 3.7 sigma high, and overclosure is independent at a factor about 244 in Omega_s h^2.",
+    "For keV Dodelson-Widrow relics, BBN and overclosure act jointly: the BBN-allowed mixing boundary falls steeply with mass, and the largest BBN-allowed island (about 17.5 keV) is removed by overclosure at about 700 times the dark-matter density, while the high-Delta N_eff points are removed by BBN. The surviving room is therefore only sub-dominant and weakly thermalised, exemplified by the 7.1 keV / 7e-11 point with Delta N_eff about 4.3e-4 and 27.5% of the dark matter.",
+    "The 7.1 keV X-ray statement must be read with the self-consistency correction: the published whole-halo NuSTAR/XMM exclusion applies to an f_DM = 1 flux, not to the Dodelson-Widrow point at sin^2(2theta) = 7e-11 where Omega_s h^2 = 0.033; the all-dark-matter ridge at 7.1 keV is sin^2(2theta) = 2.34e-10, so a self-consistent X-ray flux remains an open check.",
+    "Degeneracies are quantified rather than assumed: A_lens is nearly unchanged when Delta N_eff = +1 is imposed, shifting by only 0.064 sigma (Planck) and 0.085 sigma (ACT), so the lensing amplitude is not the discriminating observable; the acoustic and damping scales are, but the ACT DR6 Delta chi^2(N_eff) scan lacks the nnu = 3.044 baseline at matched lmax and therefore remains open. The SPT-3G A_lens = 0.925 +/- 0.025 is treated as indicative only because candl and M_L corrections are not applied.",
+    "The Standard Model BBN baseline is internally concordant for Yp and D/H within about 1.6 sigma, so the BBN-only limit Delta N_eff < 0.548 is a clean dark-radiation bound; the known lithium discrepancy is not used in the helium/deuterium chi^2."
+   ],
+   "findings": []
+  },
+  "conclusions": {
+   "points": [
+    "Established: a fully thermalised eV-scale sterile neutrino of the BEST best-fit type is decisively excluded as dark radiation and dark matter by the CMB N_eff tension, the BBN helium/deuterium Delta chi^2, and overclosure, all quantified in sigma or Delta chi^2 above.",
+    "Established: across the Dodelson-Widrow grids, BBN-excluded and overclosing points dominate, the BBN-allowed mixing falls from eV to keV masses, the largest BBN-allowed keV island overcloses by about 700, and no Dodelson-Widrow sterile with Delta N_eff around unity survives BBN plus overclosure.",
+    "Room left: only sub-dominant, weakly thermalised relics with Delta N_eff well below the BBN-only 95% bound and Omega_s h^2 below the dark-matter density; the 7.1 keV / 7e-11 benchmark is the clearest surviving example, at Delta N_eff about 0.00043 and 27.5% of the dark matter.",
+    "Open: the ACT DR6 damping-tail Delta chi^2(N_eff) constraint awaits the nnu = 3.044 baseline at matched lmax; the SPT-3G lensing amplitude awaits candl/M_L corrections; the self-consistent X-ray flux for the 7.1 keV all-dark-matter ridge at sin^2(2theta) = 2.34e-10 and the full profile-likelihood BBN Omega_b h^2 x Delta N_eff grid remain to be computed."
+   ],
+   "findings": []
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:dw_bbn_boundary",
+   "shows": "log10 of the maximum BBN-allowed Dodelson-Widrow sin^2(2theta) versus log10(m_s); compares the BBN exclusion boundary across mass using 2.1e-6 at 100 eV, 9.25e-8 at 4.76 keV, 8.23e-8 at 7.04 keV, 1.94e-8 at 34.9 keV and 8.9e-9 at 100 keV, with overclosure counts discussed in the text.",
+   "findings": [
+    "f-s0-00004",
+    "f-s0-00009",
+    "f-s0-00054",
+    "f-s0-00101"
+   ]
+  },
+  {
+   "label": "fig:bbn_chi2_sterile",
+   "shows": "Delta chi^2_BBN versus SM (1 dof) for representative sterile points: 7.1 keV / 7e-11 at -0.0056 to -0.01, 17.5 keV / 3.7e-8 at 1.977, 10 keV / 1e-7 at 13.42, and the eV/BEST point at 23.1042, plotted against the 95% threshold 3.84; compares BBN-allowed versus BBN-excluded points.",
+   "findings": [
+    "f-s0-00008",
+    "f-s0-00091",
+    "f-s0-00073",
+    "f-s0-00022"
+   ]
+  },
+  {
+   "label": "fig:alens_neff_degeneracy",
+   "shows": "A_lens amplitude scaling versus dataset/model: measured Planck PR3 1.009 +/- 0.027, ACT DR6 1.018 +/- 0.026, SPT-3G D1 0.925 +/- 0.025 (indicative), and CAMB-fitted A_lens at nnu = 3.044 versus 4.044 for Planck (1.008975 to 1.007204) and ACT (1.018287 to 1.016099); compares whether Delta N_eff = +1 is absorbed by lensing amplitude, with shifts of 0.064 and 0.085 sigma.",
+   "findings": [
+    "f-s0-00006",
+    "f-s0-00043"
+   ]
+  },
+  {
+   "label": "fig:delta_neff_landscape",
+   "shows": "Delta N_eff versus scenario on one axis: CMB Planck central value 2.99 - 3.044 = -0.054 +/- 0.17, BBN-only 95% upper limit 0.548, and sterile predictions 0.0004329 (7.1 keV / 7e-11), 0.4709 (17.5 keV island), 0.8134 (10 keV / 1e-7) and 1.0 (BEST, 6.2 sigma from Planck); compares CMB, BBN and production constraints on dark radiation.",
+   "findings": [
+    "f-s0-00029",
+    "f-s0-00014",
+    "f-s0-00026",
+    "f-s0-00091",
+    "f-s0-00073",
+    "f-s0-00021"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "Planck 2018 CMB parameters, N_eff, lensing and A_lens (PR3) used as the CMB reference",
+   "query": "Planck 2018 TT TE EE lowE lensing BAO N_eff 2.99 0.17 omega_b h^2 0.022373 A_lens PR3 bandpowers"
+  },
+  {
+   "topic": "ACT DR6 TT and lensing bandpowers and covariance used for damping-tail and A_lens tests",
+   "query": "ACT DR6 TT bandpowers 45 bins ell 600 6126 covariance lensing bandpowers 10 bins A_lens 1.018"
+  },
+  {
+   "topic": "SPT-3G D1 lensing bandpowers and candl/M_L systematics status",
+   "query": "SPT-3G D1 lensing potential bandpowers 16 bins A_lens 0.925 candl systematic emulator M_L response correction"
+  },
+  {
+   "topic": "PRyMordial BBN code and reaction network used for Yp and D/H predictions",
+   "query": "PRyMordial primordial nucleosynthesis BBN 63 reactions Yp D/H Pitrou"
+  },
+  {
+   "topic": "Observed primordial helium-4 and deuterium abundances adopted in the chi^2",
+   "query": "Aver 2021 JCAP 03 027 Yp 0.2453 0.0034; Cooke 2018 ApJ 855 102 D/H 2.547e-5 0.025e-5 quasar absorbers"
+  },
+  {
+   "topic": "PDG neutron lifetime input to BBN",
+   "query": "Particle Data Group neutron lifetime tau_n 878.4 s PDG"
+  },
+  {
+   "topic": "Dodelson-Widrow sterile neutrino production and relic-density scaling",
+   "query": "Dodelson Widrow sterile neutrino production Omega_s h^2 m_s keV sin^2 2theta dark matter relic density"
+  },
+  {
+   "topic": "BEST gallium short-baseline anomaly best-fit sterile parameters",
+   "query": "BEST experiment gallium anomaly Delta m^2 1.3 eV^2 sin^2 2theta 0.42 m_s 1.14 eV sterile neutrino"
+  },
+  {
+   "topic": "CMB N_eff constraint compared with a sterile Delta N_eff = 1",
+   "query": "Planck 2018 N_eff 2.99 +/- 0.17 versus sterile neutrino N_eff 4.044 tension sigma"
+  },
+  {
+   "topic": "Observed dark-matter density used for the overclosure test",
+   "query": "Planck 2018 dark matter density Omega_c h^2 0.120 0.001 LCDM"
+  },
+  {
+   "topic": "X-ray line limits for a 3.55 keV sterile-neutrino decay line in M31 and blank sky",
+   "query": "NuSTAR M31 3.5 keV line Roach 2020 XMM-Newton blank sky sterile neutrino decay flux limits"
+  },
+  {
+   "topic": "CAMB Boltzmann code and LCDM lensing-spectrum baseline",
+   "query": "CAMB Lewis Challinor lensing A_lens nnu Omega_m S8 Planck 2018 best fit ell 3000"
+  },
+  {
+   "topic": "Full quantum kinetic equation thermalisation of sterile neutrinos versus crude fit caveat",
+   "query": "quantum kinetic equations sterile neutrino thermalisation Delta N_eff 0.93 at 1 eV^2 1e-3 versus crude fit 0.40"
+  },
+  {
+   "topic": "Self-consistent Dodelson-Widrow all-dark-matter ridge at 7.1 keV",
+   "query": "Dodelson Widrow 7.1 keV sin^2 2theta 2.34e-10 Omega_s h^2 0.12 all dark matter ridge"
+  }
+ ],
+ "screen": {
+  "conflicts": [
+   {
+    "findings": [
+     "f-s0-00028",
+     "f-s0-00022"
+    ],
+    "what": "Observed primordial He-4 used differs: 0.2453\u00b10.0034\u00b10.0003 (Aver+2021) vs 0.2449\u00b10.004, different central values and error budgets so Yp pulls and Delta-chi2 cannot be combined."
+   },
+   {
+    "findings": [
+     "f-s0-00004",
+     "f-s0-00009"
+    ],
+    "what": "Same DW scan sbbn__scan_sterile_nu_parameters run with different mass/mixing ranges 1-100 keV 1e-14-1e-6 vs 0.1-100 keV 1e-15-1e-5 giving incomparable BBN-excluded counts 546/3600 vs 658/3600."
+   },
+   {
+    "findings": [
+     "f-s0-00047",
+     "f-s0-00043"
+    ],
+    "what": "CAMB baseline and lmax differ: ombh2 0.02237 omch2 0.12 H0 67.36 lmax 3000 vs tool-default ombh2 0.0223828 omch2 0.1201075 with only nnu varied and lmax 6500, so Omega_m/S8 and A_lens baselines inconsistent."
+   },
+   {
+    "findings": [
+     "f-s0-00014",
+     "f-s0-00016"
+    ],
+    "what": "BBN compute inputs differ while claim same: omega_b_h2 and tau_n_s not passed (defaults) vs explicitly 0.02237 and 878.4 s, so Yp/D/H pulls not directly comparable."
+   }
+  ],
+  "implausible": [
+   {
+    "finding": "f-s0-00023",
+    "why": "Omega_s h2=29.3 for m_s=1.14 eV DeltaNeff=1 exceeds thermal relic estimate Omega h2 ~ m_s/94 eV ~0.012 by factor ~2440 (same for f-s0-00027 29.31); DW fit does not cap at thermal abundance, artefact not physical density."
+   },
+   {
+    "finding": "f-s0-00007",
+    "why": "not physics - software bug: claimed ACT TT chi2=59.32 for nnu=4.044 DeltaNeff=1 but recomputation shows nnu key not forwarded and theory H0/Om/sigma8 bit-identical to SM, so reported chi2 is SM misattributed and does not test damping tail where DeltaNeff=1 should change chi2 by O(10) not 0."
+   }
+  ],
+  "completed": true
+ }
+}

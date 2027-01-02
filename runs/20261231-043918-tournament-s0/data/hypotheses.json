@@ -1,0 +1,231 @@
+{
+  "investigated": [
+    {
+      "title": "A non-empty joint BBN+CMB window exists somewhere in the sterile-neutrino production plane",
+      "statement": "Mapping the sterile-neutrino plane (m_s, sin^2 2theta) to (Delta N_eff, Y_p, D/H) with the sbbn tools, and intersecting that mapping with the BBN Omega_b h^2 x Delta N_eff constraint grid and the published CMB N_eff marginal from a Planck chain, leaves at least one production point that is simultaneously allowed by BBN light elements and by the CMB dark-radiation constraint. If no such point exists, the joint budget is incompatible even if separate probes individually admit points.",
+      "test_plan": [
+        "Call sbbn__describe_sterile_nu_tools and bbn__describe_bbn_inputs to fix valid ranges and observables.",
+        "Run sbbn__scan_sterile_nu_parameters over the (m_s, sin^2 2theta) plane to obtain CSV/NPZ of Delta N_eff, BBN abundances, relic density and exclusion flags.",
+        "Run sbbn__predict_sterile_nu_grid on the same/dense grid to tabulate Delta N_eff and implied BBN abundances for the intersection.",
+        "Run bbn__scan_bbn_grid over Omega_b h^2 x Delta N_eff and bbn__plot_bbn_grid to extract the BBN joint allowed region at the contour levels returned by the tool.",
+        "Use cmb__list_cmb_datasets, cmb__fetch_cmb_chain and cmb__analyze_chain to obtain the published marginal for N_eff (and acoustic-scale parameters if present) with mean/std/intervals.",
+        "Intersect: keep sbbn grid points whose returned Y_p and D/H lie inside the BBN observational bands, then keep those whose returned Delta N_eff lies inside the CMB N_eff interval from analyze_chain; confirm with sbbn__check_sterile_nu_sbl_anomaly whether the best short-baseline point lies in or out of that intersection."
+      ],
+      "kill_criterion": "Falsified if the intersection contains zero sbbn grid points: every point that passes the BBN Y_p/D/H cuts has returned Delta N_eff outside the CMB N_eff interval, or every point inside the CMB N_eff interval fails the BBN abundance cuts, while the returned minimum joint tension is above the joint contour threshold drawn by bbn__plot_bbn_grid.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__scan_sterile_nu_parameters",
+        "sbbn__predict_sterile_nu_grid",
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "cmb__list_cmb_datasets",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "sbbn__check_sterile_nu_sbl_anomaly"
+      ],
+      "expected": "Before computing, a careful physicist would expect any non-negligible sterile production to push at least one of Y_p, D/H or CMB N_eff outside its returned interval, so the joint window is likely empty or confined to a corner; a clean non-empty window would be the surprising outcome.",
+      "novelty": "The standard statements quote BBN Delta N_eff and Planck N_eff separately; explicitly transporting the (m_s, sin^2 2theta) production plane through PRyMordial abundances into the published CMB N_eff marginal and asking whether the intersection is empty is not the usual textbook/published claim.",
+      "proposer": "prop-r1-002",
+      "lens": "Scan the sterile-neutrino plane with sbbn__predict_sterile_nu_grid and sbbn__scan_sterile_nu_parameters to map each (m_s, sin^2 2theta) point to its Delta N_eff and BBN abundances, then intersect the resulting allowed region with the bbn__scan_bbn_grid Delta N_eff contour and the CMB N_eff constraint from cmb__analyze_chain, and use sbbn__check_sterile_nu_sbl_anomaly to state at what sigma the best short-baseline point is excluded by the joint budget.",
+      "round": 1,
+      "hid": "h-r1-000",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Constrains active-sterile neutrino scenarios using Planck measurements of N_eff and the present-day neutrino energy density, but does not report the proposed joint primordial-abundance and Planck-chain intersection over the (m_s, sin^2 2theta) production plane."
+          },
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Compares BBN helium and deuterium constraints with independent CMB constraints on extra radiation, but treats an equivalent-neutrino contribution rather than mapping sterile-neutrino production parameters through both probes."
+          },
+          {
+            "ref": "arXiv:2307.07061",
+            "title": "PRyMordial: The First Three Minutes, Within and Beyond the Standard Model",
+            "relation": "Provides machinery for calculating BBN abundances and N_eff within and beyond the Standard Model, but the retrieved result does not establish a non-empty joint BBN+CMB sterile-neutrino window."
+          }
+        ],
+        "novel_angle": "The explicit end-to-end transport of the (m_s, sin^2 2theta) production plane through PRyMordial predictions for Delta N_eff, Y_p and D/H, followed by intersection with both the BBN Omega_b h^2-Delta N_eff grid and a published Planck-chain N_eff marginal, is not performed in the retrieved papers. Whether at least one production point survives that exact joint test therefore remains unsettled.",
+        "note": "",
+        "scout": "scout-h-r1-000"
+      }
+    },
+    {
+      "title": "A single partially thermalized sterile neutrino cannot occupy the BBN-allowed positive-Delta N_eff island without leaving the CMB-allowed region",
+      "statement": "For one sterile neutrino in the short-baseline-relevant mass/mixing plane, every (m_s, sin^2 2theta) point whose predicted Delta N_eff and BBN Yp/D/H shift fall inside the BBN 68% joint region maps to a point in the (Omega_b h^2, Delta N_eff) plane that is outside the CMB 68% bandpower region, and the joint exclusion significance is larger than either the BBN-only or CMB-only exclusion significance at that point.",
+      "test_plan": [
+        "Call sbbn__describe_sterile_nu_tools to confirm validity range, outputs, and which observables are returned for each sterile-neutrino point.",
+        "Call sbbn__predict_sterile_nu_grid over a coarse (m_s, sin^2 2theta) grid covering the short-baseline anomaly region, retaining Delta N_eff, relic density, and implied BBN abundances.",
+        "Call sbbn__check_sterile_nu_sbl_anomaly as a targeted checkpoint for the nominal best-fit sterile point.",
+        "Call bbn__scan_bbn_grid to build the reference BBN (Omega_b h^2, Delta N_eff) chi^2 surface used to judge where each sterile point lands.",
+        "Call cmb__list_cmb_datasets and cmb__fetch_cmb_spectrum for Planck and ACT bandpowers, then cmb__compute_lcdm_theory_spectrum and cmb__compute_cmb_residuals at the (Omega_b h^2, Delta N_eff) values implied by the surviving sterile points.",
+        "Use python_sandbox as the final comparator only: interpolate each sterile point onto the BBN grid and CMB chi^2 plane, compute BBN-only, CMB-only, and joint chi^2 differences, and test whether max(BBN-only, CMB-only) is smaller than joint for all BBN-allowed positive-Delta N_eff sterile points.",
+        "Optionally call sbbn__plot_sterile_nu_bbn_impact to check that the mapped Yp and D/H shifts are the ones used in the decision."
+      ],
+      "kill_criterion": "Falsified if there exists at least one sterile-neutrino point with Delta N_eff > 0 that lies inside both the BBN 68% region and the CMB 68% region, or if the joint exclusion is not larger than both individual exclusions; i.e. a surviving overlapping positive-Delta N_eff sterile window kills the hypothesis.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__predict_sterile_nu_grid",
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        "sbbn__plot_sterile_nu_bbn_impact",
+        "bbn__scan_bbn_grid",
+        "cmb__list_cmb_datasets",
+        "cmb__fetch_cmb_spectrum",
+        "cmb__compute_lcdm_theory_spectrum",
+        "cmb__compute_cmb_residuals",
+        "python_sandbox"
+      ],
+      "expected": "A careful physicist would expect full thermalization to be excluded because it adds too much radiation, while partial thermalization still shifts Yp and D/H along the same direction that the BBN grid constrains, so the likely outcome is joint exclusion stronger than either probe alone rather than a surviving cosmologically allowed eV-scale sterile neutrino.",
+      "novelty": "The literature usually states sterile-neutrino cosmological limits as N_eff or Yp one-parameter exclusions; this hypothesis instead tests the joint geometry: whether the sterile (m_s, sin^2 2theta) points that BBN tolerates are exactly the points the CMB acoustic-scale/bandpower chi^2 rejects, and whether the joint sigma exceeds both single-probe sigmas.",
+      "proposer": "prop-r1-000",
+      "lens": "Chain bbn__scan_bbn_grid to obtain the joint chi^2(Omega_b h^2, Delta N_eff) contour from helium-4 and deuterium, then compute the CMB-side chi^2 over the same plane by generating LCDM spectra with cmb__compute_lcdm_theory_spectrum at each N_eff and scoring them against Planck and ACT bandpowers with cmb__compute_cmb_residuals, and report the sigma level at which the BBN and CMB contours overlap or exclude one another.",
+      "round": 1,
+      "hid": "h-r1-001",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Compares independent BBN and CMB constraints on extra radiation and discusses their complementarity, but does not test the proposed pointwise mapping for a single partially thermalized sterile neutrino or the claimed joint-sigma inequality."
+          },
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Constrains the mass-mixing plane of a (3+1) sterile-neutrino scenario using its effects on N_eff and Omega_nu h^2. The retrieved result does not establish that every point in a BBN-allowed positive-Delta N_eff island lies outside the CMB bandpower region."
+          },
+          {
+            "ref": "arXiv:1411.6005",
+            "title": "BBN And The CMB Constrain Neutrino Coupled Light WIMPs",
+            "relation": "Provides a methodological precedent for combining BBN and CMB constraints to break degeneracies involving extra radiation, but concerns light WIMPs rather than the specified sterile-neutrino mass-mixing scan."
+          }
+        ],
+        "novel_angle": "The precise test remains unretrieved: for each (m_s, sin^2 2theta) point inside the BBN 68% joint Yp-D/H region, compute Delta N_eff and Omega_b h^2, evaluate the CMB 68% bandpower chi-square, and test whether the joint exclusion significance exceeds both single-probe significances throughout that island.",
+        "note": "",
+        "scout": "scout-h-r1-001"
+      }
+    },
+    {
+      "title": "For the best short-baseline sterile point, the CMB N_eff/acoustic-scale budget sets the joint exclusion sigma, not BBN helium/deuterium",
+      "statement": "For the fixed best short-baseline point assessed by sbbn__check_sterile_nu_sbl_anomaly, the joint BBN+Planck exclusion is dominated by the published CMB N_eff marginal: the point's returned Delta N_eff falls outside the CMB interval and produces a larger returned sigma than the Y_p/D/H shift inferred from the BBN grid. If instead BBN abundances dominate or the CMB interval contains the point, the hypothesis is false.",
+      "test_plan": [
+        "Call sbbn__describe_sterile_nu_tools and bbn__describe_bbn_inputs to confirm observables and validity range.",
+        "Run sbbn__check_sterile_nu_sbl_anomaly and record the returned BBN, Planck N_eff and joint-budget exclusion sigma.",
+        "Run sbbn__predict_sterile_nu on the same best short-baseline point to get its Delta N_eff and implied BBN abundances.",
+        "Run bbn__scan_bbn_grid plus bbn__plot_bbn_grid to locate the BBN-only Omega_b h^2 x Delta N_eff contour and the Delta N_eff value at which Y_p/D/H alone would exclude that point.",
+        "Use cmb__list_cmb_datasets, cmb__fetch_cmb_chain and cmb__analyze_chain to get the published N_eff marginal and compare the point's returned Delta N_eff with that interval; optionally use cmb__plot_triangle for the published N_eff/acoustic-scale correlation.",
+        "Run sbbn__scan_sterile_nu_parameters around the best point to test whether neighboring (m_s, sin^2 2theta) values reduce the joint sigma or move Delta N_eff toward the CMB interval."
+      ],
+      "kill_criterion": "Falsified if the returned joint-budget sigma from sbbn__check_sterile_nu_sbl_anomaly is not larger than the BBN-only exclusion inferred from the bbn grid contours, or if the published CMB N_eff interval from cmb__analyze_chain contains the point's returned Delta N_eff while the BBN Y_p/D/H cuts remain the sole excluder.",
+      "tools": [
+        "sbbn__describe_sterile_nu_tools",
+        "sbbn__check_sterile_nu_sbl_anomaly",
+        "sbbn__predict_sterile_nu",
+        "sbbn__scan_sterile_nu_parameters",
+        "bbn__describe_bbn_inputs",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "cmb__list_cmb_datasets",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain",
+        "cmb__plot_triangle"
+      ],
+      "expected": "A careful physicist would predict beforehand that the short-baseline best point is in strong tension with the CMB dark-radiation/acoustic-scale constraint and that BBN adds a smaller helium/deuterium penalty; if the returned joint sigma is instead set by Y_p/D/H, or CMB N_eff contains the point, that would be surprising.",
+      "novelty": "Sterile short-baseline literature usually separates oscillation anomalies, X-ray/Lyman-alpha limits and Planck N_eff; quantifying for the fixed best point whether the PRyMordial BBN abundances or the published CMB N_eff chain supplies the larger joint sigma is not the standard quoted result.",
+      "proposer": "prop-r1-002",
+      "lens": "Scan the sterile-neutrino plane with sbbn__predict_sterile_nu_grid and sbbn__scan_sterile_nu_parameters to map each (m_s, sin^2 2theta) point to its Delta N_eff and BBN abundances, then intersect the resulting allowed region with the bbn__scan_bbn_grid Delta N_eff contour and the CMB N_eff constraint from cmb__analyze_chain, and use sbbn__check_sterile_nu_sbl_anomaly to state at what sigma the best short-baseline point is excluded by the joint budget.",
+      "round": 1,
+      "hid": "h-r1-002",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1309.3192",
+            "title": "Light Sterile Neutrinos in Cosmology and Short-Baseline Oscillation Experiments",
+            "relation": "Combines Planck cosmology with the eV-scale sterile-neutrino interpretation of short-baseline data, but does not report the specified PRyMordial fixed-point comparison of CMB and BBN exclusion sigmas."
+          },
+          {
+            "ref": "arXiv:1407.3806",
+            "title": "Statistical tests of sterile neutrinos using cosmology and short-baseline data",
+            "relation": "Performs Bayesian comparisons of cosmological and short-baseline sterile-neutrino constraints; related statistically, but not the requested point-by-point Delta N_eff versus helium/deuterium sigma budget."
+          },
+          {
+            "ref": "arXiv:1302.6720",
+            "title": "Sterile Neutrinos: Cosmology vs Short-BaseLine Experiments",
+            "relation": "Jointly analyzes cosmological and short-baseline data, including incomplete thermalization, without establishing which observable dominates at the particular best point named here."
+          },
+          {
+            "ref": "arXiv:2307.07061",
+            "title": "PRyMordial: The First Three Minutes, Within and Beyond the Standard Model",
+            "relation": "Supplies the BBN abundance and N_eff computational framework, but is a code paper rather than a report of this fixed-point exclusion result."
+          },
+          {
+            "ref": "arXiv:1303.5368",
+            "title": "The strongest bounds on active-sterile neutrino mixing after Planck data",
+            "relation": "Uses Planck radiation and density constraints on active-sterile mixing, but does not provide the proposed like-for-like comparison with BBN-grid abundance shifts."
+          }
+        ],
+        "novel_angle": "The untested item is the exact operational claim for the fixed best short-baseline point in sbbn__check_sterile_nu_sbl_anomaly: whether its returned Delta N_eff lies outside the adopted published CMB interval and yields a larger sigma than the PRyMordial Y_p/D/H displacement, thereby dominating the joint exclusion. Existing searches establish related joint-analysis context, not this point-specific sigma decomposition.",
+        "note": "",
+        "scout": "scout-h-r1-002"
+      }
+    },
+    {
+      "title": "Fixed-Delta-N_eff split: deuterium-only vs helium-4-only baryon density and whether the CMB value lies between them",
+      "statement": "At each fixed Delta N_eff, fitting omega_b h^2 to deuterium alone versus to helium-4 alone gives two baryon-density determinations whose separation in sigma depends on Delta N_eff. Hypothesis: the separation grows in magnitude with Delta N_eff, exceeds 3 sigma for some sampled Delta N_eff in [0, 1.5], and at that point the published CMB baryon density does not lie between the two BBN determinations, so D/H, Yp and the CMB cannot all be satisfied by one (omega_b h^2, Delta N_eff) there.",
+      "test_plan": [
+        "Call bbn__describe_bbn_inputs to learn the exact input names for fixing Delta N_eff and for selecting which measured abundance drives the fit.",
+        "Call cmb__compare_with_published_constraints to obtain the published CMB baryon density central value and sigma; if omega_b h^2 is not in that whisker set, call cmb__fetch_cmb_chain then cmb__analyze_chain on the Planck chain to extract omega_b h^2 and N_eff marginals.",
+        "For Delta N_eff in {0.0, 0.5, 1.0, 1.5}: call bbn__fit_bbn_baryon_density once restricted to deuterium, returning omega_b^D +/- sigma_D, and once restricted to helium-4, returning omega_b^Yp +/- sigma_Yp.",
+        "At each of those (omega_b^D, Delta N_eff) and (omega_b^Yp, Delta N_eff) points, call bbn__compute_bbn_abundances to record the residual of the non-fitted abundance in sigma and confirm which observable dominates each fit.",
+        "Call bbn__scan_bbn_grid over omega_b h^2 x Delta N_eff once with all abundances, once with deuterium only, once with helium-4 only, then bbn__plot_bbn_grid to read off the joint 68/95 contours and the Delta chi^2 between the D-only and Yp-only minima.",
+        "Compute separation(Delta N_eff) = |omega_b^D - omega_b^Yp| / sqrt(sigma_D^2 + sigma_Yp^2) for each sampled Delta N_eff, and record whether the CMB omega_b h^2 lies inside, between, or outside the two 68% intervals."
+      ],
+      "kill_criterion": "Falsified if for every sampled Delta N_eff in {0.0, 0.5, 1.0, 1.5} the separation is below 3 sigma AND the CMB omega_b h^2 lies within both the D-only and Yp-only 68% intervals simultaneously (D, Yp and CMB mutually consistent everywhere sampled); the growth-and-exclusion claim is falsified if separation never exceeds 3 sigma in the sampled range.",
+      "tools": [
+        "bbn__describe_bbn_inputs",
+        "bbn__fit_bbn_baryon_density",
+        "bbn__compute_bbn_abundances",
+        "bbn__scan_bbn_grid",
+        "bbn__plot_bbn_grid",
+        "cmb__compare_with_published_constraints",
+        "cmb__fetch_cmb_chain",
+        "cmb__analyze_chain"
+      ],
+      "expected": "A careful physicist expects the two abundances to have different sensitivities to Delta N_eff (Yp rises with extra radiation at fixed omega_b while D/H has the opposite baryon-density slope), so the two fitted omega_b values should drift apart as Delta N_eff grows; the sign and whether the CMB value stays between them are genuinely uncertain before computing.",
+      "novelty": "Standard BBN work reports one joint omega_b from all abundances; the explicit D-only versus Yp-only omega_b split at fixed Delta N_eff, its sigma-distance as a function of Delta N_eff, and whether the CMB value falls between them is not the standard published presentation.",
+      "proposer": "prop-r1-001",
+      "lens": "Use bbn__compute_bbn_abundances and bbn__fit_bbn_baryon_density at fixed Delta N_eff to determine the baryon density preferred by deuterium alone versus helium-4 alone, then quantify in sigma how far apart those two determinations are as a function of Delta N_eff and whether the CMB baryon density from cmb__compare_with_published_constraints falls between them.",
+      "round": 1,
+      "hid": "h-r1-003",
+      "prior_art": {
+        "status": "partial",
+        "closest": [
+          {
+            "ref": "arXiv:1912.01132",
+            "title": "Big-Bang Nucleosynthesis After Planck",
+            "relation": "Directly relevant joint assessment of BBN and Planck constraints on baryon density, helium, deuterium, and extra radiation, but the returned result does not report the proposed fixed-Delta-N_eff D-only versus Yp-only sigma-separation or CMB-betweenness test."
+          },
+          {
+            "ref": "arXiv:1401.5488",
+            "title": "Light WIMPs, Equivalent Neutrinos, BBN, and the CMB",
+            "relation": "Compares updated helium and deuterium abundances with BBN and CMB constraints on baryon density and equivalent extra neutrinos; related to separating the two abundance probes, but not the specified Delta-N_eff scan and betweenness criterion."
+          },
+          {
+            "ref": "arXiv:2011.13874",
+            "title": "The Impact of New d(p,gamma)He3 Rates on Big Bang Nucleosynthesis",
+            "relation": "Updates deuterium predictions and their baryon-density implications, providing an important input and systematic for a D-only determination, but does not establish the proposed D-versus-helium tension as a function of Delta N_eff."
+          }
+        ],
+        "novel_angle": "A reproducible fixed-Delta-N_eff analysis that independently infers omega_b h^2 from D/H and from Yp, propagates observational and nuclear/reaction uncertainties into their sigma separation, and tests whether the published CMB baryon density lies between the two. The returned literature does not settle whether the separation exceeds 3 sigma somewhere in [0,1.5] or whether the betweenness failure occurs.",
+        "note": "",
+        "scout": "scout-h-r1-003"
+      }
+    }
+  ],
+  "dropped_as_established": []
+}

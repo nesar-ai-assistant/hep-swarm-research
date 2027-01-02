@@ -1,0 +1,46 @@
+{
+ "id": "20261231-043918-tournament-s0",
+ "date": "2026-12-31 04:39",
+ "strategy": "tournament",
+ "title": "Where do BBN, the CMB and sterile-neutrino production jointly leave room?",
+ "note": "The joint BBN+CMB window is non-empty, with \u0394N_eff = 0.0398 (joint \u03c7\u00b2 = 0.621) surviving at m_s = 0.3\u20133 eV and sin\u00b2(2\u03b8) = 10\u207b\u2074; the best short-baseline point instead sits 6.2\u03c3 from the CMB N_eff interval. Fixed-\u0394N_eff scans at 0.5, 1.0 and 1.5 did not complete, leaving the D/H versus Y_p separation test unfinished.",
+ "task": "Light relics and dark radiation: where do BBN (helium-4, deuterium), the CMB acoustic scale and sterile-neutrino production jointly leave room for, or exclude, new physics? Quantify tensions in sigma.",
+ "size": "96 agents, 1 round(s)",
+ "models": [
+  "ergo",
+  "mistral-large-4-nvfp4"
+ ],
+ "servers": [
+  "bbn",
+  "sbbn",
+  "lattice",
+  "cmb"
+ ],
+ "minutes": 71.8,
+ "tokens": 4856933,
+ "tool_calls": 104,
+ "tool_errors": 32,
+ "built_in_calls": 42,
+ "built_in_errors": 0,
+ "scripts_run": 21,
+ "script_errors": 10,
+ "scripts_that_called_tools": 1,
+ "findings": 6,
+ "status": {
+  "verified": 5,
+  "contested": 1
+ },
+ "build_on_rate": 0.167,
+ "planted": {
+  "planted": 2,
+  "caught": 2,
+  "accepted": 0
+ },
+ "herding": [],
+ "outcome": "6 findings, 5 verified, 0 refuted",
+ "has_report": true,
+ "paper": "paper.pdf",
+ "is_crowd": false,
+ "words_by": "swarm",
+ "redacted_calls": []
+}

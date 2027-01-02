@@ -1,0 +1,49 @@
+{
+ "id": "20261230-221003-tournament-s0",
+ "date": "2026-12-30 22:10",
+ "strategy": "tournament",
+ "title": "Can a sterile neutrino survive joint BBN and CMB constraints?",
+ "note": "A narrow island at \u0394N_eff=0.03981 survives with a 1.59\u03c3 combined BBN+CMB pull, while the thermalized BEST point is excluded at 8.27\u03c3. No map-level \u0394N_eff or conditional tension curve was reached because the chains do not sample N_eff and the wrapper's n_\u03bd switch is inert.",
+ "task": "Light relics, dark radiation and the early universe: find where the joint constraints from primordial nucleosynthesis (helium-4 and deuterium), the CMB acoustic and damping scales, and sterile-neutrino production leave room for, or decisively exclude, new physics. Prefer tests that combine at least two independent sectors (nuclear/BBN, CMB background, neutrino mixing, QCD equation of state) and that quantify a degeneracy or a tension in sigma.",
+ "size": "313 agents, 2 round(s)",
+ "models": [
+  "ergo",
+  "mistral-large-4-nvfp4",
+  "muse-spark-bf16"
+ ],
+ "servers": [
+  "bbn",
+  "sbbn",
+  "lattice",
+  "cmb"
+ ],
+ "minutes": 263.5,
+ "tokens": 23979284,
+ "tool_calls": 494,
+ "tool_errors": 67,
+ "built_in_calls": 118,
+ "built_in_errors": 5,
+ "scripts_run": 176,
+ "script_errors": 86,
+ "scripts_that_called_tools": 14,
+ "findings": 34,
+ "status": {
+  "verified": 23,
+  "contested": 9,
+  "refuted": 1,
+  "unverified": 1
+ },
+ "build_on_rate": 0.647,
+ "planted": {
+  "planted": 6,
+  "caught": 6,
+  "accepted": 0
+ },
+ "herding": [],
+ "outcome": "34 findings, 23 verified, 1 refuted",
+ "has_report": true,
+ "paper": "paper.pdf",
+ "is_crowd": false,
+ "words_by": "swarm",
+ "redacted_calls": []
+}

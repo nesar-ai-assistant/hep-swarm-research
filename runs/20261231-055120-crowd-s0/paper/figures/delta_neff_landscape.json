@@ -1,0 +1,80 @@
+{
+ "caption": "Left panel plots the Planck CMB central value of N_eff against the stated Standard Model reference; right panel plots Delta N_eff for the BBN-only upper limit and sterile-neutrino production scenarios with the SM zero line. Points denote stated central values or limits, and horizontal lines denote stated references.",
+ "panels": [
+  {
+   "xlabel": "scenario",
+   "ylabel": "$N_{\\rm eff}$",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Planck 2018 CMB",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck 2018 CMB",
+       "y": 2.99,
+       "yerr": 0.17,
+       "finding": "f-s0-00029"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "SM prediction",
+     "value": 3.044,
+     "finding": "f-s0-00029"
+    }
+   ]
+  },
+  {
+   "xlabel": "scenario",
+   "ylabel": "$\\Delta N_{\\rm eff}$",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "$\\Delta N_{\\rm eff}$ limits/predictions",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "BBN-only 95% upper limit",
+       "y": 0.548,
+       "finding": "f-s0-00026"
+      },
+      {
+       "x": "7.1 keV / 7e-11 DW",
+       "y": 0.0004329,
+       "finding": "f-s0-00091"
+      },
+      {
+       "x": "17.5 keV island / 3.7e-8",
+       "y": 0.4709,
+       "finding": "f-s0-00073"
+      },
+      {
+       "x": "10 keV / 1e-7 DW",
+       "y": 0.8134,
+       "finding": "f-s0-00073"
+      },
+      {
+       "x": "BEST",
+       "y": 1.0,
+       "finding": "f-s0-00021"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "SM",
+     "value": 0,
+     "finding": "f-s0-00014"
+    }
+   ]
+  }
+ ]
+}

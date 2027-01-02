@@ -1,0 +1,79 @@
+{
+ "caption": "One panel plots Delta N_eff against sin-squared-two-theta for the three eV-scale Dodelson-Widrow mixing values, with each point labeled by its BBN Delta chi-squared and allowed or excluded status; a second panel shows the Planck CMB N_eff central value and error used for the CMB window.",
+ "panels": [
+  {
+   "xlabel": "$\\sin^2 2\\theta$",
+   "ylabel": "$\\Delta N_{\\mathrm{eff}}$ [dimensionless]",
+   "xscale": "log",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "$\\sin^2 2\\theta$=1e-4; BBN $\\Delta\\chi^2$=-0.46 (allowed)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.0001,
+       "y": 0.0398,
+       "finding": "f-s0-00009"
+      }
+     ]
+    },
+    {
+     "label": "$\\sin^2 2\\theta$=1e-3; BBN $\\Delta\\chi^2$=0.62 (allowed)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.001,
+       "y": 0.398,
+       "finding": "f-s0-00009"
+      }
+     ]
+    },
+    {
+     "label": "$\\sin^2 2\\theta$=1e-2; BBN $\\Delta\\chi^2$=23.10 (excluded)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.01,
+       "y": 1.0,
+       "finding": "f-s0-00009"
+      }
+     ]
+    }
+   ],
+   "references": []
+  },
+  {
+   "xlabel": "source",
+   "ylabel": "$N_{\\mathrm{eff}}$ [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Planck CMB N_eff central value with error",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck CMB",
+       "y": 2.99,
+       "yerr": 0.34,
+       "finding": "f-s0-00010"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Planck CMB N_eff central value with error",
+     "value": 2.99,
+     "err": 0.34,
+     "finding": "f-s0-00010"
+    }
+   ]
+  }
+ ]
+}

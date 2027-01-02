@@ -1,0 +1,20 @@
+{
+  "citation_problems": [
+    {
+      "quote": "- **Unsettled objection o-s0-00016 to f-s0-00193:** The stated quantity is $w_0w_a$CDM $\\chi^2_{\\min}$ minus $\\Lambda$CDM $\\chi^2_{\\min}$, which is negative: rerun default DES-SN5YR fits give $1632.2577$ ($w_0w_a$, best fit $w_a=-6$) minus $1640.0831$ ($\\Lambda$CDM) $= -7.8254$, not $+7.8$; a value ",
+      "problem": "overstated",
+      "fix": "f-s0-00193 is contested, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [],
+  "revised": true,
+  "auditor": "audit-000",
+  "auditor_completed": true,
+  "citation_problems_after_revision": [
+    {
+      "quote": "- **Unsettled objection o-s0-00016 to f-s0-00193:** Questions the sign convention for the $\\chi^2_{\\min}$ difference. Status open, no reply. Sign issue remains unresolved.",
+      "problem": "overstated",
+      "fix": "f-s0-00193 is contested, not verified; move it to the contested section or remove it"
+    }
+  ]
+}

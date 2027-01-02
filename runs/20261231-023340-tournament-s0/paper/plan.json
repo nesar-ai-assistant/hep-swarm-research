@@ -1,0 +1,232 @@
+{
+ "title": "Joint BBN and CMB exclusion of a fully thermalized short-baseline sterile neutrino and the surviving light-relic window",
+ "sections": {
+  "introduction": {
+   "points": [
+    "Light relics change the early-universe expansion rate through Delta N_eff, shifting BBN helium-4 and deuterium yields and CMB acoustic, lensing and damping-tail observables in different directions.",
+    "The paper asks whether the joint BBN + CMB + sterile-production constraints leave room for new light radiation or decisively exclude the fully thermalized short-baseline corner.",
+    "The analysis prioritizes tests that combine at least two independent sectors: nuclear/BBN, CMB background/lensing/damping tail, neutrino mixing/production, and where computed, the QCD equation of state.",
+    "The quantified object is a tension or degeneracy in sigma, especially the BBN-versus-CMB baryon-density pull and the joint exclusion significance under different CMB projection choices."
+   ],
+   "findings": []
+  },
+  "data": {
+   "points": [
+    "Planck PR3 TT,TE,EE+lowE+lensing posterior chain provides the CMB reference baryon density and N_eff constraint; the numeric posterior is used in the baryon-ridge figure.",
+    "ACT DR6 and SPT-3G D1 lensing amplitudes are used as independent checks of whether measured lensing power sits above or below the standard reference.",
+    "PRyMordial and sbbn BBN likelihoods supply Yp and D/H pulls as functions of Omega_b h^2 and Delta N_eff.",
+    "Direct CAMB runs are used for N_eff-varying CMB spectra because the wrapped CMB interface is shown not to respond to nnu-style keys.",
+    "HotQCD/lattice and HRG equation-of-state grids are available over the QCD crossover, but the production-integral shift induced by a custom H(T) is not exposed."
+   ],
+   "findings": []
+  },
+  "methods": {
+   "points": [
+    "The short-baseline reference point is treated as fully thermalized in the available sterile-neutrino tool, i.e. Delta N_eff = 1.0 and N_eff = 4.044.",
+    "BBN constraints are evaluated with the full PRyMordial network and cross-checked with sbbn; pulls are quoted for Yp and D/H separately and for their joint chi^2.",
+    "All CMB N_eff-dependent spectra are computed with direct CAMB after verifying that the wrapped tool leaves TT, TE, EE, BB and PP bit-identical under nnu/Neff spellings, with maximum absolute difference 0.0.",
+    "Lattice QCD and HRG equations of state were generated over the crossover: HRG e/T^4 = 9.097 at 180 MeV, lattice e/T^4 = 13.369 at 400 MeV, and c_s^2 minimum 0.1445 at 146.4 MeV; however no custom-H(T) production integral is exposed, so the EOS-induced shift in Delta N_eff is treated as unmeasured, not as zero.",
+    "Overclosure is imposed through Omega_s h^2; X-ray/radiative-line and Lyman-alpha constraints are only used where the available findings explicitly support them."
+   ],
+   "findings": [
+    "f-s0-00020",
+    "f-s0-00004"
+   ]
+  },
+  "results": {
+   "points": [
+    "The fully thermalized short-baseline/BEST reference point is excluded by BBN alone: Delta chi^2 = 23.1042 relative to the SM, absolute chi^2 = 25.8756, with PRyMordial Yp = 0.2595 at a 4.17 sigma pull and D/H x 1e5 = 2.777 at a 3.54 sigma pull; the Planck N_eff tension for the same point is 6.20 sigma.",
+    "Profiling BBN D/H + Yp over Omega_b h^2 gives best-fit Delta N_eff = -0.095 with 68% interval [-0.325, 0.14], so Delta N_eff = 1 lies far outside the BBN-allowed region; at fixed CMB Omega_b h^2 the BBN 95% limit is Delta N_eff < 0.548.",
+    "Along the DW sterile-scan BBN 95% boundary at fixed Omega_b h^2 = 0.02237, the sterile-induced extra radiation is Delta N_eff = 0.395-0.531, but 7 of 8 sampled boundary masses overclose with Omega_s h^2 = 0.165 to 499; only the 10 eV point survives overclosure, with Omega_s h^2 = 0.0424 and Delta N_eff = 0.395.",
+    "The baryon-density degeneracy is quantified: profiling the pinned Delta N_eff = 1 BBN likelihood over Omega_b h^2 gives 0.02351 +0.00037/-0.00036, a 2.83 sigma upward separation from the CMB reference, while deuterium alone gives 0.02358 and a 3.00 sigma separation; direct full-network checks give chi^2(Yp,D/H) = 23.0005 at Omega_b h^2 = 0.0228 and 20.6869 at 0.0230, still decreasing toward the profiled minimum.",
+    "The exclusion is robust to neutron lifetime: using the beam value instead of 878.4 s raises the Yp pull from 4.17 to 4.74 sigma and the D/H pull from 3.54 to 3.74 sigma.",
+    "CMB checks are consistent with exclusion: direct CAMB at fixed Planck parameters shows Delta N_eff = 1 suppresses the low-L lensing-potential bandpower by 1.96%, 2.23% and 2.45% at L = 2, 3, 4, while measured lensing amplitudes are A_lens = 1.009 +- 0.027 (Planck PR3), 1.018 +- 0.026 (ACT DR6) and 0.925 +- 0.025 (SPT-3G D1, indicative), so Planck and ACT sit slightly above, not below, the N_eff = 3.044 reference.",
+    "The damping tail is much stronger: the Planck PR3 TT/TE/EE damping-tail chi^2 rises by 4021.61 at Delta N_eff = 0.548 and by 12871.26 at Delta N_eff = 1 relative to the SM, putting the short-baseline corner at joint Delta chi^2 above 1.29e4.",
+    "Joint significance: the profiled pinned-point BBN minimum is chi^2 = 18.639 for 1 dof (p = 1.58e-5, 4.32 sigma); adding only the independent Gaussian Planck N_eff term gives joint chi^2 = 57.079 for 2 dof (p = 4.03e-13, equivalent to 7.25 sigma). Under the fixed-theta_s projection, H0 rises from 67.309 to 79.026 km/s/Mpc at Delta N_eff = 1, the lensing Delta chi^2 becomes 84.896, and the joint Delta chi^2 = 108.001 corresponds to 10.39 sigma, only 1.18 sigma above the fixed-theta lensing-only result.",
+    "The exclusion has a sharp production boundary: at m_s = 1.14 eV, sin^2 2theta = 0.001 gives Delta N_eff = 0.3981 and BBN Delta chi^2 = 0.62 (allowed), whereas sin^2 2theta = 0.01 and the BEST value 0.42 give full thermalization and BBN Delta chi^2 = 23.104 (excluded). The Shi-Fuller heuristic instead assigns Delta N_eff = 0.1, for which BBN Delta chi^2 = -0.9339 and the Planck N_eff separation is only 0.91 sigma, but Omega_s h^2 = 6.684e4 overcloses.",
+    "A surviving nonthermal/low-mixing example is the DW point m_s = 10 eV, sin^2 2theta = 1e-5: Delta N_eff = 0.323831, Omega_s h^2 = 0.0347682, and a three-point parabolic BBN profile gives minimum Omega_b h^2 = 0.022382 with chi^2_min about 2.399, only 0.064 sigma from the Planck-chain reference."
+   ],
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002",
+    "f-s0-00005",
+    "f-s0-00006",
+    "f-s0-00007",
+    "f-s0-00008",
+    "f-s0-00010",
+    "f-s0-00011",
+    "f-s0-00012",
+    "f-s0-00023",
+    "f-s0-00026",
+    "f-s0-00028",
+    "f-s0-00031",
+    "f-s0-00032",
+    "f-s0-00033",
+    "f-s0-00034",
+    "f-s0-00035",
+    "f-s0-00036"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "The fully thermalized Delta N_eff = 1 short-baseline corner is decisively excluded, not merely disfavored: BBN and the Planck N_eff measurement reject it independently, the joint BBN+Planck N_eff significance is 7.25 sigma, and the fixed-theta_s CMB projection raises the joint significance to 10.39 sigma with the damping tail adding a very large additional chi^2.",
+    "The CMB lensing direction agrees with this: Delta N_eff = 1 predicts a few-percent suppression of the lowest lensing-potential bandpowers, whereas Planck and ACT measured amplitudes lie slightly above the standard reference; SPT-3G is low but is treated as indicative because of an unmodelled low bias.",
+    "The quantified degeneracy is the baryon-density pull: at pinned Delta N_eff = 1, BBN prefers a higher Omega_b h^2 than the CMB by 2.83 sigma in the joint Yp+D/H profile and by 3.00 sigma from deuterium alone, so the baryon prior reinforces rather than relieves the tension.",
+    "Room for light relics remains below the BBN 95% ceiling Delta N_eff < 0.548 at fixed CMB baryon density, but most of the DW boundary is removed by overclosure; the surviving 10 eV low-mixing point has Delta N_eff = 0.323831 and lies only 0.064 sigma from the Planck baryon reference in the parabolic BBN profile.",
+    "Projection dependence is real but not decisive: fixing theta_s instead of H0 changes H0 strongly and moves the joint significance from the 6-7 sigma range to 10.39 sigma, while the lensing-only projection changes by only 1.18 sigma.",
+    "Open items are named as unmeasured rather than as zero: the controlled lattice-versus-HRG production-integral shift in Delta N_eff, the EOS-to-Delta-N_eff nuisance, and the full BBN Omega_b h^2 x Delta N_eff grid/ridge were not returned by the tools; the pinned-Delta N_eff = 1 one-dimensional baryon profile is measured, but the full two-dimensional ridge and any EOS-induced change in exclusion significance remain open."
+   ],
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002",
+    "f-s0-00009",
+    "f-s0-00017",
+    "f-s0-00025"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "Established: a fully thermalized light sterile neutrino with Delta N_eff = 1 at the short-baseline/BEST mixing corner is excluded jointly by BBN helium-4/deuterium and by CMB N_eff, lensing and damping-tail data; the joint significance is at least several sigma and reaches double digits under the fixed-theta_s projection.",
+    "Established: the exclusion is production-mechanism dependent; low-mixing or nonthermal points with Delta N_eff around 0.32-0.40 can remain BBN-allowed and avoid overclosure, leaving a narrow light-relic window below the BBN 95% ceiling.",
+    "Established: the main degeneracy is quantified as an upward BBN baryon-density pull relative to the CMB at high Delta N_eff, with the deuterium-only pull slightly stronger than the joint Yp+D/H pull and robust to neutron-lifetime choice.",
+    "Open: the QCD equation-of-state correction to the production integral and therefore to Delta N_eff and to the exact joint exclusion significance remains unmeasured; the paper reports the measured pinned-point profile but does not claim a full two-dimensional EOS-marginalized ridge."
+   ],
+   "findings": []
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:bbn_dchi2_production",
+   "shows": "BBN Delta chi^2 versus sterile production/mixing case at m_s = 1.14 eV: low mixing sin^2 2theta = 0.001 gives Delta N_eff = 0.3981 and Delta chi^2 = 0.62, sin^2 2theta = 0.01 and the BEST value 0.42 give Delta N_eff = 1 and Delta chi^2 = 23.104/23.1042, and the Shi-Fuller heuristic gives Delta N_eff = 0.1 with Delta chi^2 = -0.9339 but overclosure; the comparison shows the sharp production boundary between allowed and excluded BBN chi^2.",
+   "findings": [
+    "f-s0-00034",
+    "f-s0-00001",
+    "f-s0-00005",
+    "f-s0-00036"
+   ]
+  },
+  {
+   "label": "fig:camb_lowL_lensing",
+   "shows": "Percent suppression of the CMB lensing-potential bandpower versus multipole L = 2, 3, 4 for Delta N_eff = 1 relative to the SM in direct CAMB at fixed Planck parameters; the plotted values are 1.96%, 2.23% and 2.45%, showing the predicted low-L lensing response that is compared with measured A_lens values in the text.",
+   "findings": [
+    "f-s0-00007"
+   ]
+  },
+  {
+   "label": "fig:joint_significance",
+   "shows": "Exclusion significance in sigma for the fully thermalized Delta N_eff = 1 corner across independent and joint tests: BBN Yp pull 4.17 sigma, BBN D/H pull 3.54 sigma, profiled BBN 4.32 sigma, Planck N_eff 6.20 sigma, joint BBN+Planck N_eff 7.25 sigma, and fixed-theta_s joint projection 10.39 sigma; the comparison quantifies how much the significance depends on sector and CMB projection.",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002",
+    "f-s0-00011",
+    "f-s0-00032",
+    "f-s0-00028"
+   ]
+  },
+  {
+   "label": "fig:baryon_density_ridge",
+   "shows": "Omega_b h^2 reference and BBN-profile minima versus scenario: Planck chain 0.0223732 +- 0.0001457, pinned Delta N_eff = 1 BBN joint profile 0.02351 +0.00037/-0.00036 (2.83 sigma away), deuterium-only 0.02358 (3.00 sigma away), and surviving DW 10 eV parabolic minimum 0.022382 (0.064 sigma away); the comparison visualizes the baryon-density degeneracy/tension in sigma.",
+   "findings": [
+    "f-s0-00009",
+    "f-s0-00025",
+    "f-s0-00031",
+    "f-s0-00026"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "Full primordial nucleosynthesis network used for Yp and D/H pulls",
+   "query": "PRyMordial BBN code Yp D/H Delta N_eff reaction network paper"
+  },
+  {
+   "topic": "Independent BBN chi^2 implementation used for cross-checks",
+   "query": "sbbn BBN code chi^2 helium-4 deuterium Yp D/H"
+  },
+  {
+   "topic": "Planck PR3 cosmological posterior, N_eff, lensing and baryon density",
+   "query": "Planck 2018 PR3 TT TE EE lowE lensing N_eff A_lens Omega_b h^2 posterior 25225 samples"
+  },
+  {
+   "topic": "ACT DR6 lensing amplitude measurement",
+   "query": "ACT DR6 CMB lensing amplitude A_lens 1.018 0.026"
+  },
+  {
+   "topic": "SPT-3G D1 lensing amplitude measurement and low bias caveat",
+   "query": "SPT-3G D1 lensing amplitude A_lens 0.925 0.025"
+  },
+  {
+   "topic": "CAMB N_eff dependence of lensing potential and damping tail",
+   "query": "CAMB nnu Neff low-L lensing potential bandpower suppression damping tail chi^2"
+  },
+  {
+   "topic": "Short-baseline best-fit sterile neutrino point",
+   "query": "BEST short-baseline sterile neutrino m_s 1.14 eV sin^2 2theta 0.42"
+  },
+  {
+   "topic": "Dodelson-Widrow / Shi-Fuller sterile production and Delta N_eff",
+   "query": "Dodelson-Widrow Shi-Fuller sterile neutrino production Delta N_eff Dodelson Widrow DW"
+  },
+  {
+   "topic": "Fully thermalized sterile neutrino dark radiation normalization",
+   "query": "fully thermalized sterile neutrino Delta N_eff = 1 N_eff = 4.044 dark radiation"
+  },
+  {
+   "topic": "Lattice QCD equation of state across the crossover",
+   "query": "HotQCD lattice QCD equation of state e/T^4 c_s^2 minimum crossover 146.4 MeV 400 MeV"
+  },
+  {
+   "topic": "Hadron resonance gas equation of state comparison",
+   "query": "HRG hadron resonance gas equation of state e/T^4 9.097 180 MeV QCD crossover"
+  },
+  {
+   "topic": "Neutron lifetime discrepancy and BBN sensitivity",
+   "query": "neutron lifetime beam 887.7 s trap 878.4 s BBN Yp D/H sensitivity"
+  },
+  {
+   "topic": "Sterile-neutrino dark matter overclosure and radiative decay constraints",
+   "query": "sterile neutrino dark matter overclosure Omega_s h^2 X-ray radiative line constraints 10 eV"
+  },
+  {
+   "topic": "Lyman-alpha forest constraints on dark radiation",
+   "query": "Lyman-alpha forest constraints Delta N_eff dark radiation light relics"
+  },
+  {
+   "topic": "CMB acoustic-scale versus H0 projection degeneracy at high N_eff",
+   "query": "CMB acoustic scale theta_s fixed versus H0 degeneracy N_eff H0 79 km/s/Mpc lensing chi^2"
+  }
+ ],
+ "screen": {
+  "conflicts": [
+   {
+    "findings": [
+     "f-s0-00009",
+     "f-s0-00025"
+    ],
+    "what": "Both run cmb__analyze_chain on the same planck_pr3 chain for ombh2 and return the identical posterior 0.02237319918527867, but with different params arrays and ignore_rows (null vs 0) \u2014 the same calculation presented as two separate findings."
+   },
+   {
+    "findings": [
+     "f-s0-00002",
+     "f-s0-00017"
+    ],
+    "what": "Both report the same BEST-point sterile result (Delta N_eff=1.0, 6.2 sigma tension, BBN Delta chi^2=23.1042) from sbbn__check_sterile_nu_sbl_anomaly, yet use different auxiliary lattice EOS grids (HRG t_min=30 vs 100 MeV, n_points=100 vs 33; QCD n_points=100 vs 55) \u2014 same core calculation run with different settings."
+   }
+  ],
+  "implausible": [
+   {
+    "finding": "f-s0-00023",
+    "why": "The claimed damping-tail Delta chi^2 values (4021.61 at Delta N_eff=0.548 and 12871.26 at Delta N_eff=1.0) are orders of magnitude too large: using the well-established Planck N_eff=2.99\u00b10.17, Delta N_eff=0.548 is only (0.548/0.17)^2\u224810.4 in Delta chi^2 (\u22483.2 sigma) and Delta N_eff=1.0 is (1.054/0.17)^2\u224838.4 (6.2 sigma), so the reported values are too high by factors of ~385 and ~335, indicating a"
+   },
+   {
+    "finding": "f-s0-00036",
+    "why": "Omega_s h^2 = 6.684e4 is unphysical: the critical density is Omega h^2\u22480.12, so a sterile relic density of 6.684e4 would overclose the universe by a factor ~5.6\u00d710^5; this is a placeholder or artefact, not a physics result."
+   },
+   {
+    "finding": "f-s0-00020",
+    "why": "not physics: the finding reports that a software tool (cmb__compute_lcdm_theory_spectrum) returns bit-identical spectra regardless of the Delta N_eff key spelling, which is a statement about the code's input handling, not about nature or data."
+   }
+  ],
+  "completed": true
+ }
+}

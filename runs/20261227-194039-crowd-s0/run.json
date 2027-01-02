@@ -21,9 +21,9 @@
  "tool_errors": 289,
  "built_in_calls": 306,
  "built_in_errors": 16,
- "code_runs": 235,
- "code_errors": 113,
- "code_runs_that_called_tools": 0,
+ "scripts_run": 235,
+ "script_errors": 113,
+ "scripts_that_called_tools": 0,
  "findings": 429,
  "status": {
   "verified": 99,

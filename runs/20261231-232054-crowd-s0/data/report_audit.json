@@ -1,0 +1,14 @@
+{
+  "citation_problems": [
+    {
+      "quote": "* Catalogue masses are survey-native (PSZ2 hydrostatic $M_{SZ}$, eRASS1 X-ray scaling, SPT-SZ Bocquet+19 WL+X-ray $\\xi$--mass, ACT DR6 masses) and must not be mixed without a measured bias factor [f-s0-00015] [f-s0-00020] [f-s0-00103 context].",
+      "problem": "overstated",
+      "fix": "f-s0-00103 is posted, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [],
+  "revised": true,
+  "auditor": "audit-000",
+  "auditor_completed": false,
+  "citation_problems_after_revision": []
+}

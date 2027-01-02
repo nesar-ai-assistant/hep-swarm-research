@@ -1,0 +1,349 @@
+{
+ "title": "Cross-survey cluster abundances on a common M500c scale: relative mass biases and raw Planck-cosmology counts from eRASS1, PSZ2, ACT DR6 and SPT",
+ "sections": {
+  "introduction": {
+   "points": [
+    "Cluster-count cosmology is in tension: the eRASS1 first-survey cosmology sample is published with S8 = 0.86 +/- 0.01, while Planck SZ counts have historically preferred lower S8 and SPT/ACT lie between.",
+    "The question is whether, at one cosmology and one mass definition, the abundances of eRASS1, PSZ2, ACT DR6, SPT-SZ, SPT-ECS and DES Y6 are mutually consistent, and which relative mass-bias factors reconcile them.",
+    "Strategy: harmonise all catalogues to M500c in 1e14 Msun, cross-match them positionally and in redshift, anchor the relative mass scale to the WL-calibrated SPT-SZ scale, and compare Poisson count predictions at Planck cosmology.",
+    "Important qualification carried through the paper: the count fits available here are no-selection/no-scatter/no-Eddington-bias raw comparisons, so they are diagnostic, not final cosmological sigma8 measurements."
+   ],
+   "findings": [
+    "f-s0-00008"
+   ]
+  },
+  "data": {
+   "points": [
+    "eRASS1 cosmology sample: 5259 clusters over 12791 deg^2, 5012 with redshift and M500c, z = 0.100-0.798 median 0.288, M500c median 2.4335e14 Msun range 0.076-16.18e14 Msun.",
+    "eRASS1 primary catalogue with redshift and M500c: 10441 of 12247 over 13116 deg^2, median z 0.2967, median M500c 1.954e14 Msun, M500c range 0.051-16.177e14 Msun.",
+    "Planck PSZ2 union: 1653 detections over 34487 deg^2; 1093 have redshift and M500c, median z 0.224, median M500c 4.7336e14 Msun, range 0.79-16.12e14 Msun; masses are Planck hydrostatic MSZ-based, not WL-calibrated.",
+    "SPT-SZ: 516 of 677 candidates with redshift and M500c over 2500 deg^2, median z 0.55, median M500c 4.0723e14 Msun, range 2.47-15.71e14 Msun, Bocquet+19 WL+X-ray calibrated scale.",
+    "SPT-ECS: 448 of 470 candidates with redshift and M500c over 2770 deg^2, median z 0.492, median M500c 4.413e14 Msun, range 2.876-14.446e14 Msun; no cross-match mass ratio is available yet.",
+    "ACT DR6: 10040 clusters with redshift and M500c over 16293 deg^2, median z 0.576, median M500c 2.8012e14 Msun, range 1.3074-22.9264e14 Msun.",
+    "DES Y6 WaZP clean cosmology sample: 33304 clusters with redshift, z = 0.057-0.943 median 0.553, richness 25.0-308.8 median 34.9, over 4544.7 deg^2, but 0 have M500c; the effective area is z-dependent above z ~ 0.6 and must be used for counts.",
+    "PSZ2 selection function is available as completeness C(Y500, theta500) on a 32 x 30 grid at 12 SNR thresholds from 4.5 to 10.0; SPT-SZ selection-function area is 2459.39 deg^2, slightly below the 2500 deg^2 registry area."
+   ],
+   "findings": [
+    "f-s0-00025",
+    "f-s0-00027",
+    "f-s0-00042",
+    "f-s0-00059",
+    "f-s0-00035",
+    "f-s0-00064",
+    "f-s0-00030",
+    "f-s0-00032",
+    "f-s0-00223",
+    "f-s0-00304",
+    "f-s0-00077",
+    "f-s0-00183",
+    "f-s0-00041",
+    "f-s0-00058",
+    "f-s0-00148",
+    "f-s0-00017",
+    "f-s0-00127"
+   ]
+  },
+  "methods": {
+   "points": [
+    "Harmonisation: use the server-wide M500 column in units of 1e14 Msun at 500c; require redshift and mass for count samples; keep catalogue-native mass scales explicit for cross-matching.",
+    "Cross-matching: one-to-one positional matches within 2.0-3.0 arcmin plus |dz|/(1+z) < 0.05-0.1; report median mass ratio, bootstrap/median-ratio error and log-normal scatter in ln ratio; resolve redshift bins where the ratio trends.",
+    "Mass-scale anchor: use SPT-SZ WL-calibrated M500c as the reference scale; express other catalogues as M500(catalogue)/M500(SPT-SZ).",
+    "Counts: Tinker08 HMF times Eisenstein-Hu P(k) at Planck-like LCDM Om0=0.315, Ob0=0.049, h=0.674, ns=0.965; Poisson profile over sigma8 around reference sigma8=0.811; apply no selection function, mass scatter or Eddington bias in the raw comparisons, and state that omission wherever numbers appear.",
+    "PSZ2 Eddington-bias route is prepared through the MMF3 completeness grid but no bias-corrected PSZ2 sigma8 exists yet; SPT selection-function area should be checked against the 2459.39 deg^2 characterisation rather than only the registry 2500 deg^2.",
+    "DES Y6 counts, once masses are added, must use the z-dependent depth-limited footprint area above z ~ 0.6 rather than the full 4544.7 deg^2.",
+    "WL validation: NFW/DK15 fits to the 19 SPT-SZ Megacam profiles reproduce Dietrich+19 with median M500c ratio 0.995 and 5/5 within 1 sigma, before the 0.938 +/- 0.028 WLsimcalib factor and LSS scatter are applied."
+   ],
+   "findings": [
+    "f-s0-00017",
+    "f-s0-00127",
+    "f-s0-00058",
+    "f-s0-00065",
+    "f-s0-00425"
+   ]
+  },
+  "results": {
+   "points": [
+    "Anchored relative mass scales: eRASS1 primary/SPT-SZ M500 ratio = 0.947 +/- 0.014; ACT DR6/SPT-SZ = 0.968 +/- 0.012; PSZ2/SPT-SZ = 0.827 +/- 0.026. Equivalently SPT-SZ/ACT DR6 = 1.031 +/- 0.012 and SPT-SZ/eRASS1-cosmo = 1.026 +/- 0.020, i.e. eRASS1-cosmo is about 0.975 of the SPT scale.",
+    "Direct eRASS1-PSZ2 pairs give M500(eRASS1)/M500(PSZ2) = 1.3248 +/- 0.0148, or PSZ2/eRASS1 = 0.7548 +/- 0.0087, but the PSZ2/eRASS1 ratio is redshift-dependent: 0.7107 +/- 0.0100 at z=0-0.2, 0.7928 +/- 0.0177 at z=0.2-0.4, 0.811 +/- 0.031 at z=0.4-0.6 and 0.998 +/- 0.098 at z=0.6-0.8; therefore a single PSZ2/eRASS1 factor hides a low-z trend.",
+    "Raw common-threshold abundance check at Planck cosmology and M500c >= 5e14 Msun, no selection/scatter/Eddington: SPT-SZ sigma8 = 0.762 +/- 0.006 with obs/pred = 0.492; ACT DR6 sigma8 = 0.771 +/- 0.002 with obs/pred = 0.542; eRASS1-cosmo sigma8 = 0.770 +/- 0.003 with obs/pred = 0.600. These three agree within about 1.5 sigma in this raw approximation, but the deficits show incompleteness/systematics are still folded in.",
+    "eRASS1 threshold scan shows why the raw value is not stable: Poisson sigma8 rises from 0.6577 +/- 0.0012 at M500c >= 2e14, to 0.7155 +/- 0.0016 at >= 3e14, 0.7699 +/- 0.0027 at >= 5e14, 0.7827 +/- 0.0034 at >= 6e14, and 0.7816 +/- 0.0041 at >= 7e14; obs/pred at sigma8=0.811 rises from 0.184 at >=2e14 to 0.335 at >=3e14 and 0.686 at >=6e14.",
+    "PSZ2 raw counts are much lower on their native hydrostatic mass scale: at M500c >= 6e14 the formal Poisson profile gives sigma8 = 0.6963 +/- 0.0029, with Nobs=253 versus Npred=1740 at sigma8=0.811, obs/pred = 0.172; other raw PSZ2 cuts give 0.700 at the scan edge or 0.7220 +/- 0.0032, so this is not a bounded cosmological constraint."
+   ],
+   "findings": [
+    "f-s0-00023",
+    "f-s0-00320",
+    "f-s0-00143",
+    "f-s0-00117",
+    "f-s0-00319",
+    "f-s0-00142",
+    "f-s0-00184",
+    "f-s0-00194",
+    "f-s0-00273",
+    "f-s0-00373",
+    "f-s0-00559",
+    "f-s0-00180",
+    "f-s0-00393",
+    "f-s0-00179",
+    "f-s0-00190",
+    "f-s0-00191",
+    "f-s0-00199",
+    "f-s0-00147",
+    "f-s0-00151",
+    "f-s0-00441",
+    "f-s0-00061",
+    "f-s0-00068"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "The cross-matched mass scales establish a coherent relative picture against SPT-SZ: ACT is within about 3% (0.968 +/- 0.012), eRASS1 is within about 3-5% (0.947 +/- 0.014 primary; inverse of 1.026 +/- 0.020 for the cosmo sample), and PSZ2 sits lower at 0.827 +/- 0.026, consistent with a hydrostatic mass bias 1-b around 0.8.",
+    "The direct eRASS1/PSZ2 ratio of 1.3248 +/- 0.0148 is not fully captured by multiplying the anchored SPT ratios, and the PSZ2/eRASS1 ratio trends from ~0.71 at low z to ~1.0 at z=0.6-0.8; the paper therefore reports anchored pairwise factors and redshift-resolved ratios separately rather than forcing one PSZ2/eRASS1 constant.",
+    "The raw common-threshold agreement of SPT-SZ, ACT DR6 and eRASS1 at sigma8 ~ 0.76-0.77 is encouraging, but because no selection function, mass scatter or Eddington bias is modelled, it cannot yet be read as evidence that their cosmological abundances are reconciled; the eRASS1 threshold dependence and the PSZ2 deficit diagnose exactly those missing corrections.",
+    "The catalogues probe different mass/redshift regimes: eRASS1-cosmo median M500c is 2.43e14 Msun, below the usual M500c > 3e14 counts threshold, while PSZ2 median is 4.73e14 Msun, so comparisons must be made at matched thresholds and matched pairs, not catalogue medians.",
+    "Open items named explicitly: selection-function-corrected sigma8 per catalogue under one common mass scale; SPT-ECS cross-match mass ratio; DES Y6 richness-to-M500 mass calibration and z-dependent area counts; final mass-bias factor per catalogue with full systematic errors. The PSZ2 completeness grid is available and enables the Eddington-bias step, but no bias-corrected PSZ2 sigma8 is yet established."
+   ],
+   "findings": [
+    "f-s0-00018",
+    "f-s0-00007",
+    "f-s0-00040",
+    "f-s0-00017"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "Established here: the six catalogues are harmonised to M500c; anchored to SPT-SZ, the relative mass scales are eRASS1 ~ 0.95-0.975, ACT DR6 = 0.968 +/- 0.012, PSZ2 = 0.827 +/- 0.026, with direct PSZ2/eRASS1 = 0.7548 +/- 0.0087 but a clear redshift trend.",
+    "In the raw no-selection Poisson approximation at Planck cosmology and common M500c >= 5e14 Msun, SPT-SZ, ACT DR6 and eRASS1 give mutually consistent sigma8 values of 0.762 +/- 0.006, 0.771 +/- 0.002 and 0.770 +/- 0.003 respectively; this is a diagnostic consistency, not a final cosmological constraint.",
+    "PSZ2's lower raw abundance is qualitatively explained by its lower hydrostatic mass scale, but the final answer to the research question remains open until selection functions, scatter, Eddington bias, SPT-ECS cross-matching and DES Y6 mass calibration are applied on one common mass scale."
+   ],
+   "findings": [
+    "f-s0-00023",
+    "f-s0-00143",
+    "f-s0-00142",
+    "f-s0-00194",
+    "f-s0-00559",
+    "f-s0-00180"
+   ]
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:mass_bias_anchor",
+   "shows": "Median M500c ratio relative to the SPT-SZ WL-calibrated anchor for cross-matched clusters: eRASS1 primary/SPT-SZ = 0.947 +/- 0.014, ACT DR6/SPT-SZ = 0.968 +/- 0.012, PSZ2/SPT-SZ = 0.827 +/- 0.026; the comparison tests which catalogue sits off the common SPT mass scale.",
+   "findings": [
+    "f-s0-00023",
+    "f-s0-00143",
+    "f-s0-00142"
+   ]
+  },
+  {
+   "label": "fig:raw_sigma8_m5",
+   "shows": "Raw Poisson best-fit sigma8 at Planck cosmology for a common M500c >= 5e14 Msun threshold with no selection/scatter/Eddington modelling: SPT-SZ 0.762 +/- 0.006, ACT DR6 0.771 +/- 0.002, eRASS1-cosmo 0.770 +/- 0.003; tests whether the three WL/X-ray-scaled catalogues give consistent raw abundances.",
+   "findings": [
+    "f-s0-00559",
+    "f-s0-00180",
+    "f-s0-00393",
+    "f-s0-00179"
+   ]
+  },
+  {
+   "label": "fig:psz2_erass1_ztrend",
+   "shows": "Median M500c(PSZ2)/M500c(eRASS1) in redshift bins: 0.7107 +/- 0.0100 at z=0-0.2, 0.7928 +/- 0.0177 at z=0.2-0.4, 0.811 +/- 0.031 at z=0.4-0.6, 0.998 +/- 0.098 at z=0.6-0.8, compared with the overall 0.7548 +/- 0.0087; tests whether one PSZ2/eRASS1 mass-bias factor is adequate.",
+   "findings": [
+    "f-s0-00194",
+    "f-s0-00273",
+    "f-s0-00373"
+   ]
+  },
+  {
+   "label": "fig:erass1_threshold_scan",
+   "shows": "Raw eRASS1 Poisson sigma8 versus M500c threshold at Planck cosmology: 0.6577 +/- 0.0012 at >=2e14, 0.7155 +/- 0.0016 at >=3e14, 0.7699 +/- 0.0027 at >=5e14, 0.7827 +/- 0.0034 at >=6e14, 0.7816 +/- 0.0041 at >=7e14 Msun; diagnoses incompleteness/mass-scale threshold dependence rather than a cosmological trend.",
+   "findings": [
+    "f-s0-00190",
+    "f-s0-00191",
+    "f-s0-00199",
+    "f-s0-00179",
+    "f-s0-00147"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "eRASS1 primary cluster catalogue and masses",
+   "query": "Bulbul 2024 eRASS1 eROSITA first All-Sky Survey cluster catalogue 12247 clusters M500c DETUID"
+  },
+  {
+   "topic": "eRASS1 cluster cosmology S8 result",
+   "query": "Ghirardini 2024 eRASS1 cluster counts cosmology S8 0.86 Planck LCDM"
+  },
+  {
+   "topic": "Planck PSZ2 union catalogue and MSZ masses",
+   "query": "Planck Collaboration 2015 XXVII PSZ2 SZ cluster catalogue 1653 detections MSZ M500 hydrostatic"
+  },
+  {
+   "topic": "PSZ2 completeness/selection function",
+   "query": "Planck PSZ2 completeness C(Y500 theta500) MMF3 SNR 4.5 to 10 selection function Eddington bias"
+  },
+  {
+   "topic": "SPT-SZ catalogue and WL-calibrated masses",
+   "query": "Bocquet 2019 SPT-SZ 2500 deg2 677 clusters 516 redshift M500c weak-lensing calibrated mass bias"
+  },
+  {
+   "topic": "SPT-SZ selection function area",
+   "query": "Bocquet 2019 SPT-SZ selection function 19 fields xi_cut 5 area 2459.39 deg2"
+  },
+  {
+   "topic": "SPT-ECS catalogue",
+   "query": "Bleem 2020 SPT-ECS 2770 deg2 cluster catalogue 470 candidates M500c redshift"
+  },
+  {
+   "topic": "ACT DR6 SZ catalogue",
+   "query": "ACT DR6 SZ cluster catalogue 10040 clusters M500c 16293 deg2 SNR ACT-DES-HSC 2025"
+  },
+  {
+   "topic": "DES Y6 WaZP cosmology sample and footprint",
+   "query": "DES Y6 WaZP cluster catalogue IN_COSMO NGALS 25 33304 clusters richness 4544.7 deg2 ZMAX depth footprint"
+  },
+  {
+   "topic": "Halo mass function used for count predictions",
+   "query": "Tinker 2008 halo mass function delta 500c M500c cluster abundance sigma8"
+  },
+  {
+   "topic": "Linear power spectrum",
+   "query": "Eisenstein Hu 1998 transfer function matter power spectrum cosmological parameters"
+  },
+  {
+   "topic": "Eddington bias and selection effects in cluster counts",
+   "query": "Eddington bias cluster count cosmology selection function mass scatter Eddington 1913 1940 sigma8"
+  },
+  {
+   "topic": "Hydrostatic mass bias 1-b",
+   "query": "Planck cluster hydrostatic equilibrium mass bias 1-b 0.75 0.8 MSZ versus weak lensing M500"
+  },
+  {
+   "topic": "NFW concentration relation",
+   "query": "Diemer Kravtsov 2015 NFW concentration-mass relation c200 Omega_m h Mpc"
+  },
+  {
+   "topic": "SPT Megacam weak-lensing mass validation",
+   "query": "Dietrich 2019 SPT Megacam weak lensing 19 clusters M500c NFW fits validation"
+  },
+  {
+   "topic": "Weak-lensing simulation mass calibration factor",
+   "query": "SPT Megacam WLsimcalib 0.938 0.028 weak lensing mass calibration correction LSS scatter"
+  }
+ ],
+ "screen": {
+  "conflicts": [
+   {
+    "findings": [
+     "f-s0-00008",
+     "f-s0-00025"
+    ],
+    "what": "same erass1_cosmo fetch with require_mass not given vs true gives 5259 vs 5012 clusters with different z/M ranges, cannot be used interchangeably for abundance"
+   },
+   {
+    "findings": [
+     "f-s0-00042",
+     "f-s0-00059"
+    ],
+    "what": "same erass1 require_mass+require_redshift but f-s0-00042 is joint erass1+psz2 parent sample while f-s0-00059/00007 quote erass1_cosmo with different area 13116 vs 12791 deg2 and M/z cuts"
+   },
+   {
+    "findings": [
+     "f-s0-00017",
+     "f-s0-00127"
+    ],
+    "what": "selection function for dataset psz2 vs spt_sz: 12 SNR thresholds vs 19 fields xi_cut=5.0 area 2459 deg2, different instrument/pipeline not comparable"
+   },
+   {
+    "findings": [
+     "f-s0-00017",
+     "f-s0-00040"
+    ],
+    "what": "same psz2 selection function but variant not given vs MMF3_cosmology, different SNR grid definition"
+   },
+   {
+    "findings": [
+     "f-s0-00065",
+     "f-s0-00425"
+    ],
+    "what": "same 19-cluster NFW WL fit rerun with different Om0/h/concentration_model/r_max (default vs Om0=0.3 h=0.7 diemer15 0-10 Mpc) and same 0.995 validation ratio presented as separate result"
+   },
+   {
+    "findings": [
+     "f-s0-00143",
+     "f-s0-00117"
+    ],
+    "what": "same SPT-SZ x ACT DR6 2 arcmin crossmatch with max_dz 0.1 vs 0.05 gives 419 vs 414 matches and reciprocal convention 0.968 vs 1.031"
+   },
+   {
+    "findings": [
+     "f-s0-00319",
+     "f-s0-00117"
+    ],
+    "what": "same ACT vs SPT ratio at 2 arcmin but max_dz 0.1 vs 0.05 and 419 vs 414 pairs, different redshift tolerance"
+   },
+   {
+    "findings": [
+     "f-s0-00184",
+     "f-s0-00373"
+    ],
+    "what": "same 3 arcmin |dz|/(1+z)<0.1 PSZ2/eRASS1 ratio but full erass1 12247 vs erass1_cosmo 5259 parent (437 vs 281 matches) and median 0.755 vs 0.764 with different z-dependent trends"
+   },
+   {
+    "findings": [
+     "f-s0-00194",
+     "f-s0-00273",
+     "f-s0-00373"
+    ],
+    "what": "same erass1 x psz2 3 arcmin max_dz 0.1 crossmatch compared with fit_slope not given vs true, OLS slope without deconvolution biases comparison"
+   },
+   {
+    "findings": [
+     "f-s0-00190",
+     "f-s0-00191",
+     "f-s0-00199",
+     "f-s0-00179",
+     "f-s0-00147"
+    ],
+    "what": "same Tinker08 no-selection LCDM prediction for erass1_cosmo at Om0=0.315 h=0.674 but different M500c thresholds 2 vs 3 vs 5 vs 6 vs 7e14 and z_edges 0.1-0.8 vs 0.1-0.8 with 0.6-0.8 merged, giving sigma8 0.658 to 0.783 that tracks incompleteness not cosmology"
+   },
+   {
+    "findings": [
+     "f-s0-00151",
+     "f-s0-00061",
+     "f-s0-00068",
+     "f-s0-00441"
+    ],
+    "what": "same PSZ2 no-selection counts at M>=6e14 but different cosmology Om0 0.3153/0.315 vs 0.3 h 0.6736 vs 0.7 z_edges 0.05-0.7 vs 0.1-0.6 and sigma8_scan 0.65-0.95 vs 0.7-0.86 lower-edge 0.70, not comparable"
+   },
+   {
+    "findings": [
+     "f-s0-00559",
+     "f-s0-00393",
+     "f-s0-00180"
+    ],
+    "what": "same M>=5e14 Planck cosmology counts for SPT-SZ/ACT/eRASS1 but different area/z-binning and sigma8_scan giving 210 vs 1611 predicted and sigma8 0.762 vs 0.769 raw, catalogue masses survey-dependent no selection/scatter"
+   }
+  ],
+  "implausible": [
+   {
+    "finding": "f-s0-00273",
+    "why": "median redshift offset 4.1e-10 is ~1e6-1e7 smaller than expected phot/spec-z error ~0.001-0.01 and than quoted |dz|/(1+z)<0.1 tolerance, indicates duplicate/copied redshifts not independent physics - off by >1e6"
+   },
+   {
+    "finding": "f-s0-00425",
+    "why": "not physics: claim is about regenerated file path output/m0007_wl_cycle3/spt_wl_masses_diemer15.csv and that table has no 0.938 WLsimcalib correction, i.e. software output location and usage note not a measurement of nature"
+   },
+   {
+    "finding": "f-s0-00017",
+    "why": "not physics: claim is about availability/format of PSZ2 selection function (32x30 grid at 12 SNR thresholds, CSV slice) i.e. software/tool capability not an astrophysical quantity"
+   },
+   {
+    "finding": "f-s0-00127",
+    "why": "not physics: claim is about selection-function tool returning 19 SPT-SZ fields area 2459.39 deg2 and that SPT-ECS selection function was not available from tool, i.e. software coverage note not data"
+   }
+  ],
+  "completed": true
+ }
+}

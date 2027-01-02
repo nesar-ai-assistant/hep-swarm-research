@@ -21,9 +21,9 @@
  "tool_errors": 33,
  "built_in_calls": 153,
  "built_in_errors": 8,
- "code_runs": 1037,
- "code_errors": 236,
- "code_runs_that_called_tools": 0,
+ "scripts_run": 1037,
+ "script_errors": 236,
+ "scripts_that_called_tools": 0,
  "findings": 506,
  "status": {
   "posted": 339,

@@ -1,0 +1,298 @@
+{
+ "title": "Light relics and dark radiation: joint BBN, CMB and sterile-neutrino constraints leave only a low-mixing partially thermalized island",
+ "sections": {
+  "introduction": {
+   "points": [
+    "Dark radiation is parameterized by N_eff, and light sterile neutrinos can add Delta N_eff while also changing BBN helium-4 and deuterium and the CMB damping tail.",
+    "The paper asks where joint constraints from BBN Yp+D/H, Planck/ACT acoustic and damping-scale diagnostics, Dodelson-Widrow sterile production, and the QCD equation of state leave room for new physics or exclude it.",
+    "The plan combines at least two independent sectors at a time and reports tensions in sigma or Delta chi^2, with QCD entropy matching used to test whether a radiation floor must be added."
+   ],
+   "findings": []
+  },
+  "data": {
+   "points": [
+    "Planck PR3 binned TT bandpowers are used as a damping-tail diagnostic: chi^2=47.07 for 40 bandpowers over 800<ell<2000, chi^2/N=1.177, diagonal-error PTE=0.206; full range chi^2=82.72/83, PTE=0.488.",
+    "Published Planck 2018 base TT,TE,EE+lowE+lensing gives Omega_b h^2=0.0223732+/-0.0001457 as the baryon anchor, and the documented Planck 2018 TT,TE,EE+lowE+lensing+BAO constraint is N_eff=2.99+/-0.17.",
+    "ACT DR6 lite TT damping-tail bandpowers over 1000<=ell<=3000 are used, with 28 bandpowers and a fixed-cosmology chi^2 diagnostic.",
+    "Dodelson-Widrow grids are used: 64 points over 0.05-20 eV and 100 points over 0.1 eV-10 keV, with sin^2 2theta from 1e-5/1e-12 up to 1/1e-2.",
+    "Lattice-QCD and HRG equation-of-state tables near the QCD crossover are used to test entropy matching and any Delta N_eff_QCD floor."
+   ],
+   "findings": [
+    "f-s0-00002",
+    "f-s0-00003",
+    "f-s0-00008",
+    "f-s0-00004",
+    "f-s0-00009",
+    "f-s0-00001"
+   ]
+  },
+  "methods": {
+   "points": [
+    "BBN constraints are evaluated as Yp+D/H chi^2 at fixed Omega_b h^2=0.02237 unless profiling is explicitly stated; combined BBN+CMB pulls are reported in sigma.",
+    "Sterile production is mapped to Delta N_eff on the Dodelson-Widrow grids; for eV-scale masses in this fit Delta N_eff depends only on mixing.",
+    "CMB diagnostics use three levels: published Planck N_eff posterior fallback because available chains fix N_eff; Planck PR3 binned TT diagonal-error chi^2; and direct CAMB ACT DR6 TT full-covariance fixed-cosmology steps with wrapper background parameters and lens_potential_accuracy=1, without nuisance or cosmological marginalization.",
+    "The CMB theory tool roadblock is documented: nnu=3.044 versus 4.044 gives bit-identical spectra, maximum absolute difference 0.0, and the same ACT chi^2=29.137; supplying nnu, N_eff and num_nnu together returns identical H0=67.3091 km/s/Mpc, Omega_m=0.315935, sigma8=0.811995 and ACT chi^2=29.137, so direct CAMB is used for the ACT N_eff stepping.",
+    "QCD entropy conservation is imposed by matching g_s between lattice QCD and HRG near T~148.5-156.5 MeV; the T_c=156.5 MeV mismatch is -0.08764 in g_s, about 0.69% systematics, and gives Delta N_eff_QCD=0."
+   ],
+   "findings": [
+    "f-s0-00003",
+    "f-s0-00005",
+    "f-s0-00008",
+    "f-s0-00019",
+    "f-s0-00024",
+    "f-s0-00020"
+   ]
+  },
+  "results": {
+   "points": [
+    "QCD equation of state: the lattice pressure at 400 MeV is only 0.728 of the free Stefan-Boltzmann value, with e/T^4=13.369 versus 15.627, while HRG gives e/T^4=9.097 at 180 MeV; however entropy matching gives g_s=10.3713 at 148.498 MeV and 11.3268 at 151.886 MeV, Delta N_eff_QCD=0, so no additive BBN radiation floor is applied.",
+    "Planck damping tail: no damping-tail-specific excess is found, chi^2/N=1.177 with PTE=0.206 over 800<ell<2000 and PTE=0.488 over 30<=ell<=2500, using diagonal errors only.",
+    "DW grid BBN: in the 64-point grid 43 points are BBN-excluded at 95%; the thermalized point m_s=1.14 eV, sin^2 2theta=0.42, Delta N_eff=1 has BBN Delta chi^2=23.104, while Delta N_eff=0.398 survives BBN with Delta chi^2=0.62. In the 100-point grid 27 are BBN-excluded and 33 overclose; for eV-scale masses sin^2 2theta=1e-4, 1e-3, 1e-2 give Delta N_eff=0.0398, 0.398, 1.0 with BBN Delta chi^2=-0.46, 0.62, 23.10.",
+    "Planck CMB interval: N_eff=2.99+/-0.17 gives a 95% Delta N_eff range [-0.394,0.286], so Delta N_eff=0.398 (N_eff=3.442) lies outside while Delta N_eff=0.0398 remains inside.",
+    "Joint published-Planck+BBN diagnostic: the sin^2 2theta=1e-4 benchmark at Delta N_eff=0.03981 has BBN Yp+D/H chi^2=2.22 and combined pull 1.59 sigma; at the Planck 68% edge Delta N_eff=0.116 the pull is 1.66 sigma; Delta N_eff=0.398 is excluded at 3.37 sigma combined. The BEST thermalized point is excluded at 8.27 sigma combined, with chi^2_BBN=29.92 (Yp 17.39, D/H 12.53) and chi^2_CMB=38.44, so CMB N_eff supplies 56% of chi^2, Yp 25%, D/H 18%.",
+    "Direct CAMB ACT DR6 TT fixed-cosmology steps: chi^2=29.044 at N_eff=3.044, 32.059 at 3.08381, 131.462 at 3.442, 541.648 at 4.044, giving Delta chi^2=3.015, 102.418, 512.604 for Delta N_eff=0.03981, 0.398, 1. Combining these with BBN gives joint Delta chi^2=2.555 (1.60 sigma) at sin^2 2theta=1e-4, 103.038 (10.15 sigma) at 1e-3, and 535.708 (23.15 sigma) for the thermalized BEST point; only the 1e-4 branch stays below Delta chi^2=3.8.",
+    "Robustness of the island: strict BBN-68% edges correspond to sin^2 2theta=8.64e-5 at Delta N_eff=0.0344 and 2.91e-4 at Delta N_eff=0.116, with pulls 1.606 and 1.66 sigma; beam lifetime tau_n=887.7 s gives 1.759 sigma, P-ACT Omega_b h^2=0.0224891 gives 1.912 sigma, tau_n=877.75/887.7 s gives 1.63/1.76 sigma versus 1.59 at 878.4 s, and profiling Omega_b h^2 with the Planck prior gives a minimum near 0.02229 with pull about 1.48 sigma.",
+    "Forecast sensitivity: replacing Planck N_eff=2.99+/-0.17 by CMB-S4 3.044+/-0.03 moves Delta N_eff=0.03981 outside the CMB 68% interval and raises the total pull to 2.013 sigma. Relic density cuts the mass range: for sin^2 2theta=1e-4 the benchmark survives only through sampled masses to 5 eV (6 eV overcloses), with cutoffs 7 eV at 6e-5 and 3 eV at 3e-4; at 10 eV all three mixings thermalize and are BBN-excluded.",
+    "BEST robustness: profiling Omega_b h^2 with the Planck prior gives a minimum near 0.02251 and 8.14 sigma exclusion with CMB N_eff still 58% of chi^2; using the beam lifetime strengthens it to about 8.65 sigma with CMB N_eff 51%."
+   ],
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00020",
+    "f-s0-00002",
+    "f-s0-00004",
+    "f-s0-00009",
+    "f-s0-00010",
+    "f-s0-00012",
+    "f-s0-00013",
+    "f-s0-00024",
+    "f-s0-00025",
+    "f-s0-00026",
+    "f-s0-00027",
+    "f-s0-00028",
+    "f-s0-00029",
+    "f-s0-00030",
+    "f-s0-00031",
+    "f-s0-00033",
+    "f-s0-00034"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "The exclusion of the thermalized short-baseline point is driven mainly by the CMB N_eff posterior, not by BBN: 56-58% of chi^2 from CMB N_eff, 25% from Yp and 18% from D/H in the published-Planck diagnostic, so the result is a cross-sector exclusion rather than a BBN-only statement.",
+    "The surviving island is a degeneracy direction in the (sin^2 2theta, Delta N_eff, m_s, Omega_b h^2, tau_n) plane: it persists at about 1.5-1.9 sigma under single-assumption changes, but a tighter CMB-S4 N_eff forecast removes it by raising the pull to 2.013 sigma, so the island is present-data-specific rather than robust to all future CMB precision.",
+    "The ACT DR6 fixed-cosmology diagnostic is much sharper than the published-Planck fallback: Delta N_eff=0.398 moves from 3.37 sigma (Planck fallback) to 10.15 sigma, and Delta N_eff=1 from 8.27 sigma to 23.15 sigma, but this is without nuisance or cosmological marginalization and must be labeled a fixed-cosmology approximation.",
+    "QCD thermodynamics does not rescue or hide the sterile signal: the EoS is strongly non-ideal, but entropy matching gives Delta N_eff_QCD=0 and only a 0.69% g_s systematics mismatch, leaving the 1.59 sigma island and 8.27 sigma BEST exclusion unchanged.",
+    "Open items named as unresolved: the tools provide no defined mapping from lattice-QCD entropy to a BBN-epoch Delta N_eff floor; available CMB chains fix N_eff and the nnu aliases do not step spectra, so no map-level chain N_eff posterior is obtained; the actual map-minus-published Delta sigma is unavailable; timed-out Omega_b h^2 scans leave sigma_t(0.286) and the wedge minimum at Delta N_eff=0.286 uncomputed."
+   ],
+   "findings": [
+    "f-s0-00013",
+    "f-s0-00030",
+    "f-s0-00012",
+    "f-s0-00029",
+    "f-s0-00025",
+    "f-s0-00024",
+    "f-s0-00020",
+    "f-s0-00001",
+    "f-s0-00005",
+    "f-s0-00019",
+    "f-s0-00026",
+    "f-s0-00032"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "Established: with entropy-conserving QCD matching Delta N_eff_QCD=0, the joint BBN+Planck data leave only the small-mixing Dodelson-Widrow branch alive: sin^2 2theta~1e-4, Delta N_eff~0.0398, m_s~0.1-5 eV, at about 1.59 sigma combined and below the 95% threshold in the fixed-cosmology ACT diagnostic (Delta chi^2=2.555, 1.60 sigma).",
+    "Established: Delta N_eff=0.398 is outside the Planck 95% interval and is excluded at 3.37 sigma by BBN+Planck and 10.15 sigma by BBN+ACT fixed-cosmology; the thermalized BEST point Delta N_eff=1 is decisively excluded at 8.27 sigma by BBN+Planck and 23.15 sigma by BBN+ACT fixed-cosmology, dominated by the CMB N_eff constraint.",
+    "Open: full map-level N_eff posteriors with marginalization, the entropy-to-BBN Delta N_eff mapping from the lattice EoS, the Delta N_eff=0.286 wedge scans, and the map-minus-published Delta sigma remain to be computed before the island can be called a detection rather than a surviving allowed region."
+   ],
+   "findings": [
+    "f-s0-00020",
+    "f-s0-00012",
+    "f-s0-00025",
+    "f-s0-00010",
+    "f-s0-00013",
+    "f-s0-00001",
+    "f-s0-00005",
+    "f-s0-00019",
+    "f-s0-00026",
+    "f-s0-00032"
+   ]
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:dw_mixing_neff",
+   "shows": "Delta N_eff versus sin^2 2theta for the eV-scale Dodelson-Widrow points sin^2 2theta=1e-4, 1e-3, 1e-2, with BBN Delta chi^2=-0.46, 0.62, 23.10 marked as allowed/allowed/excluded and the Planck 95% Delta N_eff window [-0.394,0.286] overplotted.",
+   "findings": [
+    "f-s0-00009",
+    "f-s0-00004",
+    "f-s0-00010"
+   ]
+  },
+  {
+   "label": "fig:joint_pull_vs_neff",
+   "shows": "Combined BBN+CMB pull in sigma versus Delta N_eff for Delta N_eff=0.0398, 0.116, 0.398, 1, comparing the published-Planck fallback pulls 1.59/1.66/3.37/8.27 sigma with the fixed-cosmology BBN+ACT DR6 pulls 1.60/10.15/23.15 sigma and the 2 sigma and 95% thresholds.",
+   "findings": [
+    "f-s0-00012",
+    "f-s0-00026",
+    "f-s0-00013",
+    "f-s0-00025"
+   ]
+  },
+  {
+   "label": "fig:act_dr6_neff_steps",
+   "shows": "ACT DR6 TT full-covariance Delta chi^2 over 28 bandpowers at 1000<=ell<=3000 versus Delta N_eff: 0, 3.015, 102.418, 512.604 for Delta N_eff=0, 0.03981, 0.398, 1, from direct CAMB with baseline chi^2=29.044 at N_eff=3.044; contrasted with the unstepped tool value 29.137.",
+   "findings": [
+    "f-s0-00024",
+    "f-s0-00019",
+    "f-s0-00005"
+   ]
+  },
+  {
+   "label": "fig:qcd_entropy_eos",
+   "shows": "QCD equation-of-state non-ideality and entropy matching: e/T^4=13.369 (lattice) versus 15.627 (free Stefan-Boltzmann) at 400 MeV, HRG e/T^4=9.097 at 180 MeV, pressure fraction 0.728; inset g_s=10.3713 at 148.498 MeV, 11.3268 at 151.886 MeV, T_c mismatch -0.08764, yielding Delta N_eff_QCD=0.",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00020"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "Planck 2018 PR3 cosmological parameters and N_eff posterior used as published fallback",
+   "query": "Planck 2018 PR3 TT TE EE lowE lensing BAO N_eff 2.99 +/- 0.17 Omega_b h^2 0.02237 2018 best-fit LCDM"
+  },
+  {
+   "topic": "Planck PR3 binned TT bandpowers and damping-tail chi2 diagnostics",
+   "query": "Planck PR3 binned TT bandpowers 800 ell 2000 chi2 47.07 40 bandpowers diagonal error PTE damping tail"
+  },
+  {
+   "topic": "ACT DR6 lite TT damping-tail bandpowers and fixed-cosmology chi2",
+   "query": "ACT DR6 TT 1000 ell 3000 28 bandpowers damping tail chi2 29.137 lite covariance"
+  },
+  {
+   "topic": "Primordial nucleosynthesis helium-4 and deuterium constraints",
+   "query": "BBN Yp helium-4 D/H deuterium chi2 Delta chi2 Omega_b h^2 0.02237 light relics N_eff"
+  },
+  {
+   "topic": "Dodelson-Widrow sterile-neutrino production and Delta N_eff",
+   "query": "Dodelson-Widrow sterile neutrino production sin^2 2theta mass Delta N_eff partial thermalization BBN exclusion"
+  },
+  {
+   "topic": "Thermalized short-baseline sterile neutrino benchmark",
+   "query": "m_s 1.14 eV sin^2 2theta 0.42 Delta N_eff 1 BEST short-baseline excluded CMB N_eff 8.27 sigma"
+  },
+  {
+   "topic": "Lattice-QCD equation of state and Stefan-Boltzmann comparison",
+   "query": "HotQCD lattice QCD e/T^4 13.369 400 MeV pressure 0.728 Stefan-Boltzmann 15.627 non-ideal QGP"
+  },
+  {
+   "topic": "Hadron resonance gas equation of state near QCD crossover",
+   "query": "HRG hadron resonance gas e/T^4 9.097 180 MeV QCD crossover T_c 156.5 MeV"
+  },
+  {
+   "topic": "Entropy degrees of freedom matching across QCD crossover",
+   "query": "g_s lattice QCD HRG matching 148.5 MeV 151.9 MeV 10.3713 11.3268 Delta N_eff_QCD=0"
+  },
+  {
+   "topic": "CAMB N_eff implementation and fixed-cosmology ACT wrapper",
+   "query": "CAMB 1.6.5 nnu N_eff num_nnu wrapper lens_potential_accuracy ACT DR6 TT chi2 Delta chi2 512.604"
+  },
+  {
+   "topic": "CMB-S4 N_eff forecast sensitivity",
+   "query": "CMB-S4 forecast N_eff 3.044 +/- 0.03 dark radiation sensitivity Delta N_eff 0.0398 2.013 sigma"
+  },
+  {
+   "topic": "Neutron lifetime beam versus bottle values",
+   "query": "neutron lifetime tau_n 877.75 878.4 887.7 s beam bottle BBN Yp sensitivity 1.63 1.59 1.76 sigma"
+  },
+  {
+   "topic": "P-ACT baryon density alternative anchor",
+   "query": "P-ACT Omega_b h^2 0.0224891 baryon density Planck ACT combined 1.912 sigma island robustness"
+  },
+  {
+   "topic": "Sterile-neutrino relic density and overclosure cutoff",
+   "query": "Omega_s h^2 <= 0.120 overclosure sterile neutrino mass cutoff 5 eV 6 eV 7 eV 3 eV sin^2 2theta"
+  },
+  {
+   "topic": "Profiling Omega_b h^2 with Planck prior in joint BBN+CMB pull",
+   "query": "Omega_b h^2 Planck prior profile minimum 0.02229 0.02251 combined pull 1.48 8.14 sigma BEST exclusion"
+  },
+  {
+   "topic": "Full-covariance versus diagonal-error CMB chi2 and PTE interpretation",
+   "query": "diagonal error PTE chi2 per bandpower full Planck likelihood binned bandpowers covariance limitations"
+  }
+ ],
+ "screen": {
+  "conflicts": [
+   {
+    "findings": [
+     "f-s0-00005",
+     "f-s0-00019",
+     "f-s0-00024",
+     "f-s0-00025"
+    ],
+    "what": "Same ACT DR6 TT 1000<=ell<=3000, 28 bandpowers is reported as N_eff-independent with chi2=29.1373493 for nnu/N_eff/num_nnu=3.044 vs 4.044 in the wrapper (f-s0-00005/f-s0-00019), but as chi2=29.044 at N_eff=3.044 and 541.648 at 4.044, Delta chi2=512.604, with direct CAMB 1.6.5 and lens_potential_accuracy=1 (f-s0-00024/f-s0-00025); the theory engine/settings and even the N_eff=3.044 baseline chi2 di"
+   },
+   {
+    "findings": [
+     "f-s0-00004",
+     "f-s0-00013",
+     "f-s0-00025"
+    ],
+    "what": "For the same thermalized BEST point m_s=1.14 eV, sin^2 2theta=0.42, Delta N_eff=1 at Omega_b h^2=0.02237 and tau_n=878.4 s, f-s0-00004 gives BBN Delta chi2=23.104 with absolute chi2=25.876, while f-s0-00013 uses chi2_BBN=29.92 (Yp 17.39 + D/H 12.53) and f-s0-00025 adds 23.104 to the ACT step; the BBN chi2 convention/numerical pulls differ (25.876 vs 29.92 absolute; 23.104 Delta vs the larger pull-"
+   },
+   {
+    "findings": [
+     "f-s0-00013",
+     "f-s0-00025"
+    ],
+    "what": "The same thermalized short-baseline point is excluded at 8.27 sigma using Planck N_eff=2.99+/-0.17 plus BBN chi2_BBN=29.92 (f-s0-00013), but at 23.15 sigma / Delta chi2=535.708 using fixed-cosmology ACT DR6 Delta chi2=512.604 plus BBN Delta chi2=23.104 (f-s0-00025); different CMB constraint (published Planck posterior vs ACT fixed-cosmology full-covariance diagnostic) and different BBN chi2 conven"
+   },
+   {
+    "findings": [
+     "f-s0-00012",
+     "f-s0-00026",
+     "f-s0-00028",
+     "f-s0-00033",
+     "f-s0-00034"
+    ],
+    "what": "The same combined BBN+Planck pull at Delta N_eff~=0.0398 is reported as 1.59/1.58866 sigma at tau_n=878.4 s and Omega_b h^2=0.02237 (f-s0-00012/f-s0-00026), but as 1.63-1.76 sigma for tau_n=877.75-887.7 s, 1.759 sigma at tau_n=887.7 s, 1.912 sigma at Omega_b h^2=0.0224891, and 1.48-2.61 sigma when profiling Omega_b h^2=0.0220-0.02237; these are different settings of the same calculation (tau_n, Om"
+   },
+   {
+    "findings": [
+     "f-s0-00008",
+     "f-s0-00010",
+     "f-s0-00012",
+     "f-s0-00026"
+    ],
+    "what": "Planck N_eff is used with the same central value 2.99 but different error budgets/CL: 2.99+/-0.17 (68%) in the pulls of f-s0-00008/f-s0-00012/f-s0-00026, giving Delta N_eff 68% range [-0.224,0.116], versus 2.99+/-0.34 labelled as a 95% interval in f-s0-00010, giving [-0.394,0.286]; a factor-2 threshold/error-budget difference for the same quantity, so the interval statements cannot be mixed."
+   },
+   {
+    "findings": [
+     "f-s0-00004",
+     "f-s0-00009",
+     "f-s0-00010",
+     "f-s0-00012",
+     "f-s0-00031"
+    ],
+    "what": "The 'Dodelson-Widrow grid' results are not one grid: f-s0-00004 uses 8 masses x 8 mixings (0.05-20 eV, 1e-5 to 1) with 43/64 BBN-excluded, f-s0-00009/f-s0-00010 use 10x10 (0.1 eV-10 keV, 1e-12 to 1e-2) with 27/100 excluded and 33 overclose, f-s0-00012 uses a 7x9 subset, and f-s0-00031 uses yet another mass list with explicit combine='product', mechanism='DW' while the others leave combine/mechanis"
+   }
+  ],
+  "implausible": [
+   {
+    "finding": "f-s0-00005",
+    "why": "not physics: it reports that the CMB wrapper ignores nnu (maximum absolute spectral difference 0.0 for N_eff 3.044 vs 4.044). A real Delta N_eff=1 raises the neutrino radiation density by 1/3.044 ~= 33% and total radiation by ~13% [0.2271/(1+0.2271*3.044)], so bit-identical spectra are a software parameter-handling result, not a physical spectrum difference."
+   },
+   {
+    "finding": "f-s0-00019",
+    "why": "not physics: it is an alias-handling test showing nnu/N_eff/num_nnu return identical derived H0=67.309, Omega_m=0.315935, sigma8=0.811995 and identical ACT chi2=29.137349; physically Delta N_eff=1 changes radiation density by ~13% total (~33% in the neutrino part) and cannot leave the derived cosmology and damping-tail chi2 exactly unchanged."
+   },
+   {
+    "finding": "f-s0-00024",
+    "why": "Delta chi2_ACT=512.604 for Delta N_eff=1 implies an ACT-only N_eff precision of about 1/sqrt(512.604)=0.044, whereas the established CMB constraint is N_eff=2.99+/-0.17, for which Delta N_eff=1 should be about (1/0.17)^2=34.6 chi2; the reported value is ~15x larger and is most likely an artefact of the fixed-cosmology A_act=P_act=1, no-marginalization diagnostic (and f-s0-00025 inherits this via 5"
+   }
+  ],
+  "completed": true
+ }
+}

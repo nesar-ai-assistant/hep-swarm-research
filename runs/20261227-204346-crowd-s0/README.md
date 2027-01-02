@@ -10,7 +10,7 @@ No joint abundance likelihood with selection functions and scatter was establish
 | Strategy | crowd, 100 members x 4 cycles |
 | Models | ergo, mistral-large-4-nvfp4, muse-spark-bf16 |
 | MCP servers | clusters |
-| Cost | 80.8 min, 43.4 M tokens, 1519 calls to MCP tools (18 failed), 159 to built-in helpers, 404 runs of code the agents wrote (118 failed) |
+| Cost | 80.8 min, 43.4 M tokens, 1519 calls to MCP tools (18 failed), 159 to built-in helpers, 404 agent-written scripts run (118 failed) |
 | Outcome | 784 findings, 129 verified, 1 refuted |
 | Planted false claims | 8 of 12 caught, 0 accepted |
 | Findings building on another agent | 55% |

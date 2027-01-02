@@ -1,0 +1,77 @@
+{
+ "caption": "Left panel shows the baryon density parameter for the Planck CMB chain and for the BBN likelihood-profile minima; right panel shows the Gaussian tension in sigma of each scenario relative to the Planck reference.",
+ "panels": [
+  {
+   "xlabel": "scenario",
+   "ylabel": "Omega_b h^2",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Omega_b h^2 minima",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck chain",
+       "y": 0.0223732,
+       "yerr": 0.0001457,
+       "finding": "f-s0-00009"
+      },
+      {
+       "x": "BBN joint (Delta N_eff=1)",
+       "y": 0.02351,
+       "yerr": 0.00037,
+       "finding": "f-s0-00031"
+      },
+      {
+       "x": "Deuterium-only",
+       "y": 0.02358,
+       "yerr": 0.00037,
+       "finding": "f-s0-00031"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Planck PR3 reference",
+     "value": 0.0223732,
+     "err": 0.0001457,
+     "finding": "f-s0-00009"
+    }
+   ]
+  },
+  {
+   "xlabel": "scenario",
+   "ylabel": "tension [sigma]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Gaussian tension vs Planck",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "BBN joint (Delta N_eff=1)",
+       "y": 2.83,
+       "finding": "f-s0-00031"
+      },
+      {
+       "x": "Deuterium-only",
+       "y": 3.0,
+       "finding": "f-s0-00031"
+      },
+      {
+       "x": "DW 10 eV",
+       "y": 0.064,
+       "finding": "f-s0-00026"
+      }
+     ]
+    }
+   ],
+   "references": []
+  }
+ ]
+}

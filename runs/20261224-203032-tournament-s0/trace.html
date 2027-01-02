@@ -146,7 +146,7 @@ function renderHeader() {
   const items = [
     ["agents", s.agents ?? Object.keys(D.agents).length], ["MCP tool calls", Object.values(D.calls).filter(c => c.tool.includes("__")).length],
     ["built-in calls", Object.values(D.calls).filter(c => !c.tool.includes("__") && !c.tool.startsWith("python_sandbox")).length],
-    ["code runs", Object.values(D.calls).filter(c => c.tool.startsWith("python_sandbox")).length],
+    ["agent-written scripts", Object.values(D.calls).filter(c => c.tool.startsWith("python_sandbox")).length],
     ["findings", Object.values(D.findings).filter(f => !f.canary).length],
     ["tokens", ((llm.prompt_tokens || 0) + (llm.completion_tokens || 0)).toLocaleString()],
     ["wall", s.wall_s ? Math.round(s.wall_s / 60) + " min" : "-"],

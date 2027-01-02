@@ -1,0 +1,130 @@
+{
+ "title": "Joint BBN and CMB Exclusion of Dark Radiation: The BEST Sterile Neutrino in Sigma",
+ "sections": {
+  "introduction": {
+   "points": [
+    "Light relics beyond the three active neutrinos contribute to the effective number of relativistic species N_eff, shifting BBN yields (helium-4 Yp, deuterium D/H) and the CMB acoustic scale.",
+    "A light sterile neutrino produced via Dodelson-Widrow mixing is a candidate for such dark radiation; the BEST short-baseline anomaly motivates a specific point with Delta N_eff approx 1.",
+    "We ask where BBN, the CMB acoustic scale and sterile-neutrino production jointly leave room for, or exclude, new physics, and quantify the resulting tensions in sigma."
+   ],
+   "findings": []
+  },
+  "data": {
+   "points": [
+    "PRyMordial BBN grid of Yp and D/H as a function of Omega_b h^2 and Delta N_eff, used without a CMB prior.",
+    "Planck PR3 base-LCDM chain with N_eff fixed at 3.044 (derived YpBBN/DHBBN only); the CMB dark-radiation interval is taken from the published Planck base_nnu result N_eff = 2.99 +/- 0.17 (TT,TE,EE+lowE+lensing+BAO), i.e. Delta N_eff = -0.054 +/- 0.17.",
+    "BEST short-baseline best-fit point: m_s = 1.14 eV, sin^2 2theta = 0.42, Dodelson-Widrow production, returning Delta N_eff = 1.0 (N_eff = 4.044)."
+   ],
+   "findings": [
+    "f-s0-00005"
+   ]
+  },
+  "methods": {
+   "points": [
+    "BBN constraints are derived by profiling the PRyMordial Yp/D/H grid over Omega_b h^2 to obtain the Delta N_eff likelihood and 68%/95% intervals.",
+    "The CMB constraint on dark radiation is the published Planck base_nnu N_eff posterior, treated as a Gaussian in Delta N_eff, not a marginal extracted from the fixed-N_eff chain.",
+    "Tensions are quantified as Gaussian sigmas: between the BEST Delta N_eff = 1 and the CMB interval, and as pulls of Yp and D/H from their BBN best fits at fixed Delta N_eff = 1.",
+    "The Dodelson-Widrow production-plane scan is not used for quantitative results because its outcome is contested (see Discussion)."
+   ],
+   "findings": []
+  },
+  "results": {
+   "points": [
+    "For the BEST point (Delta N_eff = 1.0, N_eff = 4.044), the distance to the Planck CMB interval N_eff = 2.99 +/- 0.17 is 6.2 sigma, which exceeds the BBN-only penalty of Delta chi^2 = 23.10 (excluded at 95%; BBN-only 95% limit Delta N_eff < 0.548); thus the CMB N_eff budget dominates the joint exclusion.",
+    "BBN alone (no CMB prior) gives best fit Delta N_eff = -0.095 with 68% profile interval [-0.325, 0.14]; at Delta N_eff = 1 the full-network point pulls Yp by 4.17 sigma and D/H by 3.54 sigma.",
+    "At fixed Delta N_eff = 0, separate BBN fits give omega_b h^2 = 0.02190 +/- 0.00032 (D/H only) and omega_b h^2 = 0.01901 (+0.00804/-0.00531) (Yp only), separated by 0.36 sigma; the Planck chain value omega_b h^2 = 0.0223732 +/- 0.0001457 lies within the Yp 68% interval but 1.36 sigma above the D/H interval.",
+    "Scans at Delta N_eff = 0.5, 1.0 and 1.5 did not complete, so the growth of the BBN tension beyond Delta N_eff = 0 is not mapped."
+   ],
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002",
+    "f-s0-00006"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "The joint exclusion of the BEST point is driven primarily by the CMB dark-radiation interval (6.2 sigma), which is larger than the BBN-only pulls on Yp (4.17 sigma) and D/H (3.54 sigma).",
+    "BBN alone already rules out Delta N_eff = 1 at >95% confidence, but with a smaller significance than the CMB; the BBN 68% range [-0.325, 0.14] is consistent with the CMB value -0.054 +/- 0.17.",
+    "At Delta N_eff = 0 the BBN Yp and D/H baryon densities agree at 0.36 sigma, while D/H sits 1.36 sigma below the Planck CMB baryon density, a mild tension in the acoustic-scale calibration.",
+    "The 8100-point Dodelson-Widrow production-plane scan (m_s = 0.1 eV to 100 keV, sin^2 2theta = 1e-14 to 1) remains unresolved because its BBN-allowed regions are contested; we do not use it to claim allowed parameter space.",
+    "Open: the incomplete Delta N_eff = 0.5, 1.0, 1.5 scans leave the >3 sigma exclusion contour in the sterile-neutrino plane untested."
+   ],
+   "findings": [
+    "f-s0-00004"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "BBN (Yp, D/H) combined with the CMB acoustic-scale/dark-radiation interval excludes the BEST sterile-neutrino point, with the CMB providing a dominant 6.2 sigma tension in N_eff.",
+    "New dark radiation is constrained to Delta N_eff approx -0.05 +/- 0.17 from the CMB and [-0.325, 0.14] at 68% from BBN; Delta N_eff = 1 is excluded at >95% by BBN alone and at 6.2 sigma by the CMB.",
+    "The Dodelson-Widrow production plane and the high-Delta N_eff BBN scans remain open, so the full joint exclusion map is incomplete."
+   ],
+   "findings": []
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:delta_neff",
+   "shows": "Delta N_eff profile from BBN (best fit -0.095, 68% [-0.325, 0.14], 95% upper limit 0.548) compared to the Planck CMB Gaussian Delta N_eff = -0.054 +/- 0.17 and the BEST point Delta N_eff = 1.0",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002",
+    "f-s0-00005"
+   ]
+  },
+  {
+   "label": "fig:best_sigma_tensions",
+   "shows": "Tension in sigma for the BEST point: CMB N_eff 6.2 sigma, BBN Yp pull 4.17 sigma, BBN D/H pull 3.54 sigma",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002"
+   ]
+  },
+  {
+   "label": "fig:omega_b_h2",
+   "shows": "omega_b h^2 central values and 68% intervals from BBN D/H (0.02190 +/- 0.00032), BBN Yp (0.01901 +0.00804/-0.00531), and Planck (0.0223732 +/- 0.0001457) at Delta N_eff = 0",
+   "findings": [
+    "f-s0-00006"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "PRyMordial BBN code and Yp/D/H likelihood grids",
+   "query": "PRyMordial BBN code Yp D/H Delta N_eff profile likelihood"
+  },
+  {
+   "topic": "Planck 2018 PR3 base_nnu N_eff measurement",
+   "query": "Planck 2018 base_nnu N_eff 2.99 0.17 TT TE EE lowE lensing BAO"
+  },
+  {
+   "topic": "Planck PR3 base-LCDM chain with fixed N_eff",
+   "query": "Planck 2018 PR3 base-LCDM chain N_eff 3.044 fixed derived YpBBN DHBBN"
+  },
+  {
+   "topic": "BEST experiment sterile neutrino anomaly and best-fit point",
+   "query": "BEST experiment gallium anomaly sterile neutrino m_s 1.14 eV sin^2 2theta 0.42"
+  },
+  {
+   "topic": "Dodelson-Widrow non-resonant sterile neutrino production",
+   "query": "Dodelson-Widrow sterile neutrino production non-resonant oscillations dark radiation"
+  },
+  {
+   "topic": "Observational primordial helium-4 and deuterium abundances",
+   "query": "primordial helium-4 Yp abundance deuterium D/H observational measurements BBN"
+  },
+  {
+   "topic": "CMB acoustic scale constraints on baryon density and dark radiation",
+   "query": "Planck CMB acoustic scale theta_MC omega_b h^2 dark radiation N_eff constraints"
+  },
+  {
+   "topic": "Standard BBN predictions for Yp and D/H",
+   "query": "standard BBN predictions Yp D/H Omega_b h^2 concordance"
+  }
+ ],
+ "screen": {
+  "conflicts": [],
+  "implausible": [],
+  "completed": true
+ }
+}

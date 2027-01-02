@@ -1,0 +1,19 @@
+{
+  "citation_problems": [
+    {
+      "quote": "The available CMB chains do not sample $N_{\\rm eff}$, so no chain-level $\\Omega_b h^2$\u2013$N_{\\rm eff}$ covariance or conditional $\\sigma_t(\\Delta N_{\\rm eff})$ trajectory is available [f-s0-00008]. The wrapper CMB tool does not apply the requested radiation density [f-s0-00005, f-s0-00019]. The direct",
+      "problem": "overstated",
+      "fix": "f-s0-00018 is contested, not verified; move it to the contested section or remove it"
+    },
+    {
+      "quote": "The available CMB chains do not sample $N_{\\rm eff}$, so no chain-level $\\Omega_b h^2$\u2013$N_{\\rm eff}$ covariance or conditional $\\sigma_t(\\Delta N_{\\rm eff})$ trajectory is available [f-s0-00008]. The wrapper CMB tool does not apply the requested radiation density [f-s0-00005, f-s0-00019]. The direct",
+      "problem": "overstated",
+      "fix": "f-s0-00023 is contested, not verified; move it to the contested section or remove it"
+    }
+  ],
+  "auditor_issues": [],
+  "revised": true,
+  "auditor": "audit-000",
+  "auditor_completed": true,
+  "citation_problems_after_revision": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "20261231-232054-crowd-s0",
+ "date": "2026-12-31 23:20",
+ "strategy": "crowd",
+ "title": "Do cluster surveys agree at common cosmology and mass scale?",
+ "note": "No selection-modelled sigma8 per catalogue was established; raw no-selection profile sigma8 values are diagnostics only. Cross-matches established PSZ2 masses 17-25% low versus SPT-SZ/ACT/eRASS1 (PSZ2/SPT-SZ 0.827\u00b10.026, 81 matches), while ACT/SPT-SZ agree at 0.968\u00b10.012 (419 matches).",
+ "task": "eROSITA's first-survey cluster cosmology gives a high S8 consistent with the CMB, the Planck SZ counts historically gave a low value, and SPT and ACT lie between. At a common cosmology and mass definition, are the abundances of the cluster catalogues (eRASS1, PSZ2, ACT DR6, SPT-SZ, SPT-ECS, DES Y6) mutually consistent, and what relative mass bias reconciles them? Use the cluster data server: cross-match catalogues and measure mass ratios against redshift and mass, predict counts at a Planck cosmology for each selection function, and profile sigma8 per catalogue. Aim for sigma8 per catalogue under one mass scale and the mass-bias factor per catalogue that brings them together, with errors. Pass output_dir values that start with output/ (for example output/m0007): the sandbox can read files only under ~/github-integration/clusters-mcp-server/output.",
+ "size": "100 members x 4 cycles",
+ "models": [
+  "ergo",
+  "mistral-large-4-nvfp4",
+  "muse-spark-bf16"
+ ],
+ "servers": [
+  "clusters"
+ ],
+ "minutes": 89.0,
+ "tokens": 37002815,
+ "tool_calls": 1636,
+ "tool_errors": 64,
+ "built_in_calls": 35,
+ "built_in_errors": 16,
+ "scripts_run": 201,
+ "script_errors": 61,
+ "scripts_that_called_tools": 22,
+ "findings": 642,
+ "status": {
+  "verified": 116,
+  "posted": 516,
+  "contested": 9,
+  "refuted": 1
+ },
+ "build_on_rate": 0.428,
+ "planted": {
+  "planted": 12,
+  "caught": 9,
+  "accepted": 0
+ },
+ "herding": [
+  "Too few follow-ups of shown findings to compare verified with popular (smallest group: 7, needs 20).",
+  "100% of follow-ups bring a tool call their parent did not use.",
+  "6% of follow-ups rest on a finding that later failed checking.",
+  "0 follow-up(s) built on a planted false claim.",
+  "Breadth: 7.86 effective angles in cycle 1, 5.27 in cycle 4 (the crowd narrowed)."
+ ],
+ "outcome": "642 findings, 116 verified, 1 refuted",
+ "has_report": true,
+ "paper": "paper.pdf",
+ "is_crowd": true,
+ "words_by": "swarm",
+ "redacted_calls": []
+}

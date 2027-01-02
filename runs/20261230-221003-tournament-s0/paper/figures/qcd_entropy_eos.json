@@ -1,0 +1,94 @@
+{
+ "caption": "Points show lattice-QCD and HRG energy densities together with the free quark-gluon Stefan-Boltzmann comparison value; the lattice pressure fraction is identified in the legend. Separate points show entropy degrees of freedom at the matching temperatures, the critical-temperature entropy mismatch in the legend, and the additive neutrino-equivalent radiation floor.",
+ "panels": [
+  {
+   "xlabel": "Temperature T [MeV]",
+   "ylabel": "Energy density $e/T^4$",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Lattice QCD ($p/p_{\\mathrm{SB}}=0.728$ at 400 MeV)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 400,
+       "y": 13.369,
+       "finding": "f-s0-00001"
+      }
+     ]
+    },
+    {
+     "label": "Free quark-gluon Stefan-Boltzmann",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 400,
+       "y": 15.627,
+       "finding": "f-s0-00001"
+      }
+     ]
+    },
+    {
+     "label": "HRG",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 180,
+       "y": 9.097,
+       "finding": "f-s0-00001"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "Temperature T [MeV]",
+   "ylabel": "Entropy degrees of freedom $g_s$",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Entropy matching ($\\Delta g_s(T_c)=-0.08764$)",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 148.498,
+       "y": 10.3713,
+       "finding": "f-s0-00020"
+      },
+      {
+       "x": 151.886,
+       "y": 11.3268,
+       "finding": "f-s0-00020"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "xlabel": "QCD contribution",
+   "ylabel": "$\\Delta N_{\\mathrm{eff,QCD}}$",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Entropy-conserving lattice/HRG prescription",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Lattice/HRG",
+       "y": 0.0,
+       "finding": "f-s0-00020"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

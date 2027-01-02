@@ -1,0 +1,93 @@
+{
+ "caption": "BBN best fit, profile-interval endpoints, and upper limit are plotted with the BEST point in Delta N_eff. The Planck CMB mean and standard deviation and the BEST point are shown separately in N_eff, together with the standard N_eff reference.",
+ "panels": [
+  {
+   "xlabel": "Constraint",
+   "ylabel": "Delta N_eff",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "BBN profile summary",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "BBN best fit",
+       "y": -0.095,
+       "finding": "f-s0-00002"
+      },
+      {
+       "x": "BBN 68% interval",
+       "y": -0.325,
+       "finding": "f-s0-00002"
+      },
+      {
+       "x": "BBN 68% interval",
+       "y": 0.14,
+       "finding": "f-s0-00002"
+      },
+      {
+       "x": "BBN 95% upper limit",
+       "y": 0.548,
+       "finding": "f-s0-00002"
+      }
+     ]
+    },
+    {
+     "label": "BEST",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "BEST",
+       "y": 1.0,
+       "finding": "f-s0-00001"
+      }
+     ]
+    }
+   ],
+   "references": []
+  },
+  {
+   "xlabel": "Constraint",
+   "ylabel": "N_eff",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Planck CMB",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "Planck CMB",
+       "y": 2.99,
+       "yerr": 0.17,
+       "finding": "f-s0-00005"
+      }
+     ]
+    },
+    {
+     "label": "BEST",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "BEST",
+       "y": 4.044,
+       "finding": "f-s0-00001"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "Standard N_eff",
+     "value": 3.044,
+     "finding": "f-s0-00005"
+    }
+   ]
+  }
+ ]
+}

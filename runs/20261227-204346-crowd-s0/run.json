@@ -20,9 +20,9 @@
  "tool_errors": 18,
  "built_in_calls": 159,
  "built_in_errors": 7,
- "code_runs": 404,
- "code_errors": 118,
- "code_runs_that_called_tools": 0,
+ "scripts_run": 404,
+ "script_errors": 118,
+ "scripts_that_called_tools": 0,
  "findings": 784,
  "status": {
   "verified": 129,

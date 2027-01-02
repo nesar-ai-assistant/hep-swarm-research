@@ -1,0 +1,85 @@
+{
+ "caption": "External Planck CMB prior mean used together with DESI BAO fits shown separately for each supernova compilation. Points denote the prior value adopted identically for every compilation.",
+ "panels": [
+  {
+   "xlabel": "SN compilation",
+   "ylabel": "Omega_m prior mean [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Planck CMB Gaussian prior",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "PantheonPlus",
+       "y": 0.3153,
+       "yerr": 0.007,
+       "finding": "f-s0-00015"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 0.3153,
+       "yerr": 0.007,
+       "finding": "f-s0-00015"
+      },
+      {
+       "x": "Union3",
+       "y": 0.3153,
+       "yerr": 0.007,
+       "finding": "f-s0-00015"
+      },
+      {
+       "x": "DES-Dovekie",
+       "y": 0.3153,
+       "yerr": 0.007,
+       "finding": "f-s0-00015"
+      }
+     ]
+    }
+   ],
+   "references": []
+  },
+  {
+   "xlabel": "SN compilation",
+   "ylabel": "H0*rd prior mean [km/s]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Planck CMB Gaussian prior",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "PantheonPlus",
+       "y": 99.17,
+       "yerr": 0.76,
+       "finding": "f-s0-00013"
+      },
+      {
+       "x": "DES-SN5YR",
+       "y": 99.17,
+       "yerr": 0.76,
+       "finding": "f-s0-00013"
+      },
+      {
+       "x": "Union3",
+       "y": 99.17,
+       "yerr": 0.76,
+       "finding": "f-s0-00013"
+      },
+      {
+       "x": "DES-Dovekie",
+       "y": 99.17,
+       "yerr": 0.76,
+       "finding": "f-s0-00013"
+      }
+     ]
+    }
+   ],
+   "references": []
+  }
+ ]
+}

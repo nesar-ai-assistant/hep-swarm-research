@@ -1,0 +1,52 @@
+{
+ "caption": "Maximum BBN-allowed Dodelson-Widrow mixing versus sterile neutrino mass on logarithmic axes. Different symbols denote the exclusion boundary from scans performed over different mass and mixing intervals.",
+ "panels": [
+  {
+   "xlabel": "$m_s$ [eV]",
+   "ylabel": "maximum BBN-allowed $\\sin^2(2\\theta)$ [dimensionless]",
+   "xscale": "log",
+   "yscale": "log",
+   "series": [
+    {
+     "label": "DW 60x60, $m_s$ 100 eV-100 keV, $\\sin^2(2\\theta)$ 1e-15-1e-5",
+     "kind": "points",
+     "connect": true,
+     "points": [
+      {
+       "x": 100.0,
+       "y": 2.1e-06,
+       "finding": "f-s0-00054"
+      },
+      {
+       "x": 4760.0,
+       "y": 9.25e-08,
+       "finding": "f-s0-00054"
+      },
+      {
+       "x": 34900.0,
+       "y": 1.94e-08,
+       "finding": "f-s0-00054"
+      },
+      {
+       "x": 100000.0,
+       "y": 8.9e-09,
+       "finding": "f-s0-00054"
+      }
+     ]
+    },
+    {
+     "label": "DW 60x60, $m_s$ 1-100 keV, $\\sin^2(2\\theta)$ 1e-14-1e-6",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 7040.0,
+       "y": 8.23e-08,
+       "finding": "f-s0-00004"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

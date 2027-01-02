@@ -1,0 +1,62 @@
+{
+ "caption": "Combined BBN+CMB pull in sigma is plotted against Delta N_eff for the published-Planck fallback and for the fixed-cosmology BBN+ACT diagnostic; points mark individual Delta N_eff cases.",
+ "panels": [
+  {
+   "xlabel": "Delta N_eff",
+   "ylabel": "combined BBN+CMB pull [sigma]",
+   "xscale": "log",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "published-Planck fallback pull",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.0398,
+       "y": 1.59,
+       "finding": "f-s0-00012"
+      },
+      {
+       "x": 1,
+       "y": 8.27,
+       "finding": "f-s0-00013"
+      }
+     ]
+    }
+   ],
+   "references": []
+  },
+  {
+   "xlabel": "Delta N_eff",
+   "ylabel": "combined BBN+CMB pull [sigma]",
+   "xscale": "log",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "fixed-cosmology BBN+ACT DR6 pull",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": 0.0398,
+       "y": 1.6,
+       "finding": "f-s0-00025"
+      },
+      {
+       "x": 0.398,
+       "y": 10.15,
+       "finding": "f-s0-00025"
+      },
+      {
+       "x": 1,
+       "y": 23.15,
+       "finding": "f-s0-00025"
+      }
+     ]
+    }
+   ],
+   "references": []
+  }
+ ]
+}

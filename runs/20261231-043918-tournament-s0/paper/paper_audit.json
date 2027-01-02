@@ -1,0 +1,374 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [
+      {
+       "section": "introduction",
+       "quote": "In this work we ask where BBN, the CMB acoustic scale, and sterile-neutrino production jointly leave room for, or exclude, new physics, and we quantify the resulting tensions in units of $\\sigma$.",
+       "problem": "inconsistent",
+       "fix": "In this work we quantify, in units of $\\sigma$, the tension between BBN, the CMB dark-radiation interval, and the fixed BEST sterile-neutrino point."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Observational values of $Y_{\\rm p}$ and D/H are taken from \\cite{Mathews:2017xht,Cyburt:2015mya}.",
+       "problem": "miscited",
+       "fix": "Observational values of $Y_{\\rm p}$ and D/H are taken from \\cite{Mathews:2017xht}; cite \\cite{Cyburt:2015mya} only for standard BBN predictions, not for observational values."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Scans at fixed values of $\\Delta N_{\\rm eff}$ above the standard value did not complete, so the dependence of the BBN tension on $\\Delta N_{\\rm eff}$ beyond the standard point is not mapped.",
+       "problem": "unsupported",
+       "fix": "remove"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [
+      {
+       "quote": "The BBN 68\\% interval is consistent with the CMB dark-radiation value $\\Delta N_{\\rm eff}=-0.054\\pm0.17$ \\src{f-s0-00005} \\cite{Planck:2018vyg} (Fig.~\\ref{fig:delta_neff}), so the BBN-only and CMB central values agree, while the BEST-point value $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00001} does not.",
+       "problem": "unsupported",
+       "fix": "0.054: not a number that the findings cited here establish (it is absent from them, or no calculation printed it). Use the finding's own number or remove the statement"
+      }
+     ],
+     "auditor": [
+      {
+       "quote": "For the fixed BEST point \\cite{Barinov:2021asz,Dodelson:1993je}, the separation from the published Planck base\\_nnu interval is $6.2\\sigma$ \\src{f-s0-00001} \\cite{Planck:2018vyg}, whereas the BBN pulls of $Y_{\\rm p}$ and D/H at $\\Delta N_{\\rm eff}=1.0$ \\src{f-s0-00001} are $4.17\\sigma$ and $3.54\\sigma$ \\src{f-s0-00002} (Table~\\ref{tab:tensions}, Fig.~\\ref{fig:best_sigma_tensions}); these are outputs of re-running the same calculations \\src{f-s0-00001}\\src{f-s0-00002}\\src{f-s0-00006}.",
+       "problem": "overstated",
+       "fix": "State that the BEST-point $\\Delta N_{\\rm eff}=1.0$ underlying the 6.2$\\sigma$, 4.17$\\sigma$, 3.54$\\sigma$ values and the 'BBN alone already excludes the BEST point' claim comes from a crude partial-thermalisation fit whose own calculation printed the caveat that a full QKE gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$ eV$^2$, $\\sin^2 2\\theta=10^{-3}$ where this fit gives $0.40$, so these tensions and the exclusion inherit that uncertainty (the section's 'Two limitations' paragraph omits this caveat)."
+      }
+     ],
+     "editor": [
+      {
+       "section": "discussion",
+       "quote": "In addition, the fixed-$\\Delta N_{\\rm eff}$ scans at $0.5$, $1.0$ and $1.5$ did not complete, so the growth of the BBN tension beyond $\\Delta N_{\\rm eff}=0$ \\src{f-s0-00006} is not mapped and the high-tension exclusion contour in the sterile-neutrino plane is left untested.",
+       "problem": "inconsistent",
+       "fix": "In addition, the fixed-$\\Delta N_{\\rm eff}$ scans at $0.5$ and $1.5$ did not complete, so the growth of the BBN tension beyond $\\Delta N_{\\rm eff}=0$ \\src{f-s0-00006} is not mapped and the high-tension exclusion contour in the sterile-neutrino plane is left untested."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Scans at $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete \\src{f-s0-00006}, and the Dodelson--Widrow production plane is not used quantitatively \\cite{Dodelson:1993je}, so the full joint exclusion map remains incomplete.",
+       "problem": "misstated",
+       "fix": "Scans at $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete \\src{f-s0-00006} (f-s0-00006 states all three scans, including $\\Delta N_{\\rm eff}=1.0$, did not complete; omitting $1.0$ right after citing the $\\Delta N_{\\rm eff}=1$ exclusion misstates the range of non-completed scans)."
+      },
+      {
+       "quote": "Scans at $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete \\src{f-s0-00006}, and the Dodelson--Widrow production plane is not used quantitatively \\cite{Dodelson:1993je}, so the full joint exclusion map remains incomplete.",
+       "problem": "miscited",
+       "fix": "Remove \\cite{Dodelson:1993je} from the clause 'the Dodelson--Widrow production plane is not used quantitatively' \u2014 the Dodelson:1993je reference line covers Dodelson-Widrow non-resonant sterile neutrino production, not a statement about whether this study used the production plane quantitatively; that claim is about the study's own analysis and needs no literature cite (or a \\src if sourced)."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "These numerical outputs are from re-running the same calculations and were not independently cross-checked \\src{f-s0-00001}\\src{f-s0-00002}\\src{f-s0-00006}.",
+       "problem": "inconsistent",
+       "fix": "remove"
+      }
+     ],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Combining BBN ($Y_{\\rm p}$, D/H) with the CMB acoustic-scale dark-radiation interval excludes the BEST sterile-neutrino point ($m_s=1.14$ eV, $\\sin^2 2\\theta=0.42$) \\src{f-s0-00001} \\cite{Barinov:2021asz,Dodelson:1993je}, for which Dodelson--Widrow production returns $\\Delta N_{\\rm eff}=1.0$ ($N_{\\rm eff}=4.044$) \\src{f-s0-00001} under a crude partial-thermalisation fit (a full kinetic-equation treatment gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$ eV$^2$, $\\sin^2 2\\theta=10^{-3}$, where the fit gives $0.40$) \\src{f-s0-00001}.",
+       "problem": "miscited",
+       "fix": "\\cite{Dodelson:1993je} is attached to the BEST best-fit point ($m_s=1.14$ eV, $\\sin^2 2\\theta=0.42$), but its reference line covers only Dodelson--Widrow non-resonant sterile-neutrino production, not the BEST point (covered by Barinov:2021asz). Move \\cite{Dodelson:1993je} to the clause 'for which Dodelson--Widrow production returns $\\Delta N_{\\rm eff}=1.0$...' and keep \\cite{Barinov:2021asz} on the BEST point parameters."
+      },
+      {
+       "quote": "Scans at $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete \\src{f-s0-00006}, and the Dodelson--Widrow production plane is not used quantitatively, so the full joint exclusion map remains incomplete.",
+       "problem": "unsupported",
+       "fix": "No finding states that the Dodelson--Widrow production plane is 'not used quantitatively' \u2014 in fact f-s0-00001 uses the DW production calculation quantitatively at the fixed BEST point to return $\\Delta N_{\\rm eff}=1.0$. Remove that clause; what f-s0-00006 supports is: 'Scans at $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete, so the growth beyond $\\Delta N_{\\rm eff}=0$ remains untested and the full joint exclusion map remains incomplete.'"
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "Scans at $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete $\\src{f-s0-00006}$, and the Dodelson--Widrow production plane is not used quantitatively, so the full joint exclusion map remains incomplete.",
+       "problem": "inconsistent",
+       "fix": "Scans at $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete $\\src{f-s0-00006}$ (remove $1.0$), and the Dodelson--Widrow production plane is not used quantitatively, so the full joint exclusion map remains incomplete."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "introduction": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "data": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "methods": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    },
+    "results": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "The baryon-density errors include the nuclear-rate systematic on the predictions (PRIMAT compilation, PRyMordial default), with the $d(p,\\gamma)$He rate the dominant $D/H$ uncertainty \\src{f-s0-00006}.",
+       "problem": "misstated",
+       "fix": "The baryon-density errors include the nuclear-rate systematic on the predictions (PRIMAT compilation, PRyMordial default), with the $d(p,\\gamma)$He3 rate the dominant $D/H$ uncertainty \\src{f-s0-00006}."
+      },
+      {
+       "quote": "High-$\\Delta N_{\\rm eff}$ scans & status & $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete; growth beyond $\\Delta N_{\\rm eff}=0$ is not mapped \\src{f-s0-00006} \\\\",
+       "problem": "misstated",
+       "fix": "High-$\\Delta N_{\\rm eff}$ scans & status & $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete; growth beyond $\\Delta N_{\\rm eff}=0$ is not mapped \\src{f-s0-00006} \\\\"
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    },
+    "discussion": {
+     "in_code": [],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": false,
+     "kept": false
+    },
+    "conclusions": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "Scans at $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete \\src{f-s0-00006}, and the Dodelson--Widrow production plane is not used quantitatively, so the full joint exclusion map remains incomplete.",
+       "problem": "unsupported",
+       "fix": "Keep only what f-s0-00006 states: \"Scans at $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete \\src{f-s0-00006}, so the growth beyond $\\Delta N_{\\rm eff}=0$ remains untested \\src{f-s0-00006}.\" No finding states anything about a Dodelson--Widrow production plane being used or not used quantitatively, or about a 'full joint exclusion map'; remove that clause."
+      }
+     ],
+     "editor": [
+      {
+       "section": "conclusions",
+       "quote": "Scans at $\\Delta N_{\\rm eff}=0.5$, $1.0$ and $1.5$ did not complete \\src{f-s0-00006}, and the Dodelson--Widrow production plane is not used quantitatively, so the full joint exclusion map remains incomplete.",
+       "problem": "inconsistent with Results (Table 3) and Discussion, which state that only $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete; Results reports computed values at $\\Delta N_{\\rm eff}=1.0$ (e.g., $\\Delta\\chi^2=23.10$, BBN pulls of $4.17\\sigma$ and $3.54\\sigma$), so the scan at $1.0$ clearly did complete.",
+       "fix": "Change to 'Scans at $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete...' (removing $1.0$ from the list)."
+      },
+      {
+       "section": "conclusions",
+       "quote": "(a full kinetic-equation treatment gives $\\Delta N_{\\rm eff}=0.93$ at $\\Delta m^2=1$ eV$^2$, $\\sin^2 2\\theta=10^{-3}$, where the fit gives $0.40$)",
+       "problem": "text repeated nearly verbatim in Results ('...where this fit gives $0.40$') and Discussion ('a full QKE gives...where this fit gives $0.40$'); the caveat should appear once and be referenced thereafter.",
+       "fix": "Remove the parenthetical from Conclusions or replace with a cross-reference such as '(see the caveat in Results/Discussion)'."
+      }
+     ],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 1,
+   "sections": {
+    "abstract": {
+     "in_code": [],
+     "auditor": [
+      {
+       "quote": "BBN alone gives best-fit $\\Delta N_{\\rm eff}=-0.095$ with 68\\% interval $[-0.325,0.14]$ \\src{f-s0-00002}, excluding $\\Delta N_{\\rm eff}=1$ at 95\\% with $\\Delta\\chi^2=23.10$ and limit $\\Delta N_{\\rm eff}<0.548$ \\src{f-s0-00001}\\src{f-s0-00002}.",
+       "problem": "overstated",
+       "fix": "The best-fit and 68% interval attributed to \\src{f-s0-00002} are stated without the caveat its calculation printed: they are profile-likelihood ($\\Delta\\chi^2\\le1$) values from spline-interpolated abundances on a fine mesh inside the grid, and a grid that does not bracket the 68% region returns null intervals. Add: 'best-fit $\\Delta N_{\\rm eff}=-0.095$ with 68% profile-likelihood interval $[-0.325,0.14]$ (spline-interpolated abundances on a fine mesh inside the grid) \\src{f-s0-00002}'."
+      },
+      {
+       "quote": "At $\\Delta N_{\\rm eff}=0$, D/H and $Y_{\\rm p}$ baryon densities agree at $0.36\\sigma$ while D/H lies $1.36\\sigma$ below the Planck chain value \\src{f-s0-00006}.",
+       "problem": "overstated",
+       "fix": "Add the caveat printed by the calculation behind \\src{f-s0-00006}: the errors include the nuclear-rate systematic on the predictions (PRIMAT compilation, PRyMordial default), with the d(p,$\\gamma$)$^3$He rate the dominant D/H uncertainty; also note the $0.36\\sigma$ separation is computed using the $Y_p$ upper-side (asymmetric) error."
+      },
+      {
+       "quote": "The Dodelson--Widrow plane and high-$\\Delta N_{\\rm eff}$ BBN scans remain open, leaving the full exclusion map incomplete.",
+       "problem": "unsupported",
+       "fix": "This sentence carries no \\src and the Dodelson--Widrow plane conclusion is supported by no finding (the DW production-plane scan is disputed: f-s0-00004 is contested as f-s0-00003 and is not usable as a result). Attach \\src{f-s0-00006} to the high-$\\Delta N_{\\rm eff}$ scans part ('the fixed-$\\Delta N_{\\rm eff}=0.5, 1.0, 1.5$ scans did not complete \\src{f-s0-00006}') and remove the Dodelson--Widrow plane clause, or state only that the DW scan is contested and was not used."
+      }
+     ],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": true
+    }
+   }
+  },
+  {
+   "round": 2,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "",
+       "problem": "too long",
+       "fix": "the abstract has 274 words; at most 200: the question, the data, the three or four main numbers with their caveats, what remains open"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  },
+  {
+   "round": 3,
+   "sections": {
+    "abstract": {
+     "in_code": [
+      {
+       "quote": "",
+       "problem": "too long",
+       "fix": "the abstract has 312 words; at most 200: the question, the data, the three or four main numbers with their caveats, what remains open"
+      }
+     ],
+     "auditor": [],
+     "editor": [],
+     "auditor_completed": true,
+     "kept": false
+    }
+   }
+  }
+ ],
+ "removed": [
+  {
+   "section": "results",
+   "text": "The baryon-density errors include the nuclear-rate systematic on the predictions (PRIMAT compilation, PRyMordial default), with the $d(p,\\gamma)$He rate the dominant $D/H$ uncertainty \\src{f-s0-00006}."
+  },
+  {
+   "section": "results",
+   "text": "High-$\\Delta N_{\\rm eff}$ scans & status & $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete; growth beyond $\\Delta N_{\\rm eff}=0$ is not mapped \\src{f-s0-00006} \\\\"
+  },
+  {
+   "section": "conclusions",
+   "text": "Scans at $\\Delta N_{\\rm eff}=0.5$ and $1.5$ did not complete \\src{f-s0-00006}, and the Dodelson--Widrow production plane is not used quantitatively \\cite{Dodelson:1993je}, so the full joint exclusion map remains incomplete."
+  },
+  {
+   "section": "abstract",
+   "text": "BBN alone gives best-fit $\\Delta N_{\\rm eff}=-0.095$ with 68\\% interval $[-0.325,0.14]$ \\src{f-s0-00002}, excluding $\\Delta N_{\\rm eff}=1$ at 95\\% with $\\Delta\\chi^2=23.10$ and limit $\\Delta N_{\\rm eff}<0.548$ \\src{f-s0-00001}\\src{f-s0-00002}."
+  },
+  {
+   "section": "abstract",
+   "text": "At $\\Delta N_{\\rm eff}=0$, D/H and $Y_{\\rm p}$ baryon densities agree at $0.36\\sigma$ while D/H lies $1.36\\sigma$ below the Planck chain value \\src{f-s0-00006}."
+  },
+  {
+   "section": "abstract",
+   "text": "The Dodelson--Widrow plane and high-$\\Delta N_{\\rm eff}$ BBN scans remain open, leaving the full exclusion map incomplete."
+  }
+ ],
+ "open_issues": [
+  {
+   "section": "conclusions",
+   "quote": "These numerical outputs are from re-running the same calculations and were not independently cross-checked \\src{f-s0-00001}\\src{f-s0-00002}\\src{f-s0-00006}.",
+   "problem": "inconsistent",
+   "fix": "remove"
+  }
+ ],
+ "failing_in_code": {},
+ "figures": [
+  {
+   "label": "fig:delta_neff",
+   "findings": [
+    "f-s0-00002",
+    "f-s0-00001",
+    "f-s0-00005"
+   ],
+   "attempts": 2
+  },
+  {
+   "label": "fig:best_sigma_tensions",
+   "findings": [
+    "f-s0-00001",
+    "f-s0-00002"
+   ],
+   "attempts": 1
+  }
+ ],
+ "disputed": {
+  "f-s0-00004": "the same result is contested as f-s0-00003"
+ },
+ "conflicts": [],
+ "compiled": true,
+ "compile_log": "",
+ "passed": true
+}

@@ -1,0 +1,186 @@
+{
+ "title": "Identical-prior DESI DR2 BAO + CMB test of which SN subset drives (w0,wa) away from (-1,0) in Pantheon+, DES-SN5YR, Union3 and DES-Dovekie: inventory, prior definition and absence of a joint Delta-chi2 table",
+ "sections": {
+  "introduction": {
+   "points": [
+    "DESI DR2 BAO + Planck CMB + SNe have been reported to prefer evolving dark energy in flat w0waCDM, but significance depends on the SN compilation used.",
+    "Research question: which subset of SNe - minimum redshift, individual low-z survey removed, free low-z/high-z magnitude offset, host-mass split - moves (w0,wa) away from (-1,0), and does the same subset do so in every compilation?",
+    "Goal was a like-for-like table of Delta chi2(w0wa vs LCDM) under each cut with identical BAO and CMB priors and the magnitude offset that removes the preference with its error.",
+    "This cycle established the data inventory and the identical external prior recipe and staged per-SN tables, but no joint DESI+CMB+SN Delta chi2 table or offset measurement was obtained."
+   ],
+   "findings": []
+  },
+  "data": {
+   "points": [
+    "Four SN compilations are exposed via the SN server with Hubble diagrams and full STAT+SYS covariance: Pantheon+ 1701 light curves of 1550 SNe from 18 surveys (1701x1701 cov), DES-SN5YR 1829 SNe =1635 DES +194 low-z (1829x1829 cov), Union3 2087 SNe compressed to 22 spline nodes with 22x22 inverse covariance, DES-Dovekie 1820 recalibrated SNe (inverse cov). Per-SN HD tables with full covariance are now on disk for Pantheon+, DES-SN5YR and Union3 nodes, carrying cid, survey, z, zhel, mu, is_calibrator.",
+    "Pantheon+ baseline for cuts is z_HD in (0.01,10] with calibrators included: 1590 entries spanning z=0.01016-2.26137 with 1590x1590 STAT+SYS covariance including 10 Cepheid-host calibrators; calibrators excluded gives 1580 rows. DES-SN5YR spans z=0.02509-1.12132 (1829 rows), DES-Dovekie z=0.02509-1.14418 (1820 rows), showing different native redshift floors.",
+    "Capability limits: Union3 is only 22 distance moduli nodes with no per-SN catalog, so leave-one-survey-out and host-mass splits cannot be built for Union3 - only redshift-range cuts apply. Pantheon+ (18 surveys, SALT2 params x1,c,mB plus HOST_LOGMASS) and DES-SN5YR (SALT3 params plus HOST_LOGMASS) enable survey-removal and host-mass split tests.",
+    "Common external anchor for every compilation: DESI DR2 BAO 13 distance measurements DM/rd, DH/rd, DV/rd with full covariance (bundled on galaxy server) plus identical CMB prior (see Methods)."
+   ],
+   "findings": [
+    "f-s0-00003",
+    "f-s0-00004",
+    "f-s0-00014",
+    "f-s0-00017",
+    "f-s0-00032",
+    "f-s0-00041",
+    "f-s0-00082",
+    "f-s0-00086",
+    "f-s0-00093",
+    "f-s0-00097",
+    "f-s0-00114",
+    "f-s0-00131",
+    "f-s0-00194",
+    "f-s0-00209"
+   ]
+  },
+  "methods": {
+   "points": [
+    "Identical BAO+CMB block prescribed by galaxy server bao-dark-energy-hints skill for every SN compilation: fit_bao_cosmology(dataset='desi_dr2', fit_w0wa=True, cmb_prior={\"Om\":[0.3153,0.007],\"H0rd\":[99.17,0.76]}, n_grid=60) i.e. Planck 2018 Gaussian prior Omega_m=0.3153+/-0.007 and H0*rd=99.17+/-0.76 km/s (in 100 km/s units), DESI DR2 DM/rd DH/rd DV/rd grid profiled over H0*rd and summed point-by-point in (Om,w0,wa) with the offset-marginalised SN chi2 grid (full STAT+SYS covariance). Only the SN likelihood varies between compilations so Delta chi2 differences isolate SN cuts.",
+    "Planned SN cuts to be run identically: varying zmin, removing each low-z survey in Pantheon+ (18 surveys) and the low-z anchor in DES-SN5YR/Dovekie, fitting a free low-z/high-z relative magnitude offset, and host-logmass splits where available. Union3 limited to zmin cuts.",
+    "SN-only diagnostics run with analytic M/H0 marginalisation and default priors, and with Om constrained to CMB+BAO-like range [0.28,0.34] to separate (w0,wa); flagged when posterior hits prior edge and best-fit wa at -6 edge, indicating not a joint preference measurement."
+   ],
+   "findings": [
+    "f-s0-00013",
+    "f-s0-00015",
+    "f-s0-00029",
+    "f-s0-00089",
+    "f-s0-00090",
+    "f-s0-00091"
+   ]
+  },
+  "results": {
+   "points": [
+    "SN-only flat w0waCDM fits with full covariance and offset marginalisation hit prior edges and are not joint BAO+CMB+SN preference: DES-SN5YR N=1829 posterior means Om=0.434+/-0.053, w0=-0.695+/-0.148, wa=-4.103+/-1.55, chi2_min=1632.3, best-fit wa=-6 at prior edge; Union3 22 nodes posterior means Om=0.392+/-0.087, w0=-0.645+/-0.199, wa=-2.893+/-1.882, chi2_min=20.5, Om and wa marginals hit prior edges.",
+    "Pantheon+ 12-bin compression vs fixed flat LCDM (Om=0.3153,w0=-1,wa=0, calibrators excluded, N=1580) gives chi2=16.58 for 1580 SNe after removal of one best-fit magnitude offset of -0.104 mag. This is a residual-shape diagnostic only, explicitly not Delta chi2(w0waCDM vs LCDM).",
+    "No joint DESI DR2 BAO+CMB+SN Delta chi2 against LCDM under zmin, low-z survey removal, or free low-z/high-z offset, and no magnitude offset that removes the preference with its error, was established this cycle. SN-server fetch_sn_sample / fetch_sn_salt2_params / fit_sn_cosmology calls were refused due to 18 queued calls / quota, so per-SN HD files were staged but no cut fits were run.",
+    "The debated low-z vs high-z relative calibration offset of ~0.04 mag between DES-SN5YR and Pantheon+ low-z anchors (shared CfA/CSP/Foundation) was identified by the sn-dark-energy-w0wa skill as hypothesised driver to be tested with Om range constraint, with expected SN-only Delta chi2 values not computed this cycle."
+   ],
+   "findings": [
+    "f-s0-00045",
+    "f-s0-00046",
+    "f-s0-00063",
+    "f-s0-00101",
+    "f-s0-00210"
+   ]
+  },
+  "discussion": {
+   "points": [
+    "The compilation dependence cannot be attributed to a specific redshift range, survey or host-mass subset until joint grids with identical BAO+CMB priors are executed; SN-only wa posteriors at prior edges do not measure the DESI+CMB+SN preference and require Om constrained to 0.28-0.34 for separation in (w0,wa).",
+    "The ~0.04 mag low-z calibration offset hypothesis remains unresolved: it must be tested as a free low-z/high-z offset parameter in the joint likelihood for each compilation, reporting the offset magnitude and error that nulls Delta chi2, rather than as a SN-only expectation.",
+    "Infrastructure is verified and ready: DESI DR2 13-measurement BAO bundle, Planck prior JSON verified by loading the skill, per-SN tables with survey/z/host columns and matching covariances (Pantheon+1590, DES-SN5YR 1829, Union3 22 nodes), and offset-marginalised SN chi2 method via compute_sn_chi2.",
+    "Open work: execute the four-compilation joint fits for baseline, zmin sequence, each low-z survey removed (Pantheon+ 18 surveys, DES low-z), host-mass split (Pantheon+ and DES-SN5YR only), and free offset fit; then tabulate Delta chi2(w0wa-LCDM) and offset +/- error under the fixed Om=0.3153+/-0.007, H0*rd=99.17+/-0.76 anchor to answer whether the same subset drives the pull in every compilation."
+   ],
+   "findings": [
+    "f-s0-00057",
+    "f-s0-00069",
+    "f-s0-00095",
+    "f-s0-00204"
+   ]
+  },
+  "conclusions": {
+   "points": [
+    "Established: inventory of four SN compilations and their formats, DESI DR2 BAO 13-measurement common anchor, exact identical Planck 2018 CMB prior to hold fixed, Pantheon+ baseline sample definition (1590 with calibrators, 1580 without, 10 calibrators, 18 surveys), and limitation that Union3 per-survey/host cuts are impossible while the other two support them.",
+    "Established as negative result: SN-only w0wa fits give extreme wa with prior-edge hitting (DES-SN5YR -4.10+/-1.55, Union3 -2.89+/-1.88) and a Pantheon+ residual chi2=16.58 vs LCDM after -0.104 mag offset, none of which constitute a joint Delta chi2 measurement of evolving dark energy.",
+    "Not established: which redshift, survey or host-mass subset moves (w0,wa) away from (-1,0), whether it is the same in Pantheon+, DES-SN5YR, Union3 and Dovekie, and what low-z/high-z offset magnitude/error removes any preference. The research question remains open.",
+    "Next step is to run the prescribed identical-prior joint analysis (BAO grid + SN grid summed) for every cut and publish the Delta chi2 table and offset constraints that this paper was designed to contain."
+   ],
+   "findings": []
+  }
+ },
+ "figures": [
+  {
+   "label": "fig:sn_inventory",
+   "shows": "Number of SN entries available for analysis vs compilation/cut: Pantheon+ raw light curves, Pantheon+ baseline z>0.01 with calibrators, and DES-SN5YR baseline; comparison establishes different sample sizes and redshift floors before any cosmology fit",
+   "findings": [
+    "f-s0-00023",
+    "f-s0-00017",
+    "f-s0-00114"
+   ]
+  },
+  {
+   "label": "fig:common_prior",
+   "shows": "Identical external prior held fixed for every compilation: Planck 2018 Gaussian prior mean Omega_m =0.3153 applied identically when fitting DESI DR2 BAO w0waCDM; comparison shows no compilation-dependent CMB anchor",
+   "findings": [
+    "f-s0-00013",
+    "f-s0-00015",
+    "f-s0-00029"
+   ]
+  }
+ ],
+ "references": [
+  {
+   "topic": "DESI DR2 BAO 13 distance measurements DM/rd DH/rd DV/rd",
+   "query": "DESI DR2 BAO distance measurements"
+  },
+  {
+   "topic": "Pantheon+ SN Ia compilation 1701 light curves",
+   "query": "Pantheon+ supernova compilation Scolnic 2022"
+  },
+  {
+   "topic": "DES-SN5YR 1829 SN compilation",
+   "query": "DES 5-year supernova 1829 DES-SN5YR"
+  },
+  {
+   "topic": "Union3 SN compilation 22 spline nodes",
+   "query": "Union3 supernova 22 spline nodes Rubin"
+  },
+  {
+   "topic": "DES-Dovekie recalibrated DES SNe",
+   "query": "DES Dovekie supernova recalibration"
+  },
+  {
+   "topic": "Planck 2018 CMB compressed priors Om H0rd",
+   "query": "Planck 2018 results VI cosmological parameters"
+  },
+  {
+   "topic": "w0wa CPL dark energy parametrization",
+   "query": "Chevallier Polarski Linder w0 wa parametrization"
+  },
+  {
+   "topic": "DESI + CMB + SN evolving dark energy preference",
+   "query": "DESI BAO CMB supernova w0wa evolving dark energy"
+  },
+  {
+   "topic": "Low-z SN calibration 0.04 mag offset debate",
+   "query": "supernova low redshift calibration offset 0.04 mag"
+  },
+  {
+   "topic": "SALT2/SALT3 light-curve fitter and bias corrections",
+   "query": "SALT2 SALT3 supernova light curve fitter BBC"
+  },
+  {
+   "topic": "SN host-mass step and HOST_LOGMASS split",
+   "query": "supernova host mass step HOST_LOGMASS"
+  },
+  {
+   "topic": "SN covariance marginalization over absolute magnitude",
+   "query": "supernova cosmology chi2 marginalization absolute magnitude covariance"
+  }
+ ],
+ "screen": {
+  "conflicts": [
+   {
+    "findings": [
+     "f-s0-00023",
+     "f-s0-00017"
+    ],
+    "what": "Pantheon+ N is different selection: 1701 light-curves total (18 surveys, no z-cut) vs 1590 after release-standard z_HD>0.01, calibrators=include (10 calibrators, 1580 if calibrators=exclude), different zmin/zmax/calibrator thresholds so counts not comparable."
+   },
+   {
+    "findings": [
+     "f-s0-00045",
+     "f-s0-00046"
+    ],
+    "what": "Same label 'baseline SN-only w0wa wa mean' uses different datasets/likelihoods: DES-SN5YR 1829 SNe full 1829x1829 stat+sys covariance wa=-4.103 vs Union3 22 spline nodes 22x22 inverse covariance wa=-2.893, different N, covariance, priors and hits_prior_edge flags."
+   }
+  ],
+  "implausible": [
+   {
+    "finding": "f-s0-00204",
+    "why": "not physics: finding is about software/run-times/files - python_sandbox ephemeral temp dirs per call, 18 queued SN fetches REFUSED, and how to retrieve Hubble-diagram CSVs via return values/dataset-name args, not a measurement of nature or data."
+   }
+  ],
+  "completed": true
+ }
+}

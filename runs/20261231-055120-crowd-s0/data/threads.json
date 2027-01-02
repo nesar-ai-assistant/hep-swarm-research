@@ -1,0 +1,218 @@
+[
+  {
+    "findings": [
+      "f-s0-00001",
+      "f-s0-00002",
+      "f-s0-00003",
+      "f-s0-00004",
+      "f-s0-00005",
+      "f-s0-00006",
+      "f-s0-00007",
+      "f-s0-00008",
+      "f-s0-00009",
+      "f-s0-00011",
+      "f-s0-00013",
+      "f-s0-00016",
+      "f-s0-00017",
+      "f-s0-00021",
+      "f-s0-00022",
+      "f-s0-00023",
+      "f-s0-00024",
+      "f-s0-00025",
+      "f-s0-00026",
+      "f-s0-00027",
+      "f-s0-00028",
+      "f-s0-00029",
+      "f-s0-00031",
+      "f-s0-00032",
+      "f-s0-00033",
+      "f-s0-00034",
+      "f-s0-00038",
+      "f-s0-00040",
+      "f-s0-00041",
+      "f-s0-00043",
+      "f-s0-00044",
+      "f-s0-00049",
+      "f-s0-00050",
+      "f-s0-00051",
+      "f-s0-00052",
+      "f-s0-00053",
+      "f-s0-00054",
+      "f-s0-00055",
+      "f-s0-00057",
+      "f-s0-00059",
+      "f-s0-00060",
+      "f-s0-00061",
+      "f-s0-00062",
+      "f-s0-00063",
+      "f-s0-00064",
+      "f-s0-00065",
+      "f-s0-00066",
+      "f-s0-00067",
+      "f-s0-00068",
+      "f-s0-00069",
+      "f-s0-00070",
+      "f-s0-00071",
+      "f-s0-00072",
+      "f-s0-00073",
+      "f-s0-00076",
+      "f-s0-00077",
+      "f-s0-00078",
+      "f-s0-00081",
+      "f-s0-00082",
+      "f-s0-00084",
+      "f-s0-00088",
+      "f-s0-00090",
+      "f-s0-00091",
+      "f-s0-00093",
+      "f-s0-00094",
+      "f-s0-00095",
+      "f-s0-00096",
+      "f-s0-00097",
+      "f-s0-00098",
+      "f-s0-00099",
+      "f-s0-00100",
+      "f-s0-00103",
+      "f-s0-00105",
+      "f-s0-00106",
+      "f-s0-00107",
+      "f-s0-00110",
+      "f-s0-00111",
+      "f-s0-00112",
+      "f-s0-00113",
+      "f-s0-00114",
+      "f-s0-00115",
+      "f-s0-00116",
+      "f-s0-00117",
+      "f-s0-00118",
+      "f-s0-00119",
+      "f-s0-00120",
+      "f-s0-00121",
+      "f-s0-00122",
+      "f-s0-00123",
+      "f-s0-00124",
+      "f-s0-00127",
+      "f-s0-00134",
+      "f-s0-00135",
+      "f-s0-00136",
+      "f-s0-00137",
+      "f-s0-00142",
+      "f-s0-00143"
+    ],
+    "members": [
+      "m-0001",
+      "m-0002",
+      "m-0003",
+      "m-0004",
+      "m-0005",
+      "m-0006",
+      "m-0007",
+      "m-0008",
+      "m-0009",
+      "m-0010",
+      "m-0011",
+      "m-0012",
+      "m-0013",
+      "m-0014",
+      "m-0015",
+      "m-0016",
+      "m-0017",
+      "m-0019",
+      "m-0020",
+      "m-0021",
+      "m-0022",
+      "m-0023",
+      "m-0024"
+    ],
+    "depth": 5,
+    "status": {
+      "refuted": 2,
+      "posted": 63,
+      "verified": 29,
+      "contested": 2,
+      "withdrawn": 1
+    },
+    "first_claim": "Reference values the joint BBN+CMB sterile-neutrino constraint is built on (as printed by the tool servers): Planck 2018 baryon density Omega_b h^2 = 0.02237 +/- 0.00015; primordial helium-4 Yp = 0.2453 +/- 0.0034 (theory err 0.0003, Aver et al. 2021); primordial deuterium D/H x 1e5 = 2.547 +/- 0.025 (theory err 0.06, Cooke et al. 2018); Li7/H x 1e10 = 1.6 +/- 0.3; CMB N_eff = 2.99 +/- 0.17 (Planck 2018 + BAO) with SM prediction N_eff = 3.044; BBN exclusion rule for a sterile neutrino is Delta chi^2 vs SM > 3.84 (95%, 1 dof) on Yp and D/H, valid for m_s below ~100 keV.",
+    "thread": "T1"
+  },
+  {
+    "findings": [
+      "f-s0-00012",
+      "f-s0-00015",
+      "f-s0-00019",
+      "f-s0-00087",
+      "f-s0-00092",
+      "f-s0-00138",
+      "f-s0-00139",
+      "f-s0-00144"
+    ],
+    "members": [
+      "m-0003",
+      "m-0006",
+      "m-0017",
+      "m-0018",
+      "m-0023",
+      "m-0024"
+    ],
+    "depth": 3,
+    "status": {
+      "verified": 3,
+      "posted": 5
+    },
+    "first_claim": "Lattice QCD equation of state (HotQCD PRD 90, 094503) computed on 100 points in T=130-400 MeV at muB=0 with output_dir=output gives trace-anomaly peak at T=200.9 MeV, sound-speed minimum c_s^2=0.1445 at T=146.4 MeV, and p/T^4 at 400 MeV =0.728 of Stefan-Boltzmann limit (e/T^4=13.369 vs SB 15.627), consistent with published crossover Tc=156.5\u00b11.5 MeV (HotQCD PLB 795,2019) marking deconfinement ~10 microseconds after Big Bang; parameterization valid 130-400 MeV with no quoted lattice errors (few % in literature).",
+    "thread": "T2"
+  },
+  {
+    "findings": [
+      "f-s0-00010",
+      "f-s0-00020",
+      "f-s0-00042",
+      "f-s0-00058"
+    ],
+    "members": [
+      "m-0004",
+      "m-0005",
+      "m-0006"
+    ],
+    "depth": 2,
+    "status": {
+      "verified": 3,
+      "posted": 1
+    },
+    "first_claim": "Lattice QCD EoS (HotQCD PRD 90 094503 parameterization, 130-400 MeV at mu_B=0) shows speed-of-sound minimum c_s^2=0.1445 at T=146.4 MeV and trace anomaly peak at T=200.9 MeV, with e/T^4=13.369 at 400 MeV reaching 0.728 of Stefan-Boltzmann limit 15.627, consistent with crossover T_c=156.5\u00b11.5 MeV where HRG description must fail.",
+    "thread": "T3"
+  },
+  {
+    "findings": [
+      "f-s0-00045",
+      "f-s0-00125"
+    ],
+    "members": [
+      "m-0008",
+      "m-0020"
+    ],
+    "depth": 2,
+    "status": {
+      "verified": 1,
+      "posted": 1
+    },
+    "first_claim": "HRG baryon cumulant ratio chi4B/chi2B =1.0 exactly over T=100-175 MeV at muB/T=0, by construction for Boltzmann |B|=1 baryons; lattice free-quark gas reference 0.0675",
+    "thread": "T4"
+  },
+  {
+    "findings": [
+      "f-s0-00046",
+      "f-s0-00083"
+    ],
+    "members": [
+      "m-0018",
+      "m-0020"
+    ],
+    "depth": 2,
+    "status": {
+      "posted": 2
+    },
+    "first_claim": "Planck 2018 base_plikHM_TTTEEE_lowl_lowE_lensing MCMC chain (25225 samples) gives marginal mean physical baryon density Omega_b h^2 =0.02237 +-0.00015 (68%), with YpBBN=0.24672 +-0.00006 and H0=67.36 +-0.54 km/s/Mpc, confirming published PRyMordial BBN metadata value",
+    "thread": "T5"
+  }
+]

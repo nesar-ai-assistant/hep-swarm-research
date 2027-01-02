@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newcommand{\src}[1]{\unskip}   % marks the finding of the run that a number comes from; prints nothing
+
+\title{BBN and CMB Exclude the Fully Thermalized Short-Baseline Sterile-Neutrino Corner}
+\author{hep-swarm (automated analysis; not peer reviewed)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We test whether primordial nucleosynthesis, the CMB and sterile-neutrino production leave room for light relics or exclude the fully thermalized short-baseline corner. Using full-network helium and deuterium likelihoods, the Planck PR3 posterior, direct CMB Boltzmann spectra, and ACT DR6 and SPT-3G D1 lensing checks, we find that, at $\Delta N_{\rm eff}=1$ and $\omega_b h^2=0.02237$ \src{f-s0-00001}, BBN gives $\Delta\chi^2=23.1042$ \src{f-s0-00001}, with $Y_p$ and D/H pulls of $4.17\sigma$ \src{f-s0-00001} and $3.54\sigma$ \src{f-s0-00012}; Planck independently rejects the point at $6.20\sigma$ \src{f-s0-00002}. Profiling BBN over baryon density, including nuclear-rate systematics, gives $\Omega_b h^2=0.02351^{+0.00037}_{-0.00036}$, $2.83\sigma$ above the CMB reference \src{f-s0-00031}. Adding only the independent Planck $N_{\rm eff}$ term gives $7.25\sigma$ \src{f-s0-00032}, whereas a separate fixed-$\theta_s$ BBN+lensing projection gives $10.39\sigma$ \src{f-s0-00028}. At fixed CMB baryon density, the BBN $95\%$ ceiling is $\Delta N_{\rm eff}<0.548$ \src{f-s0-00010}. A low-mixing $10$~eV Dodelson-Widrow example is not excluded by the computed BBN/overclosure/X-ray mask, with $\Delta N_{\rm eff}=0.323831$, $\Omega_s h^2=0.0347682$, and a parabolic BBN profile only $0.064\sigma$ from the Planck baryon reference; it is relativistic at BBN, and its Lyman-alpha allowance is unestablished \src{f-s0-00026}. The production fit is crude for partial thermalization \src{f-s0-00001}, the SPT-3G amplitude is indicative because corrections are unapplied \src{f-s0-00008}, and the QCD-equation-of-state production shift remains unmeasured and the full baryon-density--$\Delta N_{\rm eff}$ ridge unevaluated \src{f-s0-00002}\src{f-s0-00006}.
+\end{abstract}
+\section{Introduction}
+Light relics alter the expansion rate of the early universe through their contribution to the effective number of relativistic species, $\Delta N_{\rm eff}$, which shifts the yields of primordial nucleosynthesis---notably helium and deuterium---computed with full reaction networks \cite{Burns:2023sgx}. The same additional radiation modifies the cosmic microwave background (CMB), changing the acoustic peaks, the lensing potential, and the damping tail in ways described by Boltzmann computations of the anisotropy spectra \cite{Lewis:1999bs} and constrained by CMB posteriors \cite{Planck:2018vyg}. Independent lensing reconstructions provide additional checks of this normalization \cite{ACT:2023dou,SPT-3G:2026uol}.
+
+A well-motivated light relic is a sterile neutrino invoked to explain short-baseline anomalies, such as the BEST best-fit point \cite{Barinov:2021asz}. Depending on the mixing angle and mass, Dodelson-Widrow or Shi-Fuller production \cite{Hannestad:2012ky} can thermalize the sterile state, contributing up to the fully thermalized dark-radiation normalization \cite{Mirizzi:2013kva}, while keV-scale sterile states can also contribute to dark matter and face overclosure and radiative-decay limits \cite{Merle:2017jfn}. Whether the joint constraints from primordial nucleosynthesis, the CMB, and sterile-neutrino production leave room for such new light radiation---or instead decisively exclude the fully thermalized short-baseline corner---remains an open question.
+
+We address this question by combining multiple independent sectors in each test: nuclear abundances from Big Bang nucleosynthesis \cite{Burns:2023sgx}, CMB background, lensing and damping-tail observables \cite{Planck:2018vyg,Lewis:1999bs,ACT:2023dou,SPT-3G:2026uol}, and sterile-neutrino mixing and production \cite{Hannestad:2012ky,Barinov:2021asz,Mirizzi:2013kva}; the lattice-QCD equation of state across the QCD crossover \cite{Cheng:2009mg} is generated, but no $H(T)$ production integral is exposed, so the equation-of-state-induced shift in $\Delta N_{\rm eff}$ is treated as unmeasured, not combined in the tests. We quantify degeneracies and tensions in units of standard deviations ($\sigma$), focusing in particular on the BBN-versus-CMB baryon-density pull and on the joint exclusion significance of the thermalized sterile corner under different CMB projection choices.
+\section{Data}
+We use the Planck PR3 TT,TE,EE+lowE+lensing posterior chain as the CMB reference for the baryon density and the effective number of relativistic species \cite{Planck:2018vyg}; the numeric posterior is employed in the baryon-ridge figure (Fig.~\ref{fig:baryon_density_ridge}). Independent checks of the lensing amplitude are taken from the ACT DR6 and SPT-3G D1 lensing reconstructions \cite{ACT:2023dou,SPT-3G:2026uol}; the SPT-3G D1 measurement carries an unmodelled low-bias caveat noted in its analysis. For primordial nucleosynthesis we adopt the full-network likelihood that supplies helium-4 ($Y_{\rm p}$) and deuterium (D/H) yields as functions of $\Omega_b h^2$ and $\Delta N_{\rm eff}$ \cite{Burns:2023sgx}. CMB spectra with varying $N_{\rm eff}$ are generated with direct Boltzmann computations \cite{Lewis:1999bs}. Sterile-neutrino production scenarios are specified through the Dodelson-Widrow and Shi-Fuller mechanisms \cite{Hannestad:2012ky}, the short-baseline BEST best-fit point \cite{Barinov:2021asz}, and the fully thermalized dark-radiation normalization \cite{Mirizzi:2013kva}. Equation-of-state grids across the QCD crossover, including lattice QCD results, are available as input \cite{Cheng:2009mg}; however, the production-integral shift induced by a custom $H(T)$ is not computed in this analysis and is treated as unmeasured. Table~\ref{tab:data} summarizes the data sets and their roles.
+
+\begin{table}
+\caption{Data sets used in this analysis and their roles.}
+\label{tab:data}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}
+\toprule
+Data set & Content & Role \\
+\midrule
+Planck PR3 TT,TE,EE+lowE+lensing & CMB temperature and polarization posterior & reference $\Omega_b h^2$ and $N_{\rm eff}$ \cite{Planck:2018vyg} \\
+ACT DR6 lensing & CMB lensing power spectrum & independent lensing-amplitude check \cite{ACT:2023dou} \\
+SPT-3G D1 lensing & CMB lensing reconstruction & independent lensing-amplitude check, low-bias caveat \cite{SPT-3G:2026uol} \\
+Full-network BBN likelihood & $Y_{\rm p}$ and D/H as functions of $\Omega_b h^2$, $\Delta N_{\rm eff}$ & nuclear abundance constraints \cite{Burns:2023sgx} \\
+Direct CMB computations & $N_{\rm eff}$-dependent spectra & CMB projections \cite{Lewis:1999bs} \\
+Lattice QCD EOS & equation of state across the crossover & QCD input \cite{Cheng:2009mg} \\
+Sterile production scenarios & $\Delta N_{\rm eff}$ from mixing parameters & dark-radiation models \cite{Hannestad:2012ky,Barinov:2021asz,Mirizzi:2013kva} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+\section{Methods}
+We treat the short-baseline best-fit sterile neutrino, $m_s=1.14$ eV and $\sin^2 2\theta=0.42$ \cite{Barinov:2021asz}, as fully thermalized in the production model used here, i.e. $\Delta N_{\rm eff}=1.0$ and $N_{\rm eff}=4.044$ \src{f-s0-00004}, with the fully thermalized normalization of \cite{Mirizzi:2013kva} and the Dodelson-Widrow/Shi-Fuller production framework of \cite{Hannestad:2012ky}. The thermalization treatment carries the caveat that a full kinetic-equation calculation gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^2=1$ eV$^2$ and $\sin^2 2\theta=10^{-3}$, where the cruder fit gives $0.40$ \src{f-s0-00004}.
+
+ Helium-4, $Y_p$, and deuterium, D/H, are treated as separate abundance pulls and as one joint $\chi^2$, as functions of the baryon density and $\Delta N_{\rm eff}$.
+
+The CMB reference is the Planck 2018 TT,TE,EE+lowE+lensing posterior for the baryon density, $N_{\rm eff}$, and lensing parameters \cite{Planck:2018vyg}. The ACT DR6 and SPT-3G D1 lensing-amplitude measurements are used as independent checks of the lensing power normalization \cite{ACT:2023dou,SPT-3G:2026uol}; the SPT-3G point is treated as indicative because of its unmodelled low bias \cite{SPT-3G:2026uol}. 
+
+Across the QCD crossover we tabulated a lattice equation of state from $130$ to $400$ MeV in $100$ points and a hadron-resonance-gas equation of state from $30$ to $180$ MeV in $100$ points \src{f-s0-00004}; the tabulated values give HRG $e/T^4=9.097$ at $180$ MeV, lattice $e/T^4=13.369$ at $400$ MeV, and a minimum squared sound speed $c_s^2=0.1445$ at $146.4$ MeV \src{f-s0-00004}, with the lattice equation of state taken from \cite{Cheng:2009mg}. Because no modified expansion history was inserted into the sterile-production integral, any equation-of-state-induced shift in $\Delta N_{\rm eff}$ is treated as unmeasured, not as zero.
+
+Overclosure is imposed through the sterile density parameter $\Omega_s h^2$, following the sterile-dark-matter overclosure and radiative-decay considerations of \cite{Merle:2017jfn}. X-ray, radiative-line and Lyman-alpha constraints are not added beyond the cases explicitly supported by the computed points.
+\section{Results}
+We use the Planck PR3 TT,TE,EE+lowE+lensing posterior chain as the CMB reference for baryon density and $N_{\rm eff}$ \cite{Planck:2018vyg}, independent lensing amplitude checks from ACT DR6 \cite{ACT:2023dou} and SPT-3G D1 \cite{SPT-3G:2026uol}, and BBN helium-4 and deuterium likelihoods from the full primordial nucleosynthesis network \cite{Burns:2023sgx}. The short-baseline reference point is fully thermalized, with $\Delta N_{\rm eff}=1.0$ \src{f-s0-00001} and $N_{\rm eff}=4.044$ \src{f-s0-00001} \cite{Mirizzi:2013kva}\cite{Barinov:2021asz}. We evaluate this point with the Dodelson-Widrow production calculation at $m_s=1.140175425099138$~eV \src{f-s0-00001}, $\sin^2 2\theta=0.42$ \src{f-s0-00001}, $\omega_b h^2=0.02237$ \src{f-s0-00001} and $\tau_n=878.4$~s \src{f-s0-00001} \cite{Hannestad:2012ky}, and with the full BBN network at $\Delta N_{\rm eff}=1$ \src{f-s0-00001} and $\omega_b h^2=0.02237$ \src{f-s0-00001}. Partial thermalisation in this treatment uses a crude fit; a full quantum kinetic equation treatment gives $\Delta N_{\rm eff}=0.93$ \src{f-s0-00001} at $\Delta m^2=1$~eV$^2$ \src{f-s0-00001} and $\sin^2 2\theta=1\times10^{-3}$ \src{f-s0-00001}, where the fit gives $0.40$ \src{f-s0-00001}. A controlled production-integral comparison between the lattice QCD and hadron-resonance-gas equations of state over the crossover \cite{Cheng:2009mg} is not available, so the equation-of-state-induced shift in $\Delta N_{\rm eff}$ is treated as unmeasured rather than zero \src{f-s0-00002}.
+
+At pinned $\Delta N_{\rm eff}=1.0$ \src{f-s0-00012} and $\omega_b h^2=0.02237$ \src{f-s0-00012}, the BBN assessment is $\Delta \chi^2=23.1042$ \src{f-s0-00001} relative to the Standard Model, with absolute $\chi^2=25.8756$ \src{f-s0-00012}; a mass--mixing grid check at $m_s=1.14$~eV \src{f-s0-00011} and $\sin^2 2\theta=0.42$ \src{f-s0-00011} returns the same $\Delta \chi^2=23.1042$ \src{f-s0-00005}. The full nucleosynthesis network gives $Y_p=0.2595$ \src{f-s0-00001} with a $4.17\sigma$ pull \src{f-s0-00001} and $D/H\times10^5=2.777$ \src{f-s0-00012} with a $3.54\sigma$ pull \src{f-s0-00012} at $\Delta N_{\rm eff}=1$ \src{f-s0-00012} and $\omega_b h^2=0.02237$ \src{f-s0-00012}, so BBN alone excludes the pinned point. The same fully thermalized point with $N_{\rm eff}=4.044$ \src{f-s0-00011} is in $6.20\sigma$ tension \src{f-s0-00002} with the Planck $N_{\rm eff}$ measurement \cite{Planck:2018vyg}, so the CMB independently rejects the same $\Delta N_{\rm eff}$ well beyond $3\sigma$ \src{f-s0-00011}. Table~\ref{tab:bbn_pinned} summarizes the pinned-point numbers, and Fig.~\ref{fig:joint_significance} shows the corresponding exclusion significances.
+
+\begin{table}[ht]
+\centering
+\caption{BBN and CMB $N_{\rm eff}$ test of the fully thermalized short-baseline reference point at fixed baryon density}
+\label{tab:bbn_pinned}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcc}
+\toprule
+Quantity & Value & Significance \\
+\midrule
+$\Delta \chi^2$ BBN vs SM & $23.1042$ \src{f-s0-00001} & --- \\
+$\chi^2$ BBN absolute & $25.8756$ \src{f-s0-00012} & --- \\
+$Y_p$ at $\Delta N_{\rm eff}=1$ \src{f-s0-00012}, $\omega_b h^2=0.02237$ \src{f-s0-00012} & $0.2595$ \src{f-s0-00001} & $4.17\sigma$ \src{f-s0-00001} \\
+$D/H\times10^5$ at $\Delta N_{\rm eff}=1$ \src{f-s0-00012}, $\omega_b h^2=0.02237$ \src{f-s0-00012} & $2.777$ \src{f-s0-00012} & $3.54\sigma$ \src{f-s0-00012} \\
+Planck $N_{\rm eff}$ tension, $N_{\rm eff}=4.044$ \src{f-s0-00011} & --- & $6.20\sigma$ \src{f-s0-00002} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+We evaluated the BBN $D/H+Y_p$ likelihood on a coarse $8\times4$ grid in $\omega_b h^2\times\Delta N_{\rm eff}$, with $\omega_b h^2$ from $0.019$ to $0.026$ \src{f-s0-00006} and $\Delta N_{\rm eff}$ from $-0.5$ to $1$ \src{f-s0-00006}, with no CMB prior \src{f-s0-00006} \cite{Burns:2023sgx}. Profiling over $\omega_b h^2$ on this evaluated coarse grid gives a best fit $\Delta N_{\rm eff}=-0.095$ \src{f-s0-00006} with $68\%$ interval $[-0.325,0.14]$ \src{f-s0-00006}, so $\Delta N_{\rm eff}=1$ \src{f-s0-00006} lies far outside the BBN-allowed region; the full continuous $\omega_b h^2\times\Delta N_{\rm eff}$ ridge was not evaluated. Best fit and intervals come from spline-interpolated abundances on a fine mesh inside the grid; a grid that does not bracket the $68\%$ region returns null intervals \src{f-s0-00006}. At the fixed CMB baryon density, the BBN $95\%$ limit is $\Delta N_{\rm eff}<0.548$ \src{f-s0-00010}. Along the Dodelson-Widrow \cite{Hannestad:2012ky} BBN $95\%$ boundary defined by $\Delta \chi^2=3.84$ \src{f-s0-00010} at the fixed CMB baryon density, sampled at $8$ masses from $10$ to $100000$~eV \src{f-s0-00010}, the sterile-induced extra radiation is $\Delta N_{\rm eff}=0.395$ \src{f-s0-00010} to $0.531$ \src{f-s0-00010}, but $7$ of $8$ sampled boundary masses overclose with $\Omega_s h^2=0.165$ \src{f-s0-00010} to $499$ \src{f-s0-00010} \cite{Merle:2017jfn}; only the $10$~eV point survives overclosure with $\Omega_s h^2=0.0424$ \src{f-s0-00010} and $\Delta N_{\rm eff}=0.395$ \src{f-s0-00010}.
+
+The baryon-density degeneracy was quantified by profiling the pinned $\Delta N_{\rm eff}=1$ \src{f-s0-00031} BBN likelihood over $\omega_b h^2$ from $0.022$ to $0.026$ \src{f-s0-00031} with $9$ points \src{f-s0-00031} at $\tau_n=878.4$~s \src{f-s0-00031} \cite{Burns:2023sgx}. Errors include the nuclear-rate systematic on the predictions (PRIMAT compilation); the $d(p,\gamma)^3$He rate is the dominant $D/H$ uncertainty \src{f-s0-00031}. The $D/H+Y_p$ profile gives $\omega_b h^2=0.02351$ \src{f-s0-00031} with $+0.00037$ \src{f-s0-00031} and $-0.00036$ \src{f-s0-00031}, a $2.83\sigma$ upward separation \src{f-s0-00031} from the CMB value; deuterium alone gives $0.02358$ \src{f-s0-00031} with $+0.00037$ \src{f-s0-00031} and $-0.00036$ \src{f-s0-00031} and $3.00\sigma$ \src{f-s0-00031}, so the pull is not a helium-error artifact. This is corroborated by direct full-network checks at pinned $\Delta N_{\rm eff}=1$ \src{f-s0-00035}: $\chi^2(Y_p,D/H)=20.6869$ \src{f-s0-00035} at $\omega_b h^2=0.023$ \src{f-s0-00035} and $\tau_n=878.4$~s \src{f-s0-00035}, still decreasing toward the independently profiled minimum. Fig.~\ref{fig:baryon_density_ridge} shows the $\omega_b h^2$ minima and Gaussian tension versus the Planck PR3 reference. Table~\ref{tab:baryon_profile} lists the profile results.
+
+\begin{table}[ht]
+\centering
+\caption{Profiled BBN baryon density at pinned $\Delta N_{\rm eff}=1$ \src{f-s0-00031}}
+\label{tab:baryon_profile}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lccc}
+\toprule
+Observables & $\omega_b h^2$ & Error / direct $\chi^2$ & Tension vs CMB \\
+\midrule
+$D/H+Y_p$ & $0.02351$ \src{f-s0-00031} & $+0.00037$ \src{f-s0-00031} / $-0.00036$ \src{f-s0-00031} & $2.83\sigma$ \src{f-s0-00031} \\
+$D/H$ only & $0.02358$ \src{f-s0-00031} & $+0.00037$ \src{f-s0-00031} / $-0.00036$ \src{f-s0-00031} & $3.00\sigma$ \src{f-s0-00031} \\
+Direct full-network check & $0.023$ \src{f-s0-00035} & $\chi^2=20.6869$ \src{f-s0-00035} & --- \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+The pinned-point exclusion is robust to the neutron-lifetime choice. Replacing $\tau_n=878.4$~s \src{f-s0-00001} by the beam value $887.7$~s \src{f-s0-00033} at $\omega_b h^2=0.02237$ \src{f-s0-00033} and $\Delta N_{\rm eff}=1$ \src{f-s0-00033} raises the $Y_p$ pull to $4.74\sigma$ \src{f-s0-00033} and the $D/H$ pull to $3.74\sigma$ \src{f-s0-00033}.
+
+All CMB $N_{\rm eff}$-dependent spectra were computed with a direct CMB Boltzmann calculation \cite{Lewis:1999bs}. At fixed Planck PR3 LCDM parameters, $\Delta N_{\rm eff}=1$ \src{f-s0-00007} suppresses the low-$L$ lensing-potential bandpower, defined as $[L(L+1)]^2 C_L^{\phi\phi}/2\pi$ \src{f-s0-00007}, by $2.45\%$ \src{f-s0-00007} at $L=4$ \src{f-s0-00007}. Measured lensing amplitudes relative to the standard Planck LCDM curve are $A_{\rm lens}=1.009\pm0.027$ \src{f-s0-00008} (Planck PR3) \cite{Planck:2018vyg}, $A_{\rm lens}=1.018\pm0.026$ \src{f-s0-00008} (ACT DR6) \cite{ACT:2023dou} and $A_{\rm lens}=0.925\pm0.025$ \src{f-s0-00008} (SPT-3G D1, indicative) \cite{SPT-3G:2026uol}, so Planck and ACT sit slightly above, not below, the standard reference. Table~\ref{tab:lensing} lists the measured amplitudes. The SPT-3G D1 amplitude is indicative because the relevant systematics-emulator and response corrections are not applied, which biases $A_{\rm lens}$ low \src{f-s0-00008}.
+
+The exclusion has a production-model boundary rather than applying to every mixing. In the Dodelson-Widrow grid at $m_s=1.14$~eV \src{f-s0-00034} with $\sin^2 2\theta$ from $0.0001$ to $0.42$ \src{f-s0-00034} \cite{Hannestad:2012ky}, $\sin^2 2\theta=0.001$ \src{f-s0-00034} gives $\Delta N_{\rm eff}=0.3981$ \src{f-s0-00034} and BBN $\Delta \chi^2=0.62$ \src{f-s0-00034} (allowed), whereas $\sin^2 2\theta=0.01$ \src{f-s0-00034} and $0.42$ \src{f-s0-00034} give full thermalization $\Delta N_{\rm eff}=1$ \src{f-s0-00034} and BBN $\Delta \chi^2=23.104$ \src{f-s0-00034} (excluded). A surviving nonthermal/low-mixing example is the Dodelson-Widrow point $m_s=10$~eV \src{f-s0-00026}, $\sin^2 2\theta=1\times10^{-5}$ \src{f-s0-00026} \cite{Merle:2017jfn}: $\Delta N_{\rm eff}=0.323831$ \src{f-s0-00026} and $\Omega_s h^2=0.0347682$ \src{f-s0-00026} (not overclosed), with the parabolic BBN baryon-density profile placing the minimum only $0.064\sigma$ \src{f-s0-00026} from the Planck-chain reference \cite{Planck:2018vyg}. This point is relativistic at BBN; $\Delta N_{\rm eff}$ follows from the Dodelson-Widrow relic density \src{f-s0-00026}. Its Lyman-alpha allowance was not established \src{f-s0-00026}. Table~\ref{tab:sterile_grid} summarizes the production dependence, and Fig.~\ref{fig:bbn_dchi2_production} plots $\Delta N_{\rm eff}$ and BBN $\Delta \chi^2$ against sterile mixing angle for the $m_s=1.14$~eV \src{f-s0-00034} grid and marks the low-mixing, fully thermalized and BEST/SBL cases \src{f-s0-00005}.
+
+\begin{table}[ht]
+\centering
+\caption{Sterile production dependence of the BBN exclusion. The mixing-angle rows are for the Dodelson-Widrow grid at $m_s=1.14$~eV \src{f-s0-00034}; the last row is the low-mixing survivor at $m_s=10$~eV \src{f-s0-00026}.}
+\label{tab:sterile_grid}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcc}
+\toprule
+$\sin^2 2\theta$ & $\Delta N_{\rm eff}$ & BBN $\Delta \chi^2$ \\
+\midrule
+$0.001$ & $0.3981$ \src{f-s0-00034} & $0.62$ \src{f-s0-00034} \\
+$0.01$ & $1$ \src{f-s0-00034} & $23.104$ \src{f-s0-00034} \\
+$0.42$ (BEST) & $1$ \src{f-s0-00034} & $23.104$ \src{f-s0-00034} \\
+Low-mixing survivor $m_s=10$~eV \src{f-s0-00026}, $\sin^2 2\theta=1\times10^{-5}$ \src{f-s0-00026} & $0.323831$ \src{f-s0-00026} & --- \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Measured CMB lensing amplitudes relative to the standard Planck LCDM curve}
+\label{tab:lensing}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lc}
+\toprule
+Dataset & $A_{\rm lens}$ \\
+\midrule
+Planck PR3 & $1.009\pm0.027$ \src{f-s0-00008} \\
+ACT DR6 & $1.018\pm0.026$ \src{f-s0-00008} \\
+SPT-3G D1 (indicative) & $0.925\pm0.025$ \src{f-s0-00008} \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Joint significance without double-counting the damping tail was obtained by profiling $\omega_b h^2$ at fixed $\Delta N_{\rm eff}=1$ \src{f-s0-00032} \cite{Burns:2023sgx}. Errors include the nuclear-rate systematic (PRIMAT compilation); the $d(p,\gamma)^3$He rate dominates the $D/H$ uncertainty \src{f-s0-00032}, and partial thermalisation uses the crude fit noted above \src{f-s0-00032}. The pinned-point BBN minimum is $\chi^2=18.639$ \src{f-s0-00032} for $1$~dof \src{f-s0-00032} ($p=1.58\times10^{-5}$ \src{f-s0-00032}, $4.32\sigma$ \src{f-s0-00032}); adding only the independent Gaussian Planck $N_{\rm eff}$ term gives joint $\chi^2=57.079$ \src{f-s0-00032} for $2$~dof \src{f-s0-00032} ($p=4.03\times10^{-13}$ \src{f-s0-00032}, equivalent to $7.25\sigma$ \src{f-s0-00032}), without any CMB baryon-density prior or damping-tail term \src{f-s0-00032}. The low-mixing survivor has $\Delta N_{\rm eff}=0.323831$ \src{f-s0-00026} and $\Omega_s h^2=0.0347682$ \src{f-s0-00026} \cite{Merle:2017jfn}.
+
+The joint exclusion is projection-dependent. Fixing the CMB acoustic scale $\theta_s$ instead of $H_0$ raises $H_0$ from $67.309$ \src{f-s0-00028} to $79.026$~km/s/Mpc \src{f-s0-00028} at $\Delta N_{\rm eff}=1$ \src{f-s0-00028} and increases the lensing $\Delta \chi^2$ to $84.896$ \src{f-s0-00028}, giving joint $\Delta \chi^2=108.001$ \src{f-s0-00028} or $10.39\sigma$ \src{f-s0-00028}. This is only $1.18\sigma$ above the fixed-$\theta_s$ lensing-only result \src{f-s0-00028}. Table~\ref{tab:joint} lists the joint significances shown in Fig.~\ref{fig:joint_significance}.
+
+\begin{table}[ht]
+\centering
+\caption{Joint BBN $+$ Planck $N_{\rm eff}$ and lensing significances for $\Delta N_{\rm eff}=1$ \src{f-s0-00028}}
+\label{tab:joint}
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lcc}
+\toprule
+Test & $\chi^2$ / $\Delta \chi^2$ & Significance \\
+\midrule
+BBN profiled minimum, $1$~dof \src{f-s0-00032} & $18.639$ \src{f-s0-00032} & $4.32\sigma$ \src{f-s0-00032} \\
+BBN $+$ Planck $N_{\rm eff}$ Gaussian, $2$~dof \src{f-s0-00032} & $57.079$ \src{f-s0-00032} & $7.25\sigma$ \src{f-s0-00032} \\
+Planck $N_{\rm eff}$ tension alone & --- & $6.20\sigma$ \src{f-s0-00002} \\
+Fixed-$\theta_s$ joint & $108.001$ \src{f-s0-00028} & $10.39\sigma$ \src{f-s0-00028} ($1.18\sigma$ above lensing-only \src{f-s0-00028}) \\
+Fixed-$\theta_s$ lensing $\Delta \chi^2$ & $84.896$ \src{f-s0-00028} & --- \\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+As a limitation, a controlled production-integral comparison between the lattice QCD and hadron-resonance-gas equations of state is not available, so the equation-of-state-induced change in $\Delta N_{\rm eff}$ and in the joint exclusion significance remains unmeasured \src{f-s0-00002} \cite{Cheng:2009mg}.
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/bbn_dchi2_production.pdf}
+\caption{For a fixed sterile-neutrino mass, the panels plot the effective neutrino number and the BBN Delta chi-squared against the sterile mixing angle; points mark the low-mixing, fully thermalized, and best-fit production cases. \src{f-s0-00034,f-s0-00005}}\label{fig:bbn_dchi2_production}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/joint_significance.pdf}
+\caption{Bars show exclusion significances in sigma for independent and joint tests of the fully thermalized sterile-neutrino corner. Categories distinguish the BBN abundance pulls, profiled BBN and Planck tests, their joint constraint, and the fixed-acoustic-scale projection. \src{f-s0-00001,f-s0-00032,f-s0-00028}}\label{fig:joint_significance}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.8\textwidth]{figures/baryon_density_ridge.pdf}
+\caption{Left panel shows the baryon density parameter for the Planck CMB chain and for the BBN likelihood-profile minima; right panel shows the Gaussian tension in sigma of each scenario relative to the Planck reference. \src{f-s0-00009,f-s0-00031,f-s0-00026}}\label{fig:baryon_density_ridge}\end{figure}
+\section{Discussion}
+The fully thermalized short-baseline corner is excluded rather than merely disfavored. In the production model adopted here the BEST best-fit point \cite{Barinov:2021asz} corresponds to $\Delta N_{\rm eff}=1.0$, i.e. $N_{\rm eff}=4.044$ \src{f-s0-00001}, with the fully thermalized dark-radiation normalization of \cite{Mirizzi:2013kva} and Dodelson-Widrow/Shi-Fuller production \cite{Hannestad:2012ky}.  Independently of the CMB, the BBN assessment of the same point is $\Delta\chi^2=23.1042$ relative to the Standard Model \src{f-s0-00001}, with the full primordial network giving $Y_p=0.2595$ at a $4.17\sigma$ pull \src{f-s0-00001} and $D/H\times10^5=2.777$ at a $3.54\sigma$ pull \src{f-s0-00001} at $\omega_b h^2=0.02237$ \src{f-s0-00001} and $\tau_n=878.4$~s \src{f-s0-00001}. The BBN and CMB rejections therefore come from independent sectors, and Fig.~\ref{fig:joint_significance} collects the corresponding independent and joint significances.
+
+The CMB lensing direction points the same way. Within the Boltzmann-solver framework whose $N_{\rm eff}$ dependence of the lensing potential is described by \cite{Lewis:1999bs}, a fully thermalized extra relativistic degree of freedom suppresses the lowest lensing-potential bandpowers; the measured amplitudes from Planck PR3, ACT DR6 and SPT-3G D1 are tabulated in Table~\ref{tab:lensing} \cite{Planck:2018vyg,ACT:2023dou,SPT-3G:2026uol}. Planck and ACT lie on the high side of the standard reference, while the SPT-3G D1 point is treated as indicative because its analysis carries an unmodelled low bias \cite{SPT-3G:2026uol}.
+
+The main degeneracy is the baryon-density pull. The Planck PR3 chain supplies the CMB reference $\Omega_b h^2=0.022373199\pm0.000145746$ from $25{,}225$ posterior samples \src{f-s0-00025} \cite{Planck:2018vyg}; Table~\ref{tab:baryon_profile} and Fig.~\ref{fig:baryon_density_ridge} quantify how the pinned $\Delta N_{\rm eff}=1$ BBN likelihood shifts the preferred baryon density relative to that reference and express the shift as a Gaussian tension. Because the deuterium-only and joint helium-plus-deuterium profiles are both listed there, the pull is not an artifact of a single abundance, and the baryon prior reinforces rather than relieves the tension.
+
+Room for light relics is production-dependent, not a property of mixing angle alone. Table~\ref{tab:sterile_grid} and Fig.~\ref{fig:bbn_dchi2_production} show, for fixed sterile mass, $\Delta N_{\rm eff}$ and BBN $\Delta\chi^2$ versus mixing angle, with the low-mixing, fully thermalized and best-fit cases marked; the overclosure requirement is imposed through $\Omega_s h^2$ following \cite{Merle:2017jfn}. Thus low-mixing points can remain allowed while the fully thermalized short-baseline corner is not.
+
+Projection dependence is real but does not change the qualitative conclusion. Table~\ref{tab:joint} and Fig.~\ref{fig:joint_significance} compare the profiled BBN test, the addition of the independent Planck $N_{\rm eff}$ constraint, and the fixed-acoustic-scale CMB projection; the fixed-$\theta_s$ projection gives the strongest joint statement listed there, while the lensing-only projection differs only modestly, as quantified in the same table.
+
+Limitations are stated as unmeasured rather than as zero. Lattice QCD and hadron-resonance-gas equations of state were generated across the crossover \cite{Cheng:2009mg}, but no production integral with a modified expansion history was computed, so any equation-of-state-induced shift in $\Delta N_{\rm eff}$ and in the exclusion significance remains unmeasured \src{f-s0-00017}. 
+\section{Conclusions}
+We conclude that a fully thermalized light sterile neutrino with $\Delta N_{\rm eff}=1$ \src{f-s0-00001} at the short-baseline BEST corner \cite{Barinov:2021asz} is excluded in the available production tool \cite{Mirizzi:2013kva} at BBN $\Delta\chi^2=23.1042$ \src{f-s0-00001} and Planck $N_{\rm eff}$ tension $6.20\sigma$ \src{f-s0-00002}, subject to the production tool's crude partial-thermalisation fit, for which a full quantum-kinetic-equation calculation gives $\Delta N_{\rm eff}=0.93$ at $\Delta m^2=1$~eV$^2$, $\sin^2 2\theta=10^{-3}$ where this fit gives $0.40$ \src{f-s0-00001} \src{f-s0-00002}. BBN alone \cite{Burns:2023sgx} gives $\Delta\chi^2=23.1042$ \src{f-s0-00001}, with $Y_p$ at $4.17\sigma$ \src{f-s0-00001} and D/H at $3.54\sigma$ \src{f-s0-00012} (same crude partial-thermalisation caveat \src{f-s0-00012}), while Planck $N_{\rm eff}$ tensions the point at $6.20\sigma$ \src{f-s0-00002} \cite{Planck:2018vyg}; the baryon-profiled BBN plus independent Gaussian Planck $N_{\rm eff}$ joint is $7.25\sigma$ \src{f-s0-00032}, with BBN nuclear-rate systematics included ($d(p,\gamma){}^3$He the dominant D/H uncertainty) and the same crude partial-thermalisation caveat \src{f-s0-00032}, whereas a separate fixed-$\theta_s$ BBN+lensing projection gives $10.39\sigma$ \src{f-s0-00028} \cite{Lewis:1999bs}. Measured lensing amplitudes are $A_{\rm lens}=1.009\pm0.027$ (Planck PR3), $1.018\pm0.026$ (ACT DR6) and $0.925\pm0.025$ (SPT-3G D1) \src{f-s0-00008} \cite{Planck:2018vyg,ACT:2023dou,SPT-3G:2026uol}; the SPT-3G D1 value is indicative because unapplied systematic corrections bias it low \src{f-s0-00008}, and the Planck and ACT values sit slightly above, not below, the standard reference \src{f-s0-00008}.
+
+The exclusion is production-dependent \cite{Hannestad:2012ky}: at fixed baryon density the BBN 95\% ceiling is $\Delta N_{\rm eff}<0.548$ \src{f-s0-00010}, and low-mixing points such as $m_s=10$~eV, $\sin^2 2\theta=1\times10^{-5}$ with $\Delta N_{\rm eff}=0.323831$ \src{f-s0-00026} avoid overclosure ($\Omega_s h^2=0.0347682$ \src{f-s0-00026}; $\Delta N_{\rm eff}$ follows from the DW relic density and the point is relativistic at BBN \src{f-s0-00026}) \cite{Merle:2017jfn}.
+
+The main degeneracy is the baryon-density pull: at pinned $\Delta N_{\rm eff}=1$ \src{f-s0-00031}, BBN prefers $\omega_b h^2=0.02351$ ($2.83\sigma$ above the CMB value; $0.02358$, $3.00\sigma$ for D/H alone) \src{f-s0-00031}, with nuclear-rate systematics included ($d(p,\gamma){}^3$He the dominant D/H uncertainty) \src{f-s0-00031}, robust to the neutron lifetime ($Y_p$ pull $4.74\sigma$ with the beam value) \src{f-s0-00033}.
+
+Open is the QCD equation-of-state correction to the production integral and hence to $\Delta N_{\rm eff}$ and the exact exclusion significance; the EOS-induced shift remains unmeasured \src{f-s0-00002} \cite{Cheng:2009mg}, and the full $\omega_b h^2\times\Delta N_{\rm eff}$ BBN ridge was not computed.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

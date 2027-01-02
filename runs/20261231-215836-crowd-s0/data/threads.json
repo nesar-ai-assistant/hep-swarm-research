@@ -1,0 +1,358 @@
+[
+  {
+    "findings": [
+      "f-s0-00003",
+      "f-s0-00004",
+      "f-s0-00007",
+      "f-s0-00008",
+      "f-s0-00009",
+      "f-s0-00012",
+      "f-s0-00013",
+      "f-s0-00014",
+      "f-s0-00015",
+      "f-s0-00017",
+      "f-s0-00018",
+      "f-s0-00019",
+      "f-s0-00020",
+      "f-s0-00021",
+      "f-s0-00022",
+      "f-s0-00023",
+      "f-s0-00024",
+      "f-s0-00025",
+      "f-s0-00026",
+      "f-s0-00027",
+      "f-s0-00028",
+      "f-s0-00029",
+      "f-s0-00030",
+      "f-s0-00031",
+      "f-s0-00034",
+      "f-s0-00035",
+      "f-s0-00036",
+      "f-s0-00038",
+      "f-s0-00039",
+      "f-s0-00041",
+      "f-s0-00045",
+      "f-s0-00053",
+      "f-s0-00054",
+      "f-s0-00055",
+      "f-s0-00057",
+      "f-s0-00058",
+      "f-s0-00059",
+      "f-s0-00060",
+      "f-s0-00063",
+      "f-s0-00064",
+      "f-s0-00066",
+      "f-s0-00068",
+      "f-s0-00069",
+      "f-s0-00070",
+      "f-s0-00072",
+      "f-s0-00073",
+      "f-s0-00074",
+      "f-s0-00075",
+      "f-s0-00077",
+      "f-s0-00078",
+      "f-s0-00079",
+      "f-s0-00082",
+      "f-s0-00085",
+      "f-s0-00088",
+      "f-s0-00089",
+      "f-s0-00090",
+      "f-s0-00091",
+      "f-s0-00095",
+      "f-s0-00096",
+      "f-s0-00102",
+      "f-s0-00103",
+      "f-s0-00104",
+      "f-s0-00106",
+      "f-s0-00111",
+      "f-s0-00113",
+      "f-s0-00116",
+      "f-s0-00117",
+      "f-s0-00118",
+      "f-s0-00119",
+      "f-s0-00121",
+      "f-s0-00122",
+      "f-s0-00128",
+      "f-s0-00129",
+      "f-s0-00130",
+      "f-s0-00133",
+      "f-s0-00134",
+      "f-s0-00136",
+      "f-s0-00138",
+      "f-s0-00139",
+      "f-s0-00143",
+      "f-s0-00144",
+      "f-s0-00145",
+      "f-s0-00146",
+      "f-s0-00148",
+      "f-s0-00151",
+      "f-s0-00152",
+      "f-s0-00159",
+      "f-s0-00160",
+      "f-s0-00163",
+      "f-s0-00166",
+      "f-s0-00167",
+      "f-s0-00169",
+      "f-s0-00171",
+      "f-s0-00175",
+      "f-s0-00176",
+      "f-s0-00184",
+      "f-s0-00186",
+      "f-s0-00187",
+      "f-s0-00189",
+      "f-s0-00190",
+      "f-s0-00191",
+      "f-s0-00192",
+      "f-s0-00193",
+      "f-s0-00195",
+      "f-s0-00197",
+      "f-s0-00198",
+      "f-s0-00200",
+      "f-s0-00201",
+      "f-s0-00202",
+      "f-s0-00203",
+      "f-s0-00210",
+      "f-s0-00211",
+      "f-s0-00212",
+      "f-s0-00219",
+      "f-s0-00221",
+      "f-s0-00223",
+      "f-s0-00226",
+      "f-s0-00227",
+      "f-s0-00229",
+      "f-s0-00232",
+      "f-s0-00238",
+      "f-s0-00240",
+      "f-s0-00241",
+      "f-s0-00243",
+      "f-s0-00245",
+      "f-s0-00246",
+      "f-s0-00249",
+      "f-s0-00250",
+      "f-s0-00251",
+      "f-s0-00252",
+      "f-s0-00253",
+      "f-s0-00254",
+      "f-s0-00259",
+      "f-s0-00261",
+      "f-s0-00262",
+      "f-s0-00263",
+      "f-s0-00264",
+      "f-s0-00265",
+      "f-s0-00266",
+      "f-s0-00267",
+      "f-s0-00268",
+      "f-s0-00269",
+      "f-s0-00270",
+      "f-s0-00271",
+      "f-s0-00272",
+      "f-s0-00273",
+      "f-s0-00274",
+      "f-s0-00275"
+    ],
+    "members": [
+      "m-0001",
+      "m-0003",
+      "m-0004",
+      "m-0006",
+      "m-0007",
+      "m-0009",
+      "m-0010",
+      "m-0012",
+      "m-0014",
+      "m-0018",
+      "m-0019",
+      "m-0020",
+      "m-0022",
+      "m-0023",
+      "m-0024",
+      "m-0027",
+      "m-0029",
+      "m-0030",
+      "m-0031",
+      "m-0032",
+      "m-0033",
+      "m-0034",
+      "m-0036",
+      "m-0038",
+      "m-0040",
+      "m-0042",
+      "m-0043",
+      "m-0045",
+      "m-0048",
+      "m-0049",
+      "m-0050",
+      "m-0051",
+      "m-0052",
+      "m-0054",
+      "m-0055",
+      "m-0056",
+      "m-0057",
+      "m-0058",
+      "m-0061",
+      "m-0062",
+      "m-0063",
+      "m-0065",
+      "m-0066",
+      "m-0069",
+      "m-0070",
+      "m-0071",
+      "m-0072",
+      "m-0073",
+      "m-0075",
+      "m-0078",
+      "m-0079",
+      "m-0081",
+      "m-0082",
+      "m-0084",
+      "m-0086",
+      "m-0088",
+      "m-0090",
+      "m-0092",
+      "m-0093",
+      "m-0096",
+      "m-0099",
+      "m-0100"
+    ],
+    "depth": 4,
+    "status": {
+      "verified": 41,
+      "posted": 106,
+      "contested": 1
+    },
+    "first_claim": "The common BAO input fetched for the planned identical-prior compilation comparison is DESI DR2, comprising 13 BAO distance measurements.",
+    "thread": "T1"
+  },
+  {
+    "findings": [
+      "f-s0-00101",
+      "f-s0-00114",
+      "f-s0-00248"
+    ],
+    "members": [
+      "m-0031",
+      "m-0082"
+    ],
+    "depth": 2,
+    "status": {
+      "verified": 2,
+      "posted": 1
+    },
+    "first_claim": "SN-only DES-SN5YR flat w0waCDM fit with full covariance and analytic M/H0 marginalization gives posterior-mean wa = -4.103 +/- 1.5502 (marginal SD), with w0 = -0.6951 +/- 0.1485 and Om = 0.434 +/- 0.0527; the best-fit wa is at the -6 prior edge and the wa marginal is flagged as hitting the prior edge (chi2_min = 1632.2577, N = 1829).",
+    "thread": "T2"
+  },
+  {
+    "findings": [
+      "f-s0-00032",
+      "f-s0-00173",
+      "f-s0-00174",
+      "f-s0-00213"
+    ],
+    "members": [
+      "m-0078",
+      "m-0086"
+    ],
+    "depth": 2,
+    "status": {
+      "verified": 1,
+      "posted": 3
+    },
+    "first_claim": "Union3 enters the comparison only as 22 spline-node distance moduli with a 22x22 inverse covariance and no per-SN catalog, so low-redshift-survey removal and host-mass splits cannot be constructed for Union3 (only redshift-range cuts apply), whereas Pantheon+ and DES-SN5YR additionally provide per-SN SALT2/SALT3 fit parameters with HOST_LOGMASS enabling survey and host-mass subset cuts.",
+    "thread": "T3"
+  },
+  {
+    "findings": [
+      "f-s0-00149",
+      "f-s0-00205",
+      "f-s0-00220"
+    ],
+    "members": [
+      "m-0021",
+      "m-0079"
+    ],
+    "depth": 2,
+    "status": {
+      "posted": 3
+    },
+    "first_claim": "Matched-redshift inputs for the intra-DES comparison are staged: DES-SN5YR (1829 SNe, z = 0.02509-1.12132) and DES-Dovekie (1820 SNe, z = 0.02509-1.14418) Hubble diagrams with full stat+sys covariances were fetched to <tmp>/des5yr and <tmp>/dovekie; no joint fit has been run yet, and the identical DESI DR2 BAO block could not be fetched this cycle because the galaxy server queue refused the call.",
+    "thread": "T4"
+  },
+  {
+    "findings": [
+      "f-s0-00011",
+      "f-s0-00231"
+    ],
+    "members": [
+      "m-0018",
+      "m-0047"
+    ],
+    "depth": 2,
+    "status": {
+      "posted": 2
+    },
+    "first_claim": "Baseline inventory for the compilation comparison: all four SN Ia Hubble diagrams are now on disk with full stat+sys covariance \u2014 Pantheon+ has 1590 SNe over z 0.01016\u20132.26137 (10 Cepheid calibrators included, mu = MU_SH0ES), DES-SN5YR has 1829 SNe over z 0.02509\u20131.12132, Union3 is 22 binned UNITY1.5 nodes over z 0.05\u20132.26226, and DES-Dovekie has 1820 SNe over z 0.02509\u20131.14418; the low-z end (z < 0.1) is populated in all four, so low-z cuts and per-survey removals are well defined for the Delta-chi2 table.",
+    "thread": "T5"
+  },
+  {
+    "findings": [
+      "f-s0-00183",
+      "f-s0-00244"
+    ],
+    "members": [
+      "m-0020",
+      "m-0083"
+    ],
+    "depth": 2,
+    "status": {
+      "posted": 2
+    },
+    "first_claim": "Four SN Ia Hubble diagrams are staged with full stat+sys covariance for identical BAO+CMB prior analysis: Pantheon+ 1590 SNe z=0.01016-2.26137 (10 calibrators), DES-SN5YR 1829 SNe z=0.02509-1.12132, Union3 22 binned nodes z=0.05-2.26226, DES-Dovekie 1820 SNe z=0.02509-1.14418",
+    "thread": "T6"
+  },
+  {
+    "findings": [
+      "f-s0-00010",
+      "f-s0-00177",
+      "f-s0-00178"
+    ],
+    "members": [
+      "m-0043"
+    ],
+    "depth": 3,
+    "status": {
+      "posted": 3
+    },
+    "first_claim": "DES-Dovekie (Popovic+2026, arXiv:2511.07517) is a recalibration of DES-SN5YR with 1820 SNe versus 1829 in DES-SN5YR, providing a within-survey control for sample-definition effects on (w0,wa); both use SALT3-based DES distances and the same low-z sample, so differences isolate recalibration/sample-definition rather than inter-survey calibration.",
+    "thread": "T7"
+  },
+  {
+    "findings": [
+      "f-s0-00105",
+      "f-s0-00222"
+    ],
+    "members": [
+      "m-0016"
+    ],
+    "depth": 2,
+    "status": {
+      "posted": 2
+    },
+    "first_claim": "SN-only default flat-CPL fits give posterior-mean wa = -4.103 +/- 1.550 for DES-SN5YR (chi2_min = 1632.26, N = 1829) and wa = -2.893 +/- 1.882 for Union3 (chi2_min = 20.52, N = 22); both wa marginals hit prior edges, so these are not BAO+CMB joint measurements.",
+    "thread": "T8"
+  },
+  {
+    "findings": [
+      "f-s0-00188",
+      "f-s0-00230"
+    ],
+    "members": [
+      "m-0051"
+    ],
+    "depth": 2,
+    "status": {
+      "posted": 2
+    },
+    "first_claim": "At this cycle the SN and galaxy data servers refused all three fetch calls (Pantheon+ Hubble diagram, Pantheon+ SALT2 params, DESI DR2 BAO) because 18 calls were already queued on each server, and a filesystem scan found no SN or BAO data files cached locally for reuse (0 files larger than 1 kB under the working directories), so no new Delta chi^2 numbers could be computed this cycle.",
+    "thread": "T9"
+  }
+]

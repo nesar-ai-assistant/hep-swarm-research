@@ -1,0 +1,49 @@
+{
+ "caption": "Number of supernova entries available versus compilation and selection cut. Bars show Pantheon+ raw light curves, Pantheon+ baseline sample with redshift cut including calibrators, and DES SN5YR baseline sample with colors distinguishing each compilation and cut as given in the legend.",
+ "panels": [
+  {
+   "xlabel": "Compilation / selection cut",
+   "ylabel": "Number of SN entries [count]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "Pantheon+ raw (no $z$ cut, 1701 light curves)",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+ raw",
+       "y": 1701.0,
+       "finding": "f-s0-00023"
+      }
+     ]
+    },
+    {
+     "label": "Pantheon+ baseline ($z>0.01$ incl. calibrators)",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "Pantheon+ $z>0.01$",
+       "y": 1590.0,
+       "finding": "f-s0-00017"
+      }
+     ]
+    },
+    {
+     "label": "DES-SN5YR baseline",
+     "kind": "bars",
+     "connect": false,
+     "points": [
+      {
+       "x": "DES-SN5YR",
+       "y": 1829.0,
+       "finding": "f-s0-00114"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

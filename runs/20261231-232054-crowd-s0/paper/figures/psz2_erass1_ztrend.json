@@ -1,0 +1,52 @@
+{
+ "caption": "Median ratio of PSZ2 to eRASS1 M500c in redshift bins. Points with error bars show the binned medians and the horizontal line with band shows the overall median and its uncertainty.",
+ "panels": [
+  {
+   "xlabel": "Redshift bin",
+   "ylabel": "Median M500c(PSZ2)/M500c(eRASS1) [dimensionless]",
+   "xscale": "linear",
+   "yscale": "linear",
+   "series": [
+    {
+     "label": "eRASS1 x PSZ2 3 arcmin |dz|/(1+z)<0.1",
+     "kind": "points",
+     "connect": false,
+     "points": [
+      {
+       "x": "0-0.2",
+       "y": 0.7107,
+       "yerr": 0.01,
+       "finding": "f-s0-00194"
+      },
+      {
+       "x": "0.2-0.4",
+       "y": 0.7928,
+       "yerr": 0.0177,
+       "finding": "f-s0-00194"
+      },
+      {
+       "x": "0.4-0.6",
+       "y": 0.811,
+       "yerr": 0.031,
+       "finding": "f-s0-00194"
+      },
+      {
+       "x": "0.6-0.8",
+       "y": 0.998,
+       "yerr": 0.098,
+       "finding": "f-s0-00194"
+      }
+     ]
+    }
+   ],
+   "references": [
+    {
+     "label": "overall median",
+     "value": 0.7548333331957946,
+     "err": 0.0087,
+     "finding": "f-s0-00194"
+    }
+   ]
+  }
+ ]
+}
